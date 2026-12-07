@@ -34,7 +34,8 @@ export function profileFingerprint(value) {
       return Object.fromEntries(
         Object.keys(input)
           .sort()
-          .filter((key) => !(key === "abilityId" && input[key] === ""))
+          .filter((key) => !(key === "abilityId" && input[key] === "") &&
+            !(key === "spCost" && input[key] === 0))
           .map((key) => [key, normalized(input[key])]),
       );
     return input;
@@ -47,6 +48,14 @@ export function profileFingerprint(value) {
     hash = BigInt.asUintN(64, (hash ^ BigInt(byte)) * 0x100000001b3n);
   }
   return hash.toString(16).padStart(16, "0");
+}
+
+function matchesPrintedBasicMelee(system) {
+  const melee = system.basicMelee;
+  const action = system.actions?.entries.find(entry => entry.category === "main" && entry.name === "Basic Melee");
+  return Boolean(melee && action?.hasOutcomes && melee.orientation === system.actions.orientation &&
+    melee.defenseAttribute === action.attributeKey &&
+    ["weak", "standard", "strong"].every(tier => String(melee[tier]) === action.outcomes[tier]));
 }
 
 /** Pure three-way plan: only exact baseline matches may be replaced. */
@@ -70,6 +79,25 @@ export function planProfileUpdate({ actor, current, baseline }) {
       changes[path] = structuredClone(next);
       updated.push(path);
     } else preserved.push(path);
+  }
+  if (updated.includes("system.actions")) {
+    const previous = actor.system;
+    const next = current.system;
+    // An explicit refresh can introduce a printed reserve to an untouched
+    // legacy profile. Once a reserve or paid rules exist, it is live state.
+    if (!(previous.sp?.value ?? 0) && !(previous.sp?.max ?? 0) &&
+        !previous.actions.entries.some(action => action.spCost > 0) &&
+        next.sp?.max > 0 && next.actions.entries.some(action => action.spCost > 0)) {
+      changes["system.sp"] = structuredClone(next.sp);
+      updated.push("system.sp");
+    }
+    // Basic Melee is stored separately for the universal attack button.
+    // Update that copy only when it still matches the previous printed row.
+    if (matchesPrintedBasicMelee(previous) && matchesPrintedBasicMelee(next) &&
+        profileFingerprint(previous.basicMelee) !== profileFingerprint(next.basicMelee)) {
+      changes["system.basicMelee"] = structuredClone(next.basicMelee);
+      updated.push("system.basicMelee");
+    }
   }
   return {
     changes,

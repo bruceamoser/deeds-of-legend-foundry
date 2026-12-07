@@ -2115,659 +2115,2411 @@
     },
     "summon-adder": {
       "sourceSha": "3e941e067f4d31df53b11e46cf7cd2ac9ac459fd25edc00f8f64ba6f389aeac3",
-      "fields": {
-        "system.cv": "af63a84c86019430",
-        "system.sourceMarkdown": "5b86f210d2f90873",
-        "system.referenceMarkdown": "aa18fc47ebe7264e",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-air-elemental": {
       "sourceSha": "413a372e4d2b28db43696dbb84ff2ca92e2a7cbb4a25c0264b3026220f33c218",
-      "fields": {
-        "system.cv": "08030307b4c31d2c",
-        "system.sourceMarkdown": "cf6558cd6cd1f0b4",
-        "system.referenceMarkdown": "25810c5ec3e52373",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-ancestor-guardian": {
       "sourceSha": "190ca79112e38a4251156303b5c5f94eef2877a8f4361e3364768f33901cfa6c",
-      "fields": {
-        "system.cv": "07f89007b4ba053e",
-        "system.sourceMarkdown": "6142a2991ee0dbdf",
-        "system.referenceMarkdown": "c4f3aab06da00f27",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-ancient-mammoth": {
       "sourceSha": "53bdc3c974a598316660e087c5f10872c16edb6cfe27911359e0189b73002542",
-      "fields": {
-        "system.cv": "07ff8707b4c014a1",
-        "system.sourceMarkdown": "7a2c2753b4216b39",
-        "system.referenceMarkdown": "7049ebc11d98f404",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-animated-armor": {
       "sourceSha": "d3bda60ce1779f6e709e28e8d9ba87d5e2322968ee3c4be6ffbce11b7f5e487b",
-      "fields": {
-        "system.cv": "07f89107b4ba06f1",
-        "system.sourceMarkdown": "6aa16618fe0a6a54",
-        "system.referenceMarkdown": "bd7fa20223aac290",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-animated-statue": {
       "sourceSha": "b53c41acbf7301c8df6c5f7c1f851b220a42cbbfcf7168b2a3445d44d2a15759",
-      "fields": {
-        "system.cv": "08030607b4c32245",
-        "system.sourceMarkdown": "258bef6d2248701d",
-        "system.referenceMarkdown": "621024cdfec87ac4",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-barrow-guard": {
       "sourceSha": "964d26ad50293f5a7975490231ec3c340b487f374fc7fa3c6025f114bee0df13",
-      "fields": {
-        "system.cv": "08030507b4c32092",
-        "system.sourceMarkdown": "6c5ebdd4077574ca",
-        "system.referenceMarkdown": "a396e1a9c1b97636",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-bone-archer": {
       "sourceSha": "c4b2b28daa9308ff27e1b382a666caa247ea71bac1d9ffe38dbb0fd10e897100",
-      "fields": {
-        "system.cv": "af63ab4c86019949",
-        "system.sourceMarkdown": "5e0643079392ea32",
-        "system.referenceMarkdown": "f6b9c658eadb9f53",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-bone-colossus": {
       "sourceSha": "7aecd12b9bb9a0377f797788c859a4c4b64b885d12ce953c5bf2bbf81c97ee20",
-      "fields": {
-        "system.cv": "07ee7d07b4b19070",
-        "system.sourceMarkdown": "e2fb63d7b9379282",
-        "system.referenceMarkdown": "e29e50fee6d81029",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-bone-sentry": {
       "sourceSha": "17e35c1ffad5dbc5ba5d329604e911bb9a36934edfc59a7e3e711e110c094198",
-      "fields": {
-        "system.cv": "af63aa4c86019796",
-        "system.sourceMarkdown": "43a07a32318bcd11",
-        "system.referenceMarkdown": "c68b80b1b8210166",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-briar-knight": {
       "sourceSha": "5b82c6839de5172db0c6c721b3a583c035383384028c61cfa222a376ee478e56",
-      "fields": {
-        "system.cv": "07f88b07b4b9fcbf",
-        "system.sourceMarkdown": "140daf073d8dfa80",
-        "system.referenceMarkdown": "10dd47d84241255b",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-brown-bear": {
       "sourceSha": "4e9a2932459836ada25523ed2e8e8afc18d23be1b344122a6769ce009895fd4f",
-      "fields": {
-        "system.cv": "07f89107b4ba06f1",
-        "system.sourceMarkdown": "23c8469e9f5ec287",
-        "system.referenceMarkdown": "19762509f815b665",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-cave-bat": {
       "sourceSha": "84fc9acbe5b0884adc27d125ec4131f7884648f71cd5803a96ec71495e9cd428",
-      "fields": {
-        "system.cv": "af63a94c860195e3",
-        "system.sourceMarkdown": "def8cba6fb9a27c0",
-        "system.referenceMarkdown": "d9240292d1cb1aec",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-cinder-strider": {
       "sourceSha": "d3d6a0c380d4a249d29ec3b51970ed385d4952f06daa3920b803ac6024f410dd",
-      "fields": {
-        "system.cv": "07f88a07b4b9fb0c",
-        "system.sourceMarkdown": "d6ff37b7ee9a17be",
-        "system.referenceMarkdown": "b2d8712a2be2eff8",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-clay-golem": {
       "sourceSha": "f8a83c531c8ec9cb5fe5ead0f42dafb7fe097ed423f989f15e45046160b21bb6",
-      "fields": {
-        "system.cv": "07ff8307b4c00dd5",
-        "system.sourceMarkdown": "dccb27a3ca68b800",
-        "system.referenceMarkdown": "0f804606a130d295",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-clay-helper": {
       "sourceSha": "e959c50cbc02ec1f6d19bd45aa42fe841daa74507c97e635a24f6010cea0bd4b",
-      "fields": {
-        "system.cv": "af63a84c86019430",
-        "system.sourceMarkdown": "ef59db5699a0d86e",
-        "system.referenceMarkdown": "1cde4c384ea2c695",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-clockwork-scout": {
       "sourceSha": "41af88b841bf3375972428c7a8e9ac8b4db9188e1cd8235a99d955e84f520409",
-      "fields": {
-        "system.cv": "af63a84c86019430",
-        "system.sourceMarkdown": "2b88b86074c23b6f",
-        "system.referenceMarkdown": "1843b5bc67303976",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-crypt-ghoul": {
       "sourceSha": "7aeee1cb26abf97213d3d5395c396d8da6b099effc977d7d9ad1fcc71b34303d",
-      "fields": {
-        "system.cv": "07f89107b4ba06f1",
-        "system.sourceMarkdown": "91d8b841d082d1fc",
-        "system.referenceMarkdown": "c1ccca133eb7756b",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-dire-wolf": {
       "sourceSha": "547e224a66c38836af7bebdfa75101e114859f1cd5dc3eebe0bf1bf6ef15ef21",
-      "fields": {
-        "system.cv": "07f88a07b4b9fb0c",
-        "system.sourceMarkdown": "92c7a0b3dd8c623d",
-        "system.referenceMarkdown": "97ee746b1bf405cf",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-dryad": {
       "sourceSha": "12ef41b779d5eb3ed99896a874d68609989fa09c99c270e9a8d4fe7dd1390739",
-      "fields": {
-        "system.cv": "07f89107b4ba06f1",
-        "system.sourceMarkdown": "b4851cfc3710b61e",
-        "system.referenceMarkdown": "37a5553970273d91",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-earth-elemental": {
       "sourceSha": "f38518da817c5925166977b0e725173c9a05a29ed92990d4fb2a98ae6a349e8b",
-      "fields": {
-        "system.cv": "07ff8007b4c008bc",
-        "system.sourceMarkdown": "b259d4536ce9e7ad",
-        "system.referenceMarkdown": "2bdd53d4bfb18c78",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-emberling": {
       "sourceSha": "4ee1da54d797079aae9fba3a655495ebe511213db8a6fa3fab75bf4e744a5868",
-      "fields": {
-        "system.cv": "af63b54c8601aa47",
-        "system.sourceMarkdown": "d26fa27debf251ce",
-        "system.referenceMarkdown": "c361d869262427a4",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-flesh-golem": {
       "sourceSha": "4843ee2c234838e1ababb468f5654c1a9c1badce694f408e9de370455d9620c2",
-      "fields": {
-        "system.cv": "08030b07b4c32ac4",
-        "system.sourceMarkdown": "7378463e417ca677",
-        "system.referenceMarkdown": "ae4a00443c4dbc33",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-ghast": {
       "sourceSha": "a5f85464d4a97915d3f968f9cb1a11a55d744f620287dca839dee09c51cc7d8d",
-      "fields": {
-        "system.cv": "0802ff07b4c31660",
-        "system.sourceMarkdown": "022139488dd8ac6c",
-        "system.referenceMarkdown": "78f90bf9a282b35c",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-giant-boar": {
       "sourceSha": "275081fa497fed5e7a84b8876a7f206166f829727861083037f80efe693bafb7",
-      "fields": {
-        "system.cv": "08030607b4c32245",
-        "system.sourceMarkdown": "0b18c114c468ebd9",
-        "system.referenceMarkdown": "a46bc7a1c466ab58",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-giant-constrictor": {
       "sourceSha": "74b2a485193512f5569593ec366012ff4800fa3048365d77b7050fb2e5637b16",
-      "fields": {
-        "system.cv": "08030507b4c32092",
-        "system.sourceMarkdown": "0b7e2c89a334e247",
-        "system.referenceMarkdown": "5f63f6508d36312a",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-giant-eagle": {
       "sourceSha": "7b37ae1c473b88dc26f458d045f728b4cb3533ed037b14d396a8cbe6374ec12c",
-      "fields": {
-        "system.cv": "07f89007b4ba053e",
-        "system.sourceMarkdown": "ad68fa95f0f4e561",
-        "system.referenceMarkdown": "c206ca8284088ff4",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-giant-octopus": {
       "sourceSha": "51f7fdb226b2640b06135813068edd7c44cc204ab72f8b385603400d55cd73ac",
-      "fields": {
-        "system.cv": "08030607b4c32245",
-        "system.sourceMarkdown": "d4d905fadbdd5a40",
-        "system.referenceMarkdown": "44a7a2c4c95bf77c",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-giant-rat": {
       "sourceSha": "032be46801fb18373ae8e13fbb56e702ea6102b3e9192c21286661de0560d0b5",
-      "fields": {
-        "system.cv": "af63a84c86019430",
-        "system.sourceMarkdown": "089f761cbb6905b3",
-        "system.referenceMarkdown": "36ffef7fbfec8627",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-giant-scorpion": {
       "sourceSha": "2c81a1db8fcc80c8a75b6ce75ee377bde13f3d9ba67980dd39bd6228fe399adf",
-      "fields": {
-        "system.cv": "08030607b4c32245",
-        "system.sourceMarkdown": "ae18ac68ac8db907",
-        "system.referenceMarkdown": "669bc2175f3c9ac5",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-giant-spider": {
       "sourceSha": "5ffde9058d9860fcd17bd2c1257f00bfa98b672cf377659cb38c089de12fb217",
-      "fields": {
-        "system.cv": "07f88f07b4ba038b",
-        "system.sourceMarkdown": "ccb5d1a64214b413",
-        "system.referenceMarkdown": "b04c9ff791c05d49",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-glass-sentinel": {
       "sourceSha": "a84b98d3d19901d3c6327bdc586156d6dae55bfc4dd235c4d86cc589233734b3",
-      "fields": {
-        "system.cv": "07f88f07b4ba038b",
-        "system.sourceMarkdown": "a955e6e08498a1b7",
-        "system.referenceMarkdown": "2388040292e0bf6f",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-grave-wisp": {
       "sourceSha": "5537e47bf88cdd32d812b3b47697af65eb5e3c66b648e08e0e1230c0cd7482ae",
-      "fields": {
-        "system.cv": "af63ab4c86019949",
-        "system.sourceMarkdown": "38f0c664b29dd1bb",
-        "system.referenceMarkdown": "ec483b6cf57b8597",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-great-cat": {
       "sourceSha": "2c5aa3763156a1d28863d0e84635ee0c160b8528c77ccb58cd84394aeb9a7fb3",
-      "fields": {
-        "system.cv": "07f88f07b4ba038b",
-        "system.sourceMarkdown": "541ec463aca8981a",
-        "system.referenceMarkdown": "7bcc6d51ab9d5155",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-great-stag": {
       "sourceSha": "0f6a1d37aa00e85b0dbc668e02aed4d15c5ab347ae891b4eaef3f63aa2ac0c7d",
-      "fields": {
-        "system.cv": "07f89507b4ba0dbd",
-        "system.sourceMarkdown": "fd4f8c9617aae2d2",
-        "system.referenceMarkdown": "232faa3381a8eb46",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-harbor-siren": {
       "sourceSha": "b803817aec55c01d3c602de0481f0b39d3c4b44c68bb7eed07613dabf0d419d9",
-      "fields": {
-        "system.cv": "07f89007b4ba053e",
-        "system.sourceMarkdown": "6bb4934fea3b98fe",
-        "system.referenceMarkdown": "15c5139ded4c1cb9",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-hearth-brownie": {
       "sourceSha": "e935454a03caf5d0f67b09f72d544c9bb4cdda195d972351477cada231229a3c",
-      "fields": {
-        "system.cv": "af63a84c86019430",
-        "system.sourceMarkdown": "ec8a545c0a12877e",
-        "system.referenceMarkdown": "a13e4463f7c7467e",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-hedge-sprite": {
       "sourceSha": "e85142ac6a5328dd7ab8193ed197de9c943b95853770f42a8a42517ac5431e46",
-      "fields": {
-        "system.cv": "af63a84c86019430",
-        "system.sourceMarkdown": "b614b208b11fa9ce",
-        "system.referenceMarkdown": "3f3e313498231450",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-icebound-warden": {
       "sourceSha": "2a7941d74cda53a3a2c9af75829e0043982b7c3d110cbbe92901bd34d9e92526",
-      "fields": {
-        "system.cv": "07f88b07b4b9fcbf",
-        "system.sourceMarkdown": "1d16f49d898b9ae3",
-        "system.referenceMarkdown": "c2d8fb5b75a7e2c9",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-iron-gatekeeper": {
       "sourceSha": "0176efd12e7bf91d8dfe09052d98127b0f45512f07eb16c528cd224d7b06a3ab",
-      "fields": {
-        "system.cv": "07ee8407b4b19c55",
-        "system.sourceMarkdown": "125a0cf98d229b0d",
-        "system.referenceMarkdown": "dda74a8effb1ce40",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-lantern-spirit": {
       "sourceSha": "94e31e2663d52ffc0ea1bb0fdd87db03329863c1bdb42e0f6ea9b90ea596f1f6",
-      "fields": {
-        "system.cv": "af63ab4c86019949",
-        "system.sourceMarkdown": "a8a753a95fc68fce",
-        "system.referenceMarkdown": "1a7c8b9e1d9c2d31",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-marsh-crocodile": {
       "sourceSha": "dd1b23d600a111656c225ce43696c44ccaede99be4c185c12d43ec56e991671e",
-      "fields": {
-        "system.cv": "07f89107b4ba06f1",
-        "system.sourceMarkdown": "12e28406170597e4",
-        "system.referenceMarkdown": "0f8a490faecbb419",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-moon-hart": {
       "sourceSha": "e7b160e84d422259ba902dede24b89e235449331df27e37bd6ae026c0e121de6",
-      "fields": {
-        "system.cv": "0802ff07b4c31660",
-        "system.sourceMarkdown": "7fd8cc0af620771f",
-        "system.referenceMarkdown": "45c211ee59c9b335",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-mourning-bell": {
       "sourceSha": "db09be2b7996b4f0744da1ada47d6163efed1655f5e3ff033e2d6ecd06bc2d70",
-      "fields": {
-        "system.cv": "07ee8707b4b1a16e",
-        "system.sourceMarkdown": "6e062081a9b1904e",
-        "system.referenceMarkdown": "59eb61b2d24a9a86",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-mummy": {
       "sourceSha": "c37f92d6ca3433bc8012ca67dfd15bd0d5c51472c7064082fba3a35e74a0f21c",
-      "fields": {
-        "system.cv": "08030b07b4c32ac4",
-        "system.sourceMarkdown": "cd643c9ceeaca127",
-        "system.referenceMarkdown": "cca95219c3f99dd7",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-oath-flame": {
       "sourceSha": "af8d53a11ea856733c2112bcb7c8ff862c30e10b2931ed3641fcf6644f576a66",
-      "fields": {
-        "system.cv": "08030207b4c31b79",
-        "system.sourceMarkdown": "d8cf733d61b94540",
-        "system.referenceMarkdown": "67a4457af3184a5b",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-plague-zombie": {
       "sourceSha": "7151be0733c612106d0f949f7fe367ceb4ca94d907573d5bcaeeb22e4f727fcf",
-      "fields": {
-        "system.cv": "07f89307b4ba0a57",
-        "system.sourceMarkdown": "1a4f629913b56066",
-        "system.referenceMarkdown": "4c6e1a2b196a65b8",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-poltergeist": {
       "sourceSha": "200327dffaa02f9deb16f85d4e5ef52e4167c2307909c38e5f21954fed1ff0b0",
-      "fields": {
-        "system.cv": "07f88a07b4b9fb0c",
-        "system.sourceMarkdown": "00308d85666ea5ec",
-        "system.referenceMarkdown": "59f7bd809dc6dd99",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-raven": {
       "sourceSha": "0bcef60d1c43aac819319125039caef586630ec688a172f0387f0cf54d91d97d",
-      "fields": {
-        "system.cv": "af63a94c860195e3",
-        "system.sourceMarkdown": "36a14657af0a9949",
-        "system.referenceMarkdown": "93791ce8dbbdbe0a",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-redcap": {
       "sourceSha": "86a19b6de12f229511ea87165f8c18d98671f44b1216f12a52ac468986dae44d",
-      "fields": {
-        "system.cv": "08030307b4c31d2c",
-        "system.sourceMarkdown": "6bb544d058e48d49",
-        "system.referenceMarkdown": "18f744a0f874e62f",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-reed-piper": {
       "sourceSha": "ad9dcc34b6b10cf43d1b3b399ef749697993ad21e117fa7534889fe6259c6348",
-      "fields": {
-        "system.cv": "07f88f07b4ba038b",
-        "system.sourceMarkdown": "5bd92ab7a9394a4a",
-        "system.referenceMarkdown": "3069705e507503c6",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-reef-hunter": {
       "sourceSha": "26c7b7ca4cfd29433804bcec0e28e70ebf1c91021cee066eb152ec1350ae44ea",
-      "fields": {
-        "system.cv": "07f89107b4ba06f1",
-        "system.sourceMarkdown": "929c8242d85e9bb1",
-        "system.referenceMarkdown": "d48c7402adabffa9",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-restless-corpse": {
       "sourceSha": "5b189a8e9f64050011736fd3331e96b76267885729cdda1e4e185925797f97b2",
-      "fields": {
-        "system.cv": "af63b54c8601aa47",
-        "system.sourceMarkdown": "eb6f884f3eb7e7af",
-        "system.referenceMarkdown": "e919c7d85dd5d2a8",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-rill-sprite": {
       "sourceSha": "8769231450276026fd558aef885b28a0e6e28764b7ccf14e92b005bac8e876b6",
-      "fields": {
-        "system.cv": "af63ab4c86019949",
-        "system.sourceMarkdown": "2a2a5186066a2a8d",
-        "system.referenceMarkdown": "97e82a794d1ef167",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-satyr": {
       "sourceSha": "a62b203d7f018b5b57fe033a5b306a9fe78ff1a03900415bbd8376c4f31c387e",
-      "fields": {
-        "system.cv": "07f89007b4ba053e",
-        "system.sourceMarkdown": "4b727376f09a34d8",
-        "system.referenceMarkdown": "319ed5027c1e6cbe",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-shadow": {
       "sourceSha": "43a74e13fa89b89470b30c649af1e9a2f7c9baaaf918f5c3008630e7bd9df2b0",
-      "fields": {
-        "system.cv": "07f89107b4ba06f1",
-        "system.sourceMarkdown": "ac51c8b04b75b8e2",
-        "system.referenceMarkdown": "28b41df8de51a203",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-skeleton-champion": {
       "sourceSha": "a50ff8960fb50fd7d07aff678bf9c4497b740fb323549c217064178f5b0f4b85",
-      "fields": {
-        "system.cv": "0802ff07b4c31660",
-        "system.sourceMarkdown": "f7551e41f9bdf67f",
-        "system.referenceMarkdown": "d726264f8fcacbdd",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-skeleton-giant": {
       "sourceSha": "cd11019d08442eac59812cebc5181d8a859f939ff392736111d03cbfb6329738",
-      "fields": {
-        "system.cv": "08030c07b4c32c77",
-        "system.sourceMarkdown": "85ed674caa46f746",
-        "system.referenceMarkdown": "7d295b149936d16e",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-skeleton-horse": {
       "sourceSha": "025e34b81a8271b6c2bfe9b467b8dd37b9e71ed0b78ab7b53bdc840cc73e7abe",
-      "fields": {
-        "system.cv": "07f88f07b4ba038b",
-        "system.sourceMarkdown": "92ce1f7f46b2f4bf",
-        "system.referenceMarkdown": "d72c0b96fa9c0cab",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-sorrow-ghost": {
       "sourceSha": "6c04c5086d2423e2635921e43b8684a4a60fe3099152b2dfc956ee9d2a5880ac",
-      "fields": {
-        "system.cv": "08030507b4c32092",
-        "system.sourceMarkdown": "b3f42e4d38268393",
-        "system.referenceMarkdown": "0fa6f29995c5c868",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-stone-golem": {
       "sourceSha": "1a1fb73247d7bb545add53f3abdadf0f064eabb657c5a5ce3c4add54df98fb53",
-      "fields": {
-        "system.cv": "07ee8307b4b19aa2",
-        "system.sourceMarkdown": "fb6d9cc0d27047d9",
-        "system.referenceMarkdown": "d4fc68a93ff57884",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-stone-knuckle": {
       "sourceSha": "b2885c188bc6dd25f475bebb1f8d666111ed206200bd37040903cafadcad4bba",
-      "fields": {
-        "system.cv": "af63b44c8601a894",
-        "system.sourceMarkdown": "ff6947153bb1f1f6",
-        "system.referenceMarkdown": "ac71bfb320818fe2",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-storm-column": {
       "sourceSha": "f82e98f91585ab274694adef776f5cdaa7fe73ab0a638afeb4b1a4685e928f4f",
-      "fields": {
-        "system.cv": "07ff8307b4c00dd5",
-        "system.sourceMarkdown": "86271aaeb862e66b",
-        "system.referenceMarkdown": "c387965f477b2060",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-trail-hound": {
       "sourceSha": "a0dc8cc0f782e67d9047f636b9da13f79a825618c5b653fca5f810669c882bb9",
-      "fields": {
-        "system.cv": "af63a84c86019430",
-        "system.sourceMarkdown": "b2cff31060da9a1b",
-        "system.referenceMarkdown": "8e5fbc0d781e599b",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-unicorn": {
       "sourceSha": "5e55d1f1574684a526ea1cc4f7cc2693c214313a53218a1b0088a26a99407e3c",
-      "fields": {
-        "system.cv": "08030007b4c31813",
-        "system.sourceMarkdown": "9f2980b0b25da2ad",
-        "system.referenceMarkdown": "4274700bb6de329c",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-walking-furnace": {
       "sourceSha": "bd38027e0eda3d1ce02547a0da5c8cbedf913b0ceb5be9a76e02ad5ec3808d26",
-      "fields": {
-        "system.cv": "08030b07b4c32ac4",
-        "system.sourceMarkdown": "05f83d3189f0514b",
-        "system.referenceMarkdown": "97b936c2df8fb408",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-warhorse": {
       "sourceSha": "583387fe30919bc1e3c865910f2b9ea3168c54384ddde3181555728b1e6ed4ad",
-      "fields": {
-        "system.cv": "07f89507b4ba0dbd",
-        "system.sourceMarkdown": "1dcfe1b094338408",
-        "system.referenceMarkdown": "a7c26e75b9a081c0",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-water-elemental": {
       "sourceSha": "9eba40da8a6175d7c5a1a96bcb2c2ccf9efb10d6dbe6996a4222e54661efb006",
-      "fields": {
-        "system.cv": "08030607b4c32245",
-        "system.sourceMarkdown": "6873808b0dcef98c",
-        "system.referenceMarkdown": "38bbdd9befd0da0e",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-wight": {
       "sourceSha": "95b4a1220a8a83e513f9c7f6d0627bf9d1349960800c31c41c709c57b6b73508",
-      "fields": {
-        "system.cv": "08030107b4c319c6",
-        "system.sourceMarkdown": "accb9a8d0d75507b",
-        "system.referenceMarkdown": "f598b84eb5273695",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-wild-boar": {
       "sourceSha": "967c427b442cc07be377ec1119b8b7b465fc87934e8dfaf0d40819ee2c1549a0",
-      "fields": {
-        "system.cv": "af63b54c8601aa47",
-        "system.sourceMarkdown": "663ecf099a0b05d6",
-        "system.referenceMarkdown": "12f9c520e753dd98",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-wolf": {
       "sourceSha": "f5374783a58c216baa9e4eed0f575b99bebbfdf8cb1bba7e2da763d2d2defe67",
-      "fields": {
-        "system.cv": "af63b54c8601aa47",
-        "system.sourceMarkdown": "6a71ee20d734b99d",
-        "system.referenceMarkdown": "5c028eb734a58f40",
-        "system.commandSource": "813b5741ab784772"
-      }
+      "fields": {}
     },
     "summon-wraith": {
       "sourceSha": "a4adfb720b658f23e25940cf844ef6bca003c5755b5ed62aa80dc6351382b239",
-      "fields": {
-        "system.cv": "07ff8107b4c00a6f",
-        "system.sourceMarkdown": "ee8158d78a1eb109",
-        "system.referenceMarkdown": "5619fb29fcc3e629",
-        "system.commandSource": "cb73d7ab12e60571"
-      }
+      "fields": {}
     },
     "summon-zombie-brute": {
       "sourceSha": "8f0b4a164b5f5eeb2e65e1dba313e35ed1668ea7839789ad71ed9ea6c171be94",
-      "fields": {
-        "system.cv": "08030607b4c32245",
-        "system.sourceMarkdown": "eeef086ce69302e5",
-        "system.referenceMarkdown": "a9391e85c11e1151",
-        "system.commandSource": "cb73d7ab12e60571"
+      "fields": {}
+    }
+  },
+  "previousRelease": {
+    "sourceCommit": "bd2c0d0ec0e52a3d870be67d0b8435b8529ffcb6",
+    "profiles": {
+      "creature-adder": {
+        "sourceSha": "aec62933fe3b6c9291aa577f0b589a1cc3abde2cc85831daf9d6d366d570193a",
+        "fields": {
+          "system.cv": "af63a84c86019430",
+          "system.actions": "bcbb6e9715e4e6bf",
+          "system.details.designNotesMarkdown": "f8f9c03308a07dad",
+          "system.details.flavorMarkdown": "53c4491a1e7a4613",
+          "system.details.generalMarkdown": "94ba5febbc7231fc",
+          "system.details.specialtyMarkdown": "225e5be10f7584b6"
+        }
+      },
+      "creature-air-elemental": {
+        "sourceSha": "eb8e6799ce335ab5a903f13b037a9369c827e902598e94000cb54b4b1ab40302",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "9ee050bed28ebc99",
+          "system.details.designNotesMarkdown": "756ea00256d9ee8a",
+          "system.details.flavorMarkdown": "7c6addaf5652bdca",
+          "system.details.generalMarkdown": "f80f83ace752742b",
+          "system.details.specialtyMarkdown": "c1026893588ed776"
+        }
+      },
+      "creature-ancestor-guardian": {
+        "sourceSha": "b3d7fe4c10fb3208ddab0849e4d7f93e0e9a4de9baacd702f472a1b4fbc4350b",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "3cde56e2d3e68859",
+          "system.details.designNotesMarkdown": "5b5c206c65fb6102",
+          "system.details.flavorMarkdown": "25ef68ed0bfaf78b",
+          "system.details.generalMarkdown": "e08e9d26f9e8532f",
+          "system.details.specialtyMarkdown": "4e1dc12bc63a3339"
+        }
+      },
+      "creature-ancient-mammoth": {
+        "sourceSha": "c53c8f917be69690db071952983daf54491659a6206598bc3c03cb3991faff0f",
+        "fields": {
+          "system.cv": "07ee8407b4b19c55",
+          "system.actions": "13a365c4b950d659",
+          "system.details.designNotesMarkdown": "1299b4ea0703d176",
+          "system.details.flavorMarkdown": "ecea0b0b421a3652",
+          "system.details.generalMarkdown": "d993f4a0ff1bf24d",
+          "system.details.specialtyMarkdown": "78a9c0187f2332ad"
+        }
+      },
+      "creature-animated-armor": {
+        "sourceSha": "696a272c1a7c5187ed0fcd33e8753b40268a91296c82deacbd70f41518547503",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "e687907a96e89da2",
+          "system.details.designNotesMarkdown": "5b92de1eda724fb2",
+          "system.details.flavorMarkdown": "51fd97940a8b5c59",
+          "system.details.generalMarkdown": "59cf2fc256400c25",
+          "system.details.specialtyMarkdown": "1fd67d225cd03c10"
+        }
+      },
+      "creature-animated-statue": {
+        "sourceSha": "3e28ee18ed7900fa095c428fe8c3cd17a2bf6b96b4a40ea9dcca1221b8fec38b",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "a1c5f1d77da76e02",
+          "system.details.designNotesMarkdown": "39c5fa1c76910f9e",
+          "system.details.flavorMarkdown": "4e7c4c24ed4f48da",
+          "system.details.generalMarkdown": "20422165d4148c00",
+          "system.details.specialtyMarkdown": "e6fee14650be7f15"
+        }
+      },
+      "creature-ash-demon": {
+        "sourceSha": "fa3a5dbdb48815edc2d26e35a3b262c3b8691b450fa10fc1efcb92187f54fb87",
+        "fields": {
+          "system.cv": "07ff7d07b4c003a3",
+          "system.actions": "6be656f3f93471a2",
+          "system.details.designNotesMarkdown": "340db8f8e11b80cf",
+          "system.details.flavorMarkdown": "132ce8701a68207d",
+          "system.details.generalMarkdown": "01e4231b88aab6f4",
+          "system.details.specialtyMarkdown": "4bee41d9d3fc18f3"
+        }
+      },
+      "creature-ash-revenant": {
+        "sourceSha": "12ffbf6d2d496564b3f68df357f2831c088956f15f20e3177743177c298d24cf",
+        "fields": {
+          "system.cv": "07ff7c07b4c001f0",
+          "system.actions": "092d9a899b048592",
+          "system.details.designNotesMarkdown": "df3b9c12a0efa7eb",
+          "system.details.flavorMarkdown": "08a4bcb21849081d",
+          "system.details.generalMarkdown": "2a288cda5f348d25",
+          "system.details.specialtyMarkdown": "2f12051acc871468"
+        }
+      },
+      "creature-bandit-bow": {
+        "sourceSha": "a2a673efa0e3702bf6751b7ba1dc88923115540b7d2e69718da9e9460e29a236",
+        "fields": {
+          "system.cv": "07f89207b4ba08a4",
+          "system.actions": "24ae2f27ae3e4548",
+          "system.details.designNotesMarkdown": "45d9c245eead41e0",
+          "system.details.flavorMarkdown": "7c651db26e610bf6",
+          "system.details.generalMarkdown": "36545d68d1f74ab0",
+          "system.details.specialtyMarkdown": "0606d12253b9a36a"
+        }
+      },
+      "creature-banshee": {
+        "sourceSha": "67919ba12774b23ea4beedf7e8905925e16d98ad59dda56989cda161e5e7625d",
+        "fields": {
+          "system.cv": "07f58b07b4b7c6e8",
+          "system.actions": "a62ae4f8e0a6d518",
+          "system.details.designNotesMarkdown": "689d0080e1c181b0",
+          "system.details.flavorMarkdown": "84cd338c7ac9587e",
+          "system.details.generalMarkdown": "08c87452c85f48ea",
+          "system.details.specialtyMarkdown": "0da688f08624b19d"
+        }
+      },
+      "creature-barrow-guard": {
+        "sourceSha": "f07f27e0e3d009b5034be565de4b6870be6fcacecad1aa505942f00a5d6448b6",
+        "fields": {
+          "system.cv": "0802ff07b4c31660",
+          "system.actions": "1af1391972ff3559",
+          "system.details.designNotesMarkdown": "cbb2ff7d1784a8d8",
+          "system.details.flavorMarkdown": "676701e8c76df11e",
+          "system.details.generalMarkdown": "2e23c4d75fbb3f52",
+          "system.details.specialtyMarkdown": "07092c75270f7188"
+        }
+      },
+      "creature-basilisk": {
+        "sourceSha": "01e54af6c3b2601ce7f11ffb6446c735ad14286055598ff86a0442ef00661bef",
+        "fields": {
+          "system.cv": "08030407b4c31edf",
+          "system.actions": "2b6cec6109327aa0",
+          "system.details.designNotesMarkdown": "eab65640eebb4e1f",
+          "system.details.flavorMarkdown": "2caea2ab68065585",
+          "system.details.generalMarkdown": "bb7ba16dc4bb3ae2",
+          "system.details.specialtyMarkdown": "e71f240597b31c90"
+        }
+      },
+      "creature-battle-chaplain": {
+        "sourceSha": "5e93c12fd6921d673f823611f750be88f843086e6c0a4d3439136f016417546f",
+        "fields": {
+          "system.cv": "07f89507b4ba0dbd",
+          "system.actions": "a022b32a9c4e3015",
+          "system.details.designNotesMarkdown": "63012881d86df22f",
+          "system.details.flavorMarkdown": "d58265ed2143a943",
+          "system.details.generalMarkdown": "1e369b3f27d015d8",
+          "system.details.specialtyMarkdown": "55d370a31aa7753e"
+        }
+      },
+      "creature-black-dragon": {
+        "sourceSha": "0489842c4b85062cc4ab2ee6bdbb4c8c91596cde711ddd92150b386f653af67d",
+        "fields": {
+          "system.cv": "4568b318181c8cb0",
+          "system.actions": "fd7149152d0e5cbb",
+          "system.details.designNotesMarkdown": "1080bda5b53497bd",
+          "system.details.flavorMarkdown": "d3189f65db276ae2",
+          "system.details.generalMarkdown": "6d924e8544f0b8f9",
+          "system.details.specialtyMarkdown": "2762a11b40cd1d2e"
+        }
+      },
+      "creature-black-pudding": {
+        "sourceSha": "b3cd0246f82881792e93255717039f8acc38be399ff626f3317753139f1a494a",
+        "fields": {
+          "system.cv": "0802ff07b4c31660",
+          "system.actions": "5b15fe621f1e4521",
+          "system.details.designNotesMarkdown": "48d9b78b5d799090",
+          "system.details.flavorMarkdown": "8fd816c1cb938a27",
+          "system.details.generalMarkdown": "0d12d76950755ae0",
+          "system.details.specialtyMarkdown": "678947a4eec4008f"
+        }
+      },
+      "creature-blood-bat-swarm": {
+        "sourceSha": "42e3bac51f7b39afcb50d4d07cbb9337fdef6c92e6fe0e0551e676e1122973c0",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "70078836df61c683",
+          "system.details.designNotesMarkdown": "867e8bc9a463e7de",
+          "system.details.flavorMarkdown": "510b5735bfd99b17",
+          "system.details.generalMarkdown": "c50f61e53f97f606",
+          "system.details.specialtyMarkdown": "dac0d0702e712506"
+        }
+      },
+      "creature-blood-courtier": {
+        "sourceSha": "ea5ce4db9c0c765af2254639e8167507dc01ec7dde5770ec00f231962d88a750",
+        "fields": {
+          "system.cv": "07ee8107b4b1973c",
+          "system.actions": "711d295ea9462c70",
+          "system.details.designNotesMarkdown": "6ab9322aaafaaf2f",
+          "system.details.flavorMarkdown": "d60d0b738d03c5d6",
+          "system.details.generalMarkdown": "b73691be63a2e1ad",
+          "system.details.specialtyMarkdown": "d59cb99a27d1eddd"
+        }
+      },
+      "creature-blue-dragon": {
+        "sourceSha": "402b5515d00c55d2e232f1d7251a998154c724c056161a5ce4c55b040cfcfc7d",
+        "fields": {
+          "system.cv": "456c3718181fa2d3",
+          "system.actions": "077fb606ee7ba4a4",
+          "system.details.designNotesMarkdown": "148c190766c5127c",
+          "system.details.flavorMarkdown": "8197711745d70314",
+          "system.details.generalMarkdown": "8c351b401422c6ff",
+          "system.details.specialtyMarkdown": "120e3f009ef88a29"
+        }
+      },
+      "creature-bone-archer": {
+        "sourceSha": "247e30fe7c1b4410e950d651af705f3ce14b7d6592c4f8ba12b23848c1262b6e",
+        "fields": {
+          "system.cv": "af63aa4c86019796",
+          "system.actions": "9da7a81ba1cbf66f",
+          "system.details.designNotesMarkdown": "119ba3328ebd3160",
+          "system.details.flavorMarkdown": "8b2baea08c0671b4",
+          "system.details.generalMarkdown": "6007c9d5e0d158aa",
+          "system.details.specialtyMarkdown": "2336db0cee93bdf0"
+        }
+      },
+      "creature-bone-colossus": {
+        "sourceSha": "0d1b48e6e142b8612560d69d9239ba614d13801ed30e1b18de6cc9209271a165",
+        "fields": {
+          "system.cv": "07ee8807b4b1a321",
+          "system.actions": "37fc0e5ba1911192",
+          "system.details.designNotesMarkdown": "17099b3998c13dc9",
+          "system.details.flavorMarkdown": "129bf8d6a7c33bed",
+          "system.details.generalMarkdown": "0356d6e72dbdf9e1",
+          "system.details.specialtyMarkdown": "06edd3358b07c619"
+        }
+      },
+      "creature-bone-sentry": {
+        "sourceSha": "e600e2b29eff1109577fe42e80ba3ce043f9db6f59678a98e51f5960312dc225",
+        "fields": {
+          "system.cv": "af63b54c8601aa47",
+          "system.actions": "b9cd5673cd200180",
+          "system.details.designNotesMarkdown": "64b735da5b63e465",
+          "system.details.flavorMarkdown": "bb8d3f5a381ffea9",
+          "system.details.generalMarkdown": "003c09bc60ff600d",
+          "system.details.specialtyMarkdown": "c0611bd742a3ed52"
+        }
+      },
+      "creature-briar-knight": {
+        "sourceSha": "6abef0f85b0906d04d2955248fff249e9f3e3e9ee88e2c6688d7f762fe4618f4",
+        "fields": {
+          "system.cv": "08030307b4c31d2c",
+          "system.actions": "7240fa6d3ee38a36",
+          "system.details.designNotesMarkdown": "ab5640569da9492e",
+          "system.details.flavorMarkdown": "18a8b7efd142ba25",
+          "system.details.generalMarkdown": "c8b102a6c81e9597",
+          "system.details.specialtyMarkdown": "3b78d239189ed468"
+        }
+      },
+      "creature-bridge-troll": {
+        "sourceSha": "2aa90d963595b1671bb36a05e09380546779522d6ae207f3f7b1be06b18f7a21",
+        "fields": {
+          "system.cv": "08030007b4c31813",
+          "system.actions": "dcfd04e1c20890b1",
+          "system.details.designNotesMarkdown": "5a90336763d3041c",
+          "system.details.flavorMarkdown": "224154168b66dfcc",
+          "system.details.generalMarkdown": "a163b019138be86a",
+          "system.details.specialtyMarkdown": "33cef463b8bbdbda"
+        }
+      },
+      "creature-bronze-dragon": {
+        "sourceSha": "c16a81506031457876cccbf5ddcf9dab478d01fa44f7d66c06eb7a44ff4cfe0c",
+        "fields": {
+          "system.cv": "456c3c18181fab52",
+          "system.actions": "124f389583e3beb2",
+          "system.details.designNotesMarkdown": "406c80f93959cc4a",
+          "system.details.flavorMarkdown": "add9245932e631bc",
+          "system.details.generalMarkdown": "6c6e8f782680c816",
+          "system.details.specialtyMarkdown": "c13ff43285662085"
+        }
+      },
+      "creature-brown-bear": {
+        "sourceSha": "c1f17d59e692252b47fe2b1c12f174a8985408b4790e61bebe38280bca2a748e",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "56a48866793a3c9c",
+          "system.details.designNotesMarkdown": "525de7d4866b3699",
+          "system.details.flavorMarkdown": "1ddbdd8a37237001",
+          "system.details.generalMarkdown": "9d24e324a50b9524",
+          "system.details.specialtyMarkdown": "9db50ad53636df42"
+        }
+      },
+      "creature-bugbear-ambusher": {
+        "sourceSha": "e75b4d14223ef46c0f57bf1aae74f80309269176d5eb25a28cceb433f5e97bdf",
+        "fields": {
+          "system.cv": "08030207b4c31b79",
+          "system.actions": "32940b036a6df56e",
+          "system.details.designNotesMarkdown": "10404e1209e1f121",
+          "system.details.flavorMarkdown": "682bdd4fe2052551",
+          "system.details.generalMarkdown": "69ab1499387bccb7",
+          "system.details.specialtyMarkdown": "a1c0bdb09289ff3e"
+        }
+      },
+      "creature-burrowing-maw": {
+        "sourceSha": "3fcbe962a1a9dd79f43167f535388dff172a3725bd1a9992e6c6ce3df1ff86b2",
+        "fields": {
+          "system.cv": "08030207b4c31b79",
+          "system.actions": "bb7446c22ef80185",
+          "system.details.designNotesMarkdown": "0db1267c5f20fb6c",
+          "system.details.flavorMarkdown": "54576f6e34b06622",
+          "system.details.generalMarkdown": "3b5b1a732fa91305",
+          "system.details.specialtyMarkdown": "5f09dfa091989053"
+        }
+      },
+      "creature-carrion-rat-swarm": {
+        "sourceSha": "ffd8cf5e6ae713d89360d87267c09777246034c39aad54c884af08d0ad2a084d",
+        "fields": {
+          "system.cv": "07f89407b4ba0c0a",
+          "system.actions": "c35876379c097392",
+          "system.details.designNotesMarkdown": "3c3d9a2079f34140",
+          "system.details.flavorMarkdown": "0670ace2c1521fb6",
+          "system.details.generalMarkdown": "ee750b8c4fdfa3ab",
+          "system.details.specialtyMarkdown": "0c0ddb999fa9a5cb"
+        }
+      },
+      "creature-cave-bat": {
+        "sourceSha": "77b00be66aaee92e8897313220bed2abcb94c7583d2a57c68a8936ee6ac3aec7",
+        "fields": {
+          "system.cv": "af63a94c860195e3",
+          "system.actions": "c57d93fe791ab0de",
+          "system.details.designNotesMarkdown": "f1d20911aa4d577b",
+          "system.details.flavorMarkdown": "a0a0d09b535c61c9",
+          "system.details.generalMarkdown": "f0caee25d95e5956",
+          "system.details.specialtyMarkdown": "1b69f1bdad174e81"
+        }
+      },
+      "creature-cavern-lurker": {
+        "sourceSha": "9cc674692b6729e0cc8391b69a5d9efc48779b337f1ada7b44401ae1c7e77747",
+        "fields": {
+          "system.cv": "08030b07b4c32ac4",
+          "system.actions": "8e6727ded5d2f08d",
+          "system.details.designNotesMarkdown": "f79663e830f3d481",
+          "system.details.flavorMarkdown": "afc7ff57271170f9",
+          "system.details.generalMarkdown": "0cb96fe1a697a67f",
+          "system.details.specialtyMarkdown": "248ec155eaa6a1e0"
+        }
+      },
+      "creature-centaur-scout": {
+        "sourceSha": "ae20ae0efaf3b7ba9efdc26313961b69ffd7bb058fbc5581bef3baf34db6eb49",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "4595e734ca115135",
+          "system.details.designNotesMarkdown": "db878d92d406d50e",
+          "system.details.flavorMarkdown": "a366e8ec54972d3c",
+          "system.details.generalMarkdown": "43df04c8bf5468bd",
+          "system.details.specialtyMarkdown": "e18e013438d978c7"
+        }
+      },
+      "creature-chain-jailer": {
+        "sourceSha": "a6c7bdaef80f370d2b0eb725e6e50bb98095355f373359a96310fc8a59ede68f",
+        "fields": {
+          "system.cv": "07ff8207b4c00c22",
+          "system.actions": "b6cc776bc074347b",
+          "system.details.designNotesMarkdown": "38d928ffae6de981",
+          "system.details.flavorMarkdown": "a81312f888099121",
+          "system.details.generalMarkdown": "aff6d9499331b171",
+          "system.details.specialtyMarkdown": "606b5b085566c7f6"
+        }
+      },
+      "creature-chimera": {
+        "sourceSha": "83a71bd287379309e976c439b91739dc0aeb96c70a6708e149072a9771329ab1",
+        "fields": {
+          "system.cv": "07f58307b4b7b950",
+          "system.actions": "8681ad69b4f704d1",
+          "system.details.designNotesMarkdown": "8e33ed612f264154",
+          "system.details.flavorMarkdown": "2a5af79f56f5c67e",
+          "system.details.generalMarkdown": "f10d5c942a3a6ebe",
+          "system.details.specialtyMarkdown": "ce2951aff21af3d8"
+        }
+      },
+      "creature-chorus-maw": {
+        "sourceSha": "351e4dfd8a69bcd7c27f92ebba3b76fdd3f423d51332096fa14930bf2948a548",
+        "fields": {
+          "system.cv": "07ee7f07b4b193d6",
+          "system.actions": "9222d0da19877fd4",
+          "system.details.designNotesMarkdown": "b97fd0f54cd5b977",
+          "system.details.flavorMarkdown": "ad6709fe9e830e1a",
+          "system.details.generalMarkdown": "bd56cf14deb5d3fb",
+          "system.details.specialtyMarkdown": "38cc408fe1cbe565"
+        }
+      },
+      "creature-cinder-imp": {
+        "sourceSha": "1a3e09707e96fbf5334383eb889bafa9bc991c0d90b3a87807643ef643a0be3a",
+        "fields": {
+          "system.cv": "af63aa4c86019796",
+          "system.actions": "ad1ffc974a84efd1",
+          "system.details.designNotesMarkdown": "0e59d5df6d9017f5",
+          "system.details.flavorMarkdown": "dd7c1d1d95e27f33",
+          "system.details.generalMarkdown": "9c85b5b069aab188",
+          "system.details.specialtyMarkdown": "a8f9b2182d752c7b"
+        }
+      },
+      "creature-cinder-strider": {
+        "sourceSha": "76457f9d898d9975b443b9512bdea13d9204914702e8348d4e69d63c9a368326",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "b590a3b70ad9caac",
+          "system.details.designNotesMarkdown": "3d7ace69679d6ebe",
+          "system.details.flavorMarkdown": "afb8e6f8f8471507",
+          "system.details.generalMarkdown": "fe62e5fa42b78121",
+          "system.details.specialtyMarkdown": "88e74727d40f548f"
+        }
+      },
+      "creature-clay-golem": {
+        "sourceSha": "9d331c28b021afcdf98afe3c2ef635adfc5c65f57b1abe5b4317edd7f1bfe1a5",
+        "fields": {
+          "system.cv": "07ff8007b4c008bc",
+          "system.actions": "45503b67907054b7",
+          "system.details.designNotesMarkdown": "dd3216fcd2d9b239",
+          "system.details.flavorMarkdown": "1a0ae7bc54491487",
+          "system.details.generalMarkdown": "78fabf25bedd9152",
+          "system.details.specialtyMarkdown": "938fd6ae9a40b6ff"
+        }
+      },
+      "creature-clay-helper": {
+        "sourceSha": "58d0001c1f7a45c633e24ad1b38274cf7b7e3351e886bb6eb3af1fb34daa44f4",
+        "fields": {
+          "system.cv": "af63a84c86019430",
+          "system.actions": "9020e093a2ac24e2",
+          "system.details.designNotesMarkdown": "8344144ebbb07a23",
+          "system.details.flavorMarkdown": "10aa5095bdfa8fea",
+          "system.details.generalMarkdown": "f6fdbc6e5e8389f6",
+          "system.details.specialtyMarkdown": "822118b977238485"
+        }
+      },
+      "creature-clockwork-scout": {
+        "sourceSha": "7682b7cf79e6a4d8333934a30d0545021a22b76c38ab7b7c57854203f37fad17",
+        "fields": {
+          "system.cv": "af63a84c86019430",
+          "system.actions": "99e978259159ba6d",
+          "system.details.designNotesMarkdown": "4457f267d62d3070",
+          "system.details.flavorMarkdown": "d494a36c2717a591",
+          "system.details.generalMarkdown": "561f40b34253a8db",
+          "system.details.specialtyMarkdown": "480560a673e0e4ef"
+        }
+      },
+      "creature-cloud-giant": {
+        "sourceSha": "0537d3f19b69a1ddefb3082964406cd0cae7a0568648194eebbb13ee2b03bf47",
+        "fields": {
+          "system.cv": "07ff8707b4c014a1",
+          "system.actions": "e2ed0c55cb492ad5",
+          "system.details.designNotesMarkdown": "4f199caed50bd262",
+          "system.details.flavorMarkdown": "e3ed970f9100f61b",
+          "system.details.generalMarkdown": "58f7057ee5d0798c",
+          "system.details.specialtyMarkdown": "c57be214e043e9e4"
+        }
+      },
+      "creature-cockatrice": {
+        "sourceSha": "c51bbee90d3e0041ec5fd364bda7277915b8c660b3dd2c29b0704b8e94ad632e",
+        "fields": {
+          "system.cv": "07f89507b4ba0dbd",
+          "system.actions": "82504f1f08c46053",
+          "system.details.designNotesMarkdown": "bb8403f01a91aed1",
+          "system.details.flavorMarkdown": "215cf9af5102b92f",
+          "system.details.generalMarkdown": "b0f09033c18975ae",
+          "system.details.specialtyMarkdown": "2e2e2d4dd67983c9"
+        }
+      },
+      "creature-crypt-ghoul": {
+        "sourceSha": "52b129b7e466b6f66814d58d2b965b3c73a0dbf49c9ca29f0b6a61b6cabd1733",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "db4678f3b6bac45b",
+          "system.details.designNotesMarkdown": "ea0ce27274fd6bc0",
+          "system.details.flavorMarkdown": "b7b2c3ccff7c304b",
+          "system.details.generalMarkdown": "7b42146731a97f3d",
+          "system.details.specialtyMarkdown": "129c352d4de4d61f"
+        }
+      },
+      "creature-crystal-ooze": {
+        "sourceSha": "25f8a6542e3ffecc2b957538450027b8072e84040c345d9fdc02512bb67edaa0",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "097d4c7b06eb4661",
+          "system.details.designNotesMarkdown": "7bfa8f765f489757",
+          "system.details.flavorMarkdown": "87e2e996d24b6c63",
+          "system.details.generalMarkdown": "3fe3392ff57043d0",
+          "system.details.specialtyMarkdown": "3a4a9fc636722240"
+        }
+      },
+      "creature-cyclops": {
+        "sourceSha": "2ef6068cfb7054f29c362e91ea6f5fd4a621b6c238203f49ab869398cb3e52ee",
+        "fields": {
+          "system.cv": "07ff8207b4c00c22",
+          "system.actions": "6b7e6999d453e9a3",
+          "system.details.designNotesMarkdown": "ecbd2b37267dd388",
+          "system.details.flavorMarkdown": "03bdf55444106b6d",
+          "system.details.generalMarkdown": "49483d917fc43c1a",
+          "system.details.specialtyMarkdown": "b65cb60a93bec715"
+        }
+      },
+      "creature-dawn-emissary": {
+        "sourceSha": "2a5dc68d074ec4012a1fde2dd3b3433e499a5dfca87130223cd4a2a66d5d700b",
+        "fields": {
+          "system.cv": "07ff8207b4c00c22",
+          "system.actions": "2e677cfca623a999",
+          "system.details.designNotesMarkdown": "db036298bbae2f05",
+          "system.details.flavorMarkdown": "7bbff866bfa94404",
+          "system.details.generalMarkdown": "7ac7bd3cefe4d7c9",
+          "system.details.specialtyMarkdown": "0c2faf2fa923c941"
+        }
+      },
+      "creature-death-knight": {
+        "sourceSha": "1592ef3116842ef3c382b4dee1bd8858d97afd633ca350b9db0f3881ae2585f7",
+        "fields": {
+          "system.cv": "07f58f07b4b7cdb4",
+          "system.actions": "3b9a44f6255eac7c",
+          "system.details.designNotesMarkdown": "28f2afb4d5b0595d",
+          "system.details.flavorMarkdown": "31b9438bdc6723e8",
+          "system.details.generalMarkdown": "286f4383c5ed2b40",
+          "system.details.specialtyMarkdown": "db8c401a8153ddf9"
+        }
+      },
+      "creature-deep-elf-webweaver": {
+        "sourceSha": "a0c2b09bf9b48a5f0905de0ddc3eb41b22d2837c30dd765afb0c4c08198fa789",
+        "fields": {
+          "system.cv": "07f88e07b4ba01d8",
+          "system.actions": "c564e8403cd4661b",
+          "system.details.designNotesMarkdown": "ae02954047b9973e",
+          "system.details.flavorMarkdown": "d63f3b28133a9b98",
+          "system.details.generalMarkdown": "eb7b78ae7e6a591b",
+          "system.details.specialtyMarkdown": "48e1c657eeabd95a"
+        }
+      },
+      "creature-dire-wolf": {
+        "sourceSha": "f6f87ccb727f0526da79980ebde0badf99d2c38f879d0db207b4fdff27664d48",
+        "fields": {
+          "system.cv": "08030407b4c31edf",
+          "system.actions": "241fb75e38213719",
+          "system.details.designNotesMarkdown": "f58e4a30d4a7bf0b",
+          "system.details.flavorMarkdown": "c48cac37f0466ee9",
+          "system.details.generalMarkdown": "c475397eaed6d6a3",
+          "system.details.specialtyMarkdown": "a2fad6fd7839d749"
+        }
+      },
+      "creature-dryad": {
+        "sourceSha": "89556c5b16394ee8bfd5eb6f5e0eacd9837e983fe1f0c67ee07c28f2633d9a7f",
+        "fields": {
+          "system.cv": "07f89107b4ba06f1",
+          "system.actions": "fa99570354c8b9a4",
+          "system.details.designNotesMarkdown": "5adca172e5fe544f",
+          "system.details.flavorMarkdown": "283e38461ad4291f",
+          "system.details.generalMarkdown": "fd2a25a86cfacc08",
+          "system.details.specialtyMarkdown": "3e0ada0f2fbe8696"
+        }
+      },
+      "creature-earth-elemental": {
+        "sourceSha": "13f72447cc937fc690c720424d4e6c9b3d43675f3b76bef9f298358d88d8038a",
+        "fields": {
+          "system.cv": "07ff8107b4c00a6f",
+          "system.actions": "2d7f233fe0e15ccd",
+          "system.details.designNotesMarkdown": "4c62226ae11577cf",
+          "system.details.flavorMarkdown": "2560ff4e5f4612ae",
+          "system.details.generalMarkdown": "fd0b74df0859a44b",
+          "system.details.specialtyMarkdown": "25603191a78e5254"
+        }
+      },
+      "creature-emberling": {
+        "sourceSha": "e25aa7b00bb9ce91d3f5378dc56b7d1fbb16f71ed46010ec1be6b8eefd42f1d2",
+        "fields": {
+          "system.cv": "af63b54c8601aa47",
+          "system.actions": "85ae395d455fed68",
+          "system.details.designNotesMarkdown": "db17937787b45a91",
+          "system.details.flavorMarkdown": "839dc5efe1890e3f",
+          "system.details.generalMarkdown": "a1de4d758bf271b3",
+          "system.details.specialtyMarkdown": "b63f7f516c953747"
+        }
+      },
+      "creature-ettin": {
+        "sourceSha": "027d6cd9e6c1eea6d283025f8911f86cdea00dc53490543688b8fa5dcc26ce5d",
+        "fields": {
+          "system.cv": "07f58b07b4b7c6e8",
+          "system.actions": "0c487e08ec97664d",
+          "system.details.designNotesMarkdown": "19e4a5b8920d3023",
+          "system.details.flavorMarkdown": "e0b504ec32149f58",
+          "system.details.generalMarkdown": "e439ef6b0f2d8c31",
+          "system.details.specialtyMarkdown": "3df6549b29a984ed"
+        }
+      },
+      "creature-faceless-envoy": {
+        "sourceSha": "f36f1792cf262a08cab4cdec52b37f0a33e9f012ff8f0c128c80e2f589f8fb25",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "82ad2ef8b3acd4b3",
+          "system.details.designNotesMarkdown": "3540a519fe8e5e46",
+          "system.details.flavorMarkdown": "22df822d45b14b40",
+          "system.details.generalMarkdown": "56ce44d122c3ff5c",
+          "system.details.specialtyMarkdown": "3412287149b14849"
+        }
+      },
+      "creature-fire-giant": {
+        "sourceSha": "e034296f133c8c73f64023cac74e67a27468f682ae97586e7e4fdeed2da7390a",
+        "fields": {
+          "system.cv": "07eb0307b4ae8b4b",
+          "system.actions": "510402183ea60d76",
+          "system.details.designNotesMarkdown": "761be6160e34093d",
+          "system.details.flavorMarkdown": "72a84dfe5edcb471",
+          "system.details.generalMarkdown": "c2736af2e9812c5b",
+          "system.details.specialtyMarkdown": "970533dcb93a1d3f"
+        }
+      },
+      "creature-flesh-golem": {
+        "sourceSha": "684f414ab64aa659499a66f461f3032917b3ce6fa67af5149207e5a64cd5af60",
+        "fields": {
+          "system.cv": "07ff7e07b4c00556",
+          "system.actions": "602a6034246ce237",
+          "system.details.designNotesMarkdown": "36c71fc4ad7a48e9",
+          "system.details.flavorMarkdown": "0280e27cc541aecf",
+          "system.details.generalMarkdown": "ca0aa6abbbe916ab",
+          "system.details.specialtyMarkdown": "7fa47cd00f9e4cfd"
+        }
+      },
+      "creature-frost-giant": {
+        "sourceSha": "a1b3477fd3972f9125bf68c3f3812ace28b3d3503ef457172517b2e6746acb32",
+        "fields": {
+          "system.cv": "07ee8107b4b1973c",
+          "system.actions": "9f4b6d3284f8f2e5",
+          "system.details.designNotesMarkdown": "9f97b72e7cbed608",
+          "system.details.flavorMarkdown": "b0802e171cb40756",
+          "system.details.generalMarkdown": "a90dbb85ec9b875c",
+          "system.details.specialtyMarkdown": "d7dce3d74a122d00"
+        }
+      },
+      "creature-gargoyle": {
+        "sourceSha": "35166b947513f9f027837751b706635d4556ed272dffa9468709f450ef1d7cf0",
+        "fields": {
+          "system.cv": "08030107b4c319c6",
+          "system.actions": "8f77d5059079adee",
+          "system.details.designNotesMarkdown": "ab2bb7e53e23b591",
+          "system.details.flavorMarkdown": "b42435d0a9835035",
+          "system.details.generalMarkdown": "7bfc44c302675ffe",
+          "system.details.specialtyMarkdown": "2771a1f0c362d860"
+        }
+      },
+      "creature-gate-archon": {
+        "sourceSha": "f5afffeffe476b4c758074030070ba27c3f3aabbb42ca5c724254ea95a97ba5d",
+        "fields": {
+          "system.cv": "07eafb07b4ae7db3",
+          "system.actions": "a5d8610deb8eea94",
+          "system.details.designNotesMarkdown": "0b8dd22be85c54bb",
+          "system.details.flavorMarkdown": "00eb30d19d77cacf",
+          "system.details.generalMarkdown": "7d45456121e49b83",
+          "system.details.specialtyMarkdown": "69084602f8242686"
+        }
+      },
+      "creature-gelatinous-cube": {
+        "sourceSha": "d27dfe598e946b5a47a60ca257f881e5f0bc4c43a093f47c8361b923dbf9562d",
+        "fields": {
+          "system.cv": "08030307b4c31d2c",
+          "system.actions": "ef0f32f8f2480c7e",
+          "system.details.designNotesMarkdown": "70c138eec48894e5",
+          "system.details.flavorMarkdown": "6438ce432fc321a4",
+          "system.details.generalMarkdown": "8bc684e419a5724d",
+          "system.details.specialtyMarkdown": "861b14228557da22"
+        }
+      },
+      "creature-ghast": {
+        "sourceSha": "f2d72f529677ce043636a5544c5a591e5c6a49f134abe8e15babd52edec1e9f4",
+        "fields": {
+          "system.cv": "0802ff07b4c31660",
+          "system.actions": "995fa6d6364d7506",
+          "system.details.designNotesMarkdown": "86a7cd86a7e304c3",
+          "system.details.flavorMarkdown": "55c18b9f4152530d",
+          "system.details.generalMarkdown": "e86bdd9c5b2ffec1",
+          "system.details.specialtyMarkdown": "31a74c7bc94b9c11"
+        }
+      },
+      "creature-giant-boar": {
+        "sourceSha": "05493bd68c2a250383520769c5a5fbaedded82be9f4939d47f55f4549bf869b2",
+        "fields": {
+          "system.cv": "08030507b4c32092",
+          "system.actions": "949eab0dfa08b952",
+          "system.details.designNotesMarkdown": "d49cef3be608018f",
+          "system.details.flavorMarkdown": "6eb10cc89c2344eb",
+          "system.details.generalMarkdown": "d346f62f2c04a2cd",
+          "system.details.specialtyMarkdown": "f64586dc198b2be9"
+        }
+      },
+      "creature-giant-constrictor": {
+        "sourceSha": "d993d439b52faea104c9b506cb1457b4fa0b508fe2bab0116b8c9e4174ed2894",
+        "fields": {
+          "system.cv": "08030207b4c31b79",
+          "system.actions": "0b7627f66aefcbbe",
+          "system.details.designNotesMarkdown": "9b0a1cba3a6be378",
+          "system.details.flavorMarkdown": "8d1e4de70f187599",
+          "system.details.generalMarkdown": "496be65364f0d7ce",
+          "system.details.specialtyMarkdown": "4eb43b7214c87e21"
+        }
+      },
+      "creature-giant-eagle": {
+        "sourceSha": "8fdbe3afbac0adfbcbec42b2ada7c63980932369d39fe550cb49cebaf0ea5f85",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "8fc66b07fa7ae6ea",
+          "system.details.designNotesMarkdown": "74a476370344db13",
+          "system.details.flavorMarkdown": "264de7972ba7850d",
+          "system.details.generalMarkdown": "3d95cca645229c28",
+          "system.details.specialtyMarkdown": "c7d5f1dee9c495e9"
+        }
+      },
+      "creature-giant-flytrap": {
+        "sourceSha": "aa400c3f9277e27936796976b8f381bfa1b6cef88abb52de9843bde75b29dcf9",
+        "fields": {
+          "system.cv": "08030507b4c32092",
+          "system.actions": "9b515c34a65faed0",
+          "system.details.designNotesMarkdown": "70cd3900800dac53",
+          "system.details.flavorMarkdown": "287e1d831608a24d",
+          "system.details.generalMarkdown": "341ed3c349eef79c",
+          "system.details.specialtyMarkdown": "595275ec5b826af9"
+        }
+      },
+      "creature-giant-octopus": {
+        "sourceSha": "feec5871d49a655c4c932254615fb82e648f1ba6eac10067bc8851fd83afc423",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "a44aa9b7d01bbe78",
+          "system.details.designNotesMarkdown": "8454d588ecabf28d",
+          "system.details.flavorMarkdown": "236baea86f551549",
+          "system.details.generalMarkdown": "e249b1bae1c60c9b",
+          "system.details.specialtyMarkdown": "d20389a318ab5a1c"
+        }
+      },
+      "creature-giant-rat": {
+        "sourceSha": "1ca939a67b4dce41948017dd6e6d5cbaeb4a3bb9f7e1bc8198565aada49595c7",
+        "fields": {
+          "system.cv": "af63a84c86019430",
+          "system.actions": "8fb650abcd3fd212",
+          "system.details.designNotesMarkdown": "665991114004c8a1",
+          "system.details.flavorMarkdown": "049ffc3002012577",
+          "system.details.generalMarkdown": "033293d71f9adc75",
+          "system.details.specialtyMarkdown": "40ef424cbbc6f367"
+        }
+      },
+      "creature-giant-scorpion": {
+        "sourceSha": "3799984ca4cfaf9ec1ac550b91ea5d16e13d40d449b1cbc5a857a2a17d1af8a1",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "91c768240865ea78",
+          "system.details.designNotesMarkdown": "0585538cbe757ef1",
+          "system.details.flavorMarkdown": "d30f030641ee0c55",
+          "system.details.generalMarkdown": "a58204fea4faa047",
+          "system.details.specialtyMarkdown": "a20949ca03005ed1"
+        }
+      },
+      "creature-giant-spider": {
+        "sourceSha": "18e29491bea76f1bfb6bd57f042714af35970c129c21d5e68a0284fcb4afa446",
+        "fields": {
+          "system.cv": "07f88f07b4ba038b",
+          "system.actions": "77a4f0a194aada1e",
+          "system.details.designNotesMarkdown": "c0d5711c68fad8af",
+          "system.details.flavorMarkdown": "fee4dc8f1b5ecc34",
+          "system.details.generalMarkdown": "68d39a7202227f07",
+          "system.details.specialtyMarkdown": "12501361e922b177"
+        }
+      },
+      "creature-glass-sentinel": {
+        "sourceSha": "f740a65fc9719f258c2aa56be81c381c42ba182fe5fcf7433630e02939b04d86",
+        "fields": {
+          "system.cv": "07f88f07b4ba038b",
+          "system.actions": "470df47effa7315f",
+          "system.details.designNotesMarkdown": "a15e071f9cd10146",
+          "system.details.flavorMarkdown": "e5212a53a55f14f1",
+          "system.details.generalMarkdown": "0d245fb973f7e72c",
+          "system.details.specialtyMarkdown": "9ec6b453bdbfaa12"
+        }
+      },
+      "creature-gnoll-bonecaller": {
+        "sourceSha": "aaa19d51f1b06fc0416be6873d5c85386748856ee120fd4dfba2f1a682f7fde9",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "fbda37d1d909e5e3",
+          "system.details.designNotesMarkdown": "b962a1680890c4f5",
+          "system.details.flavorMarkdown": "0e98fa5ddb5adf97",
+          "system.details.generalMarkdown": "95ce070168e72fa3",
+          "system.details.specialtyMarkdown": "ca64cd7231f9bc25"
+        }
+      },
+      "creature-gnoll-tracker": {
+        "sourceSha": "cc9635aacd8809982f47eb5af34e58edfbdd02a9b5726efa4c681eb813b7147e",
+        "fields": {
+          "system.cv": "07f88e07b4ba01d8",
+          "system.actions": "57ca05517537ef66",
+          "system.details.designNotesMarkdown": "71407ef95c1e1c35",
+          "system.details.flavorMarkdown": "4ea78033144d533c",
+          "system.details.generalMarkdown": "c37d323e30905ee4",
+          "system.details.specialtyMarkdown": "ead2699fed431ded"
+        }
+      },
+      "creature-goblin-boss": {
+        "sourceSha": "8dcb39a80eb498c36fc7e14471f854ef24c65395226dab8d184092a056949ac1",
+        "fields": {
+          "system.cv": "08030307b4c31d2c",
+          "system.actions": "205322ff6a606243",
+          "system.details.designNotesMarkdown": "112ba2fd97c2a5d7",
+          "system.details.flavorMarkdown": "88a892f8036eb978",
+          "system.details.generalMarkdown": "ae0bf1422b75fb05",
+          "system.details.specialtyMarkdown": "9aaed348e6bd637d"
+        }
+      },
+      "creature-goblin-firestarter": {
+        "sourceSha": "b880b6944de6c299d26231fe1be774ffc0d1eb83a912513e0edbe8f0a735fe5d",
+        "fields": {
+          "system.cv": "07f89307b4ba0a57",
+          "system.actions": "5a31d83679abb1d6",
+          "system.details.designNotesMarkdown": "f52810c406b93737",
+          "system.details.flavorMarkdown": "3dae00ab6cf74f38",
+          "system.details.generalMarkdown": "e6dde2757f142104",
+          "system.details.specialtyMarkdown": "d5600ae460cba415"
+        }
+      },
+      "creature-goblin-rattlechanter": {
+        "sourceSha": "b4da00dac38597fb0775008f3e6fc0cc49a0eb918b477a9ca3ca78b2bbe194a4",
+        "fields": {
+          "system.cv": "07f89507b4ba0dbd",
+          "system.actions": "153836b85aae01f7",
+          "system.details.designNotesMarkdown": "7314d1fc6ad7f85b",
+          "system.details.flavorMarkdown": "114456a924267670",
+          "system.details.generalMarkdown": "c4b27d7052419c0d",
+          "system.details.specialtyMarkdown": "fb658afcc120e761"
+        }
+      },
+      "creature-goblin-scrapper": {
+        "sourceSha": "47ef4163c610f70b6d9f809123f0bdecc43e065c3d183c936c3b49457fbee1fa",
+        "fields": {
+          "system.cv": "af63b54c8601aa47",
+          "system.actions": "81af60af71c120fc",
+          "system.details.designNotesMarkdown": "1ce01ea0b0ac29a4",
+          "system.details.flavorMarkdown": "7ca7998cfc044875",
+          "system.details.generalMarkdown": "e1299369d9047dfb",
+          "system.details.specialtyMarkdown": "b633d0cb62187163"
+        }
+      },
+      "creature-goblin-smoke-slinger": {
+        "sourceSha": "d1b67246cc0d8d06a468d139e20f7ca28690d3f62342b027e61aaede50532e14",
+        "fields": {
+          "system.cv": "07f89207b4ba08a4",
+          "system.actions": "1489bde4b781f8de",
+          "system.details.designNotesMarkdown": "28891d46de8e0e03",
+          "system.details.flavorMarkdown": "257e7bc6dcbd9b1f",
+          "system.details.generalMarkdown": "90d6f99a6e4ae7d0",
+          "system.details.specialtyMarkdown": "5c225c53f5686934"
+        }
+      },
+      "creature-goblin-spearhand": {
+        "sourceSha": "7be8dd0bd20b0697925e2d0d13b6c746e84afbd8ed895e7406dfbd39d3604e92",
+        "fields": {
+          "system.cv": "af63b44c8601a894",
+          "system.actions": "8502cfdd69a5a124",
+          "system.details.designNotesMarkdown": "2b2c9f6595fc2d80",
+          "system.details.flavorMarkdown": "baaba0bc00951777",
+          "system.details.generalMarkdown": "9e3dee4bc52743f4",
+          "system.details.specialtyMarkdown": "f72675a3101f53c3"
+        }
+      },
+      "creature-gold-dragon": {
+        "sourceSha": "11f296fc7aed1554c1f944de3898fc989f40b5d2f359afcc802c11be4b335f61",
+        "fields": {
+          "system.cv": "4572c71818250331",
+          "system.actions": "f064401ba93f6a19",
+          "system.details.designNotesMarkdown": "2afc107918ce36d9",
+          "system.details.flavorMarkdown": "8eacd0eb1acda9da",
+          "system.details.generalMarkdown": "37b4e39a0c514b3c",
+          "system.details.specialtyMarkdown": "91f1c2624057d2ab"
+        }
+      },
+      "creature-grave-cultist": {
+        "sourceSha": "c8fa38105c5a95ada8f4af77ff23298c094daba484ef7a8b6e361115a5b3b6cf",
+        "fields": {
+          "system.cv": "af63b44c8601a894",
+          "system.actions": "0c8e5c9cd658ab90",
+          "system.details.designNotesMarkdown": "4c5ab05c2e8755ef",
+          "system.details.flavorMarkdown": "ece50f0d14611003",
+          "system.details.generalMarkdown": "882b454b3c9f4cd6",
+          "system.details.specialtyMarkdown": "ddc5afecb2f3e160"
+        }
+      },
+      "creature-grave-wisp": {
+        "sourceSha": "b973502a2dba730412591603d55151692175331e81eb664c7d3f31b2ff7c28fa",
+        "fields": {
+          "system.cv": "af63aa4c86019796",
+          "system.actions": "4f5e8a0b13f18724",
+          "system.details.designNotesMarkdown": "8e3cc38a72e79266",
+          "system.details.flavorMarkdown": "206bdc977b19397f",
+          "system.details.generalMarkdown": "141db28ddd2bd413",
+          "system.details.specialtyMarkdown": "8d5fbd0b20ce7539"
+        }
+      },
+      "creature-great-cat": {
+        "sourceSha": "d46b4a0322c1bd800f994e198ba399085cedebc7b5f4e31105b74da533d94604",
+        "fields": {
+          "system.cv": "07f89007b4ba053e",
+          "system.actions": "d169d2815072f7e2",
+          "system.details.designNotesMarkdown": "5ec2da116b5667b5",
+          "system.details.flavorMarkdown": "3461a75ac066bef7",
+          "system.details.generalMarkdown": "c5cbbcadf43abd78",
+          "system.details.specialtyMarkdown": "c13fdb1eb40637ea"
+        }
+      },
+      "creature-great-stag": {
+        "sourceSha": "ff55cdbf82092c2cd8c45d12286833321e5ad0ee2636263017a365774a49b392",
+        "fields": {
+          "system.cv": "07f88f07b4ba038b",
+          "system.actions": "e851f664dc011c40",
+          "system.details.designNotesMarkdown": "67483568d4473491",
+          "system.details.flavorMarkdown": "2f4480e80f41caec",
+          "system.details.generalMarkdown": "28fa7645c49a7fd3",
+          "system.details.specialtyMarkdown": "222a27aea52c1825"
+        }
+      },
+      "creature-green-dragon": {
+        "sourceSha": "de6cd5912891e480e3aa5332991aa579bbf77775e9be008a37157466d8d98377",
+        "fields": {
+          "system.cv": "4568bf18181ca114",
+          "system.actions": "a03ab5cf160031a4",
+          "system.details.designNotesMarkdown": "ccdfc96fc1247ca6",
+          "system.details.flavorMarkdown": "aed99b2088466ae4",
+          "system.details.generalMarkdown": "83d1750d636d828f",
+          "system.details.specialtyMarkdown": "3d281e87f9e182db"
+        }
+      },
+      "creature-green-hag": {
+        "sourceSha": "5d305ad66c3f3c6357a451e7c90479c02b4e8c12718e626e639e097e9cef8f0b",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "92f11ba89d2a1188",
+          "system.details.designNotesMarkdown": "357a0b6bb295c719",
+          "system.details.flavorMarkdown": "fa81196f4c085e2d",
+          "system.details.generalMarkdown": "05bfd08a377ed959",
+          "system.details.specialtyMarkdown": "97c779e46bc5114f"
+        }
+      },
+      "creature-griffin": {
+        "sourceSha": "a25405060bae21d598dd9883d1af0f1c72417f8436f6adfa402e69c443817148",
+        "fields": {
+          "system.cv": "08030c07b4c32c77",
+          "system.actions": "a83744f9da5c67f5",
+          "system.details.designNotesMarkdown": "603188c0c34688f2",
+          "system.details.flavorMarkdown": "35adc21d46f21032",
+          "system.details.generalMarkdown": "361c59f09b345674",
+          "system.details.specialtyMarkdown": "2264d2de5f07706e"
+        }
+      },
+      "creature-harbor-siren": {
+        "sourceSha": "364c808a0f05f290a6eb4274fe4ff45fb3ae75b392aaa61e55d4febab748916a",
+        "fields": {
+          "system.cv": "07f89107b4ba06f1",
+          "system.actions": "ef74b012d4733678",
+          "system.details.designNotesMarkdown": "e12cf9c713b6ff7e",
+          "system.details.flavorMarkdown": "375d1a7f61f9cf89",
+          "system.details.generalMarkdown": "e0020e33d6792c7d",
+          "system.details.specialtyMarkdown": "6f4872f77b55d776"
+        }
+      },
+      "creature-harpy": {
+        "sourceSha": "df824b15816bd29966e7e1f98d1b202a6433ea98e83012f6b55035b8f9885928",
+        "fields": {
+          "system.cv": "08030307b4c31d2c",
+          "system.actions": "6bd61f691ac727ac",
+          "system.details.designNotesMarkdown": "1d5add5fd2eafaca",
+          "system.details.flavorMarkdown": "fbace1d8f16b9199",
+          "system.details.generalMarkdown": "0ae57f64b35be97d",
+          "system.details.specialtyMarkdown": "a893dafad9ff1417"
+        }
+      },
+      "creature-hearth-brownie": {
+        "sourceSha": "b0ddfe26a08d72323b6302d016c96c97164dd13e7b75bf815abf20cd5710fa22",
+        "fields": {
+          "system.cv": "af63a84c86019430",
+          "system.actions": "8d3792a363fabf33",
+          "system.details.designNotesMarkdown": "afbbf84011499a0a",
+          "system.details.flavorMarkdown": "2c03939bfc946379",
+          "system.details.generalMarkdown": "95406f46cdb4bfec",
+          "system.details.specialtyMarkdown": "5554c9933b303a69"
+        }
+      },
+      "creature-hedge-sorcerer": {
+        "sourceSha": "5a8d396041294837bd87916662e5066d08bb53988fbc214359013313f263966f",
+        "fields": {
+          "system.cv": "07f89007b4ba053e",
+          "system.actions": "505fa09c86c724e7",
+          "system.details.designNotesMarkdown": "ea521385df25bfd7",
+          "system.details.flavorMarkdown": "8680b582244f6b07",
+          "system.details.generalMarkdown": "8555263ee6bab634",
+          "system.details.specialtyMarkdown": "da1c61955f572dfb"
+        }
+      },
+      "creature-hedge-sprite": {
+        "sourceSha": "bba63f52edb7dc49b880c58651e4ace39410e72588228228093f39e087740194",
+        "fields": {
+          "system.cv": "af63a84c86019430",
+          "system.actions": "f43d69dde336fcfc",
+          "system.details.designNotesMarkdown": "880944a6a46bfb6f",
+          "system.details.flavorMarkdown": "c64ec05141adb65c",
+          "system.details.generalMarkdown": "f56f036af719db0f",
+          "system.details.specialtyMarkdown": "b408246ed2e26091"
+        }
+      },
+      "creature-hell-hound": {
+        "sourceSha": "c85f18646c235aa54cd1b63a9bd05c189e10634ed97841e0f7edc408a2ec3140",
+        "fields": {
+          "system.cv": "08030007b4c31813",
+          "system.actions": "bca5f83e0dcaaabe",
+          "system.details.designNotesMarkdown": "f978145e9ca3e6c7",
+          "system.details.flavorMarkdown": "86efc33e160c7eac",
+          "system.details.generalMarkdown": "9a17dc75be2e68c6",
+          "system.details.specialtyMarkdown": "3a592e7889deee48"
+        }
+      },
+      "creature-hill-giant": {
+        "sourceSha": "f36a6e82a25da0ff908dcdf3cbc69682c4d4fb681172724678109bdf6447db5d",
+        "fields": {
+          "system.cv": "07ff7f07b4c00709",
+          "system.actions": "d17a6bc3d0cb7cbb",
+          "system.details.designNotesMarkdown": "f2d27d26dd5b69cb",
+          "system.details.flavorMarkdown": "eaf52af1ae9b119e",
+          "system.details.generalMarkdown": "16656ee2187443d9",
+          "system.details.specialtyMarkdown": "ed1e4a6e7b95f0c8"
+        }
+      },
+      "creature-hill-ogre": {
+        "sourceSha": "8b2826043275e37490a396471bce748606d2ea318698f8def41c1316d2969a65",
+        "fields": {
+          "system.cv": "08030407b4c31edf",
+          "system.actions": "d220320f15130fd8",
+          "system.details.designNotesMarkdown": "2cf26945991ced63",
+          "system.details.flavorMarkdown": "90c78dc744cc96a5",
+          "system.details.generalMarkdown": "ff299cb15f1af973",
+          "system.details.specialtyMarkdown": "5caf3ac930a2a5c7"
+        }
+      },
+      "creature-hobgoblin-longbow": {
+        "sourceSha": "c4fa29c7a92fce0522b78984ccae847ca60a80b99f04bfdb335ed7093ba22050",
+        "fields": {
+          "system.cv": "07f89107b4ba06f1",
+          "system.actions": "067e80a072a71606",
+          "system.details.designNotesMarkdown": "c200ba528cfb80fc",
+          "system.details.flavorMarkdown": "fbcfdece9e39e6c7",
+          "system.details.generalMarkdown": "7f387712527b9a48",
+          "system.details.specialtyMarkdown": "307fe371700eadae"
+        }
+      },
+      "creature-hobgoblin-marshal": {
+        "sourceSha": "34b25a4e1fe972635f12bdd372b4b94297cb5531ed37d6a264c1c31b4ff5f90c",
+        "fields": {
+          "system.cv": "07ff7f07b4c00709",
+          "system.actions": "9cc91c3f2fd5b67c",
+          "system.details.designNotesMarkdown": "da0bf92158993ce2",
+          "system.details.flavorMarkdown": "3f1d5df506929579",
+          "system.details.generalMarkdown": "c7c98465057b17ee",
+          "system.details.specialtyMarkdown": "1c3789972691b163"
+        }
+      },
+      "creature-hobgoblin-shieldguard": {
+        "sourceSha": "ce82de48e148be576d7b86b0be0cb9945a7802c0bbb684362a5b95c965873820",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "7d340811be536556",
+          "system.details.designNotesMarkdown": "265156bd80aa033f",
+          "system.details.flavorMarkdown": "8648c12cd0e73793",
+          "system.details.generalMarkdown": "3562bb9d8e2a8155",
+          "system.details.specialtyMarkdown": "3de036569f88f2e6"
+        }
+      },
+      "creature-hook-beak": {
+        "sourceSha": "d860cc19933e007e72f79cfbaef4812c9e029c781a0cb6a40d2c08ae64f7bd2f",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "16bb0cd6bdb7be36",
+          "system.details.designNotesMarkdown": "0692701197c6e2aa",
+          "system.details.flavorMarkdown": "963cb32fe134de6d",
+          "system.details.generalMarkdown": "004f99732f8c74d6",
+          "system.details.specialtyMarkdown": "4b7ad7973f24ef72"
+        }
+      },
+      "creature-horned-devil": {
+        "sourceSha": "628b5675764a331af25fb25c5403697e4c5f76c260035e1f0f72fc07ae1db124",
+        "fields": {
+          "system.cv": "07eafd07b4ae8119",
+          "system.actions": "a313dc02e97d4f73",
+          "system.details.designNotesMarkdown": "deee250cb1aa6d62",
+          "system.details.flavorMarkdown": "69b17ec24aa7c831",
+          "system.details.generalMarkdown": "709139ffabce0e84",
+          "system.details.specialtyMarkdown": "9285287bc45cbc30"
+        }
+      },
+      "creature-hydra": {
+        "sourceSha": "8507cfc817f4a01015cf590e06a080852bb47a6a4e13fb8d749dd43ff803d101",
+        "fields": {
+          "system.cv": "07f58407b4b7bb03",
+          "system.actions": "ee8c4859f5be1699",
+          "system.details.designNotesMarkdown": "1f0fd1562c3acbdd",
+          "system.details.flavorMarkdown": "a89ba54d7fe1e516",
+          "system.details.generalMarkdown": "29297f52168536b0",
+          "system.details.specialtyMarkdown": "3f1d5c8c058344be"
+        }
+      },
+      "creature-icebound-warden": {
+        "sourceSha": "f6107c2689bad565f8149b2c95306948466e3c46f1875ed8fcd22483432dee6d",
+        "fields": {
+          "system.cv": "08030507b4c32092",
+          "system.actions": "aa1d7e82dcf97ddd",
+          "system.details.designNotesMarkdown": "43f80e5be9823f8d",
+          "system.details.flavorMarkdown": "a16b5a7d45895c79",
+          "system.details.generalMarkdown": "1b128883bc05f98c",
+          "system.details.specialtyMarkdown": "ea101f2f389b5403"
+        }
+      },
+      "creature-iron-gatekeeper": {
+        "sourceSha": "89107cf537e59cde0ad128e03fdfdde9b163a40260dcd7cea245c12be2315706",
+        "fields": {
+          "system.cv": "07ee8407b4b19c55",
+          "system.actions": "3161f67692d27026",
+          "system.details.designNotesMarkdown": "439fad069d7932fe",
+          "system.details.flavorMarkdown": "0a574e9da6311d01",
+          "system.details.generalMarkdown": "9e04611173df94fc",
+          "system.details.specialtyMarkdown": "5631ad6a22cea9e2"
+        }
+      },
+      "creature-kobold-emberkeeper": {
+        "sourceSha": "4b0df86f3d8ec3693380528e5147d6089fad817357948cebcfffa310e4e0033b",
+        "fields": {
+          "system.cv": "07f89507b4ba0dbd",
+          "system.actions": "9193fc12ac12f1df",
+          "system.details.designNotesMarkdown": "937946c7ff6b888a",
+          "system.details.flavorMarkdown": "f7cb954a15ff2408",
+          "system.details.generalMarkdown": "c15139dd3fc61398",
+          "system.details.specialtyMarkdown": "13776a244abe8068"
+        }
+      },
+      "creature-kobold-trapkeeper": {
+        "sourceSha": "6af12e09cdfa5a12d1ca81ef458c92d4057975969d8a0a4865731a78456511c6",
+        "fields": {
+          "system.cv": "af63aa4c86019796",
+          "system.actions": "cf91709e55c91a15",
+          "system.details.designNotesMarkdown": "76ee7c8d930da894",
+          "system.details.flavorMarkdown": "1b49343f32d46189",
+          "system.details.generalMarkdown": "233f4c7b785bc883",
+          "system.details.specialtyMarkdown": "9bdc0effef4bc138"
+        }
+      },
+      "creature-kobold-tunnel-scout": {
+        "sourceSha": "e1dd79ec1921494be9934cab981e6215c10e3da36a64154d652cec18f620e905",
+        "fields": {
+          "system.cv": "07f89207b4ba08a4",
+          "system.actions": "aa62588cb0cfff9a",
+          "system.details.designNotesMarkdown": "c3b6810142459490",
+          "system.details.flavorMarkdown": "d3a518914bb806d4",
+          "system.details.generalMarkdown": "fed30933921ff89b",
+          "system.details.specialtyMarkdown": "5471b9d27815c957"
+        }
+      },
+      "creature-lantern-angel": {
+        "sourceSha": "fa569e6f2d4bf37a4751fdaf984fa35df22788e21e5708fc7e3e4acdd64e8792",
+        "fields": {
+          "system.cv": "07f89007b4ba053e",
+          "system.actions": "00b341f47de47a61",
+          "system.details.designNotesMarkdown": "62a16d1638ba5b6b",
+          "system.details.flavorMarkdown": "450ca7808d6469ea",
+          "system.details.generalMarkdown": "8380f2c5301b27ac",
+          "system.details.specialtyMarkdown": "966565093a07a20a"
+        }
+      },
+      "creature-lantern-spirit": {
+        "sourceSha": "53808c470faf2fa3b77bba5b13c191936026b3a7141b9711040917f8120bc091",
+        "fields": {
+          "system.cv": "af63ab4c86019949",
+          "system.actions": "2679b8ad3a53717a",
+          "system.details.designNotesMarkdown": "5d29cad848cb16c2",
+          "system.details.flavorMarkdown": "f49d2b3c247ff3f1",
+          "system.details.generalMarkdown": "9a031fed9e53d951",
+          "system.details.specialtyMarkdown": "a1c9c05109828fe3"
+        }
+      },
+      "creature-lizardfolk-reedguard": {
+        "sourceSha": "8fff609bf82797c5001b282bd820ed2724e1eace2c670e37debc4cb23cde7776",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "a7a504c8c871675f",
+          "system.details.designNotesMarkdown": "73872fac1afc654f",
+          "system.details.flavorMarkdown": "a37d9ac441d49a4a",
+          "system.details.generalMarkdown": "747bf3d28c57a31e",
+          "system.details.specialtyMarkdown": "875c934d266f5328"
+        }
+      },
+      "creature-lizardfolk-starspeaker": {
+        "sourceSha": "8a6f46489dd5f6e02f13f5be7d97b86a1d4b376c6fa315edeadc2762d4e631da",
+        "fields": {
+          "system.cv": "07f89107b4ba06f1",
+          "system.actions": "1b9767d080b6dec5",
+          "system.details.designNotesMarkdown": "7e7942fb4e009f28",
+          "system.details.flavorMarkdown": "b5cd20adfc48bc27",
+          "system.details.generalMarkdown": "147b026913a42bf9",
+          "system.details.specialtyMarkdown": "671a79ed148d656a"
+        }
+      },
+      "creature-manticore": {
+        "sourceSha": "656a8b6986c70d964cc0a4d4097e1cf849c285c5f7f46a381536b200fcaa86e1",
+        "fields": {
+          "system.cv": "07ff7e07b4c00556",
+          "system.actions": "4c3017346055a5da",
+          "system.details.designNotesMarkdown": "d9c11e90d7b58908",
+          "system.details.flavorMarkdown": "bdd10187978d4413",
+          "system.details.generalMarkdown": "32a73fa6eeb15a16",
+          "system.details.specialtyMarkdown": "8dea2c76a8133f6a"
+        }
+      },
+      "creature-many-headed-marsh-wyrm": {
+        "sourceSha": "707fde5a259a566ec4d2121873c9dd9061e2af03fec2bb89d7c666f70fba3d18",
+        "fields": {
+          "system.cv": "07f20707b4b4b0c5",
+          "system.actions": "a6a013f80e0108a3",
+          "system.details.designNotesMarkdown": "ab55c0de478df8e3",
+          "system.details.flavorMarkdown": "6773acea53da55b3",
+          "system.details.generalMarkdown": "b839d44e5c96445c",
+          "system.details.specialtyMarkdown": "8f850bc9ddd834c4"
+        }
+      },
+      "creature-marsh-crocodile": {
+        "sourceSha": "43b79db5b35c145fbe6c263eb84aaacd66a0c3613a5ab7c23b17ab2db86aeaec",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "b5270d5e8c1c3580",
+          "system.details.designNotesMarkdown": "1096569fb02103e3",
+          "system.details.flavorMarkdown": "ab6e54b1cb7c5a69",
+          "system.details.generalMarkdown": "0b3d10b59d5e554d",
+          "system.details.specialtyMarkdown": "197783733afd10d1"
+        }
+      },
+      "creature-masked-duelist": {
+        "sourceSha": "d7dcd5225261e45145da5606930247c362814c12e4d54fea1159da1e9887e5b4",
+        "fields": {
+          "system.cv": "08030107b4c319c6",
+          "system.actions": "3930247f17223693",
+          "system.details.designNotesMarkdown": "ae34d933cd3b54c2",
+          "system.details.flavorMarkdown": "3fa46c94ef9b8181",
+          "system.details.generalMarkdown": "269af516ce5330b4",
+          "system.details.specialtyMarkdown": "c82ecb1cf145981f"
+        }
+      },
+      "creature-medusa": {
+        "sourceSha": "422d11422faa814fcac575f58fa012a1299aa71d44b7f0c471198e0cd3879dcd",
+        "fields": {
+          "system.cv": "07ff7f07b4c00709",
+          "system.actions": "3ffdebdd5d91db2b",
+          "system.details.designNotesMarkdown": "42cfa03b8c8e63e4",
+          "system.details.flavorMarkdown": "5311046240fc4538",
+          "system.details.generalMarkdown": "d85bc6e4975a4d92",
+          "system.details.specialtyMarkdown": "55ea493c9206bc6e"
+        }
+      },
+      "creature-merfolk-tideguard": {
+        "sourceSha": "b203e803cdc2427790b35315ad6ba89e74a86ad57a5adec200e77e38bf13eaa8",
+        "fields": {
+          "system.cv": "07f88b07b4b9fcbf",
+          "system.actions": "9d30b2a49bb2123e",
+          "system.details.designNotesMarkdown": "3ab10872d161dcf5",
+          "system.details.flavorMarkdown": "40a2bf3fd793883a",
+          "system.details.generalMarkdown": "98738754b8a1c536",
+          "system.details.specialtyMarkdown": "ec18e00490554e46"
+        }
+      },
+      "creature-mimic-chest": {
+        "sourceSha": "55c56f108a3e6fb0a5e398f91fcea044ce4a3c556bc533a06e392c5011886b95",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "4ece194fd336f06d",
+          "system.details.designNotesMarkdown": "0af829aa3c4d6cd0",
+          "system.details.flavorMarkdown": "9600e5f1997bffe7",
+          "system.details.generalMarkdown": "9cd75a7c3e28f39a",
+          "system.details.specialtyMarkdown": "81d355bfc737e4fc"
+        }
+      },
+      "creature-minotaur": {
+        "sourceSha": "29c7e3d5ba5888e04db8e98945b268727aafa997182fb1081ada16478b5d6ea0",
+        "fields": {
+          "system.cv": "08030107b4c319c6",
+          "system.actions": "2f9f7305c2d9b179",
+          "system.details.designNotesMarkdown": "818b5713a44eba4a",
+          "system.details.flavorMarkdown": "d54d8f3b2e4fe2ce",
+          "system.details.generalMarkdown": "8c94265d752a05e0",
+          "system.details.specialtyMarkdown": "0d4e3226e2b68310"
+        }
+      },
+      "creature-mire-ooze": {
+        "sourceSha": "9c48b087324ee91672c3f4d2ac27386fa22bfa8a833dd974c3d7ac49af77fee0",
+        "fields": {
+          "system.cv": "07f89307b4ba0a57",
+          "system.actions": "79dbd0de5cc80f1e",
+          "system.details.designNotesMarkdown": "48ef1a33aee0e3ec",
+          "system.details.flavorMarkdown": "690cc52fe919a808",
+          "system.details.generalMarkdown": "2bd7c731859288f5",
+          "system.details.specialtyMarkdown": "118f5b161e9f49d2"
+        }
+      },
+      "creature-moon-hart": {
+        "sourceSha": "7560602018377a1c2f8a056691a520b255d17b1173327b7fb5501e1f4392a44e",
+        "fields": {
+          "system.cv": "08030c07b4c32c77",
+          "system.actions": "740b88ec6bbbc319",
+          "system.details.designNotesMarkdown": "a2c12ecf74f52f09",
+          "system.details.flavorMarkdown": "3cba4d6405061f63",
+          "system.details.generalMarkdown": "5781e63963e0bc62",
+          "system.details.specialtyMarkdown": "0639d30f6c35cedd"
+        }
+      },
+      "creature-mourning-bell": {
+        "sourceSha": "9420e6dc4b843931e7459fa6a88fe36835343281dfa26b783cd8119e71190cf5",
+        "fields": {
+          "system.cv": "07eaff07b4ae847f",
+          "system.actions": "98dbc78e05dd541c",
+          "system.details.designNotesMarkdown": "ffefdadbc665dfce",
+          "system.details.flavorMarkdown": "0fed92514650d4f4",
+          "system.details.generalMarkdown": "060e932635efdc6d",
+          "system.details.specialtyMarkdown": "db96ce44cc8923e2"
+        }
+      },
+      "creature-mummy": {
+        "sourceSha": "238c2e9256a14e63af48e6dced897e4de17721529e99e3fd3cb58ccd30495623",
+        "fields": {
+          "system.cv": "07ff7f07b4c00709",
+          "system.actions": "9c5ae4bb061bd13c",
+          "system.details.designNotesMarkdown": "d96e4e4708db96b5",
+          "system.details.flavorMarkdown": "6a9f3a5a7ae7d0cf",
+          "system.details.generalMarkdown": "5b204c780fd763c4",
+          "system.details.specialtyMarkdown": "33992f3e5a6ba4fe"
+        }
+      },
+      "creature-mummy-king": {
+        "sourceSha": "2e104ef60af8e9fe5996e79291269c76a370e41c3e9777e3f110c0b3f620b1db",
+        "fields": {
+          "system.cv": "07ee8807b4b1a321",
+          "system.actions": "fe5f4d00f021e854",
+          "system.details.designNotesMarkdown": "e9712e94a131b238",
+          "system.details.flavorMarkdown": "8f68a357e1b48eff",
+          "system.details.generalMarkdown": "63b27a42a249de12",
+          "system.details.specialtyMarkdown": "d52096cb461b1c40"
+        }
+      },
+      "creature-night-hag": {
+        "sourceSha": "3d00dc075f842a70f9943d412bed805abd01889eeecbb88df040d9bdc8f55aed",
+        "fields": {
+          "system.cv": "07ff8207b4c00c22",
+          "system.actions": "5ea3391295b7c20f",
+          "system.details.designNotesMarkdown": "a62895cf12ba1393",
+          "system.details.flavorMarkdown": "10ab82c4725489c1",
+          "system.details.generalMarkdown": "8ca1523107774235",
+          "system.details.specialtyMarkdown": "34d7e882df8b42d7"
+        }
+      },
+      "creature-nightmare": {
+        "sourceSha": "eae1faab3190284a36f4ed57388225881eaa57d26bea45b3197b3305697db05f",
+        "fields": {
+          "system.cv": "07ff7f07b4c00709",
+          "system.actions": "bd8530697d997f5a",
+          "system.details.designNotesMarkdown": "44ae549f0d1c95c1",
+          "system.details.flavorMarkdown": "5bd71812e2fb9bab",
+          "system.details.generalMarkdown": "fd8599494e7660a3",
+          "system.details.specialtyMarkdown": "2c4fd7af26148bc2"
+        }
+      },
+      "creature-oath-devourer": {
+        "sourceSha": "81fa362cd76e9f61b79d968fb5635cc1dcd5f62e87e27eb8ec4b2cdadab135ac",
+        "fields": {
+          "system.cv": "07ff8707b4c014a1",
+          "system.actions": "ad6231807670b332",
+          "system.details.designNotesMarkdown": "7f2a30aacb1ba49e",
+          "system.details.flavorMarkdown": "ac3b6f4b55cec0bc",
+          "system.details.generalMarkdown": "c86356234993d671",
+          "system.details.specialtyMarkdown": "50a2c57dca70981b"
+        }
+      },
+      "creature-oath-flame": {
+        "sourceSha": "c8fab33425772cfbb2b1073c25617ada5067b2e6b2ad2854499436c6f0d85556",
+        "fields": {
+          "system.cv": "08030c07b4c32c77",
+          "system.actions": "061b5a61296d20e4",
+          "system.details.designNotesMarkdown": "8476432cdbf67be1",
+          "system.details.flavorMarkdown": "633a7fb634623ed4",
+          "system.details.generalMarkdown": "54c4756c1bdfb476",
+          "system.details.specialtyMarkdown": "c02ca32f0172a7f5"
+        }
+      },
+      "creature-ochre-jelly": {
+        "sourceSha": "322e2d12739c328278d0a638c1725704dbc24bf1d486014eb4ea383e05d00629",
+        "fields": {
+          "system.cv": "07f89007b4ba053e",
+          "system.actions": "c59d115a88c8c989",
+          "system.details.designNotesMarkdown": "18aedcc3e77e0583",
+          "system.details.flavorMarkdown": "42052c0bee2ea8f6",
+          "system.details.generalMarkdown": "04e9dadea5e0d578",
+          "system.details.specialtyMarkdown": "0c32bcd5566d5a49"
+        }
+      },
+      "creature-ogre-glutton": {
+        "sourceSha": "e5c41b6c70c3f92c7fbc8731cdde38e0edb89d6e5b22ed307aabebc09e117e69",
+        "fields": {
+          "system.cv": "08030107b4c319c6",
+          "system.actions": "bcd66f0366ae0d92",
+          "system.details.designNotesMarkdown": "c70e16fe842577bf",
+          "system.details.flavorMarkdown": "63512aac3f6ff0cd",
+          "system.details.generalMarkdown": "599e0ff5c84d8017",
+          "system.details.specialtyMarkdown": "661fc1df4ad7353f"
+        }
+      },
+      "creature-ogre-hookhand": {
+        "sourceSha": "f12595bc57009f62f5d44d8557ea18b54aea24731f24f644a26b1c9db13d698f",
+        "fields": {
+          "system.cv": "08030107b4c319c6",
+          "system.actions": "dfc64b11b24e523d",
+          "system.details.designNotesMarkdown": "656e42fd15c42dbe",
+          "system.details.flavorMarkdown": "3ccd12bfa89a5a3d",
+          "system.details.generalMarkdown": "d5cb9cb835b0ae83",
+          "system.details.specialtyMarkdown": "d0f1727f8a67ddd3"
+        }
+      },
+      "creature-ogre-taskmaster": {
+        "sourceSha": "2f6a5fc0a3c3e1a3c2f1270d57f35c8c468bb98e47b0f4b34d15c40e3767140b",
+        "fields": {
+          "system.cv": "07ee7e07b4b19223",
+          "system.actions": "d9f6294a4b0dedd5",
+          "system.details.designNotesMarkdown": "31ba2e8a1f4b1d7b",
+          "system.details.flavorMarkdown": "29c83916352d5f27",
+          "system.details.generalMarkdown": "c1c91d0424d2187f",
+          "system.details.specialtyMarkdown": "4d1e4877de38fcd1"
+        }
+      },
+      "creature-old-root-guardian": {
+        "sourceSha": "c41ece8e9ad34aa1e583dd82f3a5ad0100b28680ed592f552cbc1c75c5f1194e",
+        "fields": {
+          "system.cv": "07f58c07b4b7c89b",
+          "system.actions": "d7ad7c290bf33722",
+          "system.details.designNotesMarkdown": "52e6ce1f35261589",
+          "system.details.flavorMarkdown": "f70af3e07ac6a478",
+          "system.details.generalMarkdown": "c724d38786be3436",
+          "system.details.specialtyMarkdown": "bc9145a2f339b31e"
+        }
+      },
+      "creature-orc-outrider": {
+        "sourceSha": "770e3d58e8e5af34808d624da9ceee2ab9e4429436cbd9f99f995ef068214352",
+        "fields": {
+          "system.cv": "07f89407b4ba0c0a",
+          "system.actions": "c09028b1b79cf95a",
+          "system.details.designNotesMarkdown": "498c91c302d0f31f",
+          "system.details.flavorMarkdown": "92ca0765e8a19507",
+          "system.details.generalMarkdown": "b44ff3c37d2cd225",
+          "system.details.specialtyMarkdown": "da5c23fc543d3a5b"
+        }
+      },
+      "creature-orc-shieldbreaker": {
+        "sourceSha": "31f11128afeeea7c112d6362d0181b734a93ec5133efb7de71313a4cbbddbfe1",
+        "fields": {
+          "system.cv": "08030307b4c31d2c",
+          "system.actions": "7f5abec0f3309b7c",
+          "system.details.designNotesMarkdown": "261fedac8a7712c5",
+          "system.details.flavorMarkdown": "4e5b274b4ba8a837",
+          "system.details.generalMarkdown": "c55a9d8e7b724c0e",
+          "system.details.specialtyMarkdown": "6f7c3fa43f6e7d01"
+        }
+      },
+      "creature-orc-warcaller": {
+        "sourceSha": "060ce7e914be600f8e717659d3f8ccdff7472c221a80df19a5eaf721084030c9",
+        "fields": {
+          "system.cv": "08030407b4c31edf",
+          "system.actions": "f6c0ade6edb85b28",
+          "system.details.designNotesMarkdown": "aa4676bdf28d1019",
+          "system.details.flavorMarkdown": "2d285d6c8b66501c",
+          "system.details.generalMarkdown": "e652e734debab055",
+          "system.details.specialtyMarkdown": "6e4be287c7b9361a"
+        }
+      },
+      "creature-owlbear": {
+        "sourceSha": "0a9e9e08a7fe313e6b025f83338415fbc1c6ae8de725d77de2c2dcaf00d66af9",
+        "fields": {
+          "system.cv": "08030107b4c319c6",
+          "system.actions": "fa0f17e60cb44bc7",
+          "system.details.designNotesMarkdown": "9cab1bdbe472a543",
+          "system.details.flavorMarkdown": "40d7d9c45bfd3150",
+          "system.details.generalMarkdown": "235d7a1b537af12a",
+          "system.details.specialtyMarkdown": "180cc9ec3b5db8d0"
+        }
+      },
+      "creature-pact-broker": {
+        "sourceSha": "692e7b54da22a9de2077caa4e9d8b47bdeade43529fba20c7a70d27487491305",
+        "fields": {
+          "system.cv": "07ff8207b4c00c22",
+          "system.actions": "697a4a1da00a038b",
+          "system.details.designNotesMarkdown": "965d54dd2c00d892",
+          "system.details.flavorMarkdown": "84c4ad5c8d0f25b9",
+          "system.details.generalMarkdown": "24136af43bffd7f3",
+          "system.details.specialtyMarkdown": "dc07379bd9d3fcff"
+        }
+      },
+      "creature-pegasus": {
+        "sourceSha": "885ec4269be241ba0442834ef3090c81c2b8d593e950ffd3deda102dc1939946",
+        "fields": {
+          "system.cv": "08030507b4c32092",
+          "system.actions": "0b0a312ac421e4bd",
+          "system.details.designNotesMarkdown": "26d0eb8112121bfa",
+          "system.details.flavorMarkdown": "763eca2fabf01766",
+          "system.details.generalMarkdown": "09b067aea5d35552",
+          "system.details.specialtyMarkdown": "ce5edb09d4bf6a3a"
+        }
+      },
+      "creature-plague-zombie": {
+        "sourceSha": "6f7b22e341f5de834a13072bd472ce9a201adcf0ec5ef2e316ba0beba1c10747",
+        "fields": {
+          "system.cv": "07f89407b4ba0c0a",
+          "system.actions": "a5dec9086604aed3",
+          "system.details.designNotesMarkdown": "bb807538364f810e",
+          "system.details.flavorMarkdown": "4d6af6ea2906ff83",
+          "system.details.generalMarkdown": "6fbfaed58875a9df",
+          "system.details.specialtyMarkdown": "2d82d23498cabfc2"
+        }
+      },
+      "creature-poltergeist": {
+        "sourceSha": "e3f44158df5ff5b94d4b92aec09478ad5956766ecccd3e4513d51b8c687c39fb",
+        "fields": {
+          "system.cv": "07f88a07b4b9fb0c",
+          "system.actions": "8923f23cfa0f94af",
+          "system.details.designNotesMarkdown": "c91c7781e73f99c3",
+          "system.details.flavorMarkdown": "390c6ac67fa25516",
+          "system.details.generalMarkdown": "3cf7ac8178bb6085",
+          "system.details.specialtyMarkdown": "da86274643ea8508"
+        }
+      },
+      "creature-raven": {
+        "sourceSha": "b3639bec60f3750646b30fff74f8ec3e08818451b5435c32801b23f3531f0808",
+        "fields": {
+          "system.cv": "af63a94c860195e3",
+          "system.actions": "fecbbba2dd858abc",
+          "system.details.designNotesMarkdown": "518faf4a31a1284d",
+          "system.details.flavorMarkdown": "3a70ba2364bd17a5",
+          "system.details.generalMarkdown": "fb29340f3d1039df",
+          "system.details.specialtyMarkdown": "c8cab25caa76854f"
+        }
+      },
+      "creature-red-dragon": {
+        "sourceSha": "73aec2d082d2ce288157dec1a40549cb4bd7ac9ee98b8a1c591fd426f1e4e48d",
+        "fields": {
+          "system.cv": "4572cb18182509fd",
+          "system.actions": "4d316dd9e05b8738",
+          "system.details.designNotesMarkdown": "db5d922b24c92bc5",
+          "system.details.flavorMarkdown": "afc5d33970756eab",
+          "system.details.generalMarkdown": "cfa89105b40be15c",
+          "system.details.specialtyMarkdown": "86fad5448cd89a51"
+        }
+      },
+      "creature-redcap": {
+        "sourceSha": "1712e1b09bd77e84952c933c584f9b885ea9bcdd75ce691c9a15b3601c6c8ce4",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "ec71597414f13181",
+          "system.details.designNotesMarkdown": "c52d3359ab42a4a3",
+          "system.details.flavorMarkdown": "2b282aa8c3a968d2",
+          "system.details.generalMarkdown": "ce711f79ef30fc3c",
+          "system.details.specialtyMarkdown": "b87db8bb13cea560"
+        }
+      },
+      "creature-reed-piper": {
+        "sourceSha": "ce1104629cfe408f88f55a23270800d5966e528908c1333d8b6cc7829ff4421f",
+        "fields": {
+          "system.cv": "07f88f07b4ba038b",
+          "system.actions": "7b8cca9ec8b93666",
+          "system.details.designNotesMarkdown": "1658d1594f3308f5",
+          "system.details.flavorMarkdown": "1c566c930b2826fe",
+          "system.details.generalMarkdown": "79b990d32e3495aa",
+          "system.details.specialtyMarkdown": "a4960630b2564d7a"
+        }
+      },
+      "creature-reef-hunter": {
+        "sourceSha": "c55226ab1fb570cf8e1a0b6abdac9d655cd7d9b3c8da029ffc83e494123618a5",
+        "fields": {
+          "system.cv": "07f89107b4ba06f1",
+          "system.actions": "76641d5a77dd4c30",
+          "system.details.designNotesMarkdown": "f6d50a5469228103",
+          "system.details.flavorMarkdown": "b6625d95a96da523",
+          "system.details.generalMarkdown": "c6c02d48ad447b96",
+          "system.details.specialtyMarkdown": "27d9e759f6130457"
+        }
+      },
+      "creature-restless-corpse": {
+        "sourceSha": "454acb9af0f2538e38f1d9adcfa231b426799cf4a6a60b33dca8495ae809591d",
+        "fields": {
+          "system.cv": "af63b44c8601a894",
+          "system.actions": "517e578be8003814",
+          "system.details.designNotesMarkdown": "006d735ab136d437",
+          "system.details.flavorMarkdown": "fa22b1857c4e7f6e",
+          "system.details.generalMarkdown": "91aba2f6dc3c6624",
+          "system.details.specialtyMarkdown": "abd2e5bc4a4ae87a"
+        }
+      },
+      "creature-rill-sprite": {
+        "sourceSha": "08ad450b0271c434a0839e7ccb520246c2e36411125e93aaaab1cbda251c0c09",
+        "fields": {
+          "system.cv": "af63ab4c86019949",
+          "system.actions": "c674869067243f0a",
+          "system.details.designNotesMarkdown": "f427ef5c1d3de680",
+          "system.details.flavorMarkdown": "d0600698f0ccce17",
+          "system.details.generalMarkdown": "fcbc9407d5ec62da",
+          "system.details.specialtyMarkdown": "2d9caaeeff6b7eaf"
+        }
+      },
+      "creature-rime-dragon": {
+        "sourceSha": "08b3cea585fc7020a9c45b094f68dbcc5fa02d630f2e4c7f5a24102494a48cd5",
+        "fields": {
+          "system.cv": "07f58407b4b7bb03",
+          "system.actions": "7de0d406b956c7d8",
+          "system.details.designNotesMarkdown": "84d9237a47b72c15",
+          "system.details.flavorMarkdown": "a8ff0311d12206bd",
+          "system.details.generalMarkdown": "476080d9632e19db",
+          "system.details.specialtyMarkdown": "6c75bd835e70c2d5"
+        }
+      },
+      "creature-river-serpent": {
+        "sourceSha": "3b7b5a185f918718689f6a11b14970f1f1c29afe878bfe462c2018bd6f0386e8",
+        "fields": {
+          "system.cv": "07ff7d07b4c003a3",
+          "system.actions": "6caca61f0c8f657f",
+          "system.details.designNotesMarkdown": "431cef11f1cee4bf",
+          "system.details.flavorMarkdown": "caa81e9d74f06e51",
+          "system.details.generalMarkdown": "8383e239b545857d",
+          "system.details.specialtyMarkdown": "0e4072bbd641510b"
+        }
+      },
+      "creature-road-bandit": {
+        "sourceSha": "3a074e5d0d5eda3fa1a34d36d05732abac44a7de9dbe72e4d2e5de5df36a5603",
+        "fields": {
+          "system.cv": "af63b44c8601a894",
+          "system.actions": "501f4b3257f69be9",
+          "system.details.designNotesMarkdown": "c6a057d77912129f",
+          "system.details.flavorMarkdown": "edc09ddeb7f16313",
+          "system.details.generalMarkdown": "a53bb974917f83be",
+          "system.details.specialtyMarkdown": "f621448bd877ce83"
+        }
+      },
+      "creature-roc": {
+        "sourceSha": "a69c7151e4ce5b85f91d35e4880eab01ae117fb5527b3ea2eb0b0071351b2e72",
+        "fields": {
+          "system.cv": "07eafd07b4ae8119",
+          "system.actions": "a2f7e08ea725f1cb",
+          "system.details.designNotesMarkdown": "a4f3fc13107feac3",
+          "system.details.flavorMarkdown": "52b37dc78f69ddca",
+          "system.details.generalMarkdown": "f8d8a123c72be357",
+          "system.details.specialtyMarkdown": "53587e48abca16ab"
+        }
+      },
+      "creature-rust-eater": {
+        "sourceSha": "dd95037cadb1795b6d5aade4baaefcccd67032a70520e5c3e2eb30da9eac694d",
+        "fields": {
+          "system.cv": "07f89007b4ba053e",
+          "system.actions": "fb8ba68598e5a2a7",
+          "system.details.designNotesMarkdown": "05604d3bdffd38fe",
+          "system.details.flavorMarkdown": "8048d639b5294459",
+          "system.details.generalMarkdown": "c2d48279b9f6ddce",
+          "system.details.specialtyMarkdown": "b83a24ffab027f98"
+        }
+      },
+      "creature-satyr": {
+        "sourceSha": "fa066e30cd13af829814a02b8733b5689c4d2edd979b84c6cd70ee441f0f32e4",
+        "fields": {
+          "system.cv": "07f89007b4ba053e",
+          "system.actions": "dac0364e37f7e4ad",
+          "system.details.designNotesMarkdown": "405e0faf2291ed90",
+          "system.details.flavorMarkdown": "b07ae0bd4c631746",
+          "system.details.generalMarkdown": "76841c639b1d00f7",
+          "system.details.specialtyMarkdown": "03397a32bc2c1bec"
+        }
+      },
+      "creature-sea-hag": {
+        "sourceSha": "bcfb2ec7b73b39b7b055d9e2da454620db652a25f29ec5e2d167de6fc6d415b7",
+        "fields": {
+          "system.cv": "08030507b4c32092",
+          "system.actions": "70fb221cfcd52f9f",
+          "system.details.designNotesMarkdown": "2ecda95991de5980",
+          "system.details.flavorMarkdown": "2f9752ac6566d6b9",
+          "system.details.generalMarkdown": "bbe3877ad41a8cab",
+          "system.details.specialtyMarkdown": "18498b629e9748a2"
+        }
+      },
+      "creature-shadow": {
+        "sourceSha": "a3a3d948810a532ada3f99d6eb070815c3ce2de575bc7be4be68b23729342183",
+        "fields": {
+          "system.cv": "07f88b07b4b9fcbf",
+          "system.actions": "fbf004f78d5c573e",
+          "system.details.designNotesMarkdown": "39f9d07bf960e9f8",
+          "system.details.flavorMarkdown": "9b2057be678dec9b",
+          "system.details.generalMarkdown": "8fad4b31d69a59b2",
+          "system.details.specialtyMarkdown": "4551a85afd98cb23"
+        }
+      },
+      "creature-shambling-mound": {
+        "sourceSha": "2d7b6e0dd61a4c549beafc2c62e2b8f0c82ff2f4ba20fc4b62a455ba8dadfc62",
+        "fields": {
+          "system.cv": "07ee7f07b4b193d6",
+          "system.actions": "82e0b25f43c7bac3",
+          "system.details.designNotesMarkdown": "0a59ccf1d2cc2e2f",
+          "system.details.flavorMarkdown": "af7984dd59cf7aea",
+          "system.details.generalMarkdown": "d7b64a634a8dc54d",
+          "system.details.specialtyMarkdown": "5df71ad19516371d"
+        }
+      },
+      "creature-shield-soldier": {
+        "sourceSha": "ab446672f00fd064d8dd8c2ad7ae113734a0ea6ffa824b6c5c03d331e2aafd2e",
+        "fields": {
+          "system.cv": "07f89107b4ba06f1",
+          "system.actions": "10f56b5e29433a6b",
+          "system.details.designNotesMarkdown": "ae3bf864a3d431b0",
+          "system.details.flavorMarkdown": "31f2bbe22314bdf0",
+          "system.details.generalMarkdown": "3820b91b05887915",
+          "system.details.specialtyMarkdown": "a6e4be95f70baba5"
+        }
+      },
+      "creature-skeleton-champion": {
+        "sourceSha": "bfd90f3ad59ef0169630a8776da81693c5299a14e4dc61b0f0b572df810c13e5",
+        "fields": {
+          "system.cv": "0802ff07b4c31660",
+          "system.actions": "794dd2afe1c096e3",
+          "system.details.designNotesMarkdown": "6329390e6c8001f6",
+          "system.details.flavorMarkdown": "fa631afd1ffe1e1b",
+          "system.details.generalMarkdown": "d60509426330c926",
+          "system.details.specialtyMarkdown": "f58ad91372322d4a"
+        }
+      },
+      "creature-skeleton-giant": {
+        "sourceSha": "3a0f1e6432973b016727ea361b123a016cb9cda90a221380c9a7997e699653d9",
+        "fields": {
+          "system.cv": "07ff7e07b4c00556",
+          "system.actions": "c12607e4a60b0f32",
+          "system.details.designNotesMarkdown": "30fb7d992bfd0abf",
+          "system.details.flavorMarkdown": "7c0532d796d7e196",
+          "system.details.generalMarkdown": "dd0ba0cd2ae8da80",
+          "system.details.specialtyMarkdown": "543b3e0a670f52de"
+        }
+      },
+      "creature-skeleton-horse": {
+        "sourceSha": "f535fbc3cbbdc32deeeb9b8155c13278fb718d6e088cfef9040c910f9d3e421b",
+        "fields": {
+          "system.cv": "07f89007b4ba053e",
+          "system.actions": "48054c767d1e913b",
+          "system.details.designNotesMarkdown": "b4b8f150305eefe6",
+          "system.details.flavorMarkdown": "1f9c6e2b10d5bb7f",
+          "system.details.generalMarkdown": "142bce426422f11a",
+          "system.details.specialtyMarkdown": "cd8441ae1ba22166"
+        }
+      },
+      "creature-sorrow-ghost": {
+        "sourceSha": "5eef12dcfb476ee9cfdbe2f9f6b6d16ab487bea80f12dcc0f4883ec648c7ad85",
+        "fields": {
+          "system.cv": "0802ff07b4c31660",
+          "system.actions": "54cf67e1d645b1e0",
+          "system.details.designNotesMarkdown": "3512ebaf24578af9",
+          "system.details.flavorMarkdown": "420677740d444b34",
+          "system.details.generalMarkdown": "408d3d784b9ff3fc",
+          "system.details.specialtyMarkdown": "767bfbe371ac9e3c"
+        }
+      },
+      "creature-sphinx": {
+        "sourceSha": "39ff4833582b8cb081463ef6dc2ec7d191bf58244ae93d1c4f2f40fdf2538ab3",
+        "fields": {
+          "system.cv": "07ee8407b4b19c55",
+          "system.actions": "1dd0919047be2396",
+          "system.details.designNotesMarkdown": "d4c34929af25d5ad",
+          "system.details.flavorMarkdown": "b8065e69b12ce775",
+          "system.details.generalMarkdown": "bc0e3c30a98ebf0d",
+          "system.details.specialtyMarkdown": "cfd9f6479e444673"
+        }
+      },
+      "creature-spore-shepherd": {
+        "sourceSha": "ac7a4a1bce57ad93c1e97eb2ad12ec5f11b65a97e1e810e52b577403f37f4416",
+        "fields": {
+          "system.cv": "07f89507b4ba0dbd",
+          "system.actions": "52f100f261f4ed13",
+          "system.details.designNotesMarkdown": "f9938c8c704dedb5",
+          "system.details.flavorMarkdown": "de2afc9f5a447173",
+          "system.details.generalMarkdown": "dd12fd211732bcef",
+          "system.details.specialtyMarkdown": "f27d2631f64bc13e"
+        }
+      },
+      "creature-starless-oracle": {
+        "sourceSha": "50d65ba418df1d8ce73898482211e9084c28d115a42c5ace136eccf33960d0d2",
+        "fields": {
+          "system.cv": "08030b07b4c32ac4",
+          "system.actions": "4f544b9b16827c34",
+          "system.details.designNotesMarkdown": "f2fdf9e6d1bfaa4f",
+          "system.details.flavorMarkdown": "fd84870e0cf47ff5",
+          "system.details.generalMarkdown": "2dd5f35d7e22899c",
+          "system.details.specialtyMarkdown": "4ef79cacc72d2442"
+        }
+      },
+      "creature-stone-giant": {
+        "sourceSha": "64af119ea73f95e2064d9a4f8436b5b98f71907322ad639834643dc2cf41bd47",
+        "fields": {
+          "system.cv": "07ee7f07b4b193d6",
+          "system.actions": "a23a82a2736b002f",
+          "system.details.designNotesMarkdown": "1fa2471d01607751",
+          "system.details.flavorMarkdown": "c02f3513921db03d",
+          "system.details.generalMarkdown": "e7d3ee956ee73c9d",
+          "system.details.specialtyMarkdown": "6c3f5bd9f222638f"
+        }
+      },
+      "creature-stone-golem": {
+        "sourceSha": "f8101ba89fcd2e3611058bad751b764d90325dda9fdff1021b82947b32776e42",
+        "fields": {
+          "system.cv": "07ee8307b4b19aa2",
+          "system.actions": "54d776c634512209",
+          "system.details.designNotesMarkdown": "abb082dd428582a5",
+          "system.details.flavorMarkdown": "89104d9ce8e04e36",
+          "system.details.generalMarkdown": "85d8acbee68c4188",
+          "system.details.specialtyMarkdown": "0a13b7415ee76781"
+        }
+      },
+      "creature-stone-knuckle": {
+        "sourceSha": "57c2258a6cb0bec393babdaa9185c51ff558ad37f85769b454794c7399e02be4",
+        "fields": {
+          "system.cv": "af63b44c8601a894",
+          "system.actions": "fdc390fcc68b548e",
+          "system.details.designNotesMarkdown": "a2df6dc525eb891d",
+          "system.details.flavorMarkdown": "35ebb73c0b41cbed",
+          "system.details.generalMarkdown": "3493e18d12b09dd6",
+          "system.details.specialtyMarkdown": "9d832f233a6dbf42"
+        }
+      },
+      "creature-storm-column": {
+        "sourceSha": "85ec54822e6d8470e207c4b1892dba42168c4c79dea69a7028ad2a6ded2037b6",
+        "fields": {
+          "system.cv": "07ff8607b4c012ee",
+          "system.actions": "0b6e97292eca863a",
+          "system.details.designNotesMarkdown": "933fbeb2271388e0",
+          "system.details.flavorMarkdown": "2e59916b732985ac",
+          "system.details.generalMarkdown": "bf89da3bd5cb8649",
+          "system.details.specialtyMarkdown": "bbfa7393683dc078"
+        }
+      },
+      "creature-storm-giant": {
+        "sourceSha": "c40ee36cee5aca39d4cc23aeda71b7781839cbb86bb9fedd4c55a14afaa0283c",
+        "fields": {
+          "system.cv": "07f59207b4b7d2cd",
+          "system.actions": "6dc8d1e4370459e2",
+          "system.details.designNotesMarkdown": "d814bf9a8ae81fa5",
+          "system.details.flavorMarkdown": "1a68dc0096002cb7",
+          "system.details.generalMarkdown": "1e94048253444ee1",
+          "system.details.specialtyMarkdown": "34c845994dee6fbe"
+        }
+      },
+      "creature-succubus": {
+        "sourceSha": "c1b6b0e719dcdb87b5624ab2f7a36a26d22b6e07efa7c071a4299dad08c17314",
+        "fields": {
+          "system.cv": "08030207b4c31b79",
+          "system.actions": "9c493250bb851283",
+          "system.details.designNotesMarkdown": "e2a87f5bc3f0d37d",
+          "system.details.flavorMarkdown": "a54114d3d6bbeba0",
+          "system.details.generalMarkdown": "64c0751bfbe15738",
+          "system.details.specialtyMarkdown": "455b03cdad6b2cd3"
+        }
+      },
+      "creature-sword-angel": {
+        "sourceSha": "c1b8c76246548e5495139f516088431ae4db62f603de2e1c4daa8cbc280d0f9c",
+        "fields": {
+          "system.cv": "07eafd07b4ae8119",
+          "system.actions": "56930881dc9364bb",
+          "system.details.designNotesMarkdown": "d6b70cea48554b00",
+          "system.details.flavorMarkdown": "bdca27d2f3bab896",
+          "system.details.generalMarkdown": "95b4220adc2310cb",
+          "system.details.specialtyMarkdown": "ec8ed5d149e438da"
+        }
+      },
+      "creature-thorn-lurker": {
+        "sourceSha": "32c4bbd9fc403265575eafb69c2c5e5a630859b9719fb180ac84693e16977b0b",
+        "fields": {
+          "system.cv": "08030407b4c31edf",
+          "system.actions": "b3db8610c136b13c",
+          "system.details.designNotesMarkdown": "5351412f25ec62e7",
+          "system.details.flavorMarkdown": "05d249b78252c93b",
+          "system.details.generalMarkdown": "637d57f43b4a64b6",
+          "system.details.specialtyMarkdown": "2310c2bc7f76407b"
+        }
+      },
+      "creature-thorn-queen": {
+        "sourceSha": "6dd3419fd2aaaab6e0dd3d254c5c31ad9d27404486b44749a52bd17ff50b7132",
+        "fields": {
+          "system.cv": "07ee8007b4b19589",
+          "system.actions": "11e43e497ea59181",
+          "system.details.designNotesMarkdown": "ea69e67a784dfe03",
+          "system.details.flavorMarkdown": "4776206487df361e",
+          "system.details.generalMarkdown": "6a84f73a59304f4b",
+          "system.details.specialtyMarkdown": "9e3ad2bbcfa61997"
+        }
+      },
+      "creature-thought-leech": {
+        "sourceSha": "0a25887721463019f05812409dececaf1d476638d398d40d95af35b5484a97dc",
+        "fields": {
+          "system.cv": "08030407b4c31edf",
+          "system.actions": "505f9f407ee1e396",
+          "system.details.designNotesMarkdown": "448c4583fe425445",
+          "system.details.flavorMarkdown": "dfc6516de8ad3609",
+          "system.details.generalMarkdown": "660941fcffeee97b",
+          "system.details.specialtyMarkdown": "3e98e8f7f4709283"
+        }
+      },
+      "creature-tomb-sage": {
+        "sourceSha": "2e963f28fe19ed61d5f61cbe86fd2d9ee311a7021cbf1fde2ae7a78509b5cf34",
+        "fields": {
+          "system.cv": "07eb0107b4ae87e5",
+          "system.actions": "ded79ca2bfc63617",
+          "system.details.designNotesMarkdown": "c6cdcaef3d4d0b15",
+          "system.details.flavorMarkdown": "718f20e94dc2bf02",
+          "system.details.generalMarkdown": "48080c2e0ae22c4d",
+          "system.details.specialtyMarkdown": "e5ef6d5ce6da5329"
+        }
+      },
+      "creature-trail-hound": {
+        "sourceSha": "e9e107921e4f4896f2cb8a9f5fadcba0dd9bb049d9d40e8c8d5baa64e5a047b3",
+        "fields": {
+          "system.cv": "af63a84c86019430",
+          "system.actions": "781c0d65190f937d",
+          "system.details.designNotesMarkdown": "f90e58f3a64c8464",
+          "system.details.flavorMarkdown": "7e50d0f4638515bb",
+          "system.details.generalMarkdown": "425ab63e591f9600",
+          "system.details.specialtyMarkdown": "54dc08b6436ef46e"
+        }
+      },
+      "creature-unicorn": {
+        "sourceSha": "e729edba3f0a4f765ecc8b6572c2632d9adf9379d0b190b57de015c3c7ec5161",
+        "fields": {
+          "system.cv": "0802ff07b4c31660",
+          "system.actions": "278756ccecb9681f",
+          "system.details.designNotesMarkdown": "9817d8b7b9cd46e1",
+          "system.details.flavorMarkdown": "b71b88b07b81cc05",
+          "system.details.generalMarkdown": "6d18d865baf23e36",
+          "system.details.specialtyMarkdown": "55ab7feba53e0a0b"
+        }
+      },
+      "creature-vampire-spawn": {
+        "sourceSha": "be15ba9274ca3f14716ac2ef70500c62cb2b6ce2b4f03157e683a47f0ee34fdf",
+        "fields": {
+          "system.cv": "08030007b4c31813",
+          "system.actions": "6d03778aa311739d",
+          "system.details.designNotesMarkdown": "a7895a4344ee7f83",
+          "system.details.flavorMarkdown": "8ce79c1a3ba4da3b",
+          "system.details.generalMarkdown": "3eeb6b529ee9be75",
+          "system.details.specialtyMarkdown": "c5de4d82c01e6c60"
+        }
+      },
+      "creature-veteran-captain": {
+        "sourceSha": "6a004907963ad9daf8357e8ea889d425b0c23dc18e0cf46436c80ed5e5f161e4",
+        "fields": {
+          "system.cv": "08030b07b4c32ac4",
+          "system.actions": "ffa175522a70082c",
+          "system.details.designNotesMarkdown": "a0adef21e665d38e",
+          "system.details.flavorMarkdown": "59de4cbf4ef1112c",
+          "system.details.generalMarkdown": "3bd223f0d2795080",
+          "system.details.specialtyMarkdown": "b739958463ef6e8e"
+        }
+      },
+      "creature-walking-furnace": {
+        "sourceSha": "043d1265d756c18daae41e7b971d43263c175c59f53677d00a5cdfc38fdfbc13",
+        "fields": {
+          "system.cv": "07ff8207b4c00c22",
+          "system.actions": "367fa3b010f33158",
+          "system.details.designNotesMarkdown": "d88bd127c3235cc4",
+          "system.details.flavorMarkdown": "095e05cb390e0308",
+          "system.details.generalMarkdown": "e51c5176ae516f8c",
+          "system.details.specialtyMarkdown": "f9a2270d4d02b52a"
+        }
+      },
+      "creature-walking-thorn": {
+        "sourceSha": "4e349aa9c4bf8cff98e8016de77d800dd7ba3f09411d82336534679e173cb929",
+        "fields": {
+          "system.cv": "07f88b07b4b9fcbf",
+          "system.actions": "8b661376748a9c28",
+          "system.details.designNotesMarkdown": "5bdb9663e464fe63",
+          "system.details.flavorMarkdown": "2439b4db980e69bb",
+          "system.details.generalMarkdown": "77a9cd497b03ce8f",
+          "system.details.specialtyMarkdown": "be677c8049fa6b78"
+        }
+      },
+      "creature-warhorse": {
+        "sourceSha": "73f2d5153b03a3a543004e3b79cdccafccd241ca64a653b2120e3f9df4befdcd",
+        "fields": {
+          "system.cv": "07f88e07b4ba01d8",
+          "system.actions": "6e31bb19852e24f0",
+          "system.details.designNotesMarkdown": "d7a47275d5b8d44a",
+          "system.details.flavorMarkdown": "962752c27b81f67f",
+          "system.details.generalMarkdown": "ae2f9c1747b54ef6",
+          "system.details.specialtyMarkdown": "f144e2840b019148"
+        }
+      },
+      "creature-water-elemental": {
+        "sourceSha": "9b1f7643f94da9bd6b830a9b726ac85459ff282df10935180eeb5bc54d1ab458",
+        "fields": {
+          "system.cv": "08030607b4c32245",
+          "system.actions": "21535c6b9155f485",
+          "system.details.designNotesMarkdown": "ef245f3be323d022",
+          "system.details.flavorMarkdown": "e2fd33560ffba53d",
+          "system.details.generalMarkdown": "a5cd5ba3c2add975",
+          "system.details.specialtyMarkdown": "ac71d1f8971f2cbd"
+        }
+      },
+      "creature-werebear": {
+        "sourceSha": "689cf5efa39c7199d5aa381d869f3fade18cb1627c38354d94234534c15b9739",
+        "fields": {
+          "system.cv": "08030b07b4c32ac4",
+          "system.actions": "2ecb7d6e88ed1796",
+          "system.details.designNotesMarkdown": "881e08a3e5138794",
+          "system.details.flavorMarkdown": "012878b98312c2d9",
+          "system.details.generalMarkdown": "072c09ebb7172962",
+          "system.details.specialtyMarkdown": "02cb09bcdbb0b449"
+        }
+      },
+      "creature-wererat": {
+        "sourceSha": "154ccb7b5f5009afd174120f8b572988db1d0eeb3c398235c5a40198385679c6",
+        "fields": {
+          "system.cv": "07f88f07b4ba038b",
+          "system.actions": "1f67db4fca21333d",
+          "system.details.designNotesMarkdown": "b8b460d8e21c2ba2",
+          "system.details.flavorMarkdown": "008904464319accc",
+          "system.details.generalMarkdown": "a65c21c71c15399c",
+          "system.details.specialtyMarkdown": "ebd6bbe19e06b03a"
+        }
+      },
+      "creature-werewolf": {
+        "sourceSha": "8e20812728392159454d92485b8bf8c3d643312ae3fe3cfa6b2c4207db2259ce",
+        "fields": {
+          "system.cv": "08030207b4c31b79",
+          "system.actions": "03cf2da5ca798f47",
+          "system.details.designNotesMarkdown": "247dba1a5a465853",
+          "system.details.flavorMarkdown": "a1394e743c766b52",
+          "system.details.generalMarkdown": "c9d4a8cd0e934a32",
+          "system.details.specialtyMarkdown": "2b8f4f7c3efe104e"
+        }
+      },
+      "creature-wight": {
+        "sourceSha": "cfba7627bb138e30982ae6381dd1fee7a16f494064cea481f26d67e68d8035d4",
+        "fields": {
+          "system.cv": "08030b07b4c32ac4",
+          "system.actions": "d6e5e4355a009bda",
+          "system.details.designNotesMarkdown": "607a7748ab0340d9",
+          "system.details.flavorMarkdown": "9074a03b4e3182dc",
+          "system.details.generalMarkdown": "ed820454c6ab806f",
+          "system.details.specialtyMarkdown": "d5b4779e86cf75fa"
+        }
+      },
+      "creature-wild-boar": {
+        "sourceSha": "629e7e56cf1ef26df20a90a7255fa42a4f29e7eb5744f7764f3a7830565c31b3",
+        "fields": {
+          "system.cv": "af63b44c8601a894",
+          "system.actions": "cd0898f1cce3ce3e",
+          "system.details.designNotesMarkdown": "3bc527ef3b6bbbf3",
+          "system.details.flavorMarkdown": "19f116292611d69e",
+          "system.details.generalMarkdown": "693220960361ff6c",
+          "system.details.specialtyMarkdown": "09fcbe1be4aa9e48"
+        }
+      },
+      "creature-winter-wolf": {
+        "sourceSha": "442adb19eb67f410610429f05ccef8d85e5b8ab09847f067701a99a0cfa5bf03",
+        "fields": {
+          "system.cv": "07eafd07b4ae8119",
+          "system.actions": "5d2d78f4728925fa",
+          "system.details.designNotesMarkdown": "0d2a08a5550d442b",
+          "system.details.flavorMarkdown": "1e555046c3555df7",
+          "system.details.generalMarkdown": "49f9f1f74a5d96d0",
+          "system.details.specialtyMarkdown": "7918d943d3655729"
+        }
+      },
+      "creature-wolf": {
+        "sourceSha": "9aea450040a4544db5cb22ae111badb9d64d5a5270d1c510af8beabc1536db02",
+        "fields": {
+          "system.cv": "af63b44c8601a894",
+          "system.actions": "ad3c8befd20e4c01",
+          "system.details.designNotesMarkdown": "e51547a847690a7f",
+          "system.details.flavorMarkdown": "147df75ad92d1c15",
+          "system.details.generalMarkdown": "e7544c51e69985e1",
+          "system.details.specialtyMarkdown": "552ac136451ed5d6"
+        }
+      },
+      "creature-wraith": {
+        "sourceSha": "817479fc87264b0d19d626c79fc4b683ba1ea3ff295ee7db6400994bea58842d",
+        "fields": {
+          "system.cv": "07ff8707b4c014a1",
+          "system.actions": "5892fc9ab6439be1",
+          "system.details.designNotesMarkdown": "9e2ad8a0aaa0241d",
+          "system.details.flavorMarkdown": "b8ac0f3f9ba7eff2",
+          "system.details.generalMarkdown": "280b7dffe7fcd632",
+          "system.details.specialtyMarkdown": "5e97bbb904f4ab3e"
+        }
+      },
+      "creature-wyvern": {
+        "sourceSha": "2a4cd2ed5ac78dfe98adfd5d1ef047d9a726fd314cee8487931cbfb0179ea6ef",
+        "fields": {
+          "system.cv": "07ff7f07b4c00709",
+          "system.actions": "efd8c190e1b1f022",
+          "system.details.designNotesMarkdown": "6ad0dee004166f36",
+          "system.details.flavorMarkdown": "cf6cd3f15be09e11",
+          "system.details.generalMarkdown": "40af0af48c44b1c0",
+          "system.details.specialtyMarkdown": "17237c98aaba3e85"
+        }
+      },
+      "creature-young-ember-drake": {
+        "sourceSha": "bc7c33307f8a4f380795ed0a644d6549604e2b652445664759389a6de2a14859",
+        "fields": {
+          "system.cv": "08030b07b4c32ac4",
+          "system.actions": "91bbb76491dc1534",
+          "system.details.designNotesMarkdown": "99268204add50267",
+          "system.details.flavorMarkdown": "7a7424888002f306",
+          "system.details.generalMarkdown": "b8f06ee6544d1372",
+          "system.details.specialtyMarkdown": "a13c75cb4f644f76"
+        }
+      },
+      "creature-zombie-brute": {
+        "sourceSha": "ba195dfee72382ce8096b95f528a4b276e2d8db652e0409182ff1f3210e5d791",
+        "fields": {
+          "system.cv": "08030007b4c31813",
+          "system.actions": "f9f9f7dfbb8842a4",
+          "system.details.designNotesMarkdown": "35fcdeed30ad6093",
+          "system.details.flavorMarkdown": "4edf11f39b1c7457",
+          "system.details.generalMarkdown": "28180640f1681c5d",
+          "system.details.specialtyMarkdown": "4b62b943480ab13c"
+        }
       }
     }
   }

@@ -20,7 +20,7 @@ import {
   renderPotionProposal,
 } from "./services/potions.mjs";
 import { registerDefenseResponses } from "./services/defense-responses.mjs";
-import { registerNpcAttacks } from "./services/npc-attacks.mjs";
+import { registerCreatureSp } from "./services/npc-attacks.mjs";
 import { registerItemShortcuts, SHORTCUT_API } from "./services/shortcuts.mjs";
 import {
   registerPlayerBasicMeleeRequests,
@@ -52,6 +52,7 @@ export const SYSTEM_ID = "heroes-of-legend";
 Hooks.once("init", () => {
   CONFIG.time.roundTime = 6;
   registerAuthority();
+  registerCreatureSp();
   registerCastingSpMigration();
   registerConsumableSettings();
   registerTorches();

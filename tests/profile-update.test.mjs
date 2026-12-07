@@ -283,3 +283,36 @@ test("a safe CV refresh aligns classification without replacing local classifica
     globalThis.fetch = previousFetch;
   }
 });
+
+
+test("an explicit creature profile refresh initializes a legacy reserve and syncs untouched Basic Melee", async () => {
+  const { current: original, live } = await fixture("creature", "hedge-sorcerer");
+  const base = { fields: Object.fromEntries(profilePaths(live.type, live)
+    .map(path => [path, profileFingerprint(profileValue(live, path))])) };
+  const current = structuredClone(original);
+  live.system.sp = { value: 0, max: 0 };
+  current.system.sp = { value: 8, max: 8 };
+  const paid = current.system.actions.entries.find(entry => entry.name !== "Basic Melee");
+  assert.ok(paid);
+  for (const entry of live.system.actions.entries) delete entry.spCost;
+  paid.spCost = 2;
+  const oldMelee = live.system.actions.entries.find(entry => entry.name === "Basic Melee");
+  const newMelee = current.system.actions.entries.find(entry => entry.name === "Basic Melee");
+  assert.equal(live.system.basicMelee.weak, Number(oldMelee.outcomes.weak));
+  current.system.basicMelee.weak++;
+  newMelee.outcomes.weak = String(current.system.basicMelee.weak);
+
+  const refresh = planProfileUpdate({ actor: live, current, baseline: base });
+  assert.deepEqual(refresh.changes["system.sp"], { value: 8, max: 8 });
+  assert.deepEqual(refresh.changes["system.basicMelee"], current.system.basicMelee);
+
+  live.system.sp = { value: 0, max: 12 };
+  live.system.basicMelee.weak = 41;
+  const custom = planProfileUpdate({ actor: live, current, baseline: base });
+  assert.equal(custom.changes["system.sp"], undefined);
+  assert.equal(custom.changes["system.basicMelee"], undefined);
+
+  live.system.actions = structuredClone(current.system.actions);
+  live.system.sp = { value: 0, max: 0 };
+  assert.equal(planProfileUpdate({ actor: live, current, baseline: base }).changes["system.sp"], undefined);
+});

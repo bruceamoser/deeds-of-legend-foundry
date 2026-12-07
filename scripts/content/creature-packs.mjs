@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import { posix } from "node:path";
+import { validateCreatureSpellPoints } from "./creatures.mjs";
 import { SYSTEM_ID } from "../../src/rules/item-construction.mjs";
 import {
   stableFoundryId,
@@ -143,6 +144,7 @@ function validateMitigations(record, value, label) {
 }
 
 export function creatureActionEntries(record, sourceCommit) {
+  validateCreatureSpellPoints(record);
   return [["main", "main"], ["maneuver", "maneuvers"], ["reaction", "reactions"]]
     .flatMap(([category, section]) => record.actions[section].actions.map((action, index) => {
       const attributeKey = action.defense?.attribute ?? "";
@@ -161,6 +163,7 @@ export function creatureActionEntries(record, sourceCommit) {
           source.label.toLowerCase() === action.name.toLowerCase())?.id ?? "",
         attributeKey, defenseSource: action.defense?.sourceText ?? "",
         harmfulOnly: action.defense?.harmfulOnly ?? false,
+        ...(action.spCost === undefined ? {} : { spCost: action.spCost }),
         hasOutcomes: action.outcomes !== null && action.outcomes !== undefined,
         outcomes,
         effect: action.effect ?? action.damageSource ?? "",
@@ -446,6 +449,7 @@ function actorSystem(record, sourceCommit) {
       baseMax: record.hp.max,
       sourceText: record.hp.sourceText,
     },
+    ...(record.sp === undefined ? {} : { sp: { value: record.sp.max, max: record.sp.max } }),
     cv: record.cv,
     speed: record.speed.ordinary,
     speedSource: record.speed.sourceText,

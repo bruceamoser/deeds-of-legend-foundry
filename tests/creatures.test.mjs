@@ -410,3 +410,25 @@ test("generated catalog reconciles every locked creature, portrait and summon li
     monsterAbilitiesVerified: 126,
   });
 });
+
+test("spell points come from explicit reserve and action cost lines", () => {
+  assert.equal(adder.sp, undefined);
+  assert.equal(adder.actions.main.actions.find(({ name }) => name === "Needle bite").spCost, undefined);
+
+  const priced = adderText
+    .replace("### General details\n\n", "### General details\n\n**Spell reserve:** 5 SP\n\n")
+    .replace("### Needle bite\n\n", "### Needle bite\n\n**Cost:** 2 SP.\n\n");
+  const parse = (markdown) => parseCreature(adderRecord, markdown, adderContext);
+  const record = parse(priced);
+  assert.deepEqual(record.sp, { max: 5 });
+  assert.equal(record.actions.main.actions.find(({ name }) => name === "Needle bite").spCost, 2);
+  assert.equal(record.actions.main.actions.find(({ name }) => name === "Basic Melee").spCost, undefined);
+  assert.equal(parse(priced.replace("**Cost:** 2 SP.", "**Cost:** 0 SP.")).actions.main.actions
+    .find(({ name }) => name === "Needle bite").spCost, 0);
+
+  assert.throws(() => parse(priced.replace("**Spell reserve:** 5 SP\n\n", "")), /has no reserve/);
+  assert.throws(() => parse(priced.replace("**Cost:** 2 SP.", "**Cost:** 6 SP.")), /exceeds its printed reserve/);
+  assert.throws(() => parse(priced.replace("**Spell reserve:** 5 SP", "**Spell reserve:** -5 SP")), /Invalid Spell reserve/);
+  assert.throws(() => parse(priced.replace("**Cost:** 2 SP.", "**Cost:** 2.5 SP.")), /Invalid Cost/);
+  assert.throws(() => parse(priced.replace("**Cost:** 2 SP.", "**Cost:** 2 SP.\n\n**Cost:** 3 SP.")), /Cost/);
+});

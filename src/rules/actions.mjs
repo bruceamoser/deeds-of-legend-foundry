@@ -22,7 +22,7 @@ const identity = (id) => {
     throw new Error("Invalid operation identity.");
   return id;
 };
-const helpless = (conditions) =>
+export const isHelpless = (conditions) =>
   ["paralyzed", "asleep", "unconscious", "petrified"].some((k) =>
     Boolean(conditions[k]),
   );
@@ -157,7 +157,7 @@ export function movementRemaining(state, conditions = {}) {
       int(state.bonusMovement ?? 0, "Bonus movement"),
     "Movement allowance",
   );
-  return helpless(conditions) || conditions.grappled > 0
+  return isHelpless(conditions) || conditions.grappled > 0
     ? 0
     : Math.max(0, allowance - state.movementSpent);
 }
@@ -180,7 +180,7 @@ export function convertAction(
   if (replay(state, operationId, signature)) return structuredClone(state);
   const reasons = [];
   if (!ownTurn) reasons.push("Conversion requires your turn.");
-  if (helpless(conditions))
+  if (isHelpless(conditions))
     reasons.push("The current condition prevents actions.");
   if (state.remaining[from] < 1) reasons.push(`No ${from} remains.`);
   if (to !== "movement" && !state.retained.includes(to))
@@ -262,7 +262,7 @@ export function declareAction(
   const reasons = [];
   // Even helpless creatures can be the subject of a defense roll; its Banes are separate.
   if (category !== "defense") {
-    if (helpless(conditions))
+    if (isHelpless(conditions))
       reasons.push("The current condition prevents actions.");
     if (["main", "maneuver"].includes(category) && !ownTurn)
       reasons.push("This action requires your turn.");
