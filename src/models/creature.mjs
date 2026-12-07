@@ -77,6 +77,7 @@ export class CreatureData extends foundry.abstract.TypeDataModel {
         baseMax: integer(12, 1),
         sourceText: text(),
       }),
+      sp: new SchemaField({ value: integer(0), max: integer(0) }),
       // Source CV is signed and must not be clamped to the current roster.
       cv: signedInteger(0),
       speed: integer(6),
@@ -124,6 +125,7 @@ export class CreatureData extends foundry.abstract.TypeDataModel {
             abilityId: text(),
             category: text("main", ["main", "maneuver", "reaction"]),
             name: text(),
+            spCost: integer(0),
             attributeKey: text("", ["", ...ATTRIBUTES]),
             defenseSource: text(),
             harmfulOnly: new BooleanField({ initial: false }),
@@ -155,6 +157,8 @@ export class CreatureData extends foundry.abstract.TypeDataModel {
   static validateJoint(data) {
     if (data.health.value > data.health.baseMax)
       throw new Error("Current HP cannot exceed maximum HP.");
+    if (data.sp.value > data.sp.max)
+      throw new Error("Current SP cannot exceed maximum SP.");
   }
   prepareDerivedData() {
     this.health.max = this.health.baseMax;

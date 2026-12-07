@@ -64,7 +64,10 @@ export async function updateCreatureProfile(actor) {
   const baseData = await loadBases();
   const actorSource = actor.toObject();
   const oldFlags = actorSource.flags?.[ID] ?? {};
-  const base = baseData.profiles?.[catalogId];
+  const previousRelease = baseData.previousRelease;
+  const base = previousRelease && previousRelease.sourceCommit === oldFlags.sourceCommit
+    ? previousRelease.profiles?.[catalogId]
+    : baseData.profiles?.[catalogId];
   const baseline = base?.sourceSha === oldFlags.source?.sha256 ? base : null;
   const plan = planProfileUpdate({ actor: actorSource, current, baseline });
   const changes = { ...plan.changes };

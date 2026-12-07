@@ -20,6 +20,11 @@ export async function ensureAuthorityReady({ shared = false, coordinated = false
   if (relay?.userId !== game.users.activeGM.id || !relay.clientId)
     throw new Error("The GM is still connecting. Retry this shared action in a moment.");
 }
+export function isCurrentActionRelay() {
+  const relay = setting("actionRelay");
+  return Boolean(game.user.isGM && relay?.userId === game.user.id &&
+    relay.userId === game.users.activeGM?.id && relay.clientId === game.socket.id);
+}
 /** Explicitly mark where a request executes; other clients never process owner actions. */
 export async function createActionMessage(data, { shared = false, coordinated = false } = {}) {
   await ensureAuthorityReady({ shared, coordinated });

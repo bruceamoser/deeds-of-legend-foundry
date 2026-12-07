@@ -16,6 +16,7 @@ async function loadService(name, context, onWrite) {
       ensureAuthorityReady: async () => {}, createActionMessage: data => context.ChatMessage.create(data), shouldProcessRequest: () => true,
       enqueueCharacterOperation: async (run) => run(),
       isCreationAuthority: () => true,
+      isCurrentActionRelay: () => true,
       writeAuthorityDocument: onWrite,
     } : specifier === "./summon-lifecycle.mjs" ? await loadService("summon-lifecycle", context, onWrite) : specifier === "./turn-end-conditions.mjs" ? {settleTurnConditions:async(actor,turnId)=>{context.turnSettlements??=[];context.turnSettlements.push({actor,turnId});return {turnId};},turnEndContent:()=>"Turn finished"} : await import(new URL(specifier, url));
     return new SyntheticModule(Object.keys(exports), function () {

@@ -414,6 +414,35 @@ function parseDetails(sourceText, path) {
   };
 }
 
+function parseSpellPoints(markdown, label, path) {
+  const prefix = `**${label}:**`;
+  const lines = markdown.split("\n").filter((line) => line.startsWith(prefix));
+  if (!lines.length) return undefined;
+  if (lines.length > 1) fail(path, `Expected one ${label} line, found ${lines.length}`);
+  const match = lines[0].slice(prefix.length).match(/^ (\d+) SP\.?$/);
+  if (!match || !Number.isSafeInteger(Number(match[1])))
+    fail(path, `Invalid ${label}: expected a nonnegative integer in SP`);
+  return Number(match[1]);
+}
+
+export function validateCreatureSpellPoints(record) {
+  const path = record.source?.path ?? record.id;
+  if (record.sp !== undefined &&
+      (!Number.isSafeInteger(record.sp?.max) || record.sp.max < 0))
+    fail(path, "Spell reserve must be a nonnegative safe integer");
+  for (const { actions } of [record.actions.main, record.actions.maneuvers, record.actions.reactions]) {
+    for (const { name, spCost } of actions) {
+      if (spCost === undefined) continue;
+      if (!Number.isSafeInteger(spCost) || spCost < 0)
+        fail(path, `${name} spell cost must be a nonnegative safe integer`);
+      if (["Basic Melee", "Defend", "Opportunity Attack"].includes(name))
+        fail(path, `${name} cannot have a spell cost`);
+      if (spCost > 0 && (record.sp === undefined || spCost > record.sp.max))
+        fail(path, `${name} spell cost exceeds its printed reserve or has no reserve`);
+    }
+  }
+}
+
 function parseSummoning(field, record, context, path) {
   if (!field) fail(path, "Missing Summoning field");
   if (/^Ineligible\.$/.test(field.text)) {
@@ -585,6 +614,17 @@ export function parseCreature(record, text, context) {
   );
   const actions = parseActions(sections[1], path);
   const parsedDetails = parseDetails(sections[2], path);
+  const spellReserve = parseSpellPoints(parsedDetails.general.markdown, "Spell reserve", path);
+  for (const detail of parsedDetails.specialty) {
+    const spCost = parseSpellPoints(detail.markdown, "Cost", path);
+    if (spCost === undefined) continue;
+    const matchingActions = [actions.main, actions.maneuvers, actions.reactions]
+      .flatMap(({ actions }) => actions)
+      .filter(({ name }) => name.toLowerCase() === detail.title.toLowerCase());
+    if (matchingActions.length !== 1)
+      fail(path, `${detail.title} spell cost must belong to exactly one printed action`);
+    matchingActions[0].spCost = spCost;
+  }
   const generalFields = parsedDetails.general.fields;
   const general = fieldMap(generalFields, path, "General details");
   for (const label of REQUIRED_GENERAL_FIELDS) {
@@ -632,7 +672,7 @@ export function parseCreature(record, text, context) {
   }
 
   const designNotesMarkdown = `## Design notes — not needed during play\n\n${sections[3].trimEnd()}`;
-  return {
+  const creature = {
     id: record.id,
     foundryId: foundryIdFor(record.id),
     kind: "creature",
@@ -656,6 +696,7 @@ export function parseCreature(record, text, context) {
       max: hp,
       sourceText: itemStats[1],
     },
+    ...(spellReserve === undefined ? {} : { sp: { max: spellReserve } }),
     speed,
     size,
     armor,
@@ -679,6 +720,8 @@ export function parseCreature(record, text, context) {
     },
     automation: "pending",
   };
+  validateCreatureSpellPoints(creature);
+  return creature;
 }
 
 export function summarizeCreatureCatalog(creatures, summonLinks) {

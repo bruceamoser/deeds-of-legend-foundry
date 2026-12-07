@@ -21,7 +21,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:transformation:a1",
-      "sourceCommit": "bd2c0d0ec0e52a3d870be67d0b8435b8529ffcb6",
+      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",

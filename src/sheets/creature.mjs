@@ -13,6 +13,7 @@ import { viewPortrait, bindPortraitControls } from "./portrait.mjs";
 import {
   declareNpcMelee,
   declareCreatureAction,
+  editCreatureSp,
 } from "../services/npc-attacks.mjs";
 import { CreatureSheetBase } from "./creature-base.mjs";
 import { hpInputValue } from "./hp-input.mjs";
@@ -46,6 +47,7 @@ export class CreatureSheet extends CreatureSheetBase {
     actions: {
       npcMelee: CreatureSheet.npcMelee,
       creatureAction: CreatureSheet.creatureAction,
+      editSpellPoints: CreatureSheet.editSpellPoints,
       viewCreatureAction: CreatureSheet.viewCreatureAction,
       updateProfile: CreatureSheet.updateProfile,
       viewPortrait,
@@ -97,6 +99,7 @@ export class CreatureSheet extends CreatureSheetBase {
       ...cardContext(this, this.actor),
       system,
       summonActive: summon,
+      canEditSpellPoints: !summon && game.user.isGM && this.isEditable && !this.actor.pack,
       summonEligible: Boolean(this.actor.getFlag("heroes-of-legend", "summoning")?.eligible),
       summoning: this.actor.getFlag("heroes-of-legend", "summoning") ?? null,
       attackOutcomes: isSummon(this.actor),
@@ -240,12 +243,30 @@ export class CreatureSheet extends CreatureSheetBase {
       if (!entry) throw new Error("This action is unavailable.");
       const content = await foundry.applications.ux.TextEditor.implementation.enrichHTML(renderMarkdown(entry.referenceMarkdown || entry.effect), { relativeTo: this.actor, links: false });
       await foundry.applications.api.DialogV2.wait({
-        window: { title: entry.name },
+        window: { title: entry.spCost ? `${entry.name} · ${entry.spCost} SP` : entry.name },
         classes: ["heroes-of-legend"],
         content: `<div class="hol-item-reference">${content}</div>`,
-        buttons: [...(game.user.isGM ? [{action:"post",label:"Post action",callback:()=>isSummon(this.actor) ? import("../services/summon-attack.mjs").then(m=>m.promptSummonAttack(this.actor,entry.id)) : declareCreatureAction(this.actor,entry.id)}] : []), {action:"close",label:"Close"}],
+        buttons: [...(game.user.isGM ? [{action:"post",label:entry.spCost ? "Declare action" : "Post action",callback:()=>isSummon(this.actor) ? import("../services/summon-attack.mjs").then(m=>m.promptSummonAttack(this.actor,entry.id)) : declareCreatureAction(this.actor,entry.id)}] : []), {action:"close",label:"Close"}],
       });
     } catch(error) { ui.notifications.error(error.message); }
+  }
+  static async editSpellPoints() {
+    try {
+      if (!game.user.isGM || !this.isEditable || isSummon(this.actor))
+        throw new Error("Only the DA can edit this creature's spell points.");
+      const { value, max } = this.actor.system.sp;
+      const input = await foundry.applications.api.DialogV2.input({
+        classes: ["heroes-of-legend", "hol-native-dialog"],
+        window: { title: "Creature spell points" },
+        content: `<label>Current SP<input type="number" name="value" min="0" step="1" value="${value}" required></label>
+          <label>Maximum SP<input type="number" name="max" min="0" step="1" value="${max}" required></label>`,
+        ok: { label: "Save reserve" },
+        rejectClose: false,
+      });
+      if (!input) return;
+      const parse = raw => raw == null || raw === "" ? NaN : Number(raw);
+      await editCreatureSp(this.actor, { value, max }, { value: parse(input.value), max: parse(input.max) });
+    } catch (error) { ui.notifications.error(error.message); }
   }
   static async creatureAction(event, target) {
     try {
