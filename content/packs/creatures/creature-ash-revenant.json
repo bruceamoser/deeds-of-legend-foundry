@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/991195627ce641c0a293beee325a1dc6531c6470abe85f4b92adbad008ad1976.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-ash-revenant.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

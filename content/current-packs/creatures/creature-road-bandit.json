@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/ccb92d3dea6926fa1e37a2f2df88e1923db8e3400d09f448bded0e4991312db8.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-road-bandit.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

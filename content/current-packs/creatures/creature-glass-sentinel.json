@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/283a69f30e2789d77837592c8194ef482f2aa51757ae3f7f8fe8c570735fd0a6.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-glass-sentinel.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

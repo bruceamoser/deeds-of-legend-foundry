@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/ab4d008d2d538719061b8c58b6b502a6cc736cd427bee3dcb7499b7a88271ca4.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-rill-sprite.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

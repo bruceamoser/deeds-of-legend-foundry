@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/f321164fa89396da97b48f9722ae8e39682d6de3bd42ae385210814524d26b4c.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-emberling.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

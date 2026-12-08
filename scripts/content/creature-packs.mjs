@@ -1,3 +1,4 @@
+import { creatureTokenSubjectPath } from "../creature-token-art.mjs";
 import { createHash } from "node:crypto";
 import { posix } from "node:path";
 import { validateCreatureSpellPoints } from "./creatures.mjs";
@@ -527,10 +528,17 @@ export function creatureActorSource(record, { sourceCommit, portrait, abilityTem
     name: record.name,
     type: "creature",
     img: portrait.img,
-    prototypeToken: { ...structuredClone(record.size.footprint ?? {
-      width: record.size.value,
-      height: record.size.value,
-    }), texture: { src: portrait.img } },
+    prototypeToken: {
+      ...structuredClone(record.size.footprint ?? {
+        width: record.size.value,
+        height: record.size.value,
+      }),
+      texture: { src: portrait.img },
+      ring: {
+        enabled: true,
+        subject: { texture: `systems/${SYSTEM_ID}/${creatureTokenSubjectPath(record.id)}`, scale: 1 },
+      },
+    },
     system: actorSystem(record, sourceCommit),
     flags: {
       [SYSTEM_ID]: {

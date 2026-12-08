@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/d20e24cea3341fa7402eebf80d67baf2c0b9155cca4554a6bf4fe42a842d6be2.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-giant-flytrap.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

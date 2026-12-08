@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/3f4fe745b94e9c46f405f87c2ab6c9949cfe5227701f2a596897dd7b03bb1dc4.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-goblin-scrapper.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

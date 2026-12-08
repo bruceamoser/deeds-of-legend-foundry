@@ -117,3 +117,18 @@ world Actor image is rewritten by generation.
 The native Actor pack is not a claim of completed specialty-action automation or
 encounter playtesting. Generated-file and schema validation are source-level
 evidence only; Foundry native import and sheet acceptance (T108) remain pending.
+
+## Dynamic token subjects
+
+The core Creature pack enables Foundry’s dynamic ring and uses one subject per
+creature. The full painting remains the Actor portrait and the token’s fallback
+image. Compendium imports and drops inherit the prototype settings. Switching
+an eligible creature to its summon profile retains its token’s appearance.
+
+`content/creature-token-crops.json` records `[centerX, centerY, squareEdge]` for
+each painting. The center uses a 0–120 scale on each axis. The edge uses the
+same scale relative to the painting’s shorter side. To regenerate with
+ImageMagick 7, run `python3 scripts/build-creature-token-art.py`. The generator
+checks the pinned portrait derivative hashes and masks the crops to the central
+340 pixels of a 512px square. It records each subject’s hash in the packaged
+manifest. Foundry supplies the ring and background at render time.

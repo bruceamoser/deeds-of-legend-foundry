@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/d866ab9ca5f6c087982f9f7d2e8d79ddcca05f2a1f027348019711ad852d3af7.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-bugbear-ambusher.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/4d36a43a5d58573f96d7411b305058723b02b96d1635b74a5eaa85786d703c23.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-shadow.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

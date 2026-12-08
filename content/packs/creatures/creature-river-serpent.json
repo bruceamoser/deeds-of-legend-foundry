@@ -9,6 +9,13 @@
     "height": 3,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/d48515bc45bd515b8775f6417bcc6637e274e19c10f0f8cf2224741052918507.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-river-serpent.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

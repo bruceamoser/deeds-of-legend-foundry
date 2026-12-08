@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/8064bbaaac80aaa3fa3621772624fa78edf0d45524b021ae4262217ab20ad898.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-thorn-lurker.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

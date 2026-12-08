@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/b4a3841a3827eb44b4256baaa5b5608f2ef198917ee36f92a24f44d62f5de099.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-stone-knuckle.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

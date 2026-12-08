@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/0890183aa65768cca22994df4b987df1a914d837c1d7ec61c76ff27eb6c8a982.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-hill-ogre.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

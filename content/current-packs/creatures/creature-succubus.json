@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/163b729922fcefda3b2b1a6b53572fb6ea607080ea0b91117f6cfec4b63794f2.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-succubus.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

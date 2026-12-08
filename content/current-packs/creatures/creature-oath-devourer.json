@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/44bdcbcc721ee52ad14c95b68762f6c4533049700bd6b28bf0baa331813178db.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-oath-devourer.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

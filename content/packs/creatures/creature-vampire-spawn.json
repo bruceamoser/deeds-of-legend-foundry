@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/f277b7e9f8ef30816039eaf4cb8e751a684a42cdff199ace21a464da8dfb05dd.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-vampire-spawn.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

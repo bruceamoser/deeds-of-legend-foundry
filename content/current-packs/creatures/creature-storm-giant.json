@@ -9,6 +9,13 @@
     "height": 3,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/7d91330fcea9d7dffc3ff61c8f8708b0ea788c280e0c004a05e415e5fa25a0dc.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-storm-giant.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

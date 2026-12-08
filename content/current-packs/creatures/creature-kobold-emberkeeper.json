@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/a16b1d79ca3050249acbde961f48f9ef8130280440065d2719ca58706554460a.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-kobold-emberkeeper.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/8e490da7e5c5faff1905e7d5f30df8e9dc1fdcd5585f79a362b9a13bf48e5ab7.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-horned-devil.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

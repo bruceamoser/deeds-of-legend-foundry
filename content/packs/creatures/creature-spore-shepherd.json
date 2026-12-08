@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/0c77f6b89dafac5f824c2e976bb2944d8f0173952b98d9fc929b4cd5646b2023.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-spore-shepherd.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

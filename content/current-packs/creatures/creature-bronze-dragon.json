@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/aa00259075dc9a87a5e75428025665b93079e8d5ac6855cd04cdf295bf25c98b.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-bronze-dragon.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

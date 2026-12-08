@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/be1d28456964a10913abb186bf693f3796ad8f58e524af40b63e91c1e5a738e7.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-shield-soldier.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/da330221c5046cd40c929399641ae1d0307eb473e54daec0ec5954f543ae4ef5.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-sphinx.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/36c1b7f992ed82d01bdc0471880619c7f4a3ae3632271cde0993c59539063665.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-restless-corpse.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/11a33554225719aaacbcc757f25ada927bc8e494aa5125eaaeeafe5da585c9b1.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-thorn-queen.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/0d26c658c862b53aa058ccbde1f1913175d59177f78701ab4c71d9288cb416c9.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-marsh-crocodile.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

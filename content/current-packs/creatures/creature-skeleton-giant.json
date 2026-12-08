@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/ee090c68f467e861b35f0b43e4f9bc19b642507a3fb854bfa97a9abf0352fc84.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-skeleton-giant.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

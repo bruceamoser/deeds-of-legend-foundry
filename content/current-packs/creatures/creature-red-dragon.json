@@ -9,6 +9,13 @@
     "height": 3,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/916ba7ba46f0e18f607f253d5256b9d6ff1d3630f3910148f9ff884334cb92b3.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-red-dragon.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

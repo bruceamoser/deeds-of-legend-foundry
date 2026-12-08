@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/32dac82ef4076d8e0863cac2ab05845e97c9bfbf37011e2a8d34768ab3e6a196.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-giant-boar.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

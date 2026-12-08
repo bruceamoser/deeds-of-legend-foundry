@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/e965f69da6674a7c6298fd663e373b43fac6d134fce326cf58fe673ac1b04a53.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-brown-bear.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

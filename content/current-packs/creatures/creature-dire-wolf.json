@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/caec96cfddc79d3a8cbc7af4e8b4701d60f307c724c45ad9f59759ae712da7ec.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-dire-wolf.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/a14c8100421a4c27169f94c736da8c417c6432c12e3f248e49cc3a4ff953a1d3.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-goblin-firestarter.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

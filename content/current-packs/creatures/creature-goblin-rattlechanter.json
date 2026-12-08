@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/7d68d441284417e700b72808b823568463e1ceaf8a45665e50309a48e01295c0.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-goblin-rattlechanter.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

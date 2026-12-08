@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/69e0e26322fb5945a24cd92d314aefb3d5e660ef83ec97350d84177f4884dd6a.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-hobgoblin-marshal.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

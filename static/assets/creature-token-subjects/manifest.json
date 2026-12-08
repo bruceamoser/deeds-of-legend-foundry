@@ -1,0 +1,2120 @@
+{
+  "schemaVersion": 1,
+  "canvas": 512,
+  "maskRadius": 170,
+  "encoder": "Version: ImageMagick 7.1.2-18 Q16 x86_64 23822 https://imagemagick.org",
+  "subjects": [
+    {
+      "id": "creature-adder",
+      "crop": [
+        82,
+        40,
+        72
+      ],
+      "portraitSha256": "eebe5044cb1be0d059c443907f7f2264b7f30f84f5cd2450195c5467c141fcb2",
+      "bytes": 47786,
+      "sha256": "acb988a51b6fb17239ed54ec46f6af7467cf1cf021901862d67ed7b563b9e799"
+    },
+    {
+      "id": "creature-air-elemental",
+      "crop": [
+        62,
+        55,
+        105
+      ],
+      "portraitSha256": "0efa3de32d57a9c19294b6dd4aacbce3deaa8c1946e8ef85b42c0bf81986da3d",
+      "bytes": 77376,
+      "sha256": "725d9b055719e3ba6a71a24380247253b19135c3b2092766c2c6652bc90ce423"
+    },
+    {
+      "id": "creature-ancestor-guardian",
+      "crop": [
+        62,
+        29,
+        55
+      ],
+      "portraitSha256": "dd9d8bd5384f24b75debcc9dc69def2f6663b5ff6368f9c11dc2cd16766e2064",
+      "bytes": 56022,
+      "sha256": "c20305f42dec35a8fa48dc4ab53d2192f32f4e4eb4a8413589332914593b7b33"
+    },
+    {
+      "id": "creature-ancient-mammoth",
+      "crop": [
+        82,
+        40,
+        85
+      ],
+      "portraitSha256": "5a6adec561e94503fe97c2e438c1b571e169cbc35ab80568113a147589b71ace",
+      "bytes": 45096,
+      "sha256": "b4a466f0936a959ab3b1490ef91491d6796ec8675f0f6c618a7977cedc3c1659"
+    },
+    {
+      "id": "creature-animated-armor",
+      "crop": [
+        57,
+        28,
+        62
+      ],
+      "portraitSha256": "ca90a262208799caa8a1c36bb8109ca25fbcf80196c0819628e5a81dbe79f1ca",
+      "bytes": 58638,
+      "sha256": "eb8a2fe408e1f53dc62ba69897eda29270e649a54fd3cb1afbf369f2d22afd8b"
+    },
+    {
+      "id": "creature-animated-statue",
+      "crop": [
+        53,
+        25,
+        61
+      ],
+      "portraitSha256": "787ac2aabc0234b5b75ed77df453573e2200b0b61532790a53576663930415a6",
+      "bytes": 38728,
+      "sha256": "e3c87c51259b1341a2f369b610eeb1ecbe1311352879411af1b13c16683cecba"
+    },
+    {
+      "id": "creature-ash-demon",
+      "crop": [
+        71,
+        49,
+        91
+      ],
+      "portraitSha256": "d9196d23dff97759cb78f98320782a7434448c0d70361f1594d271c20f59f29c",
+      "bytes": 60772,
+      "sha256": "5a471198ad081ee519cd389d406bbe561ee1612662ab579822e694dc04d4c234"
+    },
+    {
+      "id": "creature-ash-revenant",
+      "crop": [
+        67,
+        26,
+        55
+      ],
+      "portraitSha256": "9376a2eeeff8402991305249b14dfbe42e6af7cc6cf916b7440c24f7f88ab9ec",
+      "bytes": 57504,
+      "sha256": "a921eb6a7c5b67c5b8c23b3220c02b8f88b58d6c203580df9362442ee239ed18"
+    },
+    {
+      "id": "creature-bandit-bow",
+      "crop": [
+        63,
+        39,
+        65
+      ],
+      "portraitSha256": "a10efed547d35293bf13a76a904e1f1a5f467058ca414f0bf42825d0e6aada4f",
+      "bytes": 43078,
+      "sha256": "bbf2246a086523185d2baebb77ca857eaa7bf4728eb41739d4b2f859c672ab0c"
+    },
+    {
+      "id": "creature-banshee",
+      "crop": [
+        74,
+        34,
+        66
+      ],
+      "portraitSha256": "79ce4adbf587f7a12f51a9178e78acba4f88fb15de05cd1f7665080b4fb12703",
+      "bytes": 57318,
+      "sha256": "cefd56dad4095e9462b906455755ac050f57f5d5b64cfcab0dad9af1196e80d1"
+    },
+    {
+      "id": "creature-barrow-guard",
+      "crop": [
+        62,
+        23,
+        57
+      ],
+      "portraitSha256": "edd33c4659e21d9e9cc3bc344ce6899cd4401a0f3817e2d2602e9d9495b4b257",
+      "bytes": 40510,
+      "sha256": "6268d6a47e5b126e4fef9b5e2f0cbc3f4fcb0f24b4dcd52d4498b80aec8a64a9"
+    },
+    {
+      "id": "creature-basilisk",
+      "crop": [
+        84,
+        51,
+        86
+      ],
+      "portraitSha256": "6482b15e966eb306e9fcdcdb6c0718c80129915a583f7597337f987c2ff5d448",
+      "bytes": 45092,
+      "sha256": "170e38f9ab64cfb350bcc90b8ca63d94ef8214079301dc8366f57a4b9669549b"
+    },
+    {
+      "id": "creature-battle-chaplain",
+      "crop": [
+        55,
+        27,
+        56
+      ],
+      "portraitSha256": "9c07b783aff4cea82bf83539106647f154f641663fcad8d4f2a5f376cfe1b087",
+      "bytes": 41688,
+      "sha256": "c787b9d1e7e043d35d29088a36274cc8474f049a563d36bdd76b7538ff7a185d"
+    },
+    {
+      "id": "creature-black-dragon",
+      "crop": [
+        83,
+        40,
+        66
+      ],
+      "portraitSha256": "5ff3ad53418ea12ca4709e7aae35237920ad2ed95f41447f0babf2ab10f008d9",
+      "bytes": 48478,
+      "sha256": "dcd17a8c2966c652ed0d4667ef99cc0928d098ecb67cc5b6539562efc787184d"
+    },
+    {
+      "id": "creature-black-pudding",
+      "crop": [
+        57,
+        53,
+        92
+      ],
+      "portraitSha256": "545249e7f6d1b1d184f49041956dd7f206d8e3f8f505665e107fd1f9a6dc4ea8",
+      "bytes": 36618,
+      "sha256": "21a67926883b34defcaae47b0a5af74def9baf6f7685a33e1d85954f474db149"
+    },
+    {
+      "id": "creature-blood-bat-swarm",
+      "crop": [
+        58,
+        54,
+        111
+      ],
+      "portraitSha256": "a3330e36e18f8f8f69ff01fe246b081d704d07525a51a1c479f9cc7fb870465c",
+      "bytes": 48062,
+      "sha256": "5c35d878204020b9ec065f1d244714d23b504288900a30bb76d78f71f55bea3e"
+    },
+    {
+      "id": "creature-blood-courtier",
+      "crop": [
+        65,
+        25,
+        55
+      ],
+      "portraitSha256": "7795c4df1c595bbf0561bf1f06ba39d2ac98a3af2d2150d1aee65baa2d3f7a4d",
+      "bytes": 36754,
+      "sha256": "6206df426e77c50771f1c7cf2017e493f272b4930cf49a8c524988ee894ef5c6"
+    },
+    {
+      "id": "creature-blue-dragon",
+      "crop": [
+        80,
+        38,
+        73
+      ],
+      "portraitSha256": "fb11469989dffe98ceb525ff9de67a19595ccaedf7eec4b61c22ecd7d3626aae",
+      "bytes": 54232,
+      "sha256": "e544f8a7678e1bfd239e24bc61206e9cdb8bb2c7a8e27464540abab0ca66f19c"
+    },
+    {
+      "id": "creature-bone-archer",
+      "crop": [
+        59,
+        27,
+        50
+      ],
+      "portraitSha256": "f159966feb4d6c9ec56c57e124e39c31120b617e5d7c7dbd79136b72a1c8f664",
+      "bytes": 46554,
+      "sha256": "daa67c5a3a629f7cbe3b59f8e4298d83c0d33080c484b7ef1c7aace16db8513b"
+    },
+    {
+      "id": "creature-bone-colossus",
+      "crop": [
+        55,
+        29,
+        76
+      ],
+      "portraitSha256": "12af5bb07782b28947be47aa9c08cee8c64da99f7b40e50531c346fa0eee0623",
+      "bytes": 52056,
+      "sha256": "8b83ef3c0b58ba93b1dc09c89c67c626a8f4bee04502c179a3695438140d7992"
+    },
+    {
+      "id": "creature-bone-sentry",
+      "crop": [
+        59,
+        26,
+        53
+      ],
+      "portraitSha256": "808a1dbd199264564a543c9c99f443fe65e09cb465353253f1490c28a8f10141",
+      "bytes": 42008,
+      "sha256": "61f31dce6cdb76838b3b212a6eb984530e0457396dc6fabd81574323316791e5"
+    },
+    {
+      "id": "creature-briar-knight",
+      "crop": [
+        65,
+        39,
+        71
+      ],
+      "portraitSha256": "b03958a5f90e11f20976ec8f925836744034dc2c351fad20d9f8273ce940d0b8",
+      "bytes": 52482,
+      "sha256": "21a3a82d5b5dc738ef8bbe9631e7e75e484ce728722da72547e41aa7dd617f72"
+    },
+    {
+      "id": "creature-bridge-troll",
+      "crop": [
+        65,
+        35,
+        65
+      ],
+      "portraitSha256": "c9a2d31778212db379996e825324ae2fd001efb23f279d83b052decc6c0e1a1f",
+      "bytes": 49096,
+      "sha256": "86da4e5bbd2ae2ebce7e9119f84d72a0dd6f4b3cffb328f1bd5c36728253146f"
+    },
+    {
+      "id": "creature-bronze-dragon",
+      "crop": [
+        91,
+        46,
+        64
+      ],
+      "portraitSha256": "abe9412fd81a3f615a29c0301c89793c37e6ac21cc6cca297123665f907a8ac3",
+      "bytes": 50012,
+      "sha256": "d929aaf2daa5282ab99e846cdc5ad17562444b3f7467bba52a0aa29ea936dc84"
+    },
+    {
+      "id": "creature-brown-bear",
+      "crop": [
+        79,
+        44,
+        84
+      ],
+      "portraitSha256": "ff16a38335ccb15ea712b660c6883f18312bd27302db8d4903fd0b54eac4863a",
+      "bytes": 44578,
+      "sha256": "95131722e3797ba7c9facc99840cfd0ba08042c7d7996c67767abde1cdec21fa"
+    },
+    {
+      "id": "creature-bugbear-ambusher",
+      "crop": [
+        80,
+        38,
+        65
+      ],
+      "portraitSha256": "9307743637a4be52b5ea589e6b9ac2a2dce55bc47bdb92e0246064970a310009",
+      "bytes": 48334,
+      "sha256": "62ccf1636b5a4eb194e2cb9d11cae916057704453bf7180ee8b2b7d996117d9b"
+    },
+    {
+      "id": "creature-burrowing-maw",
+      "crop": [
+        54,
+        57,
+        93
+      ],
+      "portraitSha256": "8d8d659a3815a2de5cf6915bce31b781e0059231a52a3f9478ac1eb1bf553b61",
+      "bytes": 47088,
+      "sha256": "fc27e67b6f3beaaef7fd72df67f268a6a3c25e1cd8ea94ae75d175be9d5ce0c9"
+    },
+    {
+      "id": "creature-carrion-rat-swarm",
+      "crop": [
+        61,
+        57,
+        107
+      ],
+      "portraitSha256": "cd45f71a1f3172471e7c45849fd20c9e66162d1adae4454321502a2c46e07a49",
+      "bytes": 52206,
+      "sha256": "08284c120539f2c29188ce7b84909640ecf636bb22ee65f54d402bee0125ec7b"
+    },
+    {
+      "id": "creature-cave-bat",
+      "crop": [
+        61,
+        50,
+        88
+      ],
+      "portraitSha256": "a2a334011d524135b59051cf30ec5397021f2b38bf967df6677075289fffa690",
+      "bytes": 51154,
+      "sha256": "435baede7b11c504d070696e5a74f363215745da3b3c09754b4f8b72b2acb28b"
+    },
+    {
+      "id": "creature-cavern-lurker",
+      "crop": [
+        63,
+        47,
+        101
+      ],
+      "portraitSha256": "9b9eef6e2e046187a99fe0418cf30cda7bb779fddcad1b9286f2553680ea012a",
+      "bytes": 54336,
+      "sha256": "cc842911ffad876a141100a213ca51f83c5ca089b4b91cea187011a428528e30"
+    },
+    {
+      "id": "creature-centaur-scout",
+      "crop": [
+        64,
+        25,
+        55
+      ],
+      "portraitSha256": "d6c6cf618a2e583534d7371e34b38751b5be4714c3e5ed1948adce3711595ba7",
+      "bytes": 27882,
+      "sha256": "35fde83a5c1036aba859c4809d1549c75ade3a2a78f657581dba8f1239e96f49"
+    },
+    {
+      "id": "creature-chain-jailer",
+      "crop": [
+        65,
+        45,
+        79
+      ],
+      "portraitSha256": "ca499e3499aa31574f1c672b5e67044adf3090167585946f66c2deb0fb1ec439",
+      "bytes": 54588,
+      "sha256": "66c8c1e1ca14f0ca111be0667c5ded5e25d764ffc5a5eaf166cc3510ee0913df"
+    },
+    {
+      "id": "creature-chimera",
+      "crop": [
+        57,
+        50,
+        107
+      ],
+      "portraitSha256": "7b77880043e324fc8bc8d134f1b1ae01fa85e35b66ad911368dfac89e56bb7f8",
+      "bytes": 46632,
+      "sha256": "ba0194bddcdb8af46db6ce788d27cb847767a371545cbbe287b1d69f5f54321a"
+    },
+    {
+      "id": "creature-chorus-maw",
+      "crop": [
+        61,
+        48,
+        88
+      ],
+      "portraitSha256": "744a34f70de7c861708046d41f96368148644ca8d5496a7d03bf680356a81787",
+      "bytes": 48592,
+      "sha256": "e8e1aa631cc606645bde7a1fb5c8b438b1bb71e562344836e1b100d0cf84e217"
+    },
+    {
+      "id": "creature-cinder-imp",
+      "crop": [
+        60,
+        46,
+        86
+      ],
+      "portraitSha256": "a6fe9307a547d89685c6d83db746c239286b48bef3ebcd77abb5c3330c7ac9d9",
+      "bytes": 42590,
+      "sha256": "6f81a5ce4a766c51a3e8b9b9534a803edbaa6ee8339289c46fe4e085e1521275"
+    },
+    {
+      "id": "creature-cinder-strider",
+      "crop": [
+        63,
+        42,
+        84
+      ],
+      "portraitSha256": "cffbe1d341632f1cf1765ce5a0bae8b01a5dc969a79af7ae5dcd9e608fd86265",
+      "bytes": 66938,
+      "sha256": "5b5858e4dbf98e14b3114865bfe25859190107496057844c5e318250a9f95b22"
+    },
+    {
+      "id": "creature-clay-golem",
+      "crop": [
+        61,
+        23,
+        55
+      ],
+      "portraitSha256": "83095b92cdda42a5f668d78c1acd79d6ddcb4da1d98c20a73bf7198e06099b79",
+      "bytes": 46198,
+      "sha256": "74a2654eadd97118d0ed0602f2cabfe3fe57dba11eac1c1e6f2cd38e3f1761af"
+    },
+    {
+      "id": "creature-clay-helper",
+      "crop": [
+        54,
+        27,
+        56
+      ],
+      "portraitSha256": "0e77ac14bf552465d748d268f15081e836ba7bdb98739508387ba062cf40a1d1",
+      "bytes": 41480,
+      "sha256": "da5710708f54a246b6bc60aa0f2bd8a22bf4f2825cc8da6ec0fd415c68ea8e5c"
+    },
+    {
+      "id": "creature-clockwork-scout",
+      "crop": [
+        70,
+        36,
+        66
+      ],
+      "portraitSha256": "2410dca7d74b8f93a47afa5cd9f5e494f8e1c4a6ad8cd268e4508bce67394d89",
+      "bytes": 43536,
+      "sha256": "e4600950a07ed7e58076094ad99f04bfdcf8652c794c22d0a95c1a5cd3e2478b"
+    },
+    {
+      "id": "creature-cloud-giant",
+      "crop": [
+        62,
+        26,
+        56
+      ],
+      "portraitSha256": "9f878c62f0ca407a40eda08a30f59f1e2d8974589c34964088ed8cfea0661c84",
+      "bytes": 48296,
+      "sha256": "65702695f3b63f5e04bfe0ebc6f7f2a085ce38fc147e4c55a12e9bd034c52ce4"
+    },
+    {
+      "id": "creature-cockatrice",
+      "crop": [
+        82,
+        35,
+        76
+      ],
+      "portraitSha256": "009f27b88ab9a437eacdc93c92b36437f7d8b9e7c479051e75be2fec4ffa4839",
+      "bytes": 52890,
+      "sha256": "99ece7e0e43038a760fc67b31f749885fee8129ddba6b37f5a24e2ca4a2df2cd"
+    },
+    {
+      "id": "creature-crypt-ghoul",
+      "crop": [
+        75,
+        25,
+        49
+      ],
+      "portraitSha256": "48240c651d2abbda0f7ac2bcf16c93a3788188e6a288f89bd584e636cac93a74",
+      "bytes": 53242,
+      "sha256": "35d7af6086757b1bde96d0957ab6c1fd67cb59d5e849a99c31b8c121e4041ebb"
+    },
+    {
+      "id": "creature-crystal-ooze",
+      "crop": [
+        63,
+        58,
+        110
+      ],
+      "portraitSha256": "362fc4d8f7929eb8fda10c22f24d206aa5b357e3c39fc0b81bedff799eaa8660",
+      "bytes": 48972,
+      "sha256": "104533bcb76dd1f8b776e6fb672f24aec0aa5aad3ac26c017d56e7d276e9a4f9"
+    },
+    {
+      "id": "creature-cyclops",
+      "crop": [
+        63,
+        28,
+        56
+      ],
+      "portraitSha256": "a09cbd0d65969e8ec710c2d5ac408a9dc8dea9ee52986c5fc34088cc9cb32491",
+      "bytes": 47882,
+      "sha256": "6c80eab29c0abc8bbddeb16ff756f206107ce0b407380ae9e1ea3656211c8bbb"
+    },
+    {
+      "id": "creature-dawn-emissary",
+      "crop": [
+        63,
+        29,
+        58
+      ],
+      "portraitSha256": "c3ac0f670c028519454430399c564aa115c365e7f1a070bbf8d9d2174d7f94b5",
+      "bytes": 46288,
+      "sha256": "3dd799ed7912b7560faf8e4d1c195b6e9035bf255325bb28e070c87303f89a68"
+    },
+    {
+      "id": "creature-death-knight",
+      "crop": [
+        65,
+        39,
+        64
+      ],
+      "portraitSha256": "cc9f9e0128de4d0a0d9ee9826a918444f3204e512ecba8540f3d4c46ea4439f7",
+      "bytes": 46590,
+      "sha256": "6980a574c291b9ca63be59858c5188381361739967a9adcb3bd9b2e38532cc3a"
+    },
+    {
+      "id": "creature-deep-elf-webweaver",
+      "crop": [
+        50,
+        26,
+        56
+      ],
+      "portraitSha256": "820a44fb8580b91a7c0411cea64972cfc9413daed2fc200b42e629403284c6b0",
+      "bytes": 47934,
+      "sha256": "8980c748938fac88b793c3550da187ba2650430b8258b12d3d292e8bbf8eb255"
+    },
+    {
+      "id": "creature-dire-wolf",
+      "crop": [
+        78,
+        49,
+        82
+      ],
+      "portraitSha256": "4b336186241a13f2a5168e3175d0f70bf0ceec4d6baa5347d767a40aaac815ed",
+      "bytes": 54766,
+      "sha256": "62a98fa27ab8022b312311faac6d3242a062c8d71331eb7b762d6018a48db191"
+    },
+    {
+      "id": "creature-dryad",
+      "crop": [
+        62,
+        28,
+        58
+      ],
+      "portraitSha256": "7cf1a7c408e22d5d4362ef0ff5ad0c65efa4b8521074e79a41fd2319339d0f31",
+      "bytes": 61018,
+      "sha256": "37e7ec79dac79c5e747cdeb902ed958fcf1865b3c7ce52605261b4506fab54db"
+    },
+    {
+      "id": "creature-earth-elemental",
+      "crop": [
+        69,
+        39,
+        73
+      ],
+      "portraitSha256": "824a067fcabbdfa784c2ac4d16487df932b6dea33d6e781ec07ef2c857c6a76c",
+      "bytes": 59866,
+      "sha256": "dfd1d06ed740416a71347064929da57a24f287bd8afba4ea6c3cc8f4fe60c1ee"
+    },
+    {
+      "id": "creature-emberling",
+      "crop": [
+        64,
+        44,
+        84
+      ],
+      "portraitSha256": "9a3564fd636dbced09cb47cdf3bdb10436190d819e759c3ba521548a180574d8",
+      "bytes": 67044,
+      "sha256": "d110318c3873212bdf3536a32c6e2666a70f904b571c23dc2ee3bdecf01501b3"
+    },
+    {
+      "id": "creature-ettin",
+      "crop": [
+        66,
+        26,
+        67
+      ],
+      "portraitSha256": "8a467f5e8e7731ec3f52a7bede228a63f120153cfdac3d250ad9f5f654a13904",
+      "bytes": 43972,
+      "sha256": "e5463b6b2a5b67687975ab7b72318edab3a7a5abf69305b38ac3e397248076a0"
+    },
+    {
+      "id": "creature-faceless-envoy",
+      "crop": [
+        63,
+        34,
+        62
+      ],
+      "portraitSha256": "d10a470ece228434f91cb70df06e07709b239759f33036b9dd4cdf45fb8e42b7",
+      "bytes": 48242,
+      "sha256": "2c04352fd42b8e2b376dc5f0225e878b5a221d7bb4606de1df4ee58ca282358c"
+    },
+    {
+      "id": "creature-fire-giant",
+      "crop": [
+        60,
+        29,
+        70
+      ],
+      "portraitSha256": "c775389eeb2c734fb1257fe20ab091219650018d719b6550cd21125ff80be10c",
+      "bytes": 51458,
+      "sha256": "e3871a4483bd78568ca8fc70260444775de89f9befde2dd55ed3bdcb0746dccc"
+    },
+    {
+      "id": "creature-flesh-golem",
+      "crop": [
+        59,
+        25,
+        57
+      ],
+      "portraitSha256": "ead72ab520a1e3d77719e153162b67d7820f2a4a41da8f57590980e5890cfd68",
+      "bytes": 48310,
+      "sha256": "a9523982239c6a797c6bc2570cbdd6505d609fb8ca2febe3c2ce6a1858ec6345"
+    },
+    {
+      "id": "creature-frost-giant",
+      "crop": [
+        66,
+        30,
+        65
+      ],
+      "portraitSha256": "d10a15087cc0de5f40d9ea14bd96167daa378a3983dbf5714bc58f7a5a5790df",
+      "bytes": 54962,
+      "sha256": "264d9f1a8514b907f7082984937911cd319d3335a1d5429cd48d78ab6b23b9fd"
+    },
+    {
+      "id": "creature-gargoyle",
+      "crop": [
+        75,
+        48,
+        82
+      ],
+      "portraitSha256": "b9eda7d68e9b5e338b72f3b9430bb642cf3d90855cd0310d5bec9fb336119030",
+      "bytes": 45994,
+      "sha256": "433bea31a305eae4ef012dfdc7361731e40a59c8337151742c24b6bb94d253de"
+    },
+    {
+      "id": "creature-gate-archon",
+      "crop": [
+        58,
+        35,
+        73
+      ],
+      "portraitSha256": "2a78453ce6403edbfb00341a7faaf3ac50059baa28d6bfaca8d93eb0b9db912b",
+      "bytes": 55592,
+      "sha256": "c562d0936c18b194eab6a301bb09af7121839b85caed78ce78ffb6c7d0f3409c"
+    },
+    {
+      "id": "creature-gelatinous-cube",
+      "crop": [
+        60,
+        61,
+        116
+      ],
+      "portraitSha256": "afcbf078840a0a4bc1c2e3ec18c933fa35c91663ab3096322adf17a3a1794300",
+      "bytes": 40820,
+      "sha256": "ecc08dc323c994cfc5ff4ab60dc4c3aaffb8645378ab7bc1993909f3b2251256"
+    },
+    {
+      "id": "creature-ghast",
+      "crop": [
+        75,
+        31,
+        56
+      ],
+      "portraitSha256": "97f3ce78f49a4ee541b79f2729fbd85a9e271cde103e126299320668cf21645f",
+      "bytes": 56690,
+      "sha256": "3d0a7f0c247dae6733074c3a942c9bc05bce750351c63114d1c69d35e7f24566"
+    },
+    {
+      "id": "creature-giant-boar",
+      "crop": [
+        77,
+        48,
+        86
+      ],
+      "portraitSha256": "ddac0b6072306867db1af3b0bdac58ebf0c23de5e8f70ee404ac1b7cce8372f9",
+      "bytes": 57422,
+      "sha256": "bdfef2b4f0ff71653dec14c07799cbfd3a7302127e7e8a1517450a6fd942685a"
+    },
+    {
+      "id": "creature-giant-constrictor",
+      "crop": [
+        77,
+        38,
+        80
+      ],
+      "portraitSha256": "f8944740dc4ba55e3dee953e9d672487928151e6b4340200e1b46b248bf0b0b9",
+      "bytes": 49264,
+      "sha256": "3b2315831781b954f3d2e897a3d77022a5874cce59eb8e943b14c16428bb98a3"
+    },
+    {
+      "id": "creature-giant-eagle",
+      "crop": [
+        77,
+        39,
+        73
+      ],
+      "portraitSha256": "b3629fa845aefbf296f80adea62d81652a24126b16c5229b1c0dec72f4c13a1c",
+      "bytes": 49178,
+      "sha256": "2717faaa76c9f2ff9e2f85d0dd698a67e69bf137356924477e1dde35f261476f"
+    },
+    {
+      "id": "creature-giant-flytrap",
+      "crop": [
+        63,
+        46,
+        108
+      ],
+      "portraitSha256": "92e997cfadd22ef075f719bcdaa5e5348f88c3ad9104f74e2ab32a592f862f8e",
+      "bytes": 52400,
+      "sha256": "39de4c998302d1033d83b4ed98f34ca6e4d66f5b17abe218717366f2f4b5df17"
+    },
+    {
+      "id": "creature-giant-octopus",
+      "crop": [
+        64,
+        54,
+        102
+      ],
+      "portraitSha256": "48e1d92bb4dadb4c67b7d02e1df62d27bfacaa3acf589cc91bb5ebc05553fe53",
+      "bytes": 56952,
+      "sha256": "a8c2ca264307c22ed9f4eeb23d26fdefeda811ef89e2f0ea2a9d0d5e4353f025"
+    },
+    {
+      "id": "creature-giant-rat",
+      "crop": [
+        81,
+        51,
+        83
+      ],
+      "portraitSha256": "eadb45b7d1250d85ef3ba38d0d5e36d895aceedf4fe9c68ef6dc467145843f0a",
+      "bytes": 60910,
+      "sha256": "d37b1df22dcb778ed97eb966d1c588c433fa97b530690f87fd39610fa1d96029"
+    },
+    {
+      "id": "creature-giant-scorpion",
+      "crop": [
+        67,
+        56,
+        111
+      ],
+      "portraitSha256": "5dd7b996e6f483dbcd796bb3cefaad32a97755e2d03a376ad81364f18ac8c7a4",
+      "bytes": 50074,
+      "sha256": "3eb976f12351420d93d78ba2b5aa8ee14b875e564ef8dc8df227592540d341f8"
+    },
+    {
+      "id": "creature-giant-spider",
+      "crop": [
+        62,
+        52,
+        102
+      ],
+      "portraitSha256": "69d735a95a09c1b9d23e554cd6e39929de2d767c63e47331b090ae4564c4923f",
+      "bytes": 66720,
+      "sha256": "4499c990618daa5a7a6996447cf409fb90825a0dd1efaa00d6648c07eca93e7b"
+    },
+    {
+      "id": "creature-glass-sentinel",
+      "crop": [
+        62,
+        25,
+        62
+      ],
+      "portraitSha256": "60711c6370825a597007822bf45f04a9cdd4b6ecf5954263712baf8b97ccfa23",
+      "bytes": 48990,
+      "sha256": "a527f7d607aadeda70261448a267b0017ce97c656be9372ceedb8333cdc45f1d"
+    },
+    {
+      "id": "creature-gnoll-bonecaller",
+      "crop": [
+        70,
+        30,
+        64
+      ],
+      "portraitSha256": "cc96208a705c2a4060cbf6a6c65b78bca42c3b6b07babc14b91700fa47c3e02a",
+      "bytes": 41376,
+      "sha256": "1a9a08aa94988113a20576d36338121eb623d439f754b809663ee22988b12291"
+    },
+    {
+      "id": "creature-gnoll-tracker",
+      "crop": [
+        77,
+        35,
+        72
+      ],
+      "portraitSha256": "24d33ef4a85a48440336e8e95377aa12081c5d50107af018fda307afb102d0f3",
+      "bytes": 44226,
+      "sha256": "155d0442dead8b726519c11888ad4dd02b4084b73e36179f0ebb570e6dc70b9f"
+    },
+    {
+      "id": "creature-goblin-boss",
+      "crop": [
+        58,
+        24,
+        67
+      ],
+      "portraitSha256": "86385fa8f1ad75aa627cc9769c94777196be26bfbc379f46d90f6d8263894273",
+      "bytes": 38776,
+      "sha256": "3e91b072310841f16fbab893a5e0a4d490d6c843fa144e3de0e303d7644e4dcf"
+    },
+    {
+      "id": "creature-goblin-firestarter",
+      "crop": [
+        72,
+        38,
+        62
+      ],
+      "portraitSha256": "6a24764c0b4e483340624b977426f72ffe47d9a0575afb6eb3355931b11b2aca",
+      "bytes": 49278,
+      "sha256": "ab519a6b02ad6098e07b8488ecc360e2cafeaa666f31f1410ba643a251efa6ad"
+    },
+    {
+      "id": "creature-goblin-rattlechanter",
+      "crop": [
+        67,
+        34,
+        59
+      ],
+      "portraitSha256": "7ff661a9e814db919cb75e05f96b827022401d8a743ed8799033d3a6ede187e1",
+      "bytes": 50452,
+      "sha256": "04366c7123399bd685288a3b5d80a046f5f7dc433782ac54c02be87b963ed126"
+    },
+    {
+      "id": "creature-goblin-scrapper",
+      "crop": [
+        70,
+        33,
+        64
+      ],
+      "portraitSha256": "b3513a3c0800167f931f8c05af96a252d9c69506463888df88aeca03c3c6ccae",
+      "bytes": 50130,
+      "sha256": "81f081822c4b322a519c731495f3121dcea8b645c7efe3f1c19c5ce20986262c"
+    },
+    {
+      "id": "creature-goblin-smoke-slinger",
+      "crop": [
+        65,
+        34,
+        65
+      ],
+      "portraitSha256": "6cb381144a15c9f7e1bd9978d4ca3455c63682d28e0af6e4799142cde4a55d57",
+      "bytes": 46362,
+      "sha256": "dc890213d0a28ccddb6a6a0ef1c876accba1800fa704f00f6a1d6f999fbeaf73"
+    },
+    {
+      "id": "creature-goblin-spearhand",
+      "crop": [
+        53,
+        33,
+        59
+      ],
+      "portraitSha256": "c7e05bc3b502f458075004cf2fc5701db1567106cf7014842bdb906f7025158b",
+      "bytes": 44404,
+      "sha256": "32648441a41ec69c35c3dd5f65b583c8748568bae39c978602207dc690c1de7f"
+    },
+    {
+      "id": "creature-gold-dragon",
+      "crop": [
+        69,
+        41,
+        73
+      ],
+      "portraitSha256": "0014a3d339e0f39458fa5705ffdd5dda5c20214fe4de0a843363603e4259f69f",
+      "bytes": 55438,
+      "sha256": "d5ae2cba5bbd5068c9fef76a94b52a10d81d48df635769550492f4a90a16b377"
+    },
+    {
+      "id": "creature-grave-cultist",
+      "crop": [
+        64,
+        25,
+        60
+      ],
+      "portraitSha256": "49a16a40ce4dae016ddc820061725ebd9403d0cb23d8698101273d60ac9a268b",
+      "bytes": 42194,
+      "sha256": "cd5d9a6c7c6d4f793416f7ca3d9e9b9543256af955a5aae26bea02b7afc50694"
+    },
+    {
+      "id": "creature-grave-wisp",
+      "crop": [
+        63,
+        54,
+        104
+      ],
+      "portraitSha256": "b3e829b09d13e837ca75798cdeb945e5790d51e83e78bf1f4450ac6118acba2d",
+      "bytes": 52000,
+      "sha256": "5bae563e74a7cfe39d7dc298a2225f5961958c4c662c670838495280c56d958a"
+    },
+    {
+      "id": "creature-great-cat",
+      "crop": [
+        81,
+        57,
+        85
+      ],
+      "portraitSha256": "da34a55af23b12cbb4ccbf538bd3b723f0f2d57241f6ddc309d24c17c1f063cf",
+      "bytes": 52478,
+      "sha256": "43aae391dff5bf5a47472de16dd3033e31997694fabc356830d8c5017fa6deeb"
+    },
+    {
+      "id": "creature-great-stag",
+      "crop": [
+        70,
+        37,
+        78
+      ],
+      "portraitSha256": "321365dc4fe10d6f935ff6b9e4f027a3a73e80c6fbd84371eb65af88c8155e1c",
+      "bytes": 54316,
+      "sha256": "95b820fb82ad9197557cb993ab30cb1a07cf7c04429dbffa4e3a329a8f06164f"
+    },
+    {
+      "id": "creature-green-dragon",
+      "crop": [
+        66,
+        41,
+        79
+      ],
+      "portraitSha256": "abf9d626273f054bbcdf43bd6a67588027c05baec3976224d0ebe27859f22604",
+      "bytes": 52870,
+      "sha256": "72b79547d03dd7f25c1bac41783dd9e521c37b3fe1c4f55fb7fa3448324b9d8f"
+    },
+    {
+      "id": "creature-green-hag",
+      "crop": [
+        51,
+        33,
+        66
+      ],
+      "portraitSha256": "19feb2597b2043c2043c5ec1df4f8b06b3bf294072dccddcb03221f3da2a372d",
+      "bytes": 59566,
+      "sha256": "3cd8dd4b5f862785dee3a19d7a417bdd10873d4c59a61c7b668d4ae4d10f44c2"
+    },
+    {
+      "id": "creature-griffin",
+      "crop": [
+        51,
+        53,
+        78
+      ],
+      "portraitSha256": "2b70d4a2c1b528132ce7976de370908fd3b638616bb92de153d87a48f891294f",
+      "bytes": 43744,
+      "sha256": "698b76901d1e48b09d310f4a9b7f3e48f1eef8ff2d1b807d51a1ef3e18d30090"
+    },
+    {
+      "id": "creature-harbor-siren",
+      "crop": [
+        54,
+        25,
+        60
+      ],
+      "portraitSha256": "48985a7adde3c79e67aa123f87c34ca01df1ce26f596bb5e73a2ae031d2ec889",
+      "bytes": 49300,
+      "sha256": "728c98933162115a15396935388daf38c30f9af5c0c58fa3716bea6b9bf025bd"
+    },
+    {
+      "id": "creature-harpy",
+      "crop": [
+        70,
+        30,
+        66
+      ],
+      "portraitSha256": "b738f58fe1487727efca6a36cf1042db9fc75221f02c260c5764f6fc3eaba360",
+      "bytes": 46668,
+      "sha256": "a6e0c3d4551494d2775a07e016db03a4581dcc3e8d52cc4b4df3aeac71e2c649"
+    },
+    {
+      "id": "creature-hearth-brownie",
+      "crop": [
+        64,
+        31,
+        68
+      ],
+      "portraitSha256": "0d824cbe3839b108914c37a29e10b053a62ca9c1fff7fa2e421e2d1b9c37cfc9",
+      "bytes": 53534,
+      "sha256": "4b5f42c1b4de0b45130bf8526fe3aa8f75d0e9ae46b909cba384c677632166ae"
+    },
+    {
+      "id": "creature-hedge-sorcerer",
+      "crop": [
+        57,
+        27,
+        59
+      ],
+      "portraitSha256": "6daf307cdb3892d2e96ba47f0566df4161c900bc6292dcd462953936a1afc47d",
+      "bytes": 38522,
+      "sha256": "873305fff101ab19c7cebaf6a0d3bb82e3846516d7f71c2633f1f155632b5fc6"
+    },
+    {
+      "id": "creature-hedge-sprite",
+      "crop": [
+        60,
+        36,
+        66
+      ],
+      "portraitSha256": "2b0224eb1b2dcfd0cbaaf4d59b7d250a2427407f41df864aacb8bdd49b3853e3",
+      "bytes": 63848,
+      "sha256": "4d63fd7d1ffca64c6a86d664cfa11c3b3e633a4ea2be36343fe45285ba89d152"
+    },
+    {
+      "id": "creature-hell-hound",
+      "crop": [
+        88,
+        46,
+        72
+      ],
+      "portraitSha256": "8c123e260d1a7031ee879ad572583ee258ebd4aadcbdc29a59dd8b36c8f6254d",
+      "bytes": 43418,
+      "sha256": "0e9512e060112a1b020f1162edae7b22c0c0c0569916cdc7632a289a8c386ada"
+    },
+    {
+      "id": "creature-hill-giant",
+      "crop": [
+        60,
+        29,
+        61
+      ],
+      "portraitSha256": "bd4fcaad038d841d21fc8fd1c32c5413e5ccc78267cbdc54534ee826ba67427b",
+      "bytes": 44844,
+      "sha256": "a0dd251d9dc1941078793256958d5f520c284ad46c55d157c6f68d299d61314b"
+    },
+    {
+      "id": "creature-hill-ogre",
+      "crop": [
+        68,
+        24,
+        57
+      ],
+      "portraitSha256": "a310df114036bc732ae3e32321e97561a01a0119df1142ab3e039a21696e933b",
+      "bytes": 41646,
+      "sha256": "48e7a834cb33e56b786684b142dcd13fdffd97f43dd5737cca06f6e245968038"
+    },
+    {
+      "id": "creature-hobgoblin-longbow",
+      "crop": [
+        59,
+        25,
+        61
+      ],
+      "portraitSha256": "4717071d8372f409ab7c129ccb3c825a79ed24abb24499fcd5e0e5848b04b2d7",
+      "bytes": 36366,
+      "sha256": "8b26473d5d7c9fde54c40caaed870ab72842734809b4d41e8c420c92de951d29"
+    },
+    {
+      "id": "creature-hobgoblin-marshal",
+      "crop": [
+        60,
+        25,
+        61
+      ],
+      "portraitSha256": "e5cd7cbc25629973ef1b1f9c26c8de8b7934e11e896b04eec37a75332d18270d",
+      "bytes": 35238,
+      "sha256": "24f5595203813249d9fa3566b2cbf341c590d172f7bbf0d61abff2e5c04ce1ce"
+    },
+    {
+      "id": "creature-hobgoblin-shieldguard",
+      "crop": [
+        59,
+        25,
+        58
+      ],
+      "portraitSha256": "b60242ee17cb12b58bb8d3a8b101c27628ff841b5ae2590f7c3a8953b6f1ef4b",
+      "bytes": 34794,
+      "sha256": "5e3a6554a54c99ad53a4832dfd4b110d04c8c4cefe95afd17a2dd11f117dd6e5"
+    },
+    {
+      "id": "creature-hook-beak",
+      "crop": [
+        86,
+        41,
+        73
+      ],
+      "portraitSha256": "4e60e55b5ee904b82ead8603d970e630f705e9fc2cf211d075754da80d2ea8ba",
+      "bytes": 41380,
+      "sha256": "bc1bbc96f0b2564c9d4bf6804d6fbb978a572dbd48dcb16f1f36c5baca1a4413"
+    },
+    {
+      "id": "creature-horned-devil",
+      "crop": [
+        64,
+        26,
+        60
+      ],
+      "portraitSha256": "6d7034b668d01988096100cdf0beb2d92543cfe11358178fd90aabeae833faeb",
+      "bytes": 46486,
+      "sha256": "317fca4ea78fcf6023d30576d294ace88500305821d55f6a142572a86dda3af2"
+    },
+    {
+      "id": "creature-hydra",
+      "crop": [
+        53,
+        47,
+        107
+      ],
+      "portraitSha256": "52e0dce3b9f1065b99479ceaf07c74014ba7203f578df1c9e086be5296ac304a",
+      "bytes": 53874,
+      "sha256": "5a6bd20beb124a6980c24040c057d98139dc641b10a9b028188791d5cf68d548"
+    },
+    {
+      "id": "creature-icebound-warden",
+      "crop": [
+        64,
+        40,
+        73
+      ],
+      "portraitSha256": "0905e8f2513997ff5e2a8f362463f897d37cd9cb10bbab5bc44b30799beb223d",
+      "bytes": 55700,
+      "sha256": "046fad244e0672457e3a75a9383a193acd359cb5e822acaf226c6ecf7c5afa20"
+    },
+    {
+      "id": "creature-iron-gatekeeper",
+      "crop": [
+        61,
+        28,
+        73
+      ],
+      "portraitSha256": "8e17c4d531d877407a5327478af3ab2dfe2da74cf07341ab650c3d89652a53e8",
+      "bytes": 47070,
+      "sha256": "db3b1304b78db585faa8a1a6dbd719401d8ec471ffdd039389476d548c483684"
+    },
+    {
+      "id": "creature-kobold-emberkeeper",
+      "crop": [
+        74,
+        32,
+        70
+      ],
+      "portraitSha256": "6ad84d86b748e2badc885b6e1f1f85cd13210a87b2a647cd780b9e28a437ac51",
+      "bytes": 46572,
+      "sha256": "9beaf0344d6326031ba7fae45253b1a174bc80df76ccd17808caf6e18dfa55da"
+    },
+    {
+      "id": "creature-kobold-trapkeeper",
+      "crop": [
+        67,
+        31,
+        63
+      ],
+      "portraitSha256": "c112eea8bd7fb31bfd3017d00fba63af5fe9483b6945a12c5e8ba4bd94bf038f",
+      "bytes": 52460,
+      "sha256": "6a317b53c50ead9da7bb23cfd4dbe9188200bbf312f964861b30f463fdc3e171"
+    },
+    {
+      "id": "creature-kobold-tunnel-scout",
+      "crop": [
+        57,
+        30,
+        61
+      ],
+      "portraitSha256": "1b6f21a1c9b784dcc6c656791d6fc6e22fb79d86cf688c27dd5f3cf4437c5da0",
+      "bytes": 41136,
+      "sha256": "6b454b1e4db81087750bc7f30e893399323ece5551c566a44f278869aa819cdf"
+    },
+    {
+      "id": "creature-lantern-angel",
+      "crop": [
+        66,
+        49,
+        90
+      ],
+      "portraitSha256": "20aa83644668eeb59a85db2c384eed8ce1cfa77095669b30b093546534319e0a",
+      "bytes": 51840,
+      "sha256": "a2cbd7ad743bf56ee1ea737564087fcb8dbaef589e0943fa0d3ce4c43011dde5"
+    },
+    {
+      "id": "creature-lantern-spirit",
+      "crop": [
+        59,
+        57,
+        99
+      ],
+      "portraitSha256": "ed8ed892fa1a68ab9f3be5fbfea44b04465f0e2d7e880d199f7e0dae380b7394",
+      "bytes": 48374,
+      "sha256": "4eef55689b0c52bacbfadce362ba1b4e3c383c338e5592a88ab1513e33f647f8"
+    },
+    {
+      "id": "creature-lizardfolk-reedguard",
+      "crop": [
+        55,
+        28,
+        65
+      ],
+      "portraitSha256": "94a36c433aac92b90f55c3a398bb95f6934454d4a70cd138e6bd1e9a8f8198c6",
+      "bytes": 46682,
+      "sha256": "89257f54cfcbf0ef640e6777ac40ec61872dc6a92d9fe0be4257f4f746c746a2"
+    },
+    {
+      "id": "creature-lizardfolk-starspeaker",
+      "crop": [
+        59,
+        27,
+        65
+      ],
+      "portraitSha256": "393cd4e3dabd2450420f88987bb8dfb6ed1693942827e53c61d7d578d01bef6a",
+      "bytes": 55472,
+      "sha256": "52b6671d2c50e889c84bdffc297befb0824c63c7bd7f7cc26308c51a7a60ba5b"
+    },
+    {
+      "id": "creature-manticore",
+      "crop": [
+        50,
+        58,
+        83
+      ],
+      "portraitSha256": "cb36caa913a8a5e202f6d796c033acf49f6a475af785a3a6111d39af355a71df",
+      "bytes": 49922,
+      "sha256": "1475cff1df87d1e7b03819d7e5f9518d19389264f31cc89d18836813251e8aab"
+    },
+    {
+      "id": "creature-many-headed-marsh-wyrm",
+      "crop": [
+        61,
+        49,
+        108
+      ],
+      "portraitSha256": "eb82d4affcf5f73627585f3f43e905ef2596fce5474b593e24cc42510ed9aa04",
+      "bytes": 57950,
+      "sha256": "fb59b5e6a79311ea29b889fafa93bf601feb1560d0b1d6a6d4abbb1848547bb6"
+    },
+    {
+      "id": "creature-marsh-crocodile",
+      "crop": [
+        84,
+        72,
+        85
+      ],
+      "portraitSha256": "05c5f64ec51487d9c2bc9cd0ad9e1d3a0dd35b90a1d26264436c69fae89e21bb",
+      "bytes": 45828,
+      "sha256": "a898320fabbcdd73f03348cc9cc24fbcacb7f20d110cf8d02db6d39e2c674049"
+    },
+    {
+      "id": "creature-masked-duelist",
+      "crop": [
+        80,
+        39,
+        69
+      ],
+      "portraitSha256": "d8ac36862b74eed1588f63cdce7f156be987aa5976478625adf23b907a31dd67",
+      "bytes": 48562,
+      "sha256": "421762f0ac4eeda1a907133f2ab068b0e7e61de4362abb661559fa6dd529d6f9"
+    },
+    {
+      "id": "creature-medusa",
+      "crop": [
+        61,
+        35,
+        70
+      ],
+      "portraitSha256": "575c2c6d1974adb6568c82f6d030d95c2cd9016737db75f9f9dc19527fb9426b",
+      "bytes": 55150,
+      "sha256": "de7e6946a93acba9756931b92431419432569bf5e492e99c2e4ae1fdbffaada8"
+    },
+    {
+      "id": "creature-merfolk-tideguard",
+      "crop": [
+        70,
+        32,
+        69
+      ],
+      "portraitSha256": "0d1777f89f35b5ed4042c905955760e883b1579eabfb4ebefe3c30fff07c4717",
+      "bytes": 50300,
+      "sha256": "685a6dd3d0dca264d947591c1dedc98436c12c230975e5c500e57fe79523c457"
+    },
+    {
+      "id": "creature-mimic-chest",
+      "crop": [
+        64,
+        44,
+        110
+      ],
+      "portraitSha256": "367c6396efaa575f94f3aa8768e493812557dce071087beed29a3a1b830635e8",
+      "bytes": 42376,
+      "sha256": "c40c3beca533bf7a7891441651994d1d00ee55627a7001badaf9b74c51d3f4c5"
+    },
+    {
+      "id": "creature-minotaur",
+      "crop": [
+        68,
+        26,
+        62
+      ],
+      "portraitSha256": "67e962e70e5a985688fc6c624cf4368b0297a08c3485fe7afc8a3d07b1b19fdf",
+      "bytes": 39356,
+      "sha256": "ddc111a1961f4e43cbef4f109a06cc3b313d1c46e64c7e07b4b2ba9ccec2f8aa"
+    },
+    {
+      "id": "creature-mire-ooze",
+      "crop": [
+        60,
+        65,
+        108
+      ],
+      "portraitSha256": "e8316fc13ef518124bb3f7b4a1a44c522b591c126b7bc9ba0d55701660053bea",
+      "bytes": 51606,
+      "sha256": "7ca7ce3d13ce6912b825287545a0dc7cc5a900511bad547aa9b3e37d22e467b9"
+    },
+    {
+      "id": "creature-moon-hart",
+      "crop": [
+        70,
+        35,
+        78
+      ],
+      "portraitSha256": "776195f2f09f7202395401b2fbd56c6d81ab15c351c67ffd59e733eb99718de6",
+      "bytes": 53706,
+      "sha256": "4ddde5ad05f7a35c8f255e2853f3cf518e9d5cf0cd5c4c2401fa0a851beaf5aa"
+    },
+    {
+      "id": "creature-mourning-bell",
+      "crop": [
+        62,
+        46,
+        94
+      ],
+      "portraitSha256": "8fcfb61bfbb174fbba724be1a82aeff17c1923bae44467784fb8d9c2586859f5",
+      "bytes": 52794,
+      "sha256": "c53c03b81abd3463742ebd9b0ef308b9addf48bd2ffc797d381bf958ce488c69"
+    },
+    {
+      "id": "creature-mummy",
+      "crop": [
+        58,
+        26,
+        57
+      ],
+      "portraitSha256": "c9d8125852219a477f33c59d5a458343ae0299cfb2a899cad7cfd31da2615172",
+      "bytes": 54086,
+      "sha256": "52807c5ed563fec217731cafb3b8a522d00d6a8ad982d570d3faa3c3fd292b54"
+    },
+    {
+      "id": "creature-mummy-king",
+      "crop": [
+        61,
+        29,
+        58
+      ],
+      "portraitSha256": "d22614d79c2e41994202ec9e2adfe415c777c2a67101651205e2e9ef09cd0e43",
+      "bytes": 44490,
+      "sha256": "57513a7d50f6bde019fcf1866d8f33120dc9eaac13583217d1f0f30f87285b99"
+    },
+    {
+      "id": "creature-night-hag",
+      "crop": [
+        79,
+        27,
+        56
+      ],
+      "portraitSha256": "c7e8415d02b753c2c0e4eb4ebd4d0b84d11046603f74f57ab1024dd1f53ba669",
+      "bytes": 46420,
+      "sha256": "1e29bf2d8e63a203e6dd2e9bb636db22ad99811f709f8d38324b91c71b5489a1"
+    },
+    {
+      "id": "creature-nightmare",
+      "crop": [
+        90,
+        37,
+        68
+      ],
+      "portraitSha256": "9a9d7e7610f098ceb295a15d17e3bd89c3ca730384bff9b4196df98d3cc7c398",
+      "bytes": 40126,
+      "sha256": "c79179d8c43598f183c80556b363358fe737e2a1592b89fc76bd2d62e08b0805"
+    },
+    {
+      "id": "creature-oath-devourer",
+      "crop": [
+        61,
+        34,
+        76
+      ],
+      "portraitSha256": "9d659b09e62b0c2208bc80aaf2edfd6e3ef34b6510150d7d43334a7af817069b",
+      "bytes": 52130,
+      "sha256": "12c3436f101f5d331f7ec33792168678ce3ae09ae13d1fde57b7a1c5d18eca16"
+    },
+    {
+      "id": "creature-oath-flame",
+      "crop": [
+        64,
+        32,
+        80
+      ],
+      "portraitSha256": "5e3aa09ac137124f3cc25fa57039c480be51e8040e62292969a188d46132e844",
+      "bytes": 52334,
+      "sha256": "5252f7d562eafdef8e1d08aa027e8ecc0a8fc1c7052fd6081ef8bf1d02ab62ee"
+    },
+    {
+      "id": "creature-ochre-jelly",
+      "crop": [
+        66,
+        52,
+        94
+      ],
+      "portraitSha256": "b4eb8fc49dd7f135109db878e3208145b8cc81b11380625d30cce8138561b511",
+      "bytes": 45944,
+      "sha256": "fb7f6b069e1ad34dcb000af5608a811a5837a4a07b1a7b22a91b7d8aeb57d96a"
+    },
+    {
+      "id": "creature-ogre-glutton",
+      "crop": [
+        54,
+        29,
+        71
+      ],
+      "portraitSha256": "6614da1652f3ee36037304d8d2f194278bf6a9778f3a60c8c776965c00d7eee3",
+      "bytes": 47586,
+      "sha256": "5e7a14d460c777718933461b5114ade53577ac45b9bfc29e63b2206f7ba33919"
+    },
+    {
+      "id": "creature-ogre-hookhand",
+      "crop": [
+        59,
+        24,
+        57
+      ],
+      "portraitSha256": "e23d872c17e1ef775ba82f9d1d2dadc995664016e06d989841c1624a9aafddad",
+      "bytes": 34962,
+      "sha256": "0728c7cbf18e83f1282f8427d8a0840a9b77ca04c9ccd905d65f8a0d5dcc282a"
+    },
+    {
+      "id": "creature-ogre-taskmaster",
+      "crop": [
+        55,
+        28,
+        64
+      ],
+      "portraitSha256": "e17fe60874108894064186d458b9c80ccee494aaf79f99ec390a82837ae6f219",
+      "bytes": 43590,
+      "sha256": "853dd88f6783a9ebb94168e0036bd145836ec9ddd42889771c80edf9384b8ec7"
+    },
+    {
+      "id": "creature-old-root-guardian",
+      "crop": [
+        59,
+        41,
+        88
+      ],
+      "portraitSha256": "0e2b57a84ee9449d03df277df741a9481c274a6c90b3c57dbd18b5abb9042d15",
+      "bytes": 64314,
+      "sha256": "3ca3b7a274d641455c39d040e962a14ca9932d258a786bf9c381e34bc9c01d96"
+    },
+    {
+      "id": "creature-orc-outrider",
+      "crop": [
+        71,
+        24,
+        54
+      ],
+      "portraitSha256": "8f119776b165f48c0eadd3bf2abca0ce8d734679f84acf2660bf9784f4a35b6c",
+      "bytes": 39988,
+      "sha256": "4d1ee0a1519d0642543e8b7dbbd1cfce78bbd6373b21095a470f7b7e14fe85ed"
+    },
+    {
+      "id": "creature-orc-shieldbreaker",
+      "crop": [
+        65,
+        26,
+        63
+      ],
+      "portraitSha256": "0bdfb75e01bc2d79e4f3909f7a42b0af8d2f74e15b77cb00a6751aa141a5d92f",
+      "bytes": 38318,
+      "sha256": "387b9da146983f4cfe639fc073d0374c46ad7fcdcf02846959645fe5a9efb6ce"
+    },
+    {
+      "id": "creature-orc-warcaller",
+      "crop": [
+        61,
+        32,
+        64
+      ],
+      "portraitSha256": "1ef8496bf15e765b1ae1b9f5dc8929c03f51deef661273715d9ed44a19c0bfdd",
+      "bytes": 39148,
+      "sha256": "c903f6636aa525dba4e0d9294dffed0ccdc547d36b4b715d0587308199cf1388"
+    },
+    {
+      "id": "creature-owlbear",
+      "crop": [
+        80,
+        45,
+        89
+      ],
+      "portraitSha256": "18d44c7bbcb0e498cfbc7ced4961a59e580ee1ce957f8f7b5a62fc0ea0207ca9",
+      "bytes": 42578,
+      "sha256": "9b37b6f9c45fbc5a565a6416f090ae3911bc27313ce9bcf573d0bb80119318b3"
+    },
+    {
+      "id": "creature-pact-broker",
+      "crop": [
+        80,
+        37,
+        74
+      ],
+      "portraitSha256": "54c1739820c3fea0c9eaac00475e725bd89a0d8a875695c25e418f4443b7bed5",
+      "bytes": 53230,
+      "sha256": "ffe9548731b712524d3beae7b92da5dc3f218e282f711580ee8eedd23e1157fe"
+    },
+    {
+      "id": "creature-pegasus",
+      "crop": [
+        79,
+        44,
+        76
+      ],
+      "portraitSha256": "576851ee7b1888e4fd52c4e2b00243458cdd33b0b97aad9ca31f4b23efe3b68d",
+      "bytes": 44668,
+      "sha256": "b6d2cb2b88b51f1400d1678bebe317ef3112d454e2bda8b05bb4831874004445"
+    },
+    {
+      "id": "creature-plague-zombie",
+      "crop": [
+        72,
+        24,
+        60
+      ],
+      "portraitSha256": "0a577b0484ea12c2b26d6cad75f39d8169f8aa1b4e02add143f9e072a834b731",
+      "bytes": 56272,
+      "sha256": "90bc5455eaa4440101682b02f4a9a918d3a5e72d18945a87cdedea941a6fe6ab"
+    },
+    {
+      "id": "creature-poltergeist",
+      "crop": [
+        62,
+        47,
+        102
+      ],
+      "portraitSha256": "30631ffad4c2572861e7bd697a306df55aa4df2ecddb781cf9dffd65f3b4c6f7",
+      "bytes": 78664,
+      "sha256": "5ebca2b2c9fede196f59a759588b6d6a39146f82de40c9018538a076f9be3648"
+    },
+    {
+      "id": "creature-raven",
+      "crop": [
+        78,
+        37,
+        68
+      ],
+      "portraitSha256": "38b52d379933b7d72e5e0c359eb45e891a51e30e6955ffe966498178e4728336",
+      "bytes": 39274,
+      "sha256": "4125cc8a62e8eb5ea275eaf7652f0d6474d9af24f746e7f7d6681d934fee8c92"
+    },
+    {
+      "id": "creature-red-dragon",
+      "crop": [
+        63,
+        33,
+        77
+      ],
+      "portraitSha256": "ce5f6d82e1aa55f0bf6716ab874ca0143bbae9fb9b2906036c85006825d3f7b9",
+      "bytes": 44250,
+      "sha256": "d3506e7f5007763a29510466ea6a232a5024043a2c5cd94a49076b1afeb5207a"
+    },
+    {
+      "id": "creature-redcap",
+      "crop": [
+        75,
+        32,
+        62
+      ],
+      "portraitSha256": "d6232c3ee2f3a2bd52b27228528100caeec4ab386f0cfaeb3b0fc9974055fbcb",
+      "bytes": 49528,
+      "sha256": "24543986cb691f59950fd30bc876390167fe4b4bc386039caad104cb529c36a2"
+    },
+    {
+      "id": "creature-reed-piper",
+      "crop": [
+        63,
+        27,
+        57
+      ],
+      "portraitSha256": "b13b946774f1e186c2a573e6853d727f5164182fb025b3dc33d606d697bc3420",
+      "bytes": 65124,
+      "sha256": "3f8dacc4acb94709b42bf25fd4750b1a2991b9a95f63b839043394cc97f695ab"
+    },
+    {
+      "id": "creature-reef-hunter",
+      "crop": [
+        80,
+        64,
+        92
+      ],
+      "portraitSha256": "ec626607997aaa0a8441a179c3179d24392f589bbfffc6d3824dd954277df8be",
+      "bytes": 31550,
+      "sha256": "d6b3025857be741ea9a1a80ffe7605f4e830059555b99bb09451bc27c70e1fdc"
+    },
+    {
+      "id": "creature-restless-corpse",
+      "crop": [
+        72,
+        26,
+        63
+      ],
+      "portraitSha256": "4173e8b42c266dd8ce938f9349021089d694bbaa47229df80d174db6000767a3",
+      "bytes": 44444,
+      "sha256": "fe01c63ed8a1059c22ba1c7f8fadd1d1554d14202edd274d22a8c3fac0ce4e50"
+    },
+    {
+      "id": "creature-rill-sprite",
+      "crop": [
+        63,
+        43,
+        83
+      ],
+      "portraitSha256": "d229e4264826d64e250386e6e59b0a5abf3e354869684e9110ede371b049e277",
+      "bytes": 62046,
+      "sha256": "7485d4e45459680f4848ca396d190e4a116238ad1e583bb1b677c1b02f72f9e2"
+    },
+    {
+      "id": "creature-rime-dragon",
+      "crop": [
+        94,
+        54,
+        68
+      ],
+      "portraitSha256": "9d154e26fbfa457d2033ca8cadd64a3e48c647dfaca2f1e3f1e627cbd0096448",
+      "bytes": 53444,
+      "sha256": "341b9879bbec0016712b50c228f028f447d63404f477792f5fd6ecf24d35bbe6"
+    },
+    {
+      "id": "creature-river-serpent",
+      "crop": [
+        41,
+        39,
+        71
+      ],
+      "portraitSha256": "dc3523366e54f4a4d3898059f7814b2979649abcb79224c3ec8599309a37fb61",
+      "bytes": 47902,
+      "sha256": "cbdc572f4d81572c2c95b7443a45921f891c764e027f7d1426023e9ce8433bb9"
+    },
+    {
+      "id": "creature-road-bandit",
+      "crop": [
+        54,
+        28,
+        55
+      ],
+      "portraitSha256": "e776bf89efe545ca555259e9f57768b90baddbf5cbbd89d05ff95e9709e14f83",
+      "bytes": 41934,
+      "sha256": "03e76a5d8604b04f85027264632bfb79b4dd393fa46e66f450effe1961339cfa"
+    },
+    {
+      "id": "creature-roc",
+      "crop": [
+        84,
+        52,
+        81
+      ],
+      "portraitSha256": "7e27871fe2fadad19f69bcce7945a5fe2940bf627e69786846532252392d7bde",
+      "bytes": 43148,
+      "sha256": "d8c751d221d2678f2f93fe13e4c64972e3c9091a74f37001d912a797a4c20153"
+    },
+    {
+      "id": "creature-rust-eater",
+      "crop": [
+        47,
+        66,
+        92
+      ],
+      "portraitSha256": "cac55b31075c4866142371123127b966298be5389f91c1c35bec53a0cf47a89a",
+      "bytes": 63866,
+      "sha256": "e2e59ef67e03feea7a337e86e90ad6a470ffde5fd7539135adbf45adfd21b8e8"
+    },
+    {
+      "id": "creature-satyr",
+      "crop": [
+        53,
+        29,
+        59
+      ],
+      "portraitSha256": "a5d80c2c1baa40e335bd8f781d400580ebc46fce3b186e5af3ee65e5ea4b2cfd",
+      "bytes": 43340,
+      "sha256": "336379b8671d8e1b710d0c3ce0a7afdf5e88efed6db56d471f5c2c46b5964888"
+    },
+    {
+      "id": "creature-sea-hag",
+      "crop": [
+        65,
+        38,
+        72
+      ],
+      "portraitSha256": "116a78f1cfff6fb3cf4dcbfa0c64adb8230078eb559e858f0f1ecb60342abc5a",
+      "bytes": 58318,
+      "sha256": "0d4855be9b513a37fb45680b4a3a17d840a1b3414b97af0d2ba228e81af19603"
+    },
+    {
+      "id": "creature-shadow",
+      "crop": [
+        74,
+        47,
+        74
+      ],
+      "portraitSha256": "9e9c7d11c66513f44142affd63e39b46e296b86f7727c6bf78c2853e1e599b94",
+      "bytes": 52886,
+      "sha256": "8edf5f8bff2e04d6b029e6f7cb51da41d592523eed67c1c2244625e5ba731ec0"
+    },
+    {
+      "id": "creature-shambling-mound",
+      "crop": [
+        65,
+        43,
+        83
+      ],
+      "portraitSha256": "628f850854fe03cfc7fcdb1d0e78b37147df18564ea83c166649f4235d0010a3",
+      "bytes": 64480,
+      "sha256": "5ec657d978fc2d2b64d6736383c523c8ce32d7599ffb0d778539251030a20b22"
+    },
+    {
+      "id": "creature-shield-soldier",
+      "crop": [
+        60,
+        23,
+        56
+      ],
+      "portraitSha256": "25951728967589e092c3b789279fee6b7d183beaee7dd27978360100f1839209",
+      "bytes": 32046,
+      "sha256": "7d80504e85aa85ce30b8663bf400e2feacdfca2fa40a95570f6c10d82aba44eb"
+    },
+    {
+      "id": "creature-skeleton-champion",
+      "crop": [
+        64,
+        30,
+        64
+      ],
+      "portraitSha256": "ac3e31f28affc0e597c656cfd73a6239c680f73b69f08e94d8b1657df58cf34a",
+      "bytes": 42304,
+      "sha256": "e989102285a5502f086c247e9bdff091feada63ea8730498de6572cd95e3b7fd"
+    },
+    {
+      "id": "creature-skeleton-giant",
+      "crop": [
+        65,
+        26,
+        58
+      ],
+      "portraitSha256": "2f93ffc22d90aa89985ff384f8509b9836e48f49642667056a8063d0dfbc646f",
+      "bytes": 55542,
+      "sha256": "564a5ff8d90e417f9be7d936e30e2648924eed50da9bc8c927c12fb7f3fc4a16"
+    },
+    {
+      "id": "creature-skeleton-horse",
+      "crop": [
+        86,
+        38,
+        66
+      ],
+      "portraitSha256": "9bfe8ad7189398a95f701f8fb91226d6064346b05ad0ff018cb0d4da482ed78c",
+      "bytes": 56020,
+      "sha256": "0d427b02a997b75530f993d05cdb003a4bd250937e2a65acdfd2685208615942"
+    },
+    {
+      "id": "creature-sorrow-ghost",
+      "crop": [
+        57,
+        25,
+        57
+      ],
+      "portraitSha256": "c56198de99acefdf3eafa1d52b8f9f118bcc89a0a39da0564a134e6198ac45cd",
+      "bytes": 45146,
+      "sha256": "45786d3f04dda7009c2385ba6a7964015ec50e9a02fd93e5e0061db1be5f2506"
+    },
+    {
+      "id": "creature-sphinx",
+      "crop": [
+        79,
+        33,
+        66
+      ],
+      "portraitSha256": "35b035766d4a4d7c3436bf871eb29c76790112893e11b964e268e7e5b4798f73",
+      "bytes": 44322,
+      "sha256": "23cf12d98cf12e30cf4233abe40be572e7ea5905187964f103d5972d79f56cbb"
+    },
+    {
+      "id": "creature-spore-shepherd",
+      "crop": [
+        63,
+        36,
+        92
+      ],
+      "portraitSha256": "c8f97c8fa5e7ae1fe7d325d485be2600c84b7f43732a8c82ddcc9916b3298bcb",
+      "bytes": 58518,
+      "sha256": "8344d388287cfc51f9b479d88ef5e7206403adeff13aab1b7dd556adf9b75e4b"
+    },
+    {
+      "id": "creature-starless-oracle",
+      "crop": [
+        70,
+        36,
+        68
+      ],
+      "portraitSha256": "3aef92c0bd060f964aa6603ed7015f12a746b8c08acd9507393d236a879ee905",
+      "bytes": 57370,
+      "sha256": "db18f20f2bb76e4e44caba320bf7f6e03802f0bf82ac0a5400899cd00cf6d2f1"
+    },
+    {
+      "id": "creature-stone-giant",
+      "crop": [
+        62,
+        27,
+        53
+      ],
+      "portraitSha256": "a73263edbcf0bcd61961945c65902d15ab02e184c3afcb7ecb0f0dea4358a42e",
+      "bytes": 45152,
+      "sha256": "f2a32feb5bb697a37ebc784fbdf63b29edc98b358c989316ce1dde8ed024ba6b"
+    },
+    {
+      "id": "creature-stone-golem",
+      "crop": [
+        59,
+        23,
+        60
+      ],
+      "portraitSha256": "6596ca29b3ebb5250ca58e4cb8a1dddaf65b25337ef843e5edb8226f6a01b4b1",
+      "bytes": 49222,
+      "sha256": "05eb7a87635fb09b686ba7c2d045bb27f8f31c386628168dd4bed7f320a8b2a4"
+    },
+    {
+      "id": "creature-stone-knuckle",
+      "crop": [
+        66,
+        39,
+        83
+      ],
+      "portraitSha256": "4f75339b05f495e57726a0d51c844a47adb19669ae7117654ce77d3e20f50a86",
+      "bytes": 49770,
+      "sha256": "0c1fbaedfde7a723f86b89dd6705ccd5a5f27733717fa3727bfa467b3a585ef8"
+    },
+    {
+      "id": "creature-storm-column",
+      "crop": [
+        61,
+        46,
+        107
+      ],
+      "portraitSha256": "2f72eb71d0e58b22e4f62386f35bbb5950a57951c38468c63a844739536adb00",
+      "bytes": 71576,
+      "sha256": "6370844ed615f76db723e399c7bf21a926ca9147971a1fa60e923710be6d41ab"
+    },
+    {
+      "id": "creature-storm-giant",
+      "crop": [
+        59,
+        26,
+        59
+      ],
+      "portraitSha256": "118040397eebe19157c5cd696bb5f5107de623df40810d4d205c4c35e78b1b75",
+      "bytes": 48808,
+      "sha256": "921b0decad2e8fcd5c44571adb0bed3900d4d5f2354ac05e88b502cb7986d5ff"
+    },
+    {
+      "id": "creature-succubus",
+      "crop": [
+        60,
+        24,
+        53
+      ],
+      "portraitSha256": "8190f7c02a0a7901554f44cf107773a3fa42099b05580100d2c3297131646629",
+      "bytes": 31092,
+      "sha256": "fa5147e86dd71ff6bea03f8520010319e9e7c7299d825fda76c1a794d920d587"
+    },
+    {
+      "id": "creature-sword-angel",
+      "crop": [
+        68,
+        30,
+        69
+      ],
+      "portraitSha256": "5a1e78658a096a4b5b69141b46b9026da6a2e13751ce371379bc7f23c5c71858",
+      "bytes": 49048,
+      "sha256": "31b044abd98cbcd56a003b72872067aed541a03b8088c1f3486f7184494b6712"
+    },
+    {
+      "id": "creature-thorn-lurker",
+      "crop": [
+        59,
+        50,
+        100
+      ],
+      "portraitSha256": "8c279f98c9927767c5ce8b9ff805de67ccdeb2bea95ec4910d153bba199912c9",
+      "bytes": 59540,
+      "sha256": "8e012d00be278fa82d853d83d1308cf09f0b1e2dcbdf4bf277e7005a57e1b397"
+    },
+    {
+      "id": "creature-thorn-queen",
+      "crop": [
+        65,
+        34,
+        60
+      ],
+      "portraitSha256": "b9da925c91c97faa9f0d820121d3e98853dd61688804546fe2ab47fe74a6959c",
+      "bytes": 57880,
+      "sha256": "62fb4abc0be1ced3202f4b72f06561502ec70aed13a091b30b64ebe0034ccbce"
+    },
+    {
+      "id": "creature-thought-leech",
+      "crop": [
+        69,
+        46,
+        87
+      ],
+      "portraitSha256": "0d35b2c7eacb39b57c90bee61408975083c1fc40c473aeed999fb89212777da3",
+      "bytes": 61680,
+      "sha256": "62afa23de6a44b789e6ee626a146ec593ff6b378a25aec3ac3621362a1838f98"
+    },
+    {
+      "id": "creature-tomb-sage",
+      "crop": [
+        59,
+        27,
+        60
+      ],
+      "portraitSha256": "b559d0d122b850bc22ac6c7dda5d9186ce229af15bf52d84924fd9ea3714bacc",
+      "bytes": 48358,
+      "sha256": "5b2686a672a1137d690925fbddaa7a798c9ea575e69ce43f320ee604e0407669"
+    },
+    {
+      "id": "creature-trail-hound",
+      "crop": [
+        77,
+        38,
+        70
+      ],
+      "portraitSha256": "006e1bcedf52b599355e4738a8fdaaa3c70fa7a6531c6c501a9266470e23fe6e",
+      "bytes": 43770,
+      "sha256": "f95b1d89c13ddbafb72b5128cd3ee3b6dcbda65cbcee0ed76e26aa9c19420118"
+    },
+    {
+      "id": "creature-unicorn",
+      "crop": [
+        55,
+        41,
+        69
+      ],
+      "portraitSha256": "3417130d0c18b88f9a5a860ee80d0eaf2c73077d06022aa0297a57bc2f3ef5e1",
+      "bytes": 46706,
+      "sha256": "8f6fd58e4557f0eaa4830acb8b60833527f45b3dfdc9ebe643c3f61ba949fe1d"
+    },
+    {
+      "id": "creature-vampire-spawn",
+      "crop": [
+        73,
+        35,
+        57
+      ],
+      "portraitSha256": "4d63c0366e959a6a677cedc67eba799fa2fc6b7fe569e9dbe74de71fa904c433",
+      "bytes": 51704,
+      "sha256": "abb7d7705ed4c5abd454f3885bd69aa7ea9d79454e0753b35963cada5a084ac0"
+    },
+    {
+      "id": "creature-veteran-captain",
+      "crop": [
+        66,
+        25,
+        57
+      ],
+      "portraitSha256": "2282113c69cc07933538b57ee759551c126bf6fb31c5d0e820c0a36e41a38a77",
+      "bytes": 33398,
+      "sha256": "a6bcf5f14f8f4757c426c8e3623fca8ad3e18fefbabcc204d8806585bb09ce7d"
+    },
+    {
+      "id": "creature-walking-furnace",
+      "crop": [
+        67,
+        44,
+        90
+      ],
+      "portraitSha256": "36f9b0c91e7cb51f4ba39a5a07ffbe9a9d2fa908b783804645d7ad1954be6e56",
+      "bytes": 44470,
+      "sha256": "f4757020c7ea2dbb7c6e1c31d965dd5627640907b5ed578bd478545a29745930"
+    },
+    {
+      "id": "creature-walking-thorn",
+      "crop": [
+        64,
+        37,
+        71
+      ],
+      "portraitSha256": "b9da13a5cb7c355e409c3e3f96d095b821f9f380dbd5b507120a00d322921016",
+      "bytes": 60614,
+      "sha256": "be2f840a172a4842e9b0d14cb34e0796106b85767c3744941cd7ef38c6a7a588"
+    },
+    {
+      "id": "creature-warhorse",
+      "crop": [
+        75,
+        41,
+        77
+      ],
+      "portraitSha256": "75dfb79d1725c13a03c08c5613b08141cb6c75225963116cd60f19d622ace594",
+      "bytes": 46962,
+      "sha256": "d020e5bf14ec656e930a393feb6c6d760eab255089029964ccb47ab911ad5529"
+    },
+    {
+      "id": "creature-water-elemental",
+      "crop": [
+        61,
+        41,
+        89
+      ],
+      "portraitSha256": "5ff685abf01f75a57b6256e3c736153fb6e483c00c03f16a8fef9ad1067a635a",
+      "bytes": 68958,
+      "sha256": "1989b501d336c6b778861bd19888d22ee24f3f32ababb47caaa9fbc7ea3cbca0"
+    },
+    {
+      "id": "creature-werebear",
+      "crop": [
+        68,
+        29,
+        69
+      ],
+      "portraitSha256": "128b79e4b26dacb3af74bf91af4a0d581662e020baa7ab2641b95f6b141646cb",
+      "bytes": 39312,
+      "sha256": "8ed6b616deee23dadd811336f82ec99ffa51efef570331b25eb4943b6cfb2cd3"
+    },
+    {
+      "id": "creature-wererat",
+      "crop": [
+        89,
+        29,
+        66
+      ],
+      "portraitSha256": "7fb367049000217f2e92477114364a49644e6dc01956dd85d636b7278803a5bb",
+      "bytes": 41080,
+      "sha256": "6e1ea901817f0a3234697b69d21d12dc096c6806c9ed6ca505cfabff59151b77"
+    },
+    {
+      "id": "creature-werewolf",
+      "crop": [
+        73,
+        31,
+        70
+      ],
+      "portraitSha256": "98207ba8577a772a0494ced937f80ee619f502fa4e261b4d632aa00d6ed759db",
+      "bytes": 44430,
+      "sha256": "5cc11c9e0f047e85806e9fb4c6d2986c74064d2518f4ca331b0ef0517631f7db"
+    },
+    {
+      "id": "creature-wight",
+      "crop": [
+        64,
+        25,
+        55
+      ],
+      "portraitSha256": "30b23196d33d5e46b5000a391c22fa43ae38794f299a4d1c2643ab89e70e8469",
+      "bytes": 45964,
+      "sha256": "fac6045f3b71b7d01afe861b00de4e02c72729aa99ba446234119351c1947f30"
+    },
+    {
+      "id": "creature-wild-boar",
+      "crop": [
+        76,
+        45,
+        87
+      ],
+      "portraitSha256": "ab677a0e16a4cf2b004469dbef537e7b8fe0ee6a61dc715d933c31dd02e52d29",
+      "bytes": 55302,
+      "sha256": "752f8ac04c2686729d577f8ace39bd7ac54293938b867bb039a3ef0747e95ec2"
+    },
+    {
+      "id": "creature-winter-wolf",
+      "crop": [
+        84,
+        39,
+        82
+      ],
+      "portraitSha256": "62181afbdeef1d25938d646682ce61244c448fc2cadbf09483d8641e91aa835c",
+      "bytes": 43188,
+      "sha256": "aff9f76c3509f036243f9d2146c1f6fcddd54ba211806c1c3896fe2eb8a374c5"
+    },
+    {
+      "id": "creature-wolf",
+      "crop": [
+        83,
+        39,
+        71
+      ],
+      "portraitSha256": "c9043346ebff830487fb0cd9afaab24129433bad69802df1a29074bb5d8599f6",
+      "bytes": 46698,
+      "sha256": "9f66395cf0737764a0f659d1d609b000b7cc2c923910b05547fa372a961d5911"
+    },
+    {
+      "id": "creature-wraith",
+      "crop": [
+        56,
+        35,
+        77
+      ],
+      "portraitSha256": "fd1b432818144e8c9f75c224f2ff9a8ea87fda24ad8ad90da8c7d67b09257864",
+      "bytes": 61238,
+      "sha256": "5848a725687f5424652c863f5a93392057212baf622323c9c3d6bca4caa35749"
+    },
+    {
+      "id": "creature-wyvern",
+      "crop": [
+        85,
+        39,
+        70
+      ],
+      "portraitSha256": "cc54c218ac3c14706b62c96b9a09f7bcca0a497c7db8cbe6e44160aed3720980",
+      "bytes": 40828,
+      "sha256": "261584e4d6ae49580682a1a9dd2fac7fdb24858bf64dfc6e3d710bd9767830c0"
+    },
+    {
+      "id": "creature-young-ember-drake",
+      "crop": [
+        88,
+        46,
+        69
+      ],
+      "portraitSha256": "772c8cfa2eab1b745148e638904c94dddbd49e4221afbd76ccc940b7d362046e",
+      "bytes": 48524,
+      "sha256": "cb4f5b678ed612c526570c88376fe475d9b781ba0f87b71a7cc787b66ba61969"
+    },
+    {
+      "id": "creature-zombie-brute",
+      "crop": [
+        71,
+        27,
+        59
+      ],
+      "portraitSha256": "280e02fca932deb8a4a7100c029a9d32ad4fd363fb0f6ef02778a9aac177746b",
+      "bytes": 51598,
+      "sha256": "f6473e7adbe87675fa8c015d1467f5781ddf12597088579580b12643610be8fe"
+    }
+  ]
+}

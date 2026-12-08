@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/b9f5b3f8b8d0334c0cd870850d29ee8d4a3454535f0d700d01630d84899e432b.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-orc-warcaller.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

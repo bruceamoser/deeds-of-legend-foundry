@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/401810a8ade519588ec51a382288e7320a07fd20bd1ccc0d74168a7deea6ec82.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-hydra.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/889a59124f681bec257d27b5173e872dbfae07129245fdc95f250b526853e3b3.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-cinder-imp.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

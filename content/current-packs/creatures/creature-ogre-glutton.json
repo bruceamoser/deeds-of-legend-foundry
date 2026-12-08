@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/7fc2e4353931bd9fbb24abe0d3752ad89d534790fde1ca3a63c82536f63431e6.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-ogre-glutton.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

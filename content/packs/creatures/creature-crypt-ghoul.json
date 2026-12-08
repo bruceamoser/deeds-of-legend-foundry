@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/6b3a9a59ba40274638c22babc2c01d1c25127f4f530a07e28196ef0f263cc1bb.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-crypt-ghoul.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

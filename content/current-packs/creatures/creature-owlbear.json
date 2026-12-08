@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-owlbear.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

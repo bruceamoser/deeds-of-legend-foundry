@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/dcc3dfdd49a2425cf354d9cd7630f1836e8987d46d6f91f396b2423ac2de720e.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-satyr.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

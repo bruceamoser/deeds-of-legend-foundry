@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/fc08a5c0127fdfec1ad890336394c772ea6f499868d8adbbeb9ad0671481a9cd.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-walking-furnace.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

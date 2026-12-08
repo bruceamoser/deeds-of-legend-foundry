@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/83a5240ebfba1e94b26cf311ab731e5ff9731ea040f45243edec3e5435b5320f.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-starless-oracle.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

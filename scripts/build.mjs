@@ -1,8 +1,9 @@
+import { validateCreatureTokenArt } from "./creature-token-art.mjs";
 import { runtimeSourceGraph } from "./runtime-source-graph.mjs";
 import { generateCurrentCreaturePack } from "./generate-current-creature-pack.mjs";
 import { generateCurrentAbilityPack } from "./generate-current-ability-pack.mjs";
 import { generateWoundTables } from "./generate-wound-tables.mjs";
-import { cp, mkdir, rm } from "node:fs/promises";
+import { cp, mkdir, readFile, rm } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { compilePack } from "@foundryvtt/foundryvtt-cli";
 import { validateNativeJournals } from "./validate-native-journals.mjs";
@@ -40,6 +41,9 @@ await cp(new URL("src/", root), output, {recursive:true,filter:path=>!path.endsW
 for(const filename of await (await import("node:fs/promises")).readdir(new URL("templates/",output)))
   if(filename.endsWith(".hbs")&&!runtimeGraph.templates.has(filename))await rm(new URL(`templates/${filename}`,output));
 const creatureArt = await validateCreatureArt(output);
+const crops = JSON.parse(await readFile(new URL("content/creature-token-crops.json", root), "utf8"));
+const tokenArt = await validateCreatureTokenArt(output, { crops });
+console.info(`Validated ${tokenArt.subjects} creature token subjects (${tokenArt.totalBytes} bytes).`);
 for (const pack of CONTENT_PACK_DEFINITIONS) {
   await compilePack(
     fileURLToPath(new URL(["abilities","creatures"].includes(pack.name) ? `content/current-packs/${pack.directory}/` : `content/packs/${pack.directory}/`, root)),

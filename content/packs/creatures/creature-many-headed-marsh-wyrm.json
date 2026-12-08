@@ -9,6 +9,13 @@
     "height": 3,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/05ff0674cd063e36647f8b8ff2a48aeef140c83212285e812c18064e31a9f029.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-many-headed-marsh-wyrm.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

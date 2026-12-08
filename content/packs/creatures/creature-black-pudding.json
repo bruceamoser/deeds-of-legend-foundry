@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/45fa942554e9d6543430e620b96f2f6ac160881df1a9b3f4c098666c8e4e8a53.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-black-pudding.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/33a88cdb6b901b3d1fc4218a42cdad55b775a70785d5f86d460cce4365b5438b.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-lizardfolk-starspeaker.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/68fad3aa791217f026dacd8327d5c71cd1e759c365447148642670ad5e1ac3a0.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-nightmare.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

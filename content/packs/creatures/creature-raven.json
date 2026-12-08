@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/64863f8b7dee08fca027f5a4672d9a13f27d21422fbc2c85fbba8d24ab4bead1.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-raven.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

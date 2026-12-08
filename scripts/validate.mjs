@@ -1,3 +1,4 @@
+import { validateCreatureTokenArt } from "./creature-token-art.mjs";
 import { readFile, stat, readdir } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { isAbsolute } from "node:path";
@@ -9,6 +10,7 @@ import {
 
 export async function validatePackage(root) {
   const creatureArt = await validateCreatureArt(root);
+  await validateCreatureTokenArt(root);
   const manifest = JSON.parse(
     await readFile(new URL("system.json", root), "utf8"),
   );

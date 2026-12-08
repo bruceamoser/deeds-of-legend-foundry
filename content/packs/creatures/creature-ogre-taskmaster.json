@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/244d74f5996f7a1f86ca5e1c4089990355230a1bb6686747390312eee5b4d026.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-ogre-taskmaster.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

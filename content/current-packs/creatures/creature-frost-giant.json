@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/19de84db73dfead1c158ecb52d72929fd24977f8791a20f7009d65bf9d186d29.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-frost-giant.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/1f299b8114e834c4c3f4bd7879c6480a638da06f2fd66c072a4b50a22b00d9fe.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-dawn-emissary.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/bc079998621b182b69b8120d805df0eb90d669d1cf9c4f77b03c2b934e6c88fd.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-carrion-rat-swarm.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

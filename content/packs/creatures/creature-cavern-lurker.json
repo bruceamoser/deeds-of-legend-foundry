@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-cavern-lurker.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/54e6e212ce89be6318714745410a46a41bfd81f2e0e4478f5d8b08bd90932c6f.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-wyvern.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

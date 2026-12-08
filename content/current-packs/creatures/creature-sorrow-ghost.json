@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/b95c7765659ebb33149989be8125b78102b0a6a3db00ca7941c69f7a7ef5ace9.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-sorrow-ghost.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

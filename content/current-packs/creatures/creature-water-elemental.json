@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/832b745b76e7fc8af4d153bf26a4d542465507ee4290edfb096a4dc18147d78e.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-water-elemental.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/d498ae2269105e69504e60aae30b33fda366916ce652438cfbfc532730699c8a.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-poltergeist.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/0f0edf229c204a91fa5b4c7569458615c1d2f05a28fa9555abde2206b4b74ac8.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-merfolk-tideguard.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

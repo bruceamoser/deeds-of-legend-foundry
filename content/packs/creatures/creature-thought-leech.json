@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/53cea73d41bf17eee1ca07bcb6e612310fe538cecb81a729a27ce2c6687f516b.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-thought-leech.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

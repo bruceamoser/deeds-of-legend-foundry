@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/db8b1ac1f8c05e402a5a420f23d5f35316514a2c013965861e56482b760753c1.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-masked-duelist.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

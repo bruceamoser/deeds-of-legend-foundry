@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/6ad8a9fd2ebb0a1b55d735ef5d5d2a996c1cfddff7e2eb5de870867c0e8fdbc5.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-orc-outrider.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

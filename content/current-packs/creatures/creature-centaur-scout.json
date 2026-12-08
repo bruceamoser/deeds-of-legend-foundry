@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/656300d3e73e566da07ad2e947c171ed96b6ea62188da433bb470da3f199efb3.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-centaur-scout.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

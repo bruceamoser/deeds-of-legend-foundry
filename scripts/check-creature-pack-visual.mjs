@@ -76,11 +76,14 @@ try {
       hp: actor.system.health.baseMax,
       created: fixture.actors.includes(token.actorId),
       width: token.width, height: token.height,
+      ring: token.object.hasDynamicRing,
+      subject: token.ring.subject.texture,
     };
   });
   assert.deepEqual(result, {
     name: "Red Dragon", type: "creature", catalog: "creature-red-dragon",
     hp: 56, created: true, width: 3, height: 3,
+    ring: true, subject: "systems/heroes-of-legend/assets/creature-token-subjects/creature-red-dragon.webp",
   });
   await page.locator(".hol-creature-sheet").screenshot({
     path: "test-results/creature-pack-dragon.png",

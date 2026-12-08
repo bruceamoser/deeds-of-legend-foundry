@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/99d918c4d67e87cc55882898997ab677bd37b0f012c9011c1570619748a0bd69.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-basilisk.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

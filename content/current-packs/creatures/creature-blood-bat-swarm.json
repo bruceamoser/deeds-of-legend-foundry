@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/447d56df9f23531674ca0c13dfcd5ada266192e8d4127a6fe1fa1bab73a55fb8.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-blood-bat-swarm.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

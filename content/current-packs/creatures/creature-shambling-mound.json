@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/a3520212752d216f03148688630123807466af1a72badd772cc3a31bbdb9efd8.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-shambling-mound.webp",
+        "scale": 1
+      }
     }
   },
   "system": {
