@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/228cdde5c2b18b7e443f1722755acd0702d78f1d3a169f0446332088ec5de572.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-minotaur.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

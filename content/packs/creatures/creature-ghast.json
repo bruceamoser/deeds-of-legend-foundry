@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/6dd94d5650819088efd4d7e99eade30274c055a26637e1e416de782580c7c843.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-ghast.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

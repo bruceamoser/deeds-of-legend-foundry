@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/9896ade7804145f875389753f8afcf883b3c129c9eddbe98ee576f36379c3f40.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-giant-eagle.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

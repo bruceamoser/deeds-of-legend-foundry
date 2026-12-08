@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/8f6bbb98290b189c0de80cac5719a0944d9f1d04360adba27e2a222c82649423.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-faceless-envoy.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

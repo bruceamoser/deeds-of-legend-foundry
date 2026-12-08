@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/77b60dac60e0257284185a65d04737877a03a13f0ffc08189b32a85b7cbec44f.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-wolf.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

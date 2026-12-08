@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/c4e354696e5460b0717d5012783e174c21eceb7d1486846553cb00285960a4c4.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-wererat.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

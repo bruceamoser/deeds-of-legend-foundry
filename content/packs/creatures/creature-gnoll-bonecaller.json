@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/3ee7aab66279e2ae832512d5059fe44c179127eda287a7bf9c2db3a8edcd9786.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-gnoll-bonecaller.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

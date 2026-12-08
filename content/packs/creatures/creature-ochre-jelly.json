@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/936ae66c8dbe158576a0e7175ef535e817e87a3f53423d3e8b7abd656e44374b.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-ochre-jelly.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

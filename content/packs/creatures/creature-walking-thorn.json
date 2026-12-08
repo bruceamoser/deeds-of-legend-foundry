@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/cd178dd4b63a3007dfc3b2490c7f25e2b737a32828e6503d8329dd4964c04bd3.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-walking-thorn.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

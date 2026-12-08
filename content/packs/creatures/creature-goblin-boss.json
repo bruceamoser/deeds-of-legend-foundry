@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/3497671b1a5eaac88f7542a9b49d7d7a866c441a6a49d658f56e006ce0c0b8be.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-goblin-boss.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/25ebefc770cfb421747236971317913dcc6e9412010310d6ded36ecf6124bfc9.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-bridge-troll.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

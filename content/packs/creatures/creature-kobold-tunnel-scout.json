@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/d07f2bb3c790ab3cbd4ddc063d7c6ac0c7d43c0468f548fc84cee414b6f6fc86.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-kobold-tunnel-scout.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/8fb4c13f3446cf774cba5d9b012ccf8207e76183f3817d8b8058969a292bc686.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-trail-hound.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

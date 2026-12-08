@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/18cca5bfc73db1c504680c80e2e3828104c77c1faef72850eb2a0add13cd7e3a.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-werewolf.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

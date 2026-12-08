@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/5b0d8572dee71f65a6f7e38c0293238d048419fac84760a684d9771564545d65.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-giant-octopus.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

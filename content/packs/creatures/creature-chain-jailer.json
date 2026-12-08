@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/14f545e0c4982f8fde6bc41975b00b44a124546962af75ad6fc4bb65224965b5.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-chain-jailer.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

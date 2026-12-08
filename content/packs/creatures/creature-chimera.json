@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/175e8445f46d8dd767b7f735001bfd10f390396bc8e62cc9de6d932e32614de9.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-chimera.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

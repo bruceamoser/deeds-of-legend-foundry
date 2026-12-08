@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/dd9b873dd55f1d6b6605a7710537330ee79aacae875c3abe3406b673ca01e084.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-reef-hunter.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/e989d385c3dab43e5480ae7a75fea5515e94d7c86a44d19b8ca3e1b8006b4867.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-veteran-captain.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

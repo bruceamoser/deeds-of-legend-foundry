@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/91c830289b636a4a682cdf84da986778e0d217b8f48a44211c1f9dfdba314fe5.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-iron-gatekeeper.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

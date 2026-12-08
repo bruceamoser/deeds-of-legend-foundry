@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/badf2d35b7e6d402365337049ac37b16ec3137113867a0db7a91b4df919afd2c.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-stone-golem.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

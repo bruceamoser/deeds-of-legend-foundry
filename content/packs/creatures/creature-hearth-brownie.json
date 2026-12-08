@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/5fe8e261fecac9d2fa9d2d0313ca866c0e7c43db27b8f55649d0ade460652627.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-hearth-brownie.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

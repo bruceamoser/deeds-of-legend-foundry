@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/cd6b7b21e595699bcdbc66ccf860aa758397efe8d956f69f6e306fac7c72d459.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-warhorse.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

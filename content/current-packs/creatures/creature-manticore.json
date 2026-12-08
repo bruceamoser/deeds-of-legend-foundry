@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/7fedba7ed64fbd6251d730ebc67dabcb2be78e87bb1fb63266e8df848964f56f.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-manticore.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

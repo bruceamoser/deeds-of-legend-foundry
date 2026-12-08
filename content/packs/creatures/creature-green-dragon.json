@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/b913b4aaedfdc76837766d06ba1f84c704fe7d488187fcac53f036e375bb50ac.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-green-dragon.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

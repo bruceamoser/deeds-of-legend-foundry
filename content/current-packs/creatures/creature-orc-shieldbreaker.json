@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/9fcc64569c657a11316aea52616fad217a7c44e7b21cc70a10cc7001027c3dfe.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-orc-shieldbreaker.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/736a58085e838b140638ef5b352430ab185d42c1275650450f9d6cb71173809c.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-great-stag.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

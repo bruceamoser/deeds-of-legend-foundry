@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/46231c69abc8e5cbfb5a2ad3216f5c95f8e9d7753abffafa26c91518241d7d13.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-sea-hag.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

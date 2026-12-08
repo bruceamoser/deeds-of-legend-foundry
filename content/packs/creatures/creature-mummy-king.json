@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/926a02d833c629ab7e0afae18ea53c841daf82c67439448daf2df8bac14d6787.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-mummy-king.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

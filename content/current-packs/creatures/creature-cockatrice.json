@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/f41149a42b53a48c8f7d7b6f2ed13c6f94f203846198f2b93049f18adb7b5f2e.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-cockatrice.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

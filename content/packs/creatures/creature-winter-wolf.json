@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/d5e0c847649a15d0b712b52b2a76411dbe35fd5d85b07d6d1108b386ba480d89.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-winter-wolf.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

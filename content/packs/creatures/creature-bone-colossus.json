@@ -9,6 +9,13 @@
     "height": 3,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/4e35042f9556df408a325ad62ba1b7315306b44627901e33b5531110ae4b3ffa.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-bone-colossus.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

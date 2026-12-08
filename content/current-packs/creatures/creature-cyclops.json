@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/1278229fbdd753ebf26129d5c4733201274cbec36b31afc60561455362896290.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-cyclops.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -10,7 +10,8 @@ export async function currentCreaturePack(root=new URL("../",import.meta.url)) {
  for(const record of catalog.creatures){
   const old=await read(`content/packs/creatures/${record.id}.json`);
   const fresh=creatureActorSource(record,{sourceCommit:catalog.source.commit,portrait:{img:old.img,provenance:old.flags["heroes-of-legend"].portrait},abilityTemplates:record.abilitySources.map(source=>templates.get(source.id))});
-  documents.push({...old,system:fresh.system,flags:{...old.flags,"heroes-of-legend":{...old.flags["heroes-of-legend"],...fresh.flags["heroes-of-legend"]}}});
+  const prototypeToken = { ...old.prototypeToken, ring: fresh.prototypeToken.ring };
+  documents.push({...old,prototypeToken,system:fresh.system,flags:{...old.flags,"heroes-of-legend":{...old.flags["heroes-of-legend"],...fresh.flags["heroes-of-legend"]}}});
  }
  return documents;
 }

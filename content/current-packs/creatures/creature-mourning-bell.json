@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/80d2b151837fccc233f1c56efe3120d369716549774caad039c9130c0365be66.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-mourning-bell.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

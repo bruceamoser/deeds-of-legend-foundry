@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/f2590d8d79cd7958d00bc67986841f5faca954c09221ddddceb7dbe29d29ebed.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-bandit-bow.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/271d9c66c6d39a3cddd5ac04bacae2e671650117103144ede6d34cbf80568411.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-blue-dragon.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

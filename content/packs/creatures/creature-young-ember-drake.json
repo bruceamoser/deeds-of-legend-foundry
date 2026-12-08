@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/0804b648298ee229565f752955e32751e2561e03808d42f6b0195f475aff8f74.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-young-ember-drake.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

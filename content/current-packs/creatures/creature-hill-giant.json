@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/c95764cdd1ab4866f0b1ed001d50c80cc0c46575dfafbc24b479c556a43d5cee.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-hill-giant.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

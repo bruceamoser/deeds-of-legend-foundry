@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/37a59e13a5424eb91fb899277325f8895a59604c29b9a4e4fd43d921c1a4f81f.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-cloud-giant.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

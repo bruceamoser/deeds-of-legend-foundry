@@ -9,6 +9,13 @@
     "height": 3,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/91ea293f8836965248fd97e629dad2ae3f71b0473c8c14ab2b7527b86279761d.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-rime-dragon.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

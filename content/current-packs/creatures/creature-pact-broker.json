@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/17507fc17113fef437381e960a714cc070fd65db145b8467f63dbd6c9a859611.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-pact-broker.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/74b708323b06d94f25e362846fd4c9d81a68f2c648369cac04a40d104b501450.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-green-hag.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

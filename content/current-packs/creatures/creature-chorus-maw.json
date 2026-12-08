@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-chorus-maw.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

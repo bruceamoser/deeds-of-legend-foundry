@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/45cf4323933eb577398b95c1adcfcdf96d9ffc6a842a4279f08b738d4c6b695d.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-bone-sentry.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/24105645bafd0a7624b9145cc35baea8f7754e1956300a9e279b2da48a6594d4.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-kobold-trapkeeper.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

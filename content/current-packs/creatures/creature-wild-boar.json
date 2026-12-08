@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/04b2274aa51ecb4ad28ef1165f25a4221106622453847e6323c1e174a6a4d8c3.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-wild-boar.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

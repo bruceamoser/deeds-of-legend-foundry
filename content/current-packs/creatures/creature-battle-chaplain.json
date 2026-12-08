@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/75f452a65e6d53bba934bde783f70ef2d9b6e555d95506d19553e9c5a42e87f0.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-battle-chaplain.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-rust-eater.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

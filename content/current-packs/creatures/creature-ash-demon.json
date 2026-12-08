@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/72ebffeb31d0334d430c2d205e7af85f2d8af12ae8fe4c01e728df51097e6077.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-ash-demon.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

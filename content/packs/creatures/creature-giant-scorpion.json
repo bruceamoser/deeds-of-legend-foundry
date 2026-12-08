@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/901e91f6037b07dd9d8a11822d6a70b82840e7829a4384b33f7f4ad108c75c2e.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-giant-scorpion.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/e8980afe63e23d4e1a65e54412654234ca5ce14e49bd063e47e79afe8dd30533.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-barrow-guard.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

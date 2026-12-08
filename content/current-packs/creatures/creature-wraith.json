@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/fe0286dbb160cef1312c09dbfb317ba285a60a644eb2a0ebf6231d8e09da5615.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-wraith.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

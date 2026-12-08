@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/823b8dbc1334c3d867b41ce06c7a200c02d7558c85e62f920fda0f576f0a8a9c.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-harbor-siren.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

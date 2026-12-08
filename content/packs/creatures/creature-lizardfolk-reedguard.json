@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/3b108c8fa3cfcd95c34ddfdb30689b7526919d6770b279c5917ac7b772db2bf4.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-lizardfolk-reedguard.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

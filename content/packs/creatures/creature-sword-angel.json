@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/f6fde6ebe1f60daabb1ab9bf7e543da7682e82e061cd75f0ed100709fd8f73d4.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-sword-angel.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

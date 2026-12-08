@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/03589b953adf87663f23ebd9be397814d7b75066fa3211df691a39b9f90878fa.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-bone-archer.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

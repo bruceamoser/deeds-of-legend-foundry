@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/7847141c377b0136c2794a0a37b54f65b5aba2b364b40edfb700af31ea2547bb.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-night-hag.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

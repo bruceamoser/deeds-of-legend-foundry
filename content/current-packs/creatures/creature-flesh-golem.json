@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/85423a395845c6b9554e9d81dedcd7fb555cf8d913352c249560ffeb3e21b3ee.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-flesh-golem.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

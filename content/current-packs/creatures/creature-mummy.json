@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/ad43dc9e5fa11c60cac7685444cca33376648773c65564547096df57b2568481.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-mummy.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

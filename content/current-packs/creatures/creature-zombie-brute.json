@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/f57d228a0557b51168ee4d7ef830c48f1786f4e1d5ff948d0f32446cee5611ff.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-zombie-brute.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

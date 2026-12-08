@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-mimic-chest.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

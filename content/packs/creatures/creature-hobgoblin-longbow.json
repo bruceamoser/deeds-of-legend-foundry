@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/ebf17880bdf7c0a5783f7f81e2810d70acad269d6ef2f628af896e7e8737bcb3.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-hobgoblin-longbow.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

@@ -9,6 +9,13 @@
     "height": 3,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/357ece2d1ad107d643e72b63b5734d4576a7b3bce86ce966e216369af6e737a7.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-old-root-guardian.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

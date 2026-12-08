@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/0c8937fcdfe9bfd784151d2531ea1cf9b02715fc60e74d4f9ad63548d03fd395.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-grave-cultist.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

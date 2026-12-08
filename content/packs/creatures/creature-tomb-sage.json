@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/cbf1f5ecf6a2c6b728d2c2394808675978e4cd242469879b144506f4a9c0bd56.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-tomb-sage.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

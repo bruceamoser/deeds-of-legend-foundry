@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/848730fbf6d4c8f7c0d1e1aff96b12fca9698e22927dd6516ed5419decf2772f.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-werebear.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

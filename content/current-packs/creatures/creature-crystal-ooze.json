@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/ede1dd70d1bf0eb6f4841252287c83c759233e302d0c25aa3856d59fd67f6e7e.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-crystal-ooze.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

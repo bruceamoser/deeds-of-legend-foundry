@@ -9,6 +9,13 @@
     "height": 2,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/db7a92bafa3d1f21545947b6ef6227f642dddb9891d808211637701f5220f5a9.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-ogre-hookhand.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

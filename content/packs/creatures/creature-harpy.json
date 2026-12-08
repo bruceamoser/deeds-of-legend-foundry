@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/72599f0263d9f2741be629e2ff40580c150cc11322dc1924215c4def0c960dea.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-harpy.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

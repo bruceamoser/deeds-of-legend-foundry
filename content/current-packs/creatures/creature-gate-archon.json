@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/e311b8f2d2cfa4eaa994d340797a32f495f9d1e8b5ea4f9c0df19675eb7e933a.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-gate-archon.webp",
+        "scale": 1
+      }
     }
   },
   "system": {

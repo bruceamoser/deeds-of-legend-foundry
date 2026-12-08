@@ -9,6 +9,13 @@
     "height": 1,
     "texture": {
       "src": "systems/heroes-of-legend/assets/creatures/538633c813c53a0ea87769db4314f77c8f39169f128567226cf21d540b7e510f.webp"
+    },
+    "ring": {
+      "enabled": true,
+      "subject": {
+        "texture": "systems/heroes-of-legend/assets/creature-token-subjects/creature-lantern-angel.webp",
+        "scale": 1
+      }
     }
   },
   "system": {
