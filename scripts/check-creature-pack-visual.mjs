@@ -62,7 +62,12 @@ try {
     }));
   });
   await page.waitForFunction(
-    () => game.scenes.get(__hol122Visual.scene).tokens.size === 1,
+    () => {
+      const tokens = game.scenes.get(__hol122Visual.scene).tokens;
+      const token = tokens.contents[0];
+      return tokens.size === 1 && token.object?.hasDynamicRing
+        && token.object.mesh?.texture?.baseTexture === foundry.canvas.getTexture(token.ring.subject.texture)?.baseTexture;
+    },
   );
   const result = await page.evaluate(async () => {
     const fixture = __hol122Visual;
