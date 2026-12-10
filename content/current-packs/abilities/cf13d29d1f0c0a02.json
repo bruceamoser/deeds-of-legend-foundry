@@ -3,6 +3,7 @@
   "_id": "cf13d29d1f0c0a02",
   "name": "Quiet Ways",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/sanctuary-veil.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and up to three willing creatures within 6 squares</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Soften footfalls and rustling gear. Recipients gain 1 Boon to sneaking that depends on quiet movement. Speech and deliberate noise remain audible.</p>",

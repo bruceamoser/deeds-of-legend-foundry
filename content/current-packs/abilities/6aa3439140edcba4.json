@@ -3,6 +3,7 @@
   "_id": "6aa3439140edcba4",
   "name": "Meld into Stone",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/earth-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self; one adjacent natural stone mass large enough to hold you</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Step inside the stone with your carried gear. You can hear muffled sounds and may emerge from your entry face with a Maneuver. While inside, rest and observe; manipulating the outside world requires emerging. If the stone is broken apart, emerge into the nearest open square and take 3 physical damage.</p>",

@@ -1,4 +1,6 @@
 import test from "node:test";
+import {conditionIcon} from "../src/rules/condition-icons.mjs";
+import {actorArtworkUpdate} from "../src/rules/item-icons.mjs";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 import {createContext,SourceTextModule,SyntheticModule} from "node:vm";
@@ -16,7 +18,7 @@ const example=await read("../Build-Offs/revised/builds/wizard-level-3.hol.json")
 let nextId=0;
 const expandObject=changes=>{const output={};for(const[key,value]of Object.entries(changes)){const path=key.split('.');let target=output;for(const part of path.slice(0,-1))target=target[part]??={};target[path.at(-1)]=value;}return output;};
 async function load(path,exports,globals={}){const context=createContext({structuredClone,TextEncoder,Date,...globals});const module=new SourceTextModule(await readFile(new URL(path,import.meta.url),"utf8"),{context});await module.link(async()=>{const dep=new SyntheticModule(Object.keys(exports),function(){for(const[key,value]of Object.entries(exports))this.setExport(key,value);},{context});await dep.link(()=>{});await dep.evaluate();return dep;});await module.evaluate();return module.namespace;}
-const importer=await load("../src/services/portable-actor-import.mjs",{nativeWorkshopLearnedItems,nativeWorkshopEquipmentItems,currentNativeCharacterChanges,ancestryTokenFootprint,readPortableCharacter,writePortableCharacter,MAX_CHARACTER_BYTES,validateContributions,loadWorkshopCatalogs:async()=>catalogs,getCampaignLanguageConfiguration:()=>languages},{foundry:{utils:{randomID:()=>String(++nextId).padStart(16,'0'),expandObject}}});
+const importer=await load("../src/services/portable-actor-import.mjs",{conditionIcon,nativeWorkshopLearnedItems,nativeWorkshopEquipmentItems,currentNativeCharacterChanges,ancestryTokenFootprint,readPortableCharacter,writePortableCharacter,MAX_CHARACTER_BYTES,validateContributions,loadWorkshopCatalogs:async()=>catalogs,getCampaignLanguageConfiguration:()=>languages},{foundry:{utils:{randomID:()=>String(++nextId).padStart(16,'0'),expandObject}}});
 const portable=()=>structuredClone(example);
 test("current schema7 imports preserve HP/SP/play and native learned identities without retired wound state",()=>{
  const input=portable();input.draft.play={...input.draft.play,hp:2,sp:1,gritSpent:1,conditions:[{id:"slowed",key:"slowed",rating:1,persistence:"temporary",source:"Spell"}]};
@@ -54,7 +56,7 @@ async function actorApi() {
     }
   }
   const { HOLActor } = await load("../src/documents/actor.mjs", {
-    ConditionPanel: class {}, PORTABLE_FORMAT, MAX_CHARACTER_BYTES,
+    actorArtworkUpdate, ConditionPanel: class {}, PORTABLE_FORMAT, MAX_CHARACTER_BYTES,
     portableActorSource: importer.portableActorSource,
   }, { foundry: { documents: { Actor: NativeActor } }, game: { user: {} } });
   const actor = new HOLActor();

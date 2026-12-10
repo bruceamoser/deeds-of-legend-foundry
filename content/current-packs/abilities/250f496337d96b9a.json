@@ -3,6 +3,7 @@
   "_id": "250f496337d96b9a",
   "name": "Convert an Action",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/exchange.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action / Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Main Action / Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self</p><p>Spend Main Action to gain a Maneuver; spend a Maneuver to gain another movement allowance. One-way conversion only. Converting both gives a full sprint.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> None.</p>",

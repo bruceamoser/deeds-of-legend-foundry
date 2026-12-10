@@ -3,6 +3,7 @@
   "_id": "d7b3956d0ef759f0",
   "name": "Continual Flame",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-spark.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended object held throughout the ritual; 10 coins of luminous oil consumed</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl><p>Kindle a cool magical flame that sheds bright light to 6 squares. It illuminates without consuming fuel. You may keep up to three such flames; creating a fourth ends the oldest.</p>",

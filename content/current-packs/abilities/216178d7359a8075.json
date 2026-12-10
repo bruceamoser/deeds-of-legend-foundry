@@ -3,6 +3,7 @@
   "_id": "216178d7359a8075",
   "name": "Catch the Failure I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. When a visible component within reach begins to fail during a nonmagical task, use tools in hand to arrest it before the consequence resolves. Give the worker 1 Boon on the associated roll to prevent injury or material loss, if such a roll is possible. Once per distinct failure event; this does not improve the task’s progress roll or reverse damage already applied.</p>",

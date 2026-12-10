@@ -3,6 +3,7 @@
   "_id": "5ef8b2799d561149",
   "name": "Defend",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/shield.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>Until the start of your next turn</dd></div></dl><p><strong>Action:</strong> Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self</p><p>Gain 1 Boon to defense rolls. Repeating this same benefit does not increase it. Shield Block is a separate source and stacks through Boon/Bane rules.</p><p><strong>Duration:</strong> Until the start of your next turn</p><p><strong>Equipment / acquisition:</strong> None.</p>",

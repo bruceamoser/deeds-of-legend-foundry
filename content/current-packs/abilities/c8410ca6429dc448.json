@@ -3,6 +3,7 @@
   "_id": "c8410ca6429dc448",
   "name": "Protection from Poison",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/decay-cleanse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Grant poison resistance 2 and immediately reduce Poisoned by 2. Apply the highest matching resistance.</p>",

@@ -3,6 +3,7 @@
   "_id": "12c721d7b80565e4",
   "name": "Anticipations I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/portents-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Read the next immediate threat. Once during the duration, gain 2 Boons to one defense you declare before rolling. The spell ends when you use that benefit.</p>",

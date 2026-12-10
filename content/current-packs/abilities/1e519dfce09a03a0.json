@@ -3,6 +3,7 @@
   "_id": "1e519dfce09a03a0",
   "name": "Ironbound Advance III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Ironbound Advance reduces attack damage by 2 instead of 1.</p>",

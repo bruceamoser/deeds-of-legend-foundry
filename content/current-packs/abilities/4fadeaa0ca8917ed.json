@@ -3,6 +3,7 @@
   "_id": "4fadeaa0ca8917ed",
   "name": "Sequester",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/seals-veil.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature or unattended object beside you; 100 coins of incense consumed</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl><p>Place it in a concealed, motionless magical sleep or stasis. It becomes Invisible and its bodily needs pause. Touching it with the token you designate, Remove Curse, or expiry awakens and reveals it. Record its HP and SP on entry; those values return unchanged.</p>",

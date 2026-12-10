@@ -3,6 +3,7 @@
   "_id": "b88806a080544f6f",
   "name": "Hobbling Aim III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>On Weak, Hobbling Aim also applies Slowed 1.</p>",

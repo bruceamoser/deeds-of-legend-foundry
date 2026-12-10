@@ -3,6 +3,7 @@
   "_id": "8097dffa46c7070b",
   "name": "Legend Lore",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/echoes-book.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent historic object or site; 25 coins of incense consumed</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Ask one question about an important event in its history. Weak reveals one truthful clue, Standard a brief accurate account, and Strong the account plus a practical lead to evidence or another witness. The DA draws from the object&#39;s real past.</p>",

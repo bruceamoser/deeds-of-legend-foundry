@@ -1,9 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtemp, cp, readFile, writeFile, rm } from "node:fs/promises";
+import { access, mkdtemp, cp, readFile, readdir, writeFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { extractPack } from "@foundryvtt/foundryvtt-cli";
 import { validatePackage } from "../scripts/validate.mjs";
 
 async function fixture(t, mutate) {
@@ -43,4 +44,41 @@ test("a syntax error in a shipped secondary module prevents distribution", async
   const root = await fixture(t, () => {});
   await writeFile(new URL("broken-sheet.mjs", root), '<section>not JavaScript</section>');
   await assert.rejects(validatePackage(root), /Command failed/);
+});
+
+test("released compendiums resolve Deeds-owned icons, portraits and token art", async t => {
+  const workspace = await mkdtemp(join(tmpdir(), "hol-pack-art-"));
+  t.after(() => rm(workspace, { recursive: true, force: true }));
+  const root = new URL("../dist/heroes-of-legend/", import.meta.url);
+  const manifest = JSON.parse(await readFile(new URL("system.json", root), "utf8"));
+  const images = new Set();
+  for (const pack of manifest.packs) {
+    assert.ok(pack.banner, `${pack.name} is missing a banner`);
+    images.add(pack.banner);
+    const extracted = join(workspace, pack.name);
+    // Opening LevelDB for extraction writes a log. Keep release inputs immutable.
+    const database = join(workspace, pack.name + "-db");
+    await cp(fileURLToPath(new URL(pack.path, root)), database, { recursive: true });
+    await extractPack(database, extracted);
+    for (const file of await readdir(extracted)) {
+      const document = JSON.parse(await readFile(join(extracted, file)));
+      if (["Item", "Actor"].includes(pack.type)) {
+        assert.ok(document.img, `${pack.name}: ${document.name} is missing an image`);
+        images.add(document.img);
+      }
+      if (pack.type === "Actor") {
+        images.add(document.prototypeToken.texture.src);
+        images.add(document.prototypeToken.ring.subject.texture);
+      }
+      if (pack.type === "JournalEntry") {
+        for (const page of document.pages ?? []) {
+          if (page.src) images.add(page.src);
+        }
+      }
+    }
+  }
+  for (const image of images) {
+    assert.match(image, /^systems\/heroes-of-legend\/[a-z0-9._\/-]+$/i);
+    await access(new URL(image.slice("systems/heroes-of-legend/".length), root));
+  }
 });

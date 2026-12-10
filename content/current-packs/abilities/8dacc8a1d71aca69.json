@@ -3,6 +3,7 @@
   "_id": "8dacc8a1d71aca69",
   "name": "Divide Their Attention I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div><div><dt>Equipment</dt><dd>Wield a melee weapon.</dd></div></dl><p>Main Action · Knowledge. Attack one visible adjacent enemy for 2/4/6 physical damage. On Standard or Strong, choose one willing ally within 3 squares. It gains 1 Boon on its next attack against that enemy before your next turn starts.</p>",

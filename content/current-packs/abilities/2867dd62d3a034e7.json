@@ -3,6 +3,7 @@
   "_id": "2867dd62d3a034e7",
   "name": "Speak with Dead",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent corpse with a recognizable head</dd></div><div><dt>Duration</dt><dd>Up to three questions</dd></div></dl><p>Call an echo of its remembered experience. Weak permits one question, Standard two, Strong three. The DA answers from what the person knew in life, in brief sensory recollections. A corpse can provide this echo once between safe overnight rests.</p>",

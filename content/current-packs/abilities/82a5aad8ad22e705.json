@@ -3,6 +3,7 @@
   "_id": "82a5aad8ad22e705",
   "name": "Dreams",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/dreams-moon.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing sleeping creature within 1 square</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Share one brief harmless dream image or soothing sensation. The sleeper later remembers it as a dream. Ordinary waking ends the exchange.</p>",

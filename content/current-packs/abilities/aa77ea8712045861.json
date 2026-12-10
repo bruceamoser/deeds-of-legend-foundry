@@ -3,6 +3,7 @@
   "_id": "aa77ea8712045861",
   "name": "Hurl II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Hurl has range 6 squares.</p>",

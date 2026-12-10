@@ -3,6 +3,7 @@
   "_id": "2ea2120e45692874",
   "name": "Deflecting Parry II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>On a Strong defense, Deflecting Parry lets you move 1 square after the attack without triggering movement reactions.</p>",

@@ -3,6 +3,7 @@
   "_id": "a7d5f7e6ca9081b7",
   "name": "Reconstruct the Scene III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Reconstruct the Scene may connect up to five related events, with 1 Boon when at least two independent sources corroborate the sequence.</p>",

@@ -3,6 +3,7 @@
   "_id": "422087ada04b6166",
   "name": "Steel across the Gap",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div></dl><p>Main Action · Agility. Jump up to 4 squares to a visible legal landing without movement reactions. At any point during the jump, throw one held weapon at up to two visible enemies within 6 squares of you and 2 squares of each other. Roll once; each takes 3/5/7 physical damage. The weapon lands beside the second target, or beside the only target if there is one.</p>",

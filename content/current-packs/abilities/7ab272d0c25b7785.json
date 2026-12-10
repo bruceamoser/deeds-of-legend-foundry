@@ -3,6 +3,7 @@
   "_id": "7ab272d0c25b7785",
   "name": "Break the Encirclement",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Once per scene, move up to 4 squares, including a horizontal jump up to 3 squares to a visible landing, without movement reactions. Prepare Battering Stroke for your next Main Action melee weapon attack this turn. After that attack, up to two willing allies within 3 squares of you may each move 2 squares without movement reactions. This grants no attack itself.</p>",

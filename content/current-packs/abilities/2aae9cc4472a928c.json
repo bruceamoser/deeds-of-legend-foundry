@@ -3,6 +3,7 @@
   "_id": "2aae9cc4472a928c",
   "name": "Passing Step III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>One square of Passing Step may cross a square occupied by a willing ally. You must end in a legal unoccupied square.</p>",

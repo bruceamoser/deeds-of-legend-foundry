@@ -3,6 +3,7 @@
   "_id": "a8326d1a440fa032",
   "name": "Dispel True",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/unraveling-spiral.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>Up to three visible ongoing spells within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Choose one shared cancellation total of 4/6/8 progress and divide it among the effects, assigning at least 1 to each. Each target is 2 plus that spell&#39;s printed SP cost. End each effect whose objective is completed.</p>",

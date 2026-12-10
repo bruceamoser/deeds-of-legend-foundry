@@ -3,6 +3,7 @@
   "_id": "2ac78b44cda3c566",
   "name": "Fire Shield",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/flame-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Wreathe yourself in protective heat. Gain cold resistance 2. A creature that damages you with an adjacent melee attack takes 2 fire damage after its attack resolves, once per attacker per round.</p>",

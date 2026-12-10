@@ -3,6 +3,7 @@
   "_id": "c278e5524f8114e3",
   "name": "Identify",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/detection-book.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent object examined throughout the ritual</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Learn 1/2/3 facts about its active magical properties, chosen from activation, charges or costs, duration, and an explicit drawback. The DA gives accurate facts available from the item&#39;s current enchantment.</p>",

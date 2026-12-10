@@ -3,6 +3,7 @@
   "_id": "b58fe06c0ccdda3e",
   "name": "Mislead",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/perception-mask.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and an illusory double within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Become Invisible while creating a visible, speaking double of yourself. A Maneuver may move the double 3 squares and choose whether you see and hear from your own position or the double’s until your next turn. Without directing it, the double stays still and repeats its last simple performance; your senses remain at your own body. Attacking ends your invisibility after resolution but leaves the double until expiry. Keep one Mislead casting active.</p>",

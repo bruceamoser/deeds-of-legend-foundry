@@ -3,6 +3,7 @@
   "_id": "c1bd826fc6667651",
   "name": "Alarm",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/seals-bell.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One doorway or 2-square-radius area beside you</dd></div><div><dt>Duration</dt><dd>8 hours</dd></div></dl><p>Name up to six guests. When another creature crosses the boundary, a chime sounds within 6 squares or you receive a mental warning while within 100 squares; choose when casting. The first warning ends the spell.</p>",

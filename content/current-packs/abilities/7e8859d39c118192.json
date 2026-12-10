@@ -3,6 +3,7 @@
   "_id": "7e8859d39c118192",
   "name": "Interpose II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Interpose reduces physical damage by 2.</p>",

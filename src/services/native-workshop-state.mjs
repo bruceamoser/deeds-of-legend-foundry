@@ -1,3 +1,4 @@
+import { conditionIcon } from "../rules/condition-icons.mjs";
 import { nativeForgeVitals } from "../rules/native-health.mjs";
 import { equipmentBonuses, resourceClamp } from "../rules/equipment-bonuses.mjs";
 import { nativeWorkshopInventoryId, nativeEquipmentHands, NATIVE_INVENTORY_PREFIX } from "../rules/native-item-identity.mjs";
@@ -523,7 +524,7 @@ function nativeConditionSources(actor,conditions) {
     const id=match?.id ?? match?._id ?? globalThis.foundry?.utils?.randomID?.() ?? crypto.randomUUID().replaceAll("-","").slice(0,16);
     const source=sources.find(source=>(source._id??source.id)===id);
     const flags={...(source?.flags??{}),[ID]:{...(source?.flags?.[ID]??{}),condition:{...condition,id},workshopConditionId:condition.id}};
-    const data={_id:id,name:`${condition.key} ${condition.rating}${condition.persistence==="starred"?"*":""}`,img:"icons/svg/aura.svg",disabled:false,statuses:[`hol.${condition.key}`],flags};
+    const data={_id:id,name:`${condition.key} ${condition.rating}${condition.persistence==="starred"?"*":""}`,img:source?.img || conditionIcon(condition.key),disabled:false,statuses:[`hol.${condition.key}`],flags};
     if(source)Object.assign(source,data);else sources.push(data);
   }
   return sources;

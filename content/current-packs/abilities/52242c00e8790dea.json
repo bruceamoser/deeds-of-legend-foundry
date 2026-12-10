@@ -3,6 +3,7 @@
   "_id": "52242c00e8790dea",
   "name": "Terms of Surrender I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Reason</dd></div></dl><p>Main Action · Reason. Offer a feasible surrender to up to three enemies who understand you. Roll once; add 1/2/3 progress to their shared objective if they share a motive, otherwise to one chosen enemy’s objective. They continue acting until an objective completes.</p>",

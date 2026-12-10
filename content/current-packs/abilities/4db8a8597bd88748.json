@@ -3,6 +3,7 @@
   "_id": "4db8a8597bd88748",
   "name": "Emergency Treatment I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div></dl><p>Main Action · Knowledge, with medical supplies. Apply Field Dressing’s current healing immediately to an adjacent patient and mark its first-aid attempt used.</p>",

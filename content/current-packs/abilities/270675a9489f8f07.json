@@ -3,6 +3,7 @@
   "_id": "270675a9489f8f07",
   "name": "Flowing Hands II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Flowing Hands deals 2/3/5 physical damage to each target.</p>",

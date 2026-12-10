@@ -1,3 +1,4 @@
+import { actorDefaultArtwork } from "../../src/rules/item-icons.mjs";
 import { creatureTokenSubjectPath } from "../creature-token-art.mjs";
 import { createHash } from "node:crypto";
 import { posix } from "node:path";
@@ -17,7 +18,7 @@ export const CREATURE_PACK_DEFINITION = Object.freeze({
 });
 export const CREATURE_AUTOMATION_LABEL =
   "Printed profile · specialty automation pending";
-export const CREATURE_FALLBACK_IMAGE = "icons/svg/mystery-man.svg";
+export const CREATURE_FALLBACK_IMAGE = actorDefaultArtwork("creature");
 
 const SOURCE_REPOSITORY = "bruceamoser/heroes-of-legend";
 const SOURCE_REPOSITORY_URL = `https://github.com/${SOURCE_REPOSITORY}`;

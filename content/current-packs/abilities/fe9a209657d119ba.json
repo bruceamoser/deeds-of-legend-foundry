@@ -3,6 +3,7 @@
   "_id": "fe9a209657d119ba",
   "name": "Alter Self",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/transformation-mask.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Choose one adaptation: gills for water breathing, webbing for swimming at normal Speed, or a changed face and voice. Keep your size and attributes. Changing the chosen adaptation requires another casting.</p>",

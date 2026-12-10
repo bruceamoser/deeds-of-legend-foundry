@@ -3,6 +3,7 @@
   "_id": "3148da6c5a3476e8",
   "name": "Mass Suggestion",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/emotion-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>Up to six creatures within 6 squares that understand you and share a motive</dd></div><div><dt>Duration</dt><dd>One social objective, up to 10 minutes</dd></div></dl><p>Propose one common course of action. Add 3/5/7 progress toward a single attainable group objective. The DA sets the concession and boundaries before casting. A later attempt needs a new relevant contribution.</p>",

@@ -3,6 +3,7 @@
   "_id": "f36bbbf9d8e81c02",
   "name": "Commune",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/portents-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One spiritual patron or source with which you have an established relationship</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Ask up to three questions answerable by yes, no or uncertain. Answers reflect that source&#39;s knowledge and may be uncertain where events or secrets exceed it. You can seek this communion once between safe overnight rests.</p>",

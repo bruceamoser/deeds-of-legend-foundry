@@ -3,6 +3,7 @@
   "_id": "8a1e9a18b97efda3",
   "name": "Animate Objects",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/animation-figure.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>Up to three unattended objects, combined Bulk at most 3, within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute, with commands</dd></div></dl><p>Animate them as one group with shared 10 HP, Speed 4, and your attributes for defenses. They occupy one square together. Give one immediate Main command to attack one adjacent target for 3/5/7 physical damage or perform a simple task. Use normal commands and the six-square tether thereafter.</p>",

@@ -3,6 +3,7 @@
   "_id": "231b11bb0e0f1e9f",
   "name": "Anatomist’s Volley",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div></dl><p>Main Action · Agility. Attack up to three enemies within 12 squares. Roll once. Each takes 3/5/8 physical damage. For a target whose vulnerable part you know from Split the Flight’s study or evidence, apply that hit ignoring up to 2 physical resistance. Apply immunity and other reductions normally.</p>",

@@ -3,6 +3,7 @@
   "_id": "0d4b8b266b8687fa",
   "name": "Shield Canopy III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Shield Canopy also gives its protected creatures 1 Boon on melee defense while they remain adjacent.</p>",

@@ -3,6 +3,7 @@
   "_id": "b4ad3ffd9a921eed",
   "name": "Patient Care II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Patient Care reduces the chosen condition by 3.</p>",

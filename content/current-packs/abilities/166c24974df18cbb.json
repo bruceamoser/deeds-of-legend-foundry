@@ -3,6 +3,7 @@
   "_id": "166c24974df18cbb",
   "name": "Staying",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/telekinesis-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Brawn</dd></div><div><dt>Range</dt><dd>One creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Sustained, up to 1 minute</dd></div><div><dt>Hold attribute</dt><dd>Knowledge</dd></div><div><dt>Escape attribute</dt><dd>Brawn</dd></div></dl><p>Invisible pressure pins the target’s movement. Apply Slowed 1/2/3. On Strong, also Slide it 1 square to a visible supported square, applying Stability. Each upkeep renews the original Slowed rating without another Slide. A conscious target may spend a Main Action to escape using the printed attributes. Escape or ending Sustain removes this casting’s Slowed.</p>",

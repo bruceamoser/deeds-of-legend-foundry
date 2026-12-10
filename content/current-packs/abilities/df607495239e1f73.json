@@ -3,6 +3,7 @@
   "_id": "df607495239e1f73",
   "name": "Read the Pattern II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>When you use Read the Pattern, you may first move 1 square. Follow the usual movement reactions.</p>",

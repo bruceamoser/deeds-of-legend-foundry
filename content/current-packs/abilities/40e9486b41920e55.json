@@ -3,6 +3,7 @@
   "_id": "40e9486b41920e55",
   "name": "Carry Them to Shore I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div></dl><p>Main Action · Brawn. Swim up to 2/3/4 squares, towing one willing or helpless adjacent creature no larger than you. The current must permit passage; the passenger moves with you.</p>",

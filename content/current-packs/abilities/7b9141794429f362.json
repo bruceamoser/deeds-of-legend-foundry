@@ -3,6 +3,7 @@
   "_id": "7b9141794429f362",
   "name": "Mending",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/shaping-forge.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended mundane item of Bulk 1 or less in your hands</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Rejoin a small clean break or tear while holding all its pieces together. Restore ordinary function to that part. For an item with HP, the DA states before casting whether this small repair is sufficient and how many HP it restores, following the repair-objective rules. Missing components and substantial reconstruction use repair projects.</p>",

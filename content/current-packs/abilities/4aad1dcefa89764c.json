@@ -3,6 +3,7 @@
   "_id": "4aad1dcefa89764c",
   "name": "Chain Lightning",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/air-bolt.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Up to four creatures within 12 squares; each within 3 squares of another target</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Lightning leaps along your chosen chain. Roll once and deal 4/6/8 lightning damage to each target. Affect each creature once.</p>",

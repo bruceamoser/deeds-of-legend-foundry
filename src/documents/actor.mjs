@@ -1,3 +1,4 @@
+import { actorArtworkUpdate } from "../rules/item-icons.mjs";
 import { ConditionPanel } from "../applications/conditions.mjs";
 import { PORTABLE_FORMAT, MAX_CHARACTER_BYTES } from "../rules/portable-character.mjs";
 import { portableActorSource } from "../services/portable-actor-import.mjs";
@@ -24,7 +25,7 @@ export class HOLActor extends foundry.documents.Actor {
     const allowed = await super._preCreate(data, options, user);
     if (allowed === false) return false;
     if (["character", "creature"].includes(this.type)) {
-      this.updateSource({"prototypeToken.actorLink": this.type === "character"});
+      this.updateSource({ ...actorArtworkUpdate(this.toObject()), "prototypeToken.actorLink": this.type === "character" });
     }
   }
 

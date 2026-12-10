@@ -3,6 +3,7 @@
   "_id": "08b76dfe63b55f13",
   "name": "Sweeping Blade III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Sweeping Blade also pushes each target 1 square directly away on Strong. Resolve collisions normally.</p>",

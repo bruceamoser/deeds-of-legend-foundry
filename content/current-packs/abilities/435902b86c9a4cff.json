@@ -3,6 +3,7 @@
   "_id": "435902b86c9a4cff",
   "name": "Contingency",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and one known Main Action spell costing at most 2 SP</dd></div><div><dt>Duration</dt><dd>24 hours or until triggered</dd></div></dl><p>Pay the chosen spell&#39;s SP in addition to this ritual. Name a visible or bodily trigger and legal self-directed effect. When triggered while conscious, spend your Reaction to release that spell on yourself. You may keep one Contingency; casting another replaces the earlier preparation.</p>",

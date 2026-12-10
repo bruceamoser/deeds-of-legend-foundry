@@ -3,6 +3,7 @@
   "_id": "3353531abf1d08f3",
   "name": "Open the Circle",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Target / range / shape</dt><dd>Self and willing allies within 2 squares when used.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Duration</dt><dd>Until the start of your next turn.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand for casting.</dd></div><div><dt>Frequency</dt><dd>A new ward replaces your previous ward.</dd></div></dl><p>Each recipient gains 1 Boon to defenses against spells until the start of your next turn. During that time, each recipient gains Stability 2.</p><p>This is a spell costing 0 SP. If you also know Study the Pattern or Reading the Weave, you can communicate facts already learned with either while creating the ward; others learn exactly the facts you know.</p>",

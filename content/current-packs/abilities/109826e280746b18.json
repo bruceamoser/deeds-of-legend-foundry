@@ -3,6 +3,7 @@
   "_id": "109826e280746b18",
   "name": "Hold the Moment III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Hold the Moment also reduces temporary Burning or Freezing by 2 after the death roll if you have appropriate water or insulating supplies.</p>",

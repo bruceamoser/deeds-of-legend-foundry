@@ -3,6 +3,7 @@
   "_id": "b3a910e9faa44fe5",
   "name": "A Camp without a Trace III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>A Camp without a Trace’s ordinary shelter accommodates six people, and concealment attempts take 15 minutes instead of 30.</p>",

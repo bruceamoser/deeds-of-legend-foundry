@@ -3,6 +3,7 @@
   "_id": "837d64d5f30007f6",
   "name": "Hold the Company Together",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Once per scene, up to four willing allies within 6 squares who perceive and understand you reduce Frightened and Dazed by 2 each, gain 1 Boon on their next defense before your next turn starts, and may move 2 squares toward you without movement reactions. This grants no additional actions or Reactions. No roll.</p>",

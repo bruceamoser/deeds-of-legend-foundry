@@ -3,6 +3,7 @@
   "_id": "01d83874941a8d2b",
   "name": "Make the Case I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Reason</dd></div></dl><p>Main Action · Reason for a brief appeal, or one exchange for a longer discussion. Present a credible argument or offer to someone who understands you; add 1/2/3 progress toward the social objective established by the DA.</p>",

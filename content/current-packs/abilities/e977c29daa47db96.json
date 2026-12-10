@@ -3,6 +3,7 @@
   "_id": "e977c29daa47db96",
   "name": "Rally the Line II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Rally the Line can affect four allies.</p>",

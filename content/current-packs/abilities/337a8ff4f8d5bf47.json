@@ -3,6 +3,7 @@
   "_id": "337a8ff4f8d5bf47",
   "name": "Suggestion",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/emotion-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares that understands your words</dd></div><div><dt>Duration</dt><dd>One social objective, up to 10 minutes</dd></div></dl><p>Frame a specific, feasible course of action that appeals to the target. Add 2/3/4 progress toward the DA&#39;s stated persuasion objective. Each further casting needs a new relevant reason or changed circumstance, following social progress rules.</p>",

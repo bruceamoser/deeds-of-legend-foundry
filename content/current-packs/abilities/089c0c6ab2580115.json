@@ -3,6 +3,7 @@
   "_id": "089c0c6ab2580115",
   "name": "Predict the Motion",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/mind.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None</dd></div><div><dt>Target / range / shape</dt><dd>One visible foe within 5 squares.</dd></div><div><dt>Duration</dt><dd>Until the start of your next turn.</dd></div><div><dt>Equipment / acquisition</dt><dd>None.</dd></div></dl><p>Study the foe. Until the start of your next turn, your next weapon attack against it may use Knowledge instead of its ordinary attribute. Use that attack’s actual range, weapon requirements, damage and effects. While this study lasts, you may also use Knowledge instead of Brawn or Agility to defend against that foe’s attacks; other defense attributes remain unchanged. You may study once on your turn; a new study replaces the previous one.</p>",

@@ -3,6 +3,7 @@
   "_id": "ffd1afcb036e2c89",
   "name": "Save the Work I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. When a visible component fails during a nonmagical project within reach, use a free hand and suitable tools to preserve one recoverable component or batch of ingredients from that failure. It grants no progress and does not prevent other consequences. Once per project between safe overnight rests; the DA identifies what can physically be caught or secured.</p>",

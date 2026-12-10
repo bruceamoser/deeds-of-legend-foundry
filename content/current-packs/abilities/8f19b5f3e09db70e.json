@@ -3,6 +3,7 @@
   "_id": "8f19b5f3e09db70e",
   "name": "Weapon I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-blade.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One weapon beside you; 25 coins of enchanting oil consumed</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>The weapon&#39;s damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one Weapon I enchantment at a time.</p>",

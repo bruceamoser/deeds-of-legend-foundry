@@ -3,6 +3,7 @@
   "_id": "b034f6aeecca7640",
   "name": "Read the Trail II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Read the Trail adds 1/3/4 progress.</p>",

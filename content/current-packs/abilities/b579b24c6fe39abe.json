@@ -3,6 +3,7 @@
   "_id": "b579b24c6fe39abe",
   "name": "Meld Wall",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/shaping-wall.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Two adjacent ordinary stone surfaces, each up to 4 squares in area</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Join them into one sound wall or floor, or separate them along one clean seam. Supply adequate support and matching stone. The resulting structure has the strength and vulnerabilities of ordinary masonry.</p>",

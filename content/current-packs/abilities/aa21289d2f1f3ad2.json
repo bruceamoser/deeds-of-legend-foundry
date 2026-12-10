@@ -3,6 +3,7 @@
   "_id": "aa21289d2f1f3ad2",
   "name": "Divide Their Attention III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a melee weapon.</dd></div></dl><p>On Strong, Divide Their Attention may grant its Boon to two willing allies within range.</p>",

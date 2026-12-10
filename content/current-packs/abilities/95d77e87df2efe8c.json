@@ -3,6 +3,7 @@
   "_id": "95d77e87df2efe8c",
   "name": "Catch the Click I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. When you see a nonmagical trap begin to trigger, warn one creature within 3 squares that can perceive you before its defense or avoidance roll; that roll gains 1 Boon. Once per triggering event. You can also inspect a suspected reachable trap for 1 minute, rolling Reason for 1/2/3 progress to identify its trigger and danger.</p>",

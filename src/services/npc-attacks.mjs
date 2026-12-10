@@ -4,6 +4,8 @@ import { renderMarkdown } from "../rules/authored-markdown.mjs";
 import { printedCreatureDamageType } from "../rules/creature-actions.mjs";
 import { creatureActionSignature, numericCreatureAction } from "../rules/numeric-creature-actions.mjs";
 import { declareAction, continueAction, isHelpless } from "../rules/actions.mjs";
+import { assertEditableCreature, creatureSpellReference } from "./creature-spells.mjs";
+import { safeReferenceHTML } from "./reference-play.mjs";
 import { actionConditions } from "./turn-budget.mjs";
 import {
   createActionMessage,
@@ -94,7 +96,32 @@ export async function declareCreatureAction(actor, actionId) {
     source: actor.getFlag(ID, "source") ?? null,
     sourceCommit: actor.getFlag(ID, "sourceCommit") ?? null,
   };
-  const paidDeclaration = spCost ? { reference, signature: creatureActionSignature(action) } : null;
+  return postCreatureAction(actor, reference, creatureActionSignature(action));
+}
+
+/** The DA uses the printed spell rules and the creature's own reserve. */
+export async function declareCreatureSpell(actor, itemId, selectedCost) {
+  assertSpActor(actor);
+  if (!game.user.isGM) throw new Error("The DA declares creature and NPC spells.");
+  const spell = creatureSpellReference(actor.items.get(itemId));
+  if (!spell) throw new Error("This spell is unavailable.");
+  const spCost = selectedCost ?? (spell.costOptions.length === 1 ? spell.costOptions[0] : null);
+  if (spell.costOptions.length ? !spell.costOptions.includes(spCost) : spCost !== null)
+    throw new Error("Choose a listed SP cost for this spell.");
+  if (isHelpless(actionConditions(actor)))
+    throw new Error("The creature cannot cast a spell.");
+  if (spCost > 0) {
+    if (actor.system.sp.value < spCost) throw new Error(`This spell requires ${spCost} SP.`);
+    await ensureAuthorityReady({ shared: true, coordinated: true });
+  }
+  return postCreatureAction(actor, {
+    ...spell, spCost, actorUuid: actor.uuid, attackerName: actor.name,
+    costLabel: spCost === null ? "Apply the printed spell costs and procedure." : `${spCost} SP`,
+  }, JSON.stringify(spell));
+}
+
+async function postCreatureAction(actor, reference, signature) {
+  const paidDeclaration = reference.spCost ? { reference, signature } : null;
   const content = await renderCreatureAction(reference, actor.img, paidDeclaration && "pending");
   return ChatMessage.create({
     content,
@@ -123,20 +150,21 @@ function renderCreatureAction(reference, portrait, payment) {
       awaitingPayment: payment === "pending",
       interrupted: payment === "interrupted",
       portrait,
-      categoryLabel: {
+      categoryLabel: reference.timing ?? (reference.spellItemId ? "Spell" : {
         main: "Main Action",
         maneuver: "Maneuver",
         reaction: "Reaction",
-      }[reference.category],
-      referenceHTML: renderMarkdown(reference.referenceMarkdown),
+      }[reference.category]),
+      referenceHTML: reference.spellItemId
+        ? reference.description && safeReferenceHTML(reference.description)
+        : renderMarkdown(reference.referenceMarkdown),
     },
   );
 }
 
 function assertSpActor(actor) {
-  if (actor?.type !== "creature" || isSummon(actor) || !actor.id || actor.pack ||
-      !actor.testUserPermission(game.user, "OWNER"))
-    throw new Error("Choose a saved, editable creature to use SP.");
+  assertEditableCreature(actor);
+  if (isSummon(actor)) throw new Error("Use the summon workflow for this creature.");
 }
 
 export async function settlePaidCreatureAction(messageId, interrupted = false) {
@@ -203,11 +231,17 @@ async function applyCreatureSpChange(request) {
   const content = await renderCreatureAction(reference, actor?.img);
   if (!receipt) {
     assertSpActor(actor);
-    const action = actor.system.actions.entries.find(entry => entry.id === reference.actionId);
-    const cost = action?.spCost;
-    if (!Number.isSafeInteger(cost) || cost <= 0 || cost !== reference.spCost ||
-        creatureActionSignature(action) !== declaration.signature ||
-        (actor.getFlag(ID, "sourceCommit") ?? null) !== reference.sourceCommit)
+    const action = reference.spellItemId
+      ? creatureSpellReference(actor.items.get(reference.spellItemId))
+      : actor.system.actions.entries.find(entry => entry.id === reference.actionId);
+    const cost = reference.spellItemId && action?.costOptions.includes(reference.spCost)
+      ? reference.spCost
+      : action?.spCost;
+    const matches = reference.spellItemId
+      ? JSON.stringify(action) === declaration.signature
+      : action && creatureActionSignature(action) === declaration.signature &&
+        (actor.getFlag(ID, "sourceCommit") ?? null) === reference.sourceCommit;
+    if (!Number.isSafeInteger(cost) || cost <= 0 || cost !== reference.spCost || !matches)
       throw new Error("The creature action changed. Interrupt the declaration and declare it again.");
     if (isHelpless(actionConditions(actor)))
       throw new Error("The creature cannot act. Interrupt the declaration.");

@@ -3,6 +3,7 @@
   "_id": "1e842be042d6f9bf",
   "name": "Recovery I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spell.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>1 uninterrupted hour of safe rest, meditation or quiet leisure. Once between safe overnight rests, recover 1 SP. You can spend this hour during a Brief Rest and add this SP to what the rest restores.</p>",

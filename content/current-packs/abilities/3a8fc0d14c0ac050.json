@@ -3,6 +3,7 @@
   "_id": "3a8fc0d14c0ac050",
   "name": "Flesh to Stone",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/earth-figure.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Until the end of your next turn; conditions then decay normally</dd></div></dl><p>Stone creeps across the target. Apply Slowed 2/3/4. On Standard or Strong, also apply Paralyzed 1. If the target is still Slowed by your previous casting, Standard or Strong also makes it Petrified for 1 minute. Remove Curse, Greater Restoration or the caster&#39;s Maneuver ends that petrification.</p>",

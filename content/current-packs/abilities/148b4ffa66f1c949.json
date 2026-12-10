@@ -3,6 +3,7 @@
   "_id": "148b4ffa66f1c949",
   "name": "Weather the Storm III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Weather the Storm reduces later physical attack damage by 2 instead of 1.</p>",

@@ -3,6 +3,7 @@
   "_id": "302237f017d3e167",
   "name": "Strip the Grip I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Main Action · Agility. Attack an adjacent enemy holding a weapon for 1/3/4 physical damage. On Standard or Strong, choose one of its held weapons. It drops that weapon in its square if it can release it. If it cannot release the weapon, its next attack with it before your next turn starts takes 1 Bane.</p>",

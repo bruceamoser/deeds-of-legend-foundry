@@ -3,6 +3,7 @@
   "_id": "00a0d1ddd4976eae",
   "name": "Surrender the Steel",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Main Action · Agility. Once per scene, attack an adjacent enemy holding a weapon for 2/4/6 physical damage. On Standard or Strong it drops one held weapon of your choice if it can release it. Move the dropped weapon up to 2 squares along a clear route to an unoccupied square. On Strong, you may instead guide it up to 2 squares along a clear route into your free hand. On Standard or Strong, if the target cannot release the weapon, it takes 2 Banes on its next attack with that weapon before your next turn starts.</p>",

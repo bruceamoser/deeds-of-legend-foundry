@@ -3,6 +3,7 @@
   "_id": "052a05db09cb9800",
   "name": "Heroism",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/emotion-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Bolster its courage. Reduce Frightened by 2 immediately and grant 1 Boon to rolls made while confronting a visible source of fear.</p>",

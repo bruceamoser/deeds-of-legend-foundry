@@ -3,6 +3,7 @@
   "_id": "804e45f1d40d0dcc",
   "name": "Shatter",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/telekinesis-fracture.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Every creature and unattended fragile object in a 1-square-radius burst within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Sound a sharp resonant crack. Deal 3/5/7 force damage. Ordinary unattended glass or brittle pottery in the burst shatters; sturdier structures use their HP or a DA-set demolition objective.</p>",

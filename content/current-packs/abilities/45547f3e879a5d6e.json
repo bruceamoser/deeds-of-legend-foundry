@@ -3,6 +3,7 @@
   "_id": "45547f3e879a5d6e",
   "name": "Ready the Remedy II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>After Ready the Remedy administers a prepared dose, also reduce the patient’s temporary Bleeding by 1 with suitable bandaging.</p>",

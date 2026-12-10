@@ -3,6 +3,7 @@
   "_id": "5c1ee66bc8f61696",
   "name": "Vision Location",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/echoes-path.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One object held; its former location within 10 kilometers</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>See the surroundings where the object spent the longest uninterrupted time during the last month. Learn the direction and approximate distance from your present location if that place lies within range.</p>",

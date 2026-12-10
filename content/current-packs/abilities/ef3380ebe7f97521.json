@@ -3,6 +3,7 @@
   "_id": "ef3380ebe7f97521",
   "name": "Thaumaturgy",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/binding-spark.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self or one unattended feature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Magnify your voice to carry across a hall, make a small flame flicker, or cause one unlocked door to creak. Choose one harmless display when casting.</p>",

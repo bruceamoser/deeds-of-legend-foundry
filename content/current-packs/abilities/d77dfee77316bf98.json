@@ -3,6 +3,7 @@
   "_id": "d77dfee77316bf98",
   "name": "Rechanneling",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/channeling-fracture.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction · when a visible spell transfers SP between creatures</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>The transfer and a replacement recipient within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Add 3/5/7 cancellation progress against the transfer, target 2 plus its casting SP cost. At completion, redirect its stated transferred amount to the replacement recipient, limited by the original donor&#39;s available SP and the new recipient&#39;s missing SP. Otherwise the original transfer resolves. Pay your own casting cost separately.</p>",

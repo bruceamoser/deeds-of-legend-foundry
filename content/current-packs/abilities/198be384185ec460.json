@@ -3,6 +3,7 @@
   "_id": "198be384185ec460",
   "name": "Gust of Wind",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/air-cone.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Brawn</dd></div><div><dt>Range</dt><dd>Every creature along a straight 6-square line from you</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Drive a powerful gust along the line. Push each affected creature 1/2/3 squares away from you and disperse ordinary smoke or fog in the line. Stability applies to the push.</p>",

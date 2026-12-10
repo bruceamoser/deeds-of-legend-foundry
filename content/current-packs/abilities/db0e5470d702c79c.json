@@ -3,6 +3,7 @@
   "_id": "db0e5470d702c79c",
   "name": "Clear the Way III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Clear the Way can instead cue the ally for a chosen noncombat task. Its next roll for that task gains the Boon during the exchange or work interval. Outside combat, contribute this aid or your own roll to the objective during that interval.</p>",

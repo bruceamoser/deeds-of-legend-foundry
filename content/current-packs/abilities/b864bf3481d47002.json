@@ -3,6 +3,7 @@
   "_id": "b864bf3481d47002",
   "name": "Counterexample I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. Before a listener within 6 squares rolls to assess a claim, ask a question or talk through the claim with them. If the listener understands you, give that roll 1 Boon. Once per distinct claim. No roll of your own.</p>",

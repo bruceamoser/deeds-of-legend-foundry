@@ -3,6 +3,7 @@
   "_id": "4b921d35e926cd62",
   "name": "Stand Like Stone III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Stand Like Stone can protect two willing adjacent allies, and gives each Stability 2 while adjacent.</p>",

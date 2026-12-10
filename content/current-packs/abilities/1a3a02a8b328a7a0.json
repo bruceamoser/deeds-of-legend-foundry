@@ -3,6 +3,7 @@
   "_id": "1a3a02a8b328a7a0",
   "name": "Hold the Moment I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. When a living patient within 2 squares is about to make a death roll, move up to 2 squares to reach it without movement reactions and use a free hand to grant that roll 2 Boons. After the roll, reduce its Bleeding by 2 with suitable bandaging. This spends one Reaction and does not grant another death roll.</p>",

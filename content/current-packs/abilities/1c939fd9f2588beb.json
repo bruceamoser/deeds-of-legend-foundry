@@ -3,6 +3,7 @@
   "_id": "1c939fd9f2588beb",
   "name": "Heal",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/restoration-heal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One living creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Flood the recipient with restorative power. Restore 8/12/16 HP after Life resistance and reduce both Bleeding and Poisoned by 2.</p>",

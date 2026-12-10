@@ -3,6 +3,7 @@
   "_id": "3f1a5f27868278a4",
   "name": "Passwall",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-wall.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent ordinary wall up to 2 squares thick</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Open a passage 1 square wide and 2 high through wood, earth or stone. At expiry, creatures inside move to the nearest open end before the material returns. The opening preserves the surrounding structure&#39;s ordinary support.</p>",

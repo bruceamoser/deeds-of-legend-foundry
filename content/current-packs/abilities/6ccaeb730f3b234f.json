@@ -3,6 +3,7 @@
   "_id": "6ccaeb730f3b234f",
   "name": "Cracks Call",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/earth-fracture.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One visible unoccupied 2-square section of stone within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Split ordinary stone along an existing weakness. Add 2/4/6 progress toward a DA-set demolition objective declared before casting. Creatures supported by collapsing stone may use their normal falling responses. Magical barriers use their own removal procedures.</p>",

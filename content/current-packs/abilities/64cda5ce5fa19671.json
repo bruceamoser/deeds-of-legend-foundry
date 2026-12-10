@@ -3,6 +3,7 @@
   "_id": "64cda5ce5fa19671",
   "name": "Prevent Catastrophe",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. Once per scene, when an observed nonmagical structure or mechanism within reach begins to collapse, jam or burst, use tools and a suitable support to hold it for one round before its failure resolves. It must be no larger than a doorway, wagon or 2-square section of a larger structure. Creatures have time to escape or repair it; unresolved failure occurs at the end of your next turn. Attacks, magic and continued damage resolve normally and can destroy the support sooner. No roll; the support must physically bear the load.</p>",

@@ -3,6 +3,7 @@
   "_id": "2403f1f1b6bf8ac0",
   "name": "Sanctuary",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/sanctuary-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Give the recipient 1 Boon to defenses while it attends to healing, movement or other peaceful actions. Its first attack or harmful spell ends the ward after that action resolves.</p>",

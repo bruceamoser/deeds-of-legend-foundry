@@ -3,6 +3,7 @@
   "_id": "4f7e953a67bbfb7c",
   "name": "Aid",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/hands.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>One adjacent ally</dd></div><div><dt>Duration</dt><dd>Until the start of your next turn, or until the aided roll is made.</dd></div></dl><p><strong>Action:</strong> Maneuver · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> One adjacent ally</p><p>Plausibly assist a declared task. The ally gains 1 Boon to that task’s next roll before the start of your next turn. Outside combat, contribute Aid or your own group roll, not both.</p><p><strong>Duration:</strong> Until the start of your next turn, or until the aided roll is made.</p><p><strong>Equipment / acquisition:</strong> None.</p>",

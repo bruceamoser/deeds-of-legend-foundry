@@ -3,6 +3,7 @@
   "_id": "1e77ecc57719c7c3",
   "name": "Ordered Mind II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spell.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Increase maximum SP by another 3; this path now grants +13 maximum SP.</p>",

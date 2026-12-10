@@ -3,6 +3,7 @@
   "_id": "e10f367488cd453d",
   "name": "Origins",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/echoes-book.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended object held in your hands</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Sense its principal ordinary material and whether it was grown, shaped, mined or assembled. This gives a useful starting point for further investigation.</p>",

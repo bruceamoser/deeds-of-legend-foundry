@@ -3,6 +3,7 @@
   "_id": "dcd3bd10c833e200",
   "name": "Dimension Door",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and one adjacent willing creature; a visible destination within 8 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Step together through a brief doorway. Arrive in unoccupied supported squares beside the destination with carried gear. If the destination lacks room, remain at your origin and receive a clear impression of the obstruction.</p>",

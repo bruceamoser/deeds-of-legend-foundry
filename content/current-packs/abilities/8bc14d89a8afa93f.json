@@ -3,6 +3,7 @@
   "_id": "8bc14d89a8afa93f",
   "name": "Plant Growth",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/growth-leaf.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>A 6-by-6-square patch of existing ordinary vegetation within 6 squares</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>Existing plants immediately swell into dense, tangled growth, making the affected squares difficult terrain. Use the normal difficult-terrain movement costs, including when crawling. Choose any squares to leave clear when casting, including paths through the growth. Creatures already there remain in place and can act normally. The growth lasts 24 hours without Sustain.</p>",

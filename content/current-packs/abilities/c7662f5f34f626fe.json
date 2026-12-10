@@ -3,6 +3,7 @@
   "_id": "c7662f5f34f626fe",
   "name": "Survey the Ground I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Reason</dd></div></dl><p>Maneuver · Reason. Study one visible approach within 6 squares; add 1/2/3 progress toward identifying its usable footing and visible hazards. Surveying a whole site takes 10 minutes per attempt instead. Concealed threats require evidence to discover.</p>",

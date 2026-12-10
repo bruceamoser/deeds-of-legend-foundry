@@ -3,6 +3,7 @@
   "_id": "ea06b4f96fead188",
   "name": "Steady Voice II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Steady Voice reduces Frightened by 2.</p>",

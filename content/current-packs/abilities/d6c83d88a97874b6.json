@@ -3,6 +3,7 @@
   "_id": "d6c83d88a97874b6",
   "name": "Unlocking Ways",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/shaping-lock.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent mundane lock</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Guide its mechanism with invisible tools. Add 1/2/3 progress toward the lock&#39;s DA-set opening objective. The spell supplies delicate manipulation; an explicit magical seal uses its named remedy.</p>",

@@ -3,6 +3,7 @@
   "_id": "eea6d7ff19a63d46",
   "name": "Teleport",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and up to five willing adjacent creatures; a personally visited place within 100 kilometers</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Travel with carried gear to the remembered place. Arrive in safe open squares within 3 squares of it. If that space is unavailable, remain at your origin and learn that the destination is obstructed.</p>",

@@ -3,6 +3,7 @@
   "_id": "06ec291a7189f9a4",
   "name": "Mind Scan",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/thought-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One willing adjacent creature throughout the ritual</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Search one area of its remembered experience together. Add 2/4/6 progress toward a DA-set recollection objective. The subject chooses which memories to explore and can halt the ritual.</p>",

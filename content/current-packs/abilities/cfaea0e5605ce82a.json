@@ -3,6 +3,7 @@
   "_id": "cfaea0e5605ce82a",
   "name": "Protection from Energy",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/protection-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Choose fire, cold, lightning or poison. Grant resistance 2 to that type for the duration, using the highest matching resistance.</p>",

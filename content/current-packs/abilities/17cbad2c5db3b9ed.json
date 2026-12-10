@@ -3,6 +3,7 @@
   "_id": "17cbad2c5db3b9ed",
   "name": "Arcane Lock",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/seals-lock.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent closed door or container</dd></div><div><dt>Duration</dt><dd>8 hours</dd></div></dl><p>Add magical fastening. An ordinary opening objective increases by 3 progress. Name up to six creatures who may operate it normally. Knock ends the magical fastening automatically. Completing a cancellation objective also ends it. Physical locks remain in place.</p>",

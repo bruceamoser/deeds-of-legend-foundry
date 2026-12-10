@@ -3,6 +3,7 @@
   "_id": "72ead63f800815b7",
   "name": "Goodberry",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/growth-vessel.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Up to six ordinary berries held by you</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>Use a Maneuver and a free hand to eat one enchanted berry, restoring 1 HP and receiving nourishment for one meal. You may instead feed it to an adjacent willing living creature; use the recipient and Reaction rules of Use a Healing Potion. The berry is consumed, with no inventory die roll. Apply the normal magical-healing rules. Each berry keeps its magic for 24 hours after the ritual and retains its ordinary Bulk.</p>",

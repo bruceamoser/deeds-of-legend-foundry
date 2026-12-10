@@ -3,6 +3,7 @@
   "_id": "9f933a5fab8315fa",
   "name": "Trail Workshop I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div></dl><p>Passive. Learn two recipes from Bound Torches, Fletched Ammunition, Travel Food, Twisted Cord and Wooden Brace. With tools and ingredients, work at the recipe’s interval and roll Knowledge for 1/2/3 progress or inventory steps; its output cap applies. You may also build a brace, barricade or shelter with structural materials: 1 hour and Knowledge for 1/2/3 progress toward the DA’s construction objective.</p>",

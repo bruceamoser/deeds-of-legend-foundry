@@ -3,6 +3,7 @@
   "_id": "ffaa56511cf8c6e9",
   "name": "Carry Them to Shore II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Carry Them to Shore swims 3/4/5 squares.</p>",

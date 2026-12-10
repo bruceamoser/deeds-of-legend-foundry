@@ -3,6 +3,7 @@
   "_id": "1944aa69d7064c03",
   "name": "Patient Care I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. With suitable water, blankets or other supplies and a free hand, reduce temporary Burning or Freezing on one adjacent patient by 2, minimum 0. No roll, HP restoration or first-aid attempt.</p>",

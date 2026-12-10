@@ -3,6 +3,7 @@
   "_id": "98ec78ee35a259bb",
   "name": "Programmed Illusion",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/perception-image.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One fixed 6-by-6-square space within reach</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl><p>Prepare a moving illusion with sound, scent and harmless temperature, performing a sequence lasting up to 5 minutes. Set one visible or audible trigger within 12 squares when casting. A matching event begins the performance; after it finishes, the illusion waits 10 minutes before it can trigger again. The scene stays within its prepared area and follows the same recorded sequence each time. Physical interaction reveals its insubstantial nature; observers may examine it using the shared illusion procedure. Keep one Programmed Illusion active; casting another ends the first.</p>",

@@ -3,6 +3,7 @@
   "_id": "3e86a7ae358e3ac2",
   "name": "Secret Chest",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/seals-vessel.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent chest holding up to 12 Bulk; 25 coins of incense consumed</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>Hide the chest and its contents in a private folded space. While beside its original location, use a Main Action to return it there. At expiry it returns automatically to the nearest open space. Living creatures remain outside; keep one Secret Chest at a time.</p>",

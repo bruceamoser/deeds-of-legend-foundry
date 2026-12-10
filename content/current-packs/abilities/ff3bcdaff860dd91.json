@@ -3,6 +3,7 @@
   "_id": "ff3bcdaff860dd91",
   "name": "Darkvision",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/transformation-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Give the recipient darkvision to 12 squares. It sees shapes in ordinary darkness; colors appear as shades of gray. Magical darkness follows its own visibility rules.</p>",

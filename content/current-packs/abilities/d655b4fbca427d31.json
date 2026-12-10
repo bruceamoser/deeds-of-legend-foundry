@@ -3,6 +3,7 @@
   "_id": "d655b4fbca427d31",
   "name": "Contagion",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/decay-vessel.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One adjacent living creature</dd></div><div><dt>Duration</dt><dd>10 minutes or until treated</dd></div></dl><p>Inflict Poisoned 1/2/3*. This magical sickness persists at that rating until you end it with a Maneuver, Lesser Restoration treats it, or a successful 10-minute Knowledge treatment reaches 3 progress at 1/2/3 per attempt. It fades after 10 minutes in any case.</p>",

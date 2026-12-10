@@ -3,6 +3,7 @@
   "_id": "14def559e816dfe5",
   "name": "Turn the Trap III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Turn the Trap can guide two willing adjacent creatures 1 square each before resolution, with separate legal destinations. Reaction: before your defense against an adjacent sighted attacker, scatter carried sand or grit with a free hand to gain 1 Boon on that defense. Consume the handful; once per attacker per scene. This grants no blindness condition and does not work on a creature that does not rely on sight.</p>",

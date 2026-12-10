@@ -3,6 +3,7 @@
   "_id": "b016ae5d6f7583ca",
   "name": "Watchful Shot III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Watchful Shot deals 1/2/4 physical damage. It can also respond when a visible enemy finishes forced movement within range.</p>",

@@ -3,6 +3,7 @@
   "_id": "efa1919840c1d108",
   "name": "Steady Aim",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None (no roll)</dd></div><div><dt>Target / range / shape</dt><dd>Self; one visible creature.</dd></div><div><dt>Duration</dt><dd>Until you move.</dd></div><div><dt>Equipment / acquisition</dt><dd>A ranged weapon and ammunition.</dd></div></dl><p>Aim at one visible creature. Until you move, you gain 1 Boon to all attacks you make against that creature and ignore partial cover from it.</p><p>The benefit ends when you aim at another target or the scene ends. You must still perceive your target to attack it.</p>",

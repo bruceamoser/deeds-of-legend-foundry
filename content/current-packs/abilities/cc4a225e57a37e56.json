@@ -3,6 +3,7 @@
   "_id": "cc4a225e57a37e56",
   "name": "Enlarge/Reduce — Objects",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/shaping-figure.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended nonmagical object of Bulk 2 or less within 6 squares</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Double or halve its dimensions and Bulk, rounding Bulk up with a minimum of 1. Its material and function remain ordinary. It returns to original size at expiry; allow enough space for either size when casting.</p>",

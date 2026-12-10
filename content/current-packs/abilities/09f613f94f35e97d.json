@@ -3,6 +3,7 @@
   "_id": "09f613f94f35e97d",
   "name": "Field Dressing II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Field Dressing’s first aid restores 4/6/8 HP; its immediate bandaging reduces Bleeding by 3.</p>",

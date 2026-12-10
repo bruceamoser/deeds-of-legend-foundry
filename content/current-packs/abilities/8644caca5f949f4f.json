@@ -3,6 +3,7 @@
   "_id": "8644caca5f949f4f",
   "name": "Beast Speech",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/growth-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Target / range / shape</dt><dd>Self.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Duration</dt><dd>The scene.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand for casting.</dd></div><div><dt>Frequency</dt><dd>Once per scene.</dd></div></dl><p>For the scene, you can speak with animals. You can ask questions and understand their replies, limited by what the animal has experienced and can understand. You gain 1 Boon to all rolls interacting with animals you are speaking with. This does not make an animal friendly or obedient, and does not compel it to act against its nature.</p><p>This is a spell costing 0 SP. Animals retain their motives and agency. A companion acquired through play uses its actual profile.</p>",

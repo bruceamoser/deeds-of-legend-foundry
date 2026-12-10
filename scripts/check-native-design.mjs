@@ -75,7 +75,7 @@ try {
     const ability = catalogs.choices.find(r=>r.id===recipe.permissions[0]);
     const equipment = catalogs.inventory.equipment.find(r=>r.inventoryDie && !r.specialOrder);
     const items = await actor.createEmbeddedDocuments("Item",[abilityItemSource(ability,{sourceCommit:catalogs.commit}),equipmentItemSource(equipment,{sourceCommit:catalogs.commit,quantity:1,inventoryDie:0})]);
-    if (items.some(item => !(item.img.startsWith(`systems/${ID}/assets/marks/`) || (item.img.startsWith("icons/") && item.img.endsWith(".webp"))) || item.img.includes("item-bag"))) throw new Error("Catalog Items retained generic artwork");
+    if (items.some(item => !item.img.startsWith(`systems/${ID}/`) || item.img.includes("item-bag"))) throw new Error("Catalog Items retained generic artwork");
     const artProbes = await actor.createEmbeddedDocuments("Item", [
       {name:"Default artwork probe",type:"equipment",system:{catalogId:"item-water-flask"}},
       {name:"Chosen artwork probe",type:"equipment",img:`systems/${ID}/assets/icons/mask.svg`,system:{catalogId:"item-water-flask"}}

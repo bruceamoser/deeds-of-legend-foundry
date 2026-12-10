@@ -3,6 +3,7 @@
   "_id": "ae06539f6744aee4",
   "name": "Strip the Grip III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>You may move the weapon Strip the Grip dislodges into a legal unoccupied square adjacent to the target instead.</p>",

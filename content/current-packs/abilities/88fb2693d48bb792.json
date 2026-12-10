@@ -3,6 +3,7 @@
   "_id": "88fb2693d48bb792",
   "name": "Patient Care III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Patient Care treats two adjacent patients with supplies for both.</p>",

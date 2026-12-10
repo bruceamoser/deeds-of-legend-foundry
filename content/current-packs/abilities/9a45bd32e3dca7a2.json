@@ -3,6 +3,7 @@
   "_id": "9a45bd32e3dca7a2",
   "name": "Nightsight",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/farseeing-moon.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>See clearly in dim light within 6 squares. In complete darkness, perceive only shapes already illuminated by a light source.</p>",

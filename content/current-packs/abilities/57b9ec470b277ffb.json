@@ -3,6 +3,7 @@
   "_id": "57b9ec470b277ffb",
   "name": "Earthwall",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/earth-wall.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Three connected unoccupied ground squares within 6 squares</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Raise a bank of packed earth 1 square high. It provides cover and costs 2 movement to climb. Each bank square has 6 HP and physical resistance 1.</p>",

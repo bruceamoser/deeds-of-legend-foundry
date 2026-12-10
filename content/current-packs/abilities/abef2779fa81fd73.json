@@ -3,6 +3,7 @@
   "_id": "abef2779fa81fd73",
   "name": "Death Ward",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/protection-pulse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 hour or until triggered</dd></div></dl><p>The first time damage would reduce the recipient from positive HP to 0, leave it at 1 HP and end the ward. A creature can benefit from Death Ward once between safe overnight rests. Record that use when it triggers.</p>",

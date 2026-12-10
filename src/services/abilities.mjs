@@ -8,6 +8,7 @@ import {abilityRollConfiguration,abilityCatalogRecord} from '../rules/ability-ro
 import {loadWorkshopCatalogs} from './catalog.mjs';
 import {isShieldEquipment} from '../rules/equipment-identity.mjs';
 import {incomingAttackContext} from './roll-preparation.mjs';
+import {isCreatureSpell,useCreatureSpell} from './creature-spells.mjs';
 const ID='heroes-of-legend';
 /** Explicit adapters for the unchanged current universal actions. All other
  * current abilities remain native rolls/references, never historical handlers. */
@@ -41,6 +42,10 @@ function encounterActionTracking(actor,tokenUuid) {
 export async function activateOwnedAbility(item,{rangedWeaponItemId=null,weaponItemId=null,weaponAttackOnly=false}={}) {
  assertCurrentGameplayActor(item.actor);
  if(!item.actor?.testUserPermission?.(game.user,'OWNER'))throw new Error('Use an ability belonging to a character or creature you own.');
+ if(item.actor.type==='creature' && isCreatureSpell(item)){
+  if(weaponAttackOnly)return false;
+  return useCreatureSpell(item.actor,item.id);
+ }
  const definition=itemAbilityDefinition(item);
  if(['defend-v1','shield-block-v1'].includes(definition?.handler))return activateDefenseBenefit(item);
  const catalogs=await loadWorkshopCatalogs(),record=abilityCatalogRecord(item,catalogs.choices),configuration=abilityRollConfiguration(item,record,catalogs.forge);

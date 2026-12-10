@@ -3,6 +3,7 @@
   "_id": "84308fee7e129791",
   "name": "Lead the Herd I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Reason</dd></div></dl><p>Maneuver · Reason. Direct up to six calm nonmagical animals already cooperating with you toward a visible safe route; add 1/2/3 progress to the DA’s handling objective. Establishing initial cooperation takes 10 minutes per attempt instead. Completion gets them moving with you; danger or mistreatment ends cooperation.</p>",

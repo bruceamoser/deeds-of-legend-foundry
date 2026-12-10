@@ -3,6 +3,7 @@
   "_id": "713110ef70a82ad6",
   "name": "Chill Touch",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-pulse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>A spectral hand closes around the target. Deal 2/3/5 life damage.</p>",

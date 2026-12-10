@@ -3,6 +3,7 @@
   "_id": "5108bc8506a43741",
   "name": "Mage Seal",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/seals-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One closed unattended container within 1 square</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Place a visible personal mark across its opening. Opening the container visibly breaks the mark. You recognize your own seal and whether it was broken when you next inspect it.</p>",

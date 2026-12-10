@@ -3,6 +3,7 @@
   "_id": "9f1f63b6d9682e1d",
   "name": "Greater Invisibility",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/perception-veil.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self or one willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Make the recipient and carried gear Invisible. It may continue attacking and casting while this effect lasts. Attacking still reveals its location and ends Hidden normally.</p>",

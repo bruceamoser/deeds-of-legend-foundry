@@ -3,6 +3,7 @@
   "_id": "576dfdd49e267dc0",
   "name": "Switch the Prize II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Switch the Prize gains 1 Boon when the replacement has been prepared to closely resemble the original.</p>",

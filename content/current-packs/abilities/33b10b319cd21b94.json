@@ -3,6 +3,7 @@
   "_id": "33b10b319cd21b94",
   "name": "Greater Restoration",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/restoration-cleanse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent living creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Choose one temporary condition; reduce it by 2/4/6. Alternatively, end one curse or lasting condition whose source names Greater Restoration as its remedy. That alternative is automatic and replaces the rolled reduction.</p>",

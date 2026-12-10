@@ -3,6 +3,7 @@
   "_id": "b84b1d456bb557dc",
   "name": "A Line for Everyone II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>A Line for Everyone can rig up to 15 squares of carried rope; creatures using it gain 1 Boon on climbing rolls for remaining hazards.</p>",

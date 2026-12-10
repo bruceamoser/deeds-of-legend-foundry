@@ -3,6 +3,7 @@
   "_id": "5fe0e844e8b80427",
   "name": "Landing",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-wing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction · when you fall</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>Until you land this turn</dd></div></dl><p>Reduce your effective falling distance by 3 squares and land upright if the landing supports you. Resolve any remaining distance normally.</p>",

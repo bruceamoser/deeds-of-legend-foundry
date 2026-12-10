@@ -3,6 +3,7 @@
   "_id": "9f9d3a30bdd3e4d2",
   "name": "Fire Bolt",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/flame-bolt.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>One creature within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Hurl a bright ember. Deal 2/3/5 fire damage.</p>",

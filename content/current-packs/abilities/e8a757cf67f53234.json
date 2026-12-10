@@ -3,6 +3,7 @@
   "_id": "e8a757cf67f53234",
   "name": "Past Truth",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/echoes-memory.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent site and one specific event within the past year</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>View up to ten minutes of that event from a fixed point at the site. The vision shows what happened there, including audible speech. Magical concealment that obscured the event remains part of the vision.</p>",

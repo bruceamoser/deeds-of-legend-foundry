@@ -3,6 +3,7 @@
   "_id": "5f85299d8ede30f3",
   "name": "Wall of Fire",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/flame-wall.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>A line of six connected unoccupied squares within 12 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Raise a wall of flame 2 squares high. Roll when cast to set its fire damage at 3/5/7. A creature takes that damage the first time each round it enters the wall or ends its turn there. Treat each creature once per round across all squares of this wall. Keep one Wall of Fire active; casting another ends the first.</p>",

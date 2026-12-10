@@ -3,6 +3,7 @@
   "_id": "1a3a051f5a5f2054",
   "name": "Hypnotic Pattern",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/dreams-spiral.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>Up to three creatures in a 2-square-radius area within 12 squares that can see the pattern</dd></div><div><dt>Duration</dt><dd>Instant; conditions decay normally</dd></div></dl><p>Weave a mesmerizing display. Apply Dazed 1/1/2 to each chosen target. Sight is required when the spell resolves.</p>",

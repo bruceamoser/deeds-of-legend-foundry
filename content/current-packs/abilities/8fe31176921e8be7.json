@@ -3,6 +3,7 @@
   "_id": "8fe31176921e8be7",
   "name": "Delving",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/echoes-book.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent object or ruin</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Add 2/4/6 progress toward uncovering one named part of its history, target 6. At completion learn who made it, its intended purpose, and one subsequent event relevant to your question, reaching back up to a century.</p>",

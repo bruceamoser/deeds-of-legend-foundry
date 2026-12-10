@@ -366,6 +366,7 @@ test("manifest declares native content packs and sanitizes Item descriptions", a
       label: "Deeds of Legend Abilities",
       type: "Item",
       path: "packs/abilities",
+      banner: "systems/heroes-of-legend/assets/marks/radiance.webp",
       system: "heroes-of-legend",
     },
     {
@@ -373,6 +374,7 @@ test("manifest declares native content packs and sanitizes Item descriptions", a
       label: "Deeds of Legend Equipment",
       type: "Item",
       path: "packs/equipment",
+      banner: "systems/heroes-of-legend/assets/marks/craft.webp",
       system: "heroes-of-legend",
     },
     {
@@ -380,6 +382,7 @@ test("manifest declares native content packs and sanitizes Item descriptions", a
       label: "Deeds of Legend Creatures",
       type: "Actor",
       path: "packs/creatures",
+      banner: "systems/heroes-of-legend/assets/landing/cover-ruins.png",
       system: "heroes-of-legend",
     },
   ]);

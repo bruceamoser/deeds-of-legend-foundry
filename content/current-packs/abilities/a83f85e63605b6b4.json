@@ -3,6 +3,7 @@
   "_id": "a83f85e63605b6b4",
   "name": "Read the Pattern III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>You may choose whether to keep the Boon for an attack roll or a defense roll against the chosen enemy when you use Read the Pattern.</p>",

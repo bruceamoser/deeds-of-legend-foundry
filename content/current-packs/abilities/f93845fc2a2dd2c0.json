@@ -3,6 +3,7 @@
   "_id": "f93845fc2a2dd2c0",
   "name": "Healing Hands",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/protection-heal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Target / range / shape</dt><dd>Self or one living creature you touch.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Duration</dt><dd>Immediate.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand touching the recipient.</dd></div></dl><p>Restore 3/5/7 HP on Weak/Standard/Strong. Apply the recipient’s Life resistance, minimum 1 healing when HP is missing, and its maximum HP. Healing above 0 ends Dying and clears death marks normally. On Strong, also reduce one ordinary Bleeding, Burning or Freezing condition by 1.</p>",

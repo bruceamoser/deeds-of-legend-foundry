@@ -3,6 +3,7 @@
   "_id": "7c612621b1cb343b",
   "name": "Intuitions",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/portents-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction · before you roll a defense</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>The triggering defense</dd></div></dl><p>A momentary warning sharpens your response. Gain 1 Boon to that defense.</p>",

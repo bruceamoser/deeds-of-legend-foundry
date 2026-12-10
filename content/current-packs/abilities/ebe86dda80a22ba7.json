@@ -3,6 +3,7 @@
   "_id": "ebe86dda80a22ba7",
   "name": "Call the Warning II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Call the Warning reaches up to 5 squares.</p>",

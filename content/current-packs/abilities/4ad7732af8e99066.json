@@ -3,6 +3,7 @@
   "_id": "4ad7732af8e99066",
   "name": "Direct Thrust I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Main Action · Agility. Attack one adjacent creature for 1/2/4 physical damage. On Standard or Strong, you may move 1 square after the attack without triggering movement reactions.</p>",

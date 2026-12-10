@@ -3,6 +3,7 @@
   "_id": "adaa30b50d612005",
   "name": "Open under Pressure I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Guile</dd></div></dl><p>Main Action · Guile, with lock tools. Work on a reachable nonmagical lock with accessible workings. Add 1/2/3 progress toward opening it.</p>",

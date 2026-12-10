@@ -3,6 +3,7 @@
   "_id": "2b1a9e993001db64",
   "name": "Exploit the Opening II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a melee weapon.</dd></div></dl><p>Exploit the Opening deals 2/4/5 physical damage.</p>",

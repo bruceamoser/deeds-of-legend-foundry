@@ -3,6 +3,7 @@
   "_id": "332bee30f20d0bd2",
   "name": "Forbiddance",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/sanctuary-lock.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>A fixed 6-by-6-square site beside you; 100 coins of incense consumed</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>Seal the site against teleportation and planar passage. A travel spell entering or leaving arrives at the nearest safe boundary square instead. Ordinary movement remains available. A successful cancellation objective ends the seal.</p>",

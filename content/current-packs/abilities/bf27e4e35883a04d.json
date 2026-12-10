@@ -3,6 +3,7 @@
   "_id": "bf27e4e35883a04d",
   "name": "The Perfect Moment",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div></dl><p>Maneuver · Knowledge. Once per scene, choose a visible enemy and up to three willing allies within 6 squares. Each ally may move 1/2/3 squares without triggering movement reactions from that enemy. Each gains 1 Boon on its next attack against that enemy before your next turn starts, or 2 Boons on Strong.</p>",

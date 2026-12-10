@@ -3,6 +3,7 @@
   "_id": "94ed333778d5b60e",
   "name": "Remove Curse",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/unraveling-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent cursed creature or object</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Add 2/3/4 cancellation progress toward one curse&#39;s target, normally 2 plus the source spell&#39;s SP cost. Accumulate progress across attempts against that same curse. A source that explicitly names Remove Curse as an immediate remedy ends automatically instead.</p>",

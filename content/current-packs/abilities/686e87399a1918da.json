@@ -3,6 +3,7 @@
   "_id": "686e87399a1918da",
   "name": "Stone Shape",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/earth-forge.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent unattended stone mass, up to one square in each dimension</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Reshape existing stone into a doorway, trough, steps or similarly simple form. Preserve its volume and structural support. Fine mechanisms require ordinary finishing work.</p>",

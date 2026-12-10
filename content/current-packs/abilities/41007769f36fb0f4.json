@@ -3,6 +3,7 @@
   "_id": "41007769f36fb0f4",
   "name": "Turn the Blow I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. After your defense roll, before physical damage from that attack is applied, reduce its physical damage by 1 after resistance. No roll.</p>",

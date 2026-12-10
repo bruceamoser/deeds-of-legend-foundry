@@ -27,6 +27,17 @@ import {
   creatureModifierLabel,
 } from "./creature-reference.mjs";
 import { renderMarkdown } from "../rules/authored-markdown.mjs";
+import {
+  addCreatureSpell,
+  creatureSpellReference,
+  isCreatureSpell,
+  removeCreatureSpell,
+  useCreatureSpell,
+} from "../services/creature-spells.mjs";
+import { itemDisplayIcon } from "../rules/item-icons.mjs";
+import { printedCreatureSpellIcon } from "../rules/creature-actions.mjs";
+import { loadWorkshopCatalogs } from "../services/catalog.mjs";
+
 
 function sourceLink(source, commit) {
   const path = source?.path
@@ -48,6 +59,9 @@ export class CreatureSheet extends CreatureSheetBase {
       npcMelee: CreatureSheet.npcMelee,
       creatureAction: CreatureSheet.creatureAction,
       editSpellPoints: CreatureSheet.editSpellPoints,
+      openAbility: CreatureSheet.openAbility,
+      castCreatureSpell: CreatureSheet.castCreatureSpell,
+      removeCreatureSpell: CreatureSheet.removeCreatureSpell,
       viewCreatureAction: CreatureSheet.viewCreatureAction,
       updateProfile: CreatureSheet.updateProfile,
       viewPortrait,
@@ -94,12 +108,26 @@ export class CreatureSheet extends CreatureSheetBase {
         }
       : {};
     const referenceHtml = isSummon(this.actor) ? renderMarkdown(system.referenceMarkdown) : creatureReferenceHtml(system);
+    const canManageSpells = !summon && this.isEditable && !this.actor.pack;
+    const items = this.actor.items.contents;
+    const spellItems = items.filter(isCreatureSpell);
+    const catalogs = spellItems.length ? await loadWorkshopCatalogs() : null;
+    const spells = spellItems.map(item => ({
+      ...creatureSpellReference(item),
+      img: itemDisplayIcon(item.toObject(), catalogs),
+    }));
     return {
       ...context,
       ...cardContext(this, this.actor),
       system,
       summonActive: summon,
-      canEditSpellPoints: !summon && game.user.isGM && this.isEditable && !this.actor.pack,
+      abilities: items.filter(item => item.type === "ability" && !isCreatureSpell(item)),
+      spells,
+      canManageSpells,
+      canCastSpells: canManageSpells && game.user.isGM,
+      showSpells: !summon && (canManageSpells || spells.length),
+      canEditSpellPoints: canManageSpells && game.user.isGM,
+      showSpellPoints: !summon && (system.sp.max || spells.length),
       summonEligible: Boolean(this.actor.getFlag("heroes-of-legend", "summoning")?.eligible),
       summoning: this.actor.getFlag("heroes-of-legend", "summoning") ?? null,
       attackOutcomes: isSummon(this.actor),
@@ -139,7 +167,7 @@ export class CreatureSheet extends CreatureSheetBase {
         hasEntries: category === "main" || system.actions.entries.some(entry => entry.category === category),
         entries: system.actions.entries.filter(
           entry => entry.category === category && !(category === "main" && entry.name === "Basic Melee"),
-        ).sort((a,b)=>Number(Boolean(b.defenseSource)) - Number(Boolean(a.defenseSource))).map(entry => ({...entry, automaticDamage: isSummon(this.actor) || Boolean(numericCreatureAction(flags.catalogId,flags.sourceCommit,entry)), context: ["Target", "Damage type", "Limit"].map(label => {
+        ).sort((a,b)=>Number(Boolean(b.defenseSource)) - Number(Boolean(a.defenseSource))).map(entry => ({...entry, spellIcon: summon ? null : printedCreatureSpellIcon(entry), automaticDamage: isSummon(this.actor) || Boolean(numericCreatureAction(flags.catalogId,flags.sourceCommit,entry)), context: ["Target", "Damage type", "Limit"].map(label => {
           const match = entry.referenceMarkdown?.match(new RegExp(`\\*\\*${label}:\\*\\*\\s*([^*\\n]+)`));
           return match ? `${label}: ${match[1].trim()}` : "";
         }).filter(Boolean).join(" · ")})),
@@ -165,6 +193,17 @@ export class CreatureSheet extends CreatureSheetBase {
           )
         : "",
     };
+  }
+  async _onDropItem(event, item) {
+    if (!isCreatureSpell(item) && !event.target?.closest?.("[data-creature-spells]"))
+      return super._onDropItem(event, item);
+    if (!this.isEditable) return null;
+    try {
+      return await addCreatureSpell(this.actor, item);
+    } catch (error) {
+      ui.notifications.error(error.message);
+      return null;
+    }
   }
   async _onRender(context, options) {
     await super._onRender(context, options);
@@ -234,7 +273,23 @@ export class CreatureSheet extends CreatureSheetBase {
   _toggleDisabled(disabled) {
     super._toggleDisabled(disabled);
     if (disabled && this.actor.testUserPermission(game.user, "OBSERVER"))
-      for (const button of this.element.querySelectorAll('[data-action="viewCreatureAction"], [data-action="viewPortrait"]')) button.disabled = false;
+      for (const button of this.element.querySelectorAll('[data-action="viewCreatureAction"], [data-action="viewPortrait"], [data-action="openAbility"]')) button.disabled = false;
+  }
+  static async openAbility(_event, target) {
+    try {
+      const item = this.actor.items.get(target.dataset.itemId);
+      if (item?.type !== "ability" || !item.testUserPermission(game.user, "OBSERVER"))
+        throw new Error("This ability is unavailable.");
+      await item.sheet.render({ force: true });
+    } catch (error) { ui.notifications.error(error.message); }
+  }
+  static async castCreatureSpell(_event, target) {
+    try { await useCreatureSpell(this.actor, target.dataset.itemId); }
+    catch (error) { ui.notifications.error(error.message); }
+  }
+  static async removeCreatureSpell(_event, target) {
+    try { await removeCreatureSpell(this.actor, target.dataset.itemId); }
+    catch (error) { ui.notifications.error(error.message); }
   }
   static async viewCreatureAction(event, target) {
     try {

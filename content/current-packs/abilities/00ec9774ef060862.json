@@ -3,6 +3,7 @@
   "_id": "00ec9774ef060862",
   "name": "Mass Healing Word",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/restoration-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>Up to three living creatures within 6 squares that can hear you</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Send a restoring word through your companions. Roll once; each restores 2/3/5 HP after Life resistance.</p>",

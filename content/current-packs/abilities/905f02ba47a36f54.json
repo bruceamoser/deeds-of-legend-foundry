@@ -3,6 +3,7 @@
   "_id": "905f02ba47a36f54",
   "name": "Sign of Sleep",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/dreams-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One visible mark on an object within reach</dd></div><div><dt>Duration</dt><dd>8 hours or until triggered</dd></div></dl><p>The first creature to read or closely examine the mark receives Slowed 2/3/4 and Asleep 1/1/2, set by your casting roll. Its appearance suggests a magical inscription. Damage or waking ends Asleep normally. The mark triggers once.</p>",

@@ -3,6 +3,7 @@
   "_id": "048709b9fa795604",
   "name": "Heat Metal",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/flame-forge.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One visible metal item worn or held within 6 squares</dd></div><div><dt>Duration</dt><dd>Sustained, up to 1 minute</dd></div></dl><p>Heat the item until it glows. Its wearer or holder takes 2/3/5 fire damage when cast. Each later upkeep deals 1 fire damage to a creature still touching the item; this continuing heat is not an attack and resistance can reduce it to 0. A holder may drop it immediately after damage. Worn items take their normal removal time. The heat ends when Sustain ends.</p>",

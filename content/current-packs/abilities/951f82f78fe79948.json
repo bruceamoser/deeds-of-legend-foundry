@@ -3,6 +3,7 @@
   "_id": "951f82f78fe79948",
   "name": "Carry Them to Shore III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Carry Them to Shore can tow two willing or helpless adjacent creatures, each no larger than you, using a hand or sound tether for each.</p>",

@@ -3,6 +3,7 @@
   "_id": "39b36c780df62559",
   "name": "Bind the Blade II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>On Strong, Bind the Blade imposes 2 Banes instead of 1.</p>",

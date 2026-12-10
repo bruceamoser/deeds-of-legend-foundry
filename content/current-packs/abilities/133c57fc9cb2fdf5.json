@@ -3,6 +3,7 @@
   "_id": "133c57fc9cb2fdf5",
   "name": "Common Ground I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Reason</dd></div></dl><p>Main Action · Reason for a brief proposal, or one exchange for detailed terms. Propose common terms to two willing negotiating sides who understand you. Roll once; add 1/2/3 progress to each side’s separate acceptance objective. Each side retains its established boundaries.</p>",

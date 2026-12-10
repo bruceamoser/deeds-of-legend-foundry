@@ -3,6 +3,7 @@
   "_id": "e988704aade0f2db",
   "name": "Ricochet III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Ricochet deals 2/3/5 physical damage to each target.</p>",

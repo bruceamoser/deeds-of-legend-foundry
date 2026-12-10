@@ -3,6 +3,7 @@
   "_id": "78b2210293e0822c",
   "name": "Geas",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/binding-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature beside you</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl><p>Bind a mutual oath naming one feasible duty and its completion condition. A participant who knowingly abandons its promised duty gains Frightened 1* with the oath as source until it resumes the duty, makes agreed restitution, or receives Remove Curse. Each participant may carry one Geas oath.</p>",

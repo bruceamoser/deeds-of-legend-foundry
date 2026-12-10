@@ -3,6 +3,7 @@
   "_id": "d558a3c79da1ae56",
   "name": "Perfect Repose",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spell.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>The same single recovery rest restores 12 SP in total and takes 30 uninterrupted minutes of safe rest or quiet leisure instead of an hour. It remains once between safe overnight rests and does not count as a safe overnight rest. No Grit, first-aid allowance or other limited use is refreshed.</p>",

@@ -3,6 +3,7 @@
   "_id": "119288b9a047d80c",
   "name": "A Roof before Nightfall III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>A Roof before Nightfall takes 30 minutes with materials already gathered, and you gain 1 Boon on subsequent repair rolls for that shelter.</p>",

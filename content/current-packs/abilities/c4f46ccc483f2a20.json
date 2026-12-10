@@ -3,6 +3,7 @@
   "_id": "c4f46ccc483f2a20",
   "name": "Detect Evil and Good",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/detection-skull.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Visible creatures or objects within 6 squares</dd></div><div><dt>Duration</dt><dd>Until your next turn ends</dd></div></dl><p>Perceive the presence of summoned forms, undead and active spirit bindings. Learn which visible targets bear those properties. Their motives are discovered through interaction.</p>",

@@ -3,6 +3,7 @@
   "_id": "a631f7d04b888b8c",
   "name": "Rescue Step III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Rescue Step may escort two willing allies together, each starting and finishing adjacent to you; alternatively carry one helpless ally as before.</p>",

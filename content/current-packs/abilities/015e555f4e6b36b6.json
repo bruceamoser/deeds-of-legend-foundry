@@ -3,6 +3,7 @@
   "_id": "015e555f4e6b36b6",
   "name": "True Polymorph — Living",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/transformation-figure.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing adjacent creature; 100 coins of transformative incense consumed</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>Shape an ordinary living body of Small, Medium or Large size: a humanoid guise or familiar animal. The recipient keeps its mind, HP and attributes. Choose swimming, climbing or flight at its normal Speed as the body&#39;s movement adaptation. Animal bodies use Polymorph&#39;s equipment and action rules. The recipient may return with a Maneuver; Greater Restoration also ends the transformation.</p>",

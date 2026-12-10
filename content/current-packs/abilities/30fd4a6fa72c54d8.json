@@ -3,6 +3,7 @@
   "_id": "30fd4a6fa72c54d8",
   "name": "Planar Binding",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/binding-knot.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing extraplanar creature beside you; 50 coins of incense consumed</dd></div><div><dt>Duration</dt><dd>One agreed service, up to 24 hours</dd></div></dl><p>Seal a clearly spoken agreement defining service, payment and release. Both parties hear the terms. Each gains immediate awareness if the other deliberately breaks them; the injured party may then end the binding and any unpaid obligation. The creature retains its own actions and personality.</p>",

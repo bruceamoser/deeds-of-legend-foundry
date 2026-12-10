@@ -3,6 +3,7 @@
   "_id": "eab8e74bed8287ce",
   "name": "Stone Shape — Craft",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/shaping-forge.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent unattended stone mass up to one square in each dimension</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Shape a simple brace, slab, stair or other solid construction component, preserving its volume. Fine mechanisms and final fitting use ordinary tools. Living stone creatures follow creature-targeting spells.</p>",

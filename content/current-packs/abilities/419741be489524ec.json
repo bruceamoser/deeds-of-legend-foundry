@@ -3,6 +3,7 @@
   "_id": "419741be489524ec",
   "name": "Anticipations True",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/portents-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction · after you roll a defense</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>The triggering defense</dd></div></dl><p>Follow an alternate future. Reroll the whole defense and keep either result. Use at most one Anticipations True casting on a given defense.</p>",

@@ -3,6 +3,7 @@
   "_id": "9aef159a361b9455",
   "name": "Wall of Thorns",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/growth-wall.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Six connected unoccupied ground squares within 12 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Grow a thorn wall 2 squares high. Name up to six creatures when casting; they pass through it at ordinary movement cost and take no damage from its thorns. Others spend 3 movement to cross one square and take 3/5/7 physical damage, set by your casting roll, once per creature each round. Each wall square has 8 HP; fire damages it normally. The wall provides cover. Keep one Wall of Thorns active; casting another ends the first.</p>",

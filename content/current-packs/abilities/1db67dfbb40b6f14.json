@@ -3,6 +3,7 @@
   "_id": "1db67dfbb40b6f14",
   "name": "Proof against Panic",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div></dl><p>Reaction · Knowledge. When a group within 6 squares is about to act on an alarming claim or misunderstanding, offer a credible correction it can understand before it acts. Roll once; add 3/5/7 progress to up to four listeners’ separate correction objectives. A listener whose objective completes also reduces Frightened arising from that mistaken belief by 2. Once per distinct claim per scene; true danger, magical compulsion and player decisions are unaffected.</p>",

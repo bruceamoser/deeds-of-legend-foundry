@@ -3,6 +3,7 @@
   "_id": "e4b8281d12f5df8e",
   "name": "Detect Thoughts",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/thought-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares that you can see</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Read surface impressions. Learn 1/2/3 immediate concerns or sensory impressions, chosen by the DA for an NPC or its player for a hero. The target senses the intrusion after the reading. Deep memories use stronger workings.</p>",

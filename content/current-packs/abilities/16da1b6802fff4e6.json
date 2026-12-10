@@ -3,6 +3,7 @@
   "_id": "16da1b6802fff4e6",
   "name": "Against the Flood",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div></dl><p>Main Action · Brawn. Swim up to 4/6/8 squares through passable water, towing up to four willing or helpless creatures on sound tethers. Their combined load cannot exceed twice your carrying capacity. During this movement you and those passengers gain 2 Boons on rolls against the current or floating debris. This does not provide air or protection from unrelated attacks.</p>",

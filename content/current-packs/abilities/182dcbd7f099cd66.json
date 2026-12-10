@@ -3,6 +3,7 @@
   "_id": "182dcbd7f099cd66",
   "name": "Empty-Hand Strike I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn or Agility</dd></div></dl><p>Main Action · Brawn or Agility, chosen before rolling. Strike one adjacent creature unarmed for 2/3/5 physical damage. Choose an available hand, foot or other natural contact; restraint that prevents that contact prevents the strike.</p>",

@@ -3,6 +3,7 @@
   "_id": "1924f233035669f1",
   "name": "Control Weather",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/air-storm.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>The open sky within 1 kilometer of your ritual site</dd></div><div><dt>Duration</dt><dd>8 hours</dd></div></dl><p>Gradually change local weather over the casting hour: clear or gather clouds, bring ordinary rain or snow, or raise or calm strong wind. Choose one weather change. Seasonal temperatures and sound shelter remain relevant. The change creates ordinary weather rather than attack damage.</p>",

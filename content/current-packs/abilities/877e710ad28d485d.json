@@ -3,6 +3,7 @@
   "_id": "877e710ad28d485d",
   "name": "Bladeturn",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/protection-blade.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction · after your defense against an adjacent melee attack</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>The triggering attack</dd></div></dl><p>Turn the edge aside. Reduce its physical damage by 2 after resistance, keeping the attack&#39;s minimum 1 damage.</p>",

@@ -3,6 +3,7 @@
   "_id": "453918b322628d3a",
   "name": "On My Signal III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Each ally moving with On My Signal may move up to 3 squares.</p>",

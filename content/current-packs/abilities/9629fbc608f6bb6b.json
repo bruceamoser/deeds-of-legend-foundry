@@ -3,6 +3,7 @@
   "_id": "9629fbc608f6bb6b",
   "name": "Rally the Line III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Each ally affected by Rally the Line may move 1 square toward you without movement reactions.</p>",

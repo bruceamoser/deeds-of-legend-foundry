@@ -3,6 +3,7 @@
   "_id": "e196e9266aa2415c",
   "name": "Flowing Hands III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Flowing Hands also applies Dazed 1 and pushes each target 2 squares directly away on Strong; resolve collisions normally.</p>",

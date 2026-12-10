@@ -3,6 +3,7 @@
   "_id": "09f47241ba8b80e4",
   "name": "Levitate — Objects",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/telekinesis-wing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended object of Bulk 3 or less within 6 squares</dd></div><div><dt>Duration</dt><dd>Sustained, up to 1 minute</dd></div></dl><p>Lift it up to 3 squares from its supporting surface. Each upkeep moves it up to 2 squares through open space. Place it gently when the spell ends. It can carry its ordinary contents, but living riders require their own movement or support.</p>",

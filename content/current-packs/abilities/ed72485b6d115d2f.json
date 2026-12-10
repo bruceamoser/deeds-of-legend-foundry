@@ -3,6 +3,7 @@
   "_id": "ed72485b6d115d2f",
   "name": "Deep Reserves I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spell.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Passive. Increase maximum SP by another 3; this path now grants +10 maximum SP.</p>",

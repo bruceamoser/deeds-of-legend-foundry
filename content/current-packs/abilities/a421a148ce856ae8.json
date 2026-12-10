@@ -3,6 +3,7 @@
   "_id": "a421a148ce856ae8",
   "name": "Awaken",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/growth-renewal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 8 hours</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing ordinary animal or living tree beside you; 100 coins of rare incense consumed</dd></div><div><dt>Duration</dt><dd>Permanent</dd></div></dl><p>Awaken a speaking mind with one language you know. The being keeps its body, natural senses and ordinary capabilities. It becomes an independent person; agree on any companionship or service through conversation. You can complete this awakening once between safe overnight rests.</p>",

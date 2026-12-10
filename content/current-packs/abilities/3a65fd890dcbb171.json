@@ -3,6 +3,7 @@
   "_id": "3a65fd890dcbb171",
   "name": "Medium Intelligence",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/animation-spark.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 8 hours</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One prepared object beside you; 100 coins of reagents consumed</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl><p>Awaken a mind with Knowledge +2 and one language you know. It remembers ten short messages and hears within 1 square. Within 6 squares, you communicate telepathically and may use its score for Knowledge rolls, including casting, under the fixed-value item rules. Your own attributes determine DP, class qualifications and maximum SP. This replaces your prior intelligent item; physical activity uses separate animation and commands.</p>",

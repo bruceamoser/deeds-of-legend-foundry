@@ -3,6 +3,7 @@
   "_id": "007dad568c615f5b",
   "name": "Dominate Monster",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/binding-beast.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares that perceives your command</dd></div><div><dt>Duration</dt><dd>Until the end of its next turn</dd></div></dl><p>Command one ordinary movement or interaction within the creature&#39;s abilities. It may obey using its own actions or take 4/6/8 mental damage and Dazed 1/1/2. Its player chooses for a hero. The command ends after that choice resolves.</p>",

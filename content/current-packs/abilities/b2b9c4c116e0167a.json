@@ -3,6 +3,7 @@
   "_id": "b2b9c4c116e0167a",
   "name": "Catch Your Balance III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>After Catch Your Balance, you may move 1 square to a safe unoccupied surface within reach without movement reactions.</p>",

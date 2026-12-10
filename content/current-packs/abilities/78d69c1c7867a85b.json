@@ -3,6 +3,7 @@
   "_id": "78d69c1c7867a85b",
   "name": "Watch through the Night",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>During a safe overnight rest, spend your two quiet hours tending up to four willing patients with suitable supplies. Each gains 2 Boons on its next Fortitude roll against an existing nonmagical disease before its next safe overnight rest, and reduces temporary Poisoned by 2 at the end of this care. Each patient benefits once per rest. Normal sleep, healing and recovery requirements remain; this is not an additional rest.</p>",

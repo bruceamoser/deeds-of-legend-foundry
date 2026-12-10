@@ -3,6 +3,7 @@
   "_id": "af187a7afb2fed3d",
   "name": "Elemental Weapon",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-blade.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One held weapon belonging to a willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Choose fire, cold or lightning. Its attacks deal that type in place of their normal damage type and add 1 damage before resistance. Use the highest magical weapon damage increase; each attack remains one damage event per target.</p>",

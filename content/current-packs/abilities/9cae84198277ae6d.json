@@ -3,6 +3,7 @@
   "_id": "9cae84198277ae6d",
   "name": "Prepare the Remedy III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Prepare the Remedy’s dose reduces its toxin’s Poisoned by 3 instead of 2.</p>",

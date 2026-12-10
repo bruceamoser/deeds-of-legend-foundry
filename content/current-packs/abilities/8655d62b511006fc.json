@@ -3,6 +3,7 @@
   "_id": "8655d62b511006fc",
   "name": "Cancel Channeling",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/unraveling-knot.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One ongoing Life, Invocation, Wards or Spellcraft spell within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Sever its channel of power. Add 3/4/5 cancellation progress toward target 2 plus its printed SP cost. Completing the objective ends that casting. Independent creatures contacted by magic retain their own existence.</p>",

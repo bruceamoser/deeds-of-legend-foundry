@@ -3,6 +3,7 @@
   "_id": "78ca1977e25e6e1d",
   "name": "Hallucinatory Terrain",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/perception-cloud.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>A fixed 10-by-10-square outdoor area within 12 squares</dd></div><div><dt>Duration</dt><dd>8 hours</dd></div></dl><p>Change the area&#39;s apparent plants, surfaces and small terrain features. Buildings and creatures retain their appearance. Real footing remains physical; touch or travel through a mismatch reveals it, and observation uses the illusion procedure.</p>",

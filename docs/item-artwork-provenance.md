@@ -1,25 +1,20 @@
-# Native Item illustrations
+# Native artwork
 
-Issue #224 replaces the temporary category SVG defaults with Foundry VTT core
-fantasy illustrations. The explicit mapping lives in `src/rules/item-icons.mjs`.
-All 44 equipment records and universal abilities receive a reviewed category;
-discipline and class signature marks retain the approved HOL WEBP artwork.
-Muted leather, green cloth, brass and gold objects complement the book palette.
-The sword, brass spyglass, green book, ration bundle, scale armor and wooden
-shield were inspected visually against the installed core artwork before accepting
-this family of illustrations. The core icons are 256-pixel inventory illustrations;
-HOL creature portraits retain the existing 768-pixel maximum edge.
+Deeds of Legend packages its own inventory, action, spell, condition and default
+Actor icons. Equipment and Universal abilities use the category artwork in
+`static/assets/icons/`. Discipline and class signature marks retain their approved
+art in `static/assets/marks/` or the Workshop assets. Published creature portraits
+and tokens retain the existing creature artwork.
 
-`foundry-core-illustrations.json` records the exact paths verified in Foundry
-14.369. These paths reference the host's built-in `icons/` library. No Foundry
-artwork files are copied into this repository or distributed in its packages;
-Foundry's own licensing and attribution govern those assets. This mapping grants
-no additional rights to them. CI checks the verified manifest without requiring a
-licensed installation. Local validation can set `HOL_CORE_ASSETS` to the public
-asset directory to verify every referenced file exists.
+Spell art combines a book palette with a glyph for the effect, such as a ward,
+bolt or healing pulse. `src/rules/spell-icons.mjs` assigns this artwork by catalog
+identity. `scripts/content/spell-art.mjs` draws and packages the SVGs used by the
+current reference pack. These choices describe artwork only.
 
-World migration changes only generic core defaults or the exact former SVG
-default for that Item's known catalog ID. A different SVG, a custom path, approved
-discipline/signature artwork, and unrecognized catalog IDs retain chosen images.
-Normal document ownership still controls cosmetic updates. Compendium documents
-are regenerated from catalog sources rather than altered by world migration.
+World migration recognizes Foundry's placeholder images and the exact former
+core illustration for a known catalog Item. Different images, including other
+core illustrations chosen by the user, retain their current paths. Actor
+migration recognizes the default silhouette and preserves custom portraits
+and token textures. The former core inventory paths documented in
+`foundry-core-illustrations.json` are retained as historical migration evidence.
+Compendium documents come from the pack generators.

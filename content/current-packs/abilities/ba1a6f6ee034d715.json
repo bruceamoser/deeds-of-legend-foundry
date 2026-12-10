@@ -3,6 +3,7 @@
   "_id": "ba1a6f6ee034d715",
   "name": "Quiet Passage I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Passive. Gain 1 Boon on Agility rolls to move quietly while concealed. Concealment needs cover or a plausible distraction.</p>",

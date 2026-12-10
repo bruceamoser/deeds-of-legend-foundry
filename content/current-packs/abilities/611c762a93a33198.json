@@ -3,6 +3,7 @@
   "_id": "611c762a93a33198",
   "name": "Contact Other Plane",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One known spirit or planar source</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Ask one question. Weak brings a truthful but symbolic clue, Standard a direct answer within the source&#39;s knowledge, and Strong adds a relevant warning or lead. The DA establishes the source&#39;s identity and disposition through the contact.</p>",

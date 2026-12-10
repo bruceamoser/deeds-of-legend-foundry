@@ -1,3 +1,5 @@
+import { conditionIcon, retainedStatusIcon } from "../rules/condition-icons.mjs";
+export { conditionIcon };
 import {coordinateNativeGameplay,registerNativeGameplayHandler} from './native-workshop-coordinator.mjs';
 import {assertCurrentGameplayActor,isCurrentCharacter} from "../rules/current-character.mjs";
 import { createActionMessage, shouldProcessRequest } from "./authority.mjs";
@@ -24,9 +26,6 @@ export function actorContributions(actor) {
   validateContributions(records);
   return records;
 }
-export function conditionIcon(key) {
-  return `icons/svg/${{ burning: "fire", freezing: "frozen", bleeding: "blood", poisoned: "poison", frightened: "terror", slowed: "downgrade", dazed: "daze", grappled: "net", blinded: "blind", deafened: "deaf", asleep: "sleep", paralyzed: "paralysis", unconscious: "unconscious", petrified: "statue", prone: "falling", hidden: "mystery-man", invisible: "invisible" }[key] ?? "aura"}.svg`;
-}
 export function registerHOLStatuses() {
   const keep = new Set([
     CONFIG.specialStatusEffects.DEFEATED,
@@ -34,7 +33,8 @@ export function registerHOLStatuses() {
     CONFIG.specialStatusEffects.HOVER,
     CONFIG.specialStatusEffects.FLY,
   ]);
-  const preserved = CONFIG.statusEffects.filter((s) => keep.has(s.id));
+  const preserved = CONFIG.statusEffects.filter(status => keep.has(status.id))
+    .map(status => ({ ...status, img: retainedStatusIcon(status) }));
   CONFIG.statusEffects.splice(
     0,
     CONFIG.statusEffects.length,

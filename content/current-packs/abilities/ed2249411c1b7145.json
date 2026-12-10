@@ -3,6 +3,7 @@
   "_id": "ed2249411c1b7145",
   "name": "Set the Formation I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div></dl><p>Maneuver · Knowledge. Choose a visible enemy and up to two willing allies within 4 squares. On any result, one chosen ally may move 1 square without triggering movement reactions from that enemy. On Standard or Strong, each chosen ally gains 1 Boon on its next attack against that enemy before your next turn starts.</p>",

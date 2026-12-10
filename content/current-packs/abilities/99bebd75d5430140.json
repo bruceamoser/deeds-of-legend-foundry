@@ -3,6 +3,7 @@
   "_id": "99bebd75d5430140",
   "name": "Clear the Way I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Give one willing ally within 3 squares a cue and choose attack or defense. The ally gains 1 Boon on its next roll of that type before your next turn starts. No roll.</p>",

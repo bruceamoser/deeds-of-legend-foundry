@@ -3,6 +3,7 @@
   "_id": "f71d9b1fbb21e26b",
   "name": "Smoke in a Bottle II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Smoke in a Bottle flasks have throwing range 6 squares.</p>",

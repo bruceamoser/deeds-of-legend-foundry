@@ -3,6 +3,7 @@
   "_id": "6dc605a66ddde7a3",
   "name": "Sending",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/thought-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One creature you personally know on the same plane</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Send up to twenty-five words through a mental thread. The recipient knows who sent it and may answer with twenty-five words. A creature that chooses silence still receives the message.</p>",

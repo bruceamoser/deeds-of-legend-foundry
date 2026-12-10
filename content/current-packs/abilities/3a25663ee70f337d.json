@@ -3,6 +3,7 @@
   "_id": "3a25663ee70f337d",
   "name": "Blade in the Back",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Target / range / shape</dt><dd>One creature within reach that has not noticed you or is adjacent to one of your allies.</dd></div><div><dt>Duration</dt><dd>Immediate; Bleeding uses its normal decay.</dd></div><div><dt>Equipment / acquisition</dt><dd>A melee weapon.</dd></div></dl><p>Make an Agility roll against the target. Weak: 3 physical damage. Standard: 4 physical damage, and the target has Bleeding 1. Strong: 6 physical damage, and the target has Bleeding 2.</p>",

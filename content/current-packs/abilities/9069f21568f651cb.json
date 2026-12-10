@@ -3,6 +3,7 @@
   "_id": "9069f21568f651cb",
   "name": "Summon Dragon",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/calling-dragon.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One open space within 3 squares</dd></div><div><dt>Duration</dt><dd>1 minute, with commands</dd></div></dl><p>Manifest a serpentine storm-dragon using the Storm Column summoned profile. Its shape expresses the spell; use that profile&#39;s movement, attacks and defenses. Give one immediate Main command, then normal commands and the six-square tether.</p>",

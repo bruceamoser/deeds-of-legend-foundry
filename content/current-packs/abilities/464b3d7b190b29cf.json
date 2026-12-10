@@ -3,6 +3,7 @@
   "_id": "464b3d7b190b29cf",
   "name": "Mark the Quarry",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Target / range / shape</dt><dd>One visible creature within 12 squares.</dd></div><div><dt>Duration</dt><dd>One day.</dd></div><div><dt>Equipment / acquisition</dt><dd>A ranged weapon and ammunition.</dd></div><div><dt>Frequency</dt><dd>Once between safe overnight rests.</dd></div></dl><p>Requires a ranged weapon and ammunition. Make a Basic Ranged attack as part of this action. After the attack resolves, the target is marked for one day with the glowing dust of a cave mushroom. While marked, you and each ally who can see it gain 2 Boons to any attack against it, ignore partial cover from it, and the target cannot hide. The mark deals no additional damage.</p><p>This ordinary mark is a physical luminous substance. An attack always applies it unless the target cannot be reached; damage immunity does not prevent marking. Cleaning it off takes 1 minute. Completely covering the mark suspends its visual benefits until exposed.</p>",

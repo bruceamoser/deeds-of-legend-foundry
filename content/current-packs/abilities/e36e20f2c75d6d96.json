@@ -3,6 +3,7 @@
   "_id": "e36e20f2c75d6d96",
   "name": "True Resurrection",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/restoration-renewal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 8 hours</dd></div><div><dt>SP</dt><dd>8</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Remains of one willing person dead no longer than seven days; 500 coins of funerary materials</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Restore a life ended before its natural span. Prepare the remains with unique funerary materials whose availability the DA establishes before the ritual. The spirit must freely agree. At completion, consume the materials and return the person to life at 1 HP in a restored body, clearing both death roll tallies. Descriptive scars remain; spent SP and Grit remain spent. Each person has one lifetime return to life, shared with Lifegiving. The ritual creates one restored body, replacing the prepared remains.</p>",

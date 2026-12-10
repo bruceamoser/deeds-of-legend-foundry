@@ -3,6 +3,7 @@
   "_id": "f00b0884c8f6568f",
   "name": "Finger of Death",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/decay-skull.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One living creature within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>A black pulse strikes for 6/9/12 life damage. If the target reaches 0 HP, resolve its ordinary dying rules; the spell&#39;s damage is one event.</p>",

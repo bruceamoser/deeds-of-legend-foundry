@@ -3,6 +3,7 @@
   "_id": "be8e30c6ae350101",
   "name": "Conjure Celestial",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/calling-wing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One open space within 3 squares</dd></div><div><dt>Duration</dt><dd>1 minute, with commands</dd></div></dl><p>Call a radiant champion using the Oath Flame summoned profile. Give its immediate Main command and follow the normal six-square tether and command procedures. Any healing it performs spends your SP as printed.</p>",

@@ -3,6 +3,7 @@
   "_id": "76184890dfe29c9f",
   "name": "Defy the Fall",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. When a rope-linked group begins to fall, secure its rope to an anchor within reach or hold it yourself. Arrest the falls of up to four connected creatures whose combined weight the rope and anchor can bear; if holding it yourself, the load cannot exceed twice your normal carrying capacity. They hang from the rope and take no damage from this arrested fall. Spend a Main Action on each following turn to hold it yourself; releasing or losing the support resumes the fall. No roll.</p>",

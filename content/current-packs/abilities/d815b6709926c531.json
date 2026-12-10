@@ -3,6 +3,7 @@
   "_id": "d815b6709926c531",
   "name": "Rescue Step I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Move up to 2 squares to a willing ally, then move with it up to 2 more squares. Both creatures ignore movement reactions during this movement and finish adjacent. You can carry a helpless ally no larger than you instead, with a free hand and normal carrying limits. No roll.</p>",

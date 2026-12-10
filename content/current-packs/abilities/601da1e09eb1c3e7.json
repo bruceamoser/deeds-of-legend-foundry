@@ -3,6 +3,7 @@
   "_id": "601da1e09eb1c3e7",
   "name": "Seeming",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/perception-mask.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Up to six willing creatures within 6 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Give each recipient an apparent humanoid disguise using Disguise Self&#39;s limits. Design each disguise when casting. Each recipient may dismiss its own disguise with a Maneuver.</p>",

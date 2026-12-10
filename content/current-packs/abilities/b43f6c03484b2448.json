@@ -3,6 +3,7 @@
   "_id": "b43f6c03484b2448",
   "name": "Gentle Repose",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-skull.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent corpse</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>Preserve the body from ordinary decay. Time under Gentle Repose still counts toward any spell&#39;s stated resurrection deadline; preservation keeps the remains suitable for examination or rites.</p>",

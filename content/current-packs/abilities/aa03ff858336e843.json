@@ -3,6 +3,7 @@
   "_id": "aa03ff858336e843",
   "name": "Catch Your Balance II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Catch Your Balance can also catch a secure ledge within reach when you begin to fall, leaving you hanging instead. You need a free hand.</p>",

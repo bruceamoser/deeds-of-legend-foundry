@@ -3,6 +3,7 @@
   "_id": "86d00cb63e46eb18",
   "name": "Ready the Remedy I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Administer one prepared medical remedy you carry to an adjacent patient, using its printed effect. It must be a remedy ordinarily administered as a Main Action, not a spell, ritual or healing potion. Alternatively apply Patient Care and give that patient 1 Boon on its next Fortitude roll against an existing nonmagical disease before your next turn ends. No additional roll.</p>",

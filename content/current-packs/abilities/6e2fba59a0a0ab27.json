@@ -3,6 +3,7 @@
   "_id": "6e2fba59a0a0ab27",
   "name": "Find the Path",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/detection-path.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self; a known fixed destination within 1 kilometer</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Sense the direction of an ordinary traversable route to a location you previously visited. At each junction, learn which way continues along that route. Terrain and locks still require ordinary travel and interaction; if no traversable route exists, the reading identifies the nearest obstruction.</p>",

@@ -3,6 +3,7 @@
   "_id": "4251f1ad877769b1",
   "name": "The Long Road",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div></dl><p>Main Action. Once per scene, guide up to four willing allies initially within 3 squares along legal routes up to 6 squares each, moving up to 6 squares yourself. All ignore movement reactions and must finish within 3 squares of you. Instead of one willing traveler, carry a helpless creature no larger than you, without additional encumbrance for this move; place it adjacent afterward. This does not heal or stabilize. No roll.</p>",

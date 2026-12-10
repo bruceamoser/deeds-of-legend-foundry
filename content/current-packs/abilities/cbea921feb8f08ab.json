@@ -3,6 +3,7 @@
   "_id": "cbea921feb8f08ab",
   "name": "Broken Tempo I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Main Action · Agility. Move up to 2 squares, then attack one adjacent creature for 2/3/5 physical damage. Neither this approach nor a 1-square step you may take immediately after the attack triggers movement reactions.</p>",

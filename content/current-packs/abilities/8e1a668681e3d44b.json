@@ -3,6 +3,7 @@
   "_id": "8e1a668681e3d44b",
   "name": "Healing Word",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/restoration-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One living creature within 6 squares that can hear you</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Speak a brief word of renewal. Restore 1/2/3 HP, applying Life resistance and maximum HP.</p>",

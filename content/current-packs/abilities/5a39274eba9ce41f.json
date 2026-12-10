@@ -3,6 +3,7 @@
   "_id": "5a39274eba9ce41f",
   "name": "Augury",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/portents-spiral.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One course of action you intend to begin within 10 minutes</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Ask whether the contemplated course is likely to bring benefit, danger, both or neither during the next hour. The DA answers from current circumstances. New decisions can change the outcome. Ask once per distinct proposed course between overnight rests.</p>",

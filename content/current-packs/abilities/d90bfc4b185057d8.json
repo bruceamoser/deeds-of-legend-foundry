@@ -3,6 +3,7 @@
   "_id": "d90bfc4b185057d8",
   "name": "Distant Channel",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/channeling-transfer.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 12 squares with its own SP reserve</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Give or receive up to 5 existing SP after paying this spell&#39;s casting cost. Both parties agree on the direction and amount. Respect the donor&#39;s remaining reserve and the recipient&#39;s missing SP.</p>",

@@ -3,6 +3,7 @@
   "_id": "5b50c1c1b8dfe2d7",
   "name": "Long Ear",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/farseeing-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One point you have visited within 1 kilometer</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Place a stationary listening sensor. Spend a Main Action to listen from it until your next turn begins. It hears ordinary sounds within 6 squares of that point, subject to intervening barriers and noise.</p>",

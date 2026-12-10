@@ -3,6 +3,7 @@
   "_id": "07f6554cc1e2a530",
   "name": "Sure Ascent III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>You may keep one hand free while stationary on a climb with usable holds. Sure Ascent’s Main Action climbs up to 4 squares.</p>",

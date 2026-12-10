@@ -3,6 +3,7 @@
   "_id": "ce291d0a43eb8b21",
   "name": "Summon Animal",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/calling-beast.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One open square within 3 squares</dd></div><div><dt>Duration</dt><dd>1 minute, with commands</dd></div></dl><p>Summon one Animal profile rated 1 from Summoned Companions. Give its immediate Main command, then use the normal command, six-square tether and disappearance rules.</p>",

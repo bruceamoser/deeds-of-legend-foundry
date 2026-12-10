@@ -3,6 +3,7 @@
   "_id": "b0a19ac92bb344aa",
   "name": "Reverse Gravity",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/telekinesis-spiral.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Every creature in a 2-square-radius area within 12 squares</dd></div><div><dt>Duration</dt><dd>Until the end of your next turn</dd></div></dl><p>Lift each affected creature 2/4/6 squares vertically from its starting position, stopping at solid obstacles. It floats there until expiry, then falls from that height using the normal falling rules. A creature already holding a fixed support may keep its grip and remain supported. A floating creature may use ordinary movement to climb a reachable fixed surface or fly out of the affected area; leaving the area ends its levitation. This working affects the chosen creatures once, when cast.</p>",

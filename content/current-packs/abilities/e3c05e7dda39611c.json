@@ -3,6 +3,7 @@
   "_id": "e3c05e7dda39611c",
   "name": "Spirit Guardians",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-spirit.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>Up to three creatures within 2 squares of you</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Spirits wheel around you. When cast, deal 2/3/5 radiant damage to the chosen creatures. On a later turn, spend a Main Action and roll again to strike up to three creatures currently within 2 squares. The spirits persist between those attacks without Sustain; they deal damage only when you use the stated Main Action. Keep one Spirit Guardians casting active.</p>",

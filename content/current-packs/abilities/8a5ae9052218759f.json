@@ -3,6 +3,7 @@
   "_id": "8a5ae9052218759f",
   "name": "Control Undead",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-knot.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One independent undead creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Until the end of its next turn</dd></div></dl><p>Press a spirit-binding command to halt, retreat up to its Speed, or release a held object. The creature chooses to obey using its own actions or take 3/5/7 radiant damage and Frightened 1. A player decides that choice for their own creature.</p>",

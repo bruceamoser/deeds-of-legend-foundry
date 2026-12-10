@@ -3,6 +3,7 @@
   "_id": "602840160a3c4136",
   "name": "Symbol",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/seals-mask.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One fixed visible inscription; targets within 2 squares</dd></div><div><dt>Duration</dt><dd>8 hours or until triggered</dd></div></dl><p>Choose a visible trigger and either dread or bewilderment. On its first occurrence, up to three creatures you specify by position gain Frightened 2/3/4 or Dazed 1/1/2, set by your ritual roll. Dread names the inscription as source. The inscription then fades.</p>",

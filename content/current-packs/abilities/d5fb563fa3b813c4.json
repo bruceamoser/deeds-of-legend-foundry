@@ -3,6 +3,7 @@
   "_id": "d5fb563fa3b813c4",
   "name": "Divide Their Attention II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a melee weapon.</dd></div></dl><p>Divide Their Attention deals 3/5/7 physical damage.</p>",

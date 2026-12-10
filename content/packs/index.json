@@ -12,14 +12,14 @@
       "type": "Item",
       "path": "packs/abilities",
       "count": 427,
-      "semanticSha256": "a8ad9d9f5b51570c557b3c870edc2d95c08f23795c3a1930f01a25e6767cef5e"
+      "semanticSha256": "53432164e270c9fc930595d80ee064031f4dbee30e4f1dfb22b55be78355c72b"
     },
     {
       "name": "equipment",
       "type": "Item",
       "path": "packs/equipment",
       "count": 46,
-      "semanticSha256": "561dde9a1e1be3ff1ac99475358ae256e9ee4a97ee85f8ac4d376f232755b53c"
+      "semanticSha256": "49497b4dc7cfaefd6cfee07365a00a1497aa74ae673d452332e8fe2660ac506a"
     },
     {
       "name": "creatures",

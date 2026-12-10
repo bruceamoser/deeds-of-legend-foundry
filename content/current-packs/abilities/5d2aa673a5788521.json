@@ -3,6 +3,7 @@
   "_id": "5d2aa673a5788521",
   "name": "Tiny Hut",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/sanctuary-house.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>A fixed 2-square-radius dome on clear ground beside you</dd></div><div><dt>Duration</dt><dd>8 hours</dd></div></dl><p>Create a weatherproof shelter for six Medium creatures and their ordinary gear. It has an openable entrance and translucent walls. Ordinary rain, snow and wind stay outside; occupants can leave and return. The shelter provides cover but no resistance to attacks. Choose a safe site for overnight recovery.</p>",

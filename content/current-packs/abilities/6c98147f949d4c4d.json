@@ -3,6 +3,7 @@
   "_id": "6c98147f949d4c4d",
   "name": "Twin Strike",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Target / range / shape</dt><dd>One or two creatures within reach.</dd></div><div><dt>Duration</dt><dd>Immediate; the defense Boon lasts until the start of your next turn.</dd></div><div><dt>Equipment / acquisition</dt><dd>Two light melee weapons, one in each hand.</dd></div></dl><p>Requires two light melee weapons, one in each hand. Make one attack with each weapon. Each attack uses your normal attack procedure and deals 1 physical damage on Weak, 2 on Standard, 3 on Strong. You can target the same creature with both attacks or one creature with each. After the attacks, gain 1 Boon to defense until the start of your next turn.</p>",

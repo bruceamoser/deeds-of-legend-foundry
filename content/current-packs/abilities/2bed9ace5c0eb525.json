@@ -3,6 +3,7 @@
   "_id": "2bed9ace5c0eb525",
   "name": "Outside Measure III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Outside Measure lets you move up to 4 squares.</p>",

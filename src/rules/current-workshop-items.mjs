@@ -1,5 +1,7 @@
 import {signatureSpellCost,isForgeSpell,isForgeRitual,forgeSpellCastingAttribute,forgeSpellCastingLabel,forgeSpellHasCastingRoll} from "./forge-casting.mjs";
 import {forgeSignatureRecord} from "./forge-signatures.mjs";
+import { catalogItemIcon } from "./item-icons.mjs";
+import { spellIcon } from "./spell-icons.mjs";
 import { escapeItemHtml } from "./item-construction.mjs";
 import { actionTiming, actionTimingLabel } from "./workshop-character.mjs";
 import { workshopWeaponLabel } from "./workshop-ability.mjs";
@@ -40,7 +42,7 @@ export function currentWorkshopItemSource(record,catalogs,{spell=false,casterCla
     ? !forgeSpellHasCastingRoll(record) ? "none" : attributeKey ? "attribute" : "delegated"
     : action==="passive"||(record.signatureComponent?!attributeKey:!attribute)?"none":"attribute";
   const damage=effect.match(/(?:deal(?:s)?|for) (\d+)\/(\d+)\/(\d+) ([a-z-]+) damage/i);
-  return {name:record.name,type:"ability",system:{schemaVersion:1,description:html,activity:{action,rollMode,attribute:attributeKey??"knowledge",defenseAttribute:attr(record.defenseAttribute,"agility")},outcomes:{weak:damage?`${damage[1]} ${damage[4]} damage`:"",standard:damage?`${damage[2]} ${damage[4]} damage`:"",strong:damage?`${damage[3]} ${damage[4]} damage`:""}},flags:{[ID]:{catalogId:record.id,sourceCommit:catalogs.commit,grantKind:"nativeWorkshop",workshopRecord:metadata,...(isSpell?{spell:structuredClone(record)}:{})}}};
+  return {name:record.name,type:"ability",img:isSpell?spellIcon(record):catalogItemIcon(record,"ability"),system:{schemaVersion:1,description:html,activity:{action,rollMode,attribute:attributeKey??"knowledge",defenseAttribute:attr(record.defenseAttribute,"agility")},outcomes:{weak:damage?`${damage[1]} ${damage[4]} damage`:"",standard:damage?`${damage[2]} ${damage[4]} damage`:"",strong:damage?`${damage[3]} ${damage[4]} damage`:""}},flags:{[ID]:{catalogId:record.id,sourceCommit:catalogs.commit,grantKind:"nativeWorkshop",workshopRecord:metadata,...(isSpell?{spell:structuredClone(record)}:{})}}};
 }
 
 /** Present current rules for managed Items that predate the installed catalog. */

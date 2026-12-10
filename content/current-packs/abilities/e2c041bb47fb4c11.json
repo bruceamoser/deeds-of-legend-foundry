@@ -3,6 +3,7 @@
   "_id": "e2c041bb47fb4c11",
   "name": "Quiet Passage III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Quiet Passage extends its Boon to one willing adjacent companion moving with you through the same concealment.</p>",

@@ -1,3 +1,4 @@
+import { conditionIcon } from "../rules/condition-icons.mjs";
 import { nativeWorkshopLearnedItems, nativeWorkshopEquipmentItems } from "./native-workshop-state.mjs";
 import { currentNativeCharacterChanges } from "../rules/native-character-state.mjs";
 import { ancestryTokenFootprint } from "../rules/ancestry-token.mjs";
@@ -24,7 +25,7 @@ export function buildPortableActorSource(source,catalogs,languages) {
   validateContributions(draft.play?.conditions??[]);
   const effects=(draft.play?.conditions??[]).map(condition=>{
     const id=foundry.utils.randomID();
-    return {_id:id,name:`${condition.key} ${condition.rating}`,img:"icons/svg/aura.svg",disabled:false,statuses:[`hol.${condition.key}`],flags:{[ID]:{condition:{...condition,id},workshopConditionId:condition.id}}};
+    return {_id:id,name:`${condition.key} ${condition.rating}`,img:conditionIcon(condition.key),disabled:false,statuses:[`hol.${condition.key}`],flags:{[ID]:{condition:{...condition,id},workshopConditionId:condition.id}}};
   });
   return foundry.utils.expandObject({
     ...currentNativeCharacterChanges(draft,preview),type:"character",

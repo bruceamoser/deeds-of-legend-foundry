@@ -3,6 +3,7 @@
   "_id": "566ce549902b0924",
   "name": "Speak with Plants",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/growth-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One ordinary plant within 1 square</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Converse through impressions of light, weather, touch and nearby movement experienced during the past day. Ask up to three questions. The DA answers from what this plant could sense.</p>",

@@ -3,6 +3,7 @@
   "_id": "7fb9b0bb768349f1",
   "name": "Rehearse the Exchange II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Rehearse the Exchange gives 2 Boons instead of 1 on Strong.</p>",

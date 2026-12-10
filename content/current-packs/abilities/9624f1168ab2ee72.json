@@ -3,6 +3,7 @@
   "_id": "9624f1168ab2ee72",
   "name": "Rally the Line I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Up to three willing allies within 6 squares who perceive and understand your signal reduce Frightened by 2. One of them may also move 1 square toward you without movement reactions. No roll.</p>",

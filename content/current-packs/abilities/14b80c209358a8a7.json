@@ -3,6 +3,7 @@
   "_id": "14b80c209358a8a7",
   "name": "Gate — World Anchor",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/seals-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 7 days, 8 hours each day</dd></div><div><dt>SP</dt><dd>10</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Two known prepared stone anchors and 1,000 coins of materials consumed</dd></div><div><dt>Duration</dt><dd>Permanent, until an anchor is destroyed or the pair is replaced</dd></div></dl><p>Prepare both sites with their owners’ permission and pay 10 SP on each workday. Join the anchors with a permanent paired gateway, 2 squares wide, even across planes. Create two keys. At either anchor, a keyholder may spend a Main Action and 3 of their own SP to open both ends for 10 minutes, or a Maneuver to close them. Anyone can cross an open gateway. Each anchor has 30 HP and physical resistance 3 and takes at least 1 damage per attack. Destroying either ends the connection. Keep one pair; completing another ends the first.</p>",

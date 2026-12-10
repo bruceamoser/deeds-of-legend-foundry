@@ -3,6 +3,7 @@
   "_id": "af8130867ffe4f2e",
   "name": "Passing Step I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Maneuver. Move 1 square without triggering movement reactions. No roll.</p>",

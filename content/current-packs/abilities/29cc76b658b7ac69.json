@@ -3,6 +3,7 @@
   "_id": "29cc76b658b7ac69",
   "name": "Catch the Failure II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Catch the Failure grants 2 Boons.</p>",

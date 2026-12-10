@@ -3,6 +3,7 @@
   "_id": "1c47c5c670a4be45",
   "name": "Trail Workshop III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Trail Workshop adds 1/3/4 progress or inventory steps to its recipes, respecting output caps; construction attempts take 30 minutes.</p>",

@@ -3,6 +3,7 @@
   "_id": "c5f144b4388b43ed",
   "name": "Imprisonment",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/binding-lock.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing or continuously restrained adjacent creature; a 100-coin crystal consumed</dd></div><div><dt>Duration</dt><dd>Until released or the crystal is broken</dd></div></dl><p>Enclose the creature in a palm-sized crystal where it sleeps and its needs pause. The crystal has 10 HP and physical resistance 1. Breaking it, Remove Curse, or your Main Action holding it releases the creature into the nearest open square with its prior HP and resources. Keep one such prison at a time.</p>",

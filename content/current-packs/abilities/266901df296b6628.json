@@ -3,6 +3,7 @@
   "_id": "266901df296b6628",
   "name": "Ironbound Advance I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div></dl><p>Main Action. Move up to your Speed, ignoring extra movement cost from nonmagical difficult terrain. Until your next turn starts, gain Stability 2 and reduce damage from attacks against you by 1 after resistance.</p>",

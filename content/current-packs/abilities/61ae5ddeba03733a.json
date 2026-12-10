@@ -3,6 +3,7 @@
   "_id": "61ae5ddeba03733a",
   "name": "Vanish into Cover II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Vanish into Cover adds 1/3/4 progress.</p>",

@@ -3,6 +3,7 @@
   "_id": "f424d552582336d1",
   "name": "Deliberate Spark",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-spark.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Target / range / shape</dt><dd>One corner of your square; each creature in the four squares that share that corner and are in line of effect.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Duration</dt><dd>Immediate.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand for casting.</dd></div></dl><p>Choose a corner of your square and spark a brief flare of gas there. Each creature in the four squares that share that corner, including you, is pushed 2 squares directly away from that corner. A creature in more than one of those squares is pushed once. The spark does not provoke opportunity attacks. Resolve the push as forced movement; normal collision rules apply.</p><p>This is a spell costing 0 SP, usable once on your turn. Its casting does not provoke opportunity attacks.</p>",
