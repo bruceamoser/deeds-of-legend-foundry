@@ -94,6 +94,8 @@ test("legacy spells use spell-specific art and preserve chosen art", () => {
   const spell = forge.spells.find(record => record.name === "Fire Bolt");
   const item = { type: "ability", flags: { "heroes-of-legend": { catalogId: spell.id, spell } }, img: "icons/svg/item-bag.svg" };
   assert.equal(itemDisplayIcon(item, catalogs), spellIcon(spell));
+  item.img = DEFAULT_ABILITY_ICON;
+  assert.equal(itemDisplayIcon(item, catalogs), spellIcon(spell));
   item.img = "worlds/custom-spell.svg";
   assert.equal(itemDisplayIcon(item, catalogs), item.img);
 });
@@ -105,4 +107,22 @@ test("actor default artwork preserves custom portraits and token textures", () =
   assert.deepEqual(actorArtworkUpdate({ type: "creature", img: stock }), { img: npc, "prototypeToken.texture.src": npc });
   assert.deepEqual(actorArtworkUpdate({ type: "character", img: stock, prototypeToken: { texture: { src: "worlds/custom-token.webp" } } }), { img: character });
   assert.equal(actorArtworkUpdate({ type: "character", img: "worlds/custom-portrait.webp" }), null);
+});
+
+
+test("known crest and signature defaults move to their current specific artwork", () => {
+  const signature = { kind: "ability", id: "ability-signature-protector-healing-hands" };
+  const combat = { kind: "ability", id: "arms:bladework:1", disciplineId: "arms" };
+  const skill = { kind: "ability", id: "medicine:diagnosis:1", disciplineId: "medicine" };
+  const local = { choices: [signature, combat, skill] };
+  const item = (id, img, spell = false) => ({
+    type: "ability", img,
+    flags: { "heroes-of-legend": { catalogId: id, ...(spell ? { workshopRecord: { kind: "spell" } } : {}) } },
+  });
+  const mark = name => `systems/heroes-of-legend/assets/marks/${name}.webp`;
+  assert.equal(itemIconForData(item(signature.id, mark("guard"), true), local), spellIcon(signature));
+  assert.equal(itemIconForData(item(signature.id, mark("mind"), true), local), null);
+  assert.equal(itemIconForData(item(combat.id, DEFAULT_ABILITY_ICON), local), mark("arms"));
+  assert.equal(itemIconForData(item(skill.id, DEFAULT_ABILITY_ICON), local), mark("medicine"));
+  assert.equal(itemIconForData(item("custom-card", DEFAULT_ABILITY_ICON), local), null);
 });

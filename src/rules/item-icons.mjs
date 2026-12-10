@@ -57,19 +57,37 @@ export const DEFAULT_ABILITY_ICON = `${ROOT}marks/crest.webp`;
 export const DEFAULT_EQUIPMENT_ICON = `${ROOT}icons/materials.svg`;
 const icon = subject => `${ROOT}icons/${subject}.svg`;
 const actorIcons = { character: icon("character"), creature: icon("creature") };
+const workshopDisciplineIcon = id => ["fencing", "tactics"].includes(id)
+  ? `systems/heroes-of-legend/workshop/assets/${id}.svg` : undefined;
+const requiredDiscipline = record => record?.requirements?.find(r => r.kind === "discipline")?.id?.replace(/^discipline-/, "");
+const abilityKey = id => String(id ?? "").replace(/^ability-/, "");
+const signatureMark = id => {
+  const family = id.match(/^signature-([a-z]+)-/)?.[1];
+  return Object.hasOwn(signatures, family) ? `${ROOT}marks/${signatures[family]}.webp` : undefined;
+};
+
+// Exact v3.9 defaults, including the crest formerly assigned to spell records
+// outside the Ability catalog and to cards without a legacy requirement.
+function priorAbilityArtwork(record) {
+  const workshop = workshopDisciplineIcon(record.disciplineId);
+  if (workshop) return workshop;
+  const discipline = requiredDiscipline(record);
+  if (MARKS.has(discipline)) return `${ROOT}marks/${discipline}.webp`;
+  const id = abilityKey(record.id);
+  if (Object.hasOwn(universal, id)) return priorCoreArt[universal[id]];
+  return signatureMark(id) ?? DEFAULT_ABILITY_ICON;
+}
 /** Select authored Deeds artwork from the catalog identity. */
 export function catalogItemIcon(record, type = record?.kind === "ability" ? "ability" : "equipment") {
   if (type === "ability") {
-    if (["fencing", "tactics"].includes(record?.disciplineId))
-      return `systems/heroes-of-legend/workshop/assets/${record.disciplineId}.svg`;
-    const discipline = record?.disciplineId ?? record?.requirements?.find(r => r.kind === "discipline")?.id?.replace(/^discipline-/, "") ?? record?.id?.split(":")[0];
+    const workshop = workshopDisciplineIcon(record?.disciplineId);
+    if (workshop) return workshop;
+    const discipline = record?.disciplineId ?? requiredDiscipline(record) ?? record?.id?.split(":")[0];
     if (discipline === "spellcraft" || record?.id === "ability-sustain-spell") return DEFAULT_SPELL_ICON;
     if (MARKS.has(discipline)) return `${ROOT}marks/${discipline}.webp`;
-    const id = String(record?.id ?? "").replace(/^ability-/, "");
+    const id = abilityKey(record?.id);
     if (Object.hasOwn(universal, id)) return icon(universal[id]);
-    const signature = id.match(/^signature-([a-z]+)-/)?.[1];
-    if (Object.hasOwn(signatures, signature)) return `${ROOT}marks/${signatures[signature]}.webp`;
-    return DEFAULT_ABILITY_ICON;
+    return signatureMark(id) ?? DEFAULT_ABILITY_ICON;
   }
   const id = String(record?.id ?? "").replace(/^item-/, "");
   return Object.hasOwn(equipment, id) ? icon(equipment[id]) : DEFAULT_EQUIPMENT_ICON;
@@ -83,21 +101,22 @@ export function itemIconForData(data, catalogs) {
   if (!["ability", "equipment"].includes(type)) return null;
   const flags = data.flags?.["heroes-of-legend"];
   const id = type === "ability" ? flags?.catalogId : data.system?.catalogId;
-  const spell = type === "ability" && (flags?.spell ?? catalogs?.forge?.spells?.find(record => record.id === id));
-  if (spell || (type === "ability" && flags?.workshopRecord?.kind === "spell")) {
-    return hasGenericItemIcon(data.img) || data.img === DEFAULT_SPELL_ICON
-      ? spellIcon(spell || { id }) : null;
-  }
   const record = type === "ability"
     ? catalogs?.choices?.find(record => record.kind === "ability" && record.id === id)
     : catalogs?.inventory?.equipment?.find(record => record.id === id);
-  const categories = type === "ability" ? universal : equipment;
-  const key = String(id).replace(type === "ability" ? /^ability-/ : /^item-/, "");
-  const subject = Object.hasOwn(categories, key) ? categories[key] : undefined;
-  const exactPriorArt = record && subject && data.img === priorCoreArt[subject];
-  const genericEquipmentArt = type === "equipment" && !id && data.img === priorCoreArt.materials;
-  if (!hasGenericItemIcon(data.img) && !exactPriorArt && !genericEquipmentArt) return null;
-  return catalogItemIcon(record ?? { id }, type);
+  const spell = type === "ability" && (flags?.spell ?? catalogs?.forge?.spells?.find(record => record.id === id));
+  const isSpell = spell || (type === "ability" && flags?.workshopRecord?.kind === "spell");
+  const defaultImg = isSpell ? spellIcon(spell || { id }) : catalogItemIcon(record ?? { id }, type);
+  if (hasGenericItemIcon(data.img)) return defaultImg;
+  if (data.img === defaultImg) return null;
+  if (type === "ability") {
+    const known = record || isSpell;
+    const prior = priorAbilityArtwork(record ?? { id });
+    return known && data.img === prior ? defaultImg : null;
+  }
+  const key = String(id).replace(/^item-/, "");
+  const subject = Object.hasOwn(equipment, key) ? equipment[key] : "materials";
+  return (record || !id) && data.img === priorCoreArt[subject] ? defaultImg : null;
 }
 
 export function actorDefaultArtwork(type) {

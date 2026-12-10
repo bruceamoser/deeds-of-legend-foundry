@@ -7,3 +7,5 @@ The DA can use **Edit SP** to set the creature’s reserve. Adding a spell leave
 Spells now have artwork keyed to their spellbook and purpose. The system also supplies art for default Actors, equipment, abilities, conditions and pack covers. It replaces recognized former defaults on existing Items and keeps custom artwork.
 
 In Foundry 14.370, a DA dropped Burning Hands and Fire Bolt onto a creature, a Svellheim NPC with a combat profile and an NPC with its combat profile hidden. All three opened the spell, cast Fire Bolt without spending SP, paid 1 SP for Burning Hands, and removed the embedded spell. A second client received the settled spell in chat. The creature retained both spells after a reload.
+
+The native spell regression runs with `node scripts/check-creature-spells.mjs` against an isolated local world. Set `HOL_TEST_URL`, `HOL_TEST_PLAYER`, `HOL_TEST_ALLOW_WRITES=1` and `HOL_TEST_ISOLATED_WORLD=1`. The optional Svellheim module exercises Kaelen’s NPC sheet.
