@@ -3,6 +3,7 @@
   "_id": "cac7d8f58c2cf3c1",
   "name": "Create or Destroy Water",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/water-vessel.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>An unattended open container or ground within 1 square</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Create up to 10 liters of ordinary clean water or remove that quantity of free-standing water. Water inside living creatures and sealed vessels stays unchanged.</p>",

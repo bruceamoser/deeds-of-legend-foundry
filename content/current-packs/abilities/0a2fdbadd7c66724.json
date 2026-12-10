@@ -3,6 +3,7 @@
   "_id": "0a2fdbadd7c66724",
   "name": "Stand Like Stone I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Until your next turn starts, gain Stability 3 and cannot be moved against your will or knocked Prone while standing on a supporting surface. You cannot move voluntarily during this stance. No roll.</p>",

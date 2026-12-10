@@ -3,6 +3,7 @@
   "_id": "aaa4e06a6d2861ff",
   "name": "Planar Ally",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/calling-spirit.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One named otherworldly being with which you have an established relationship</dd></div><div><dt>Duration</dt><dd>Up to 10 minutes of conversation</dd></div></dl><p>Invite the being to negotiate one specific service. The DA presents its response, terms and requested payment. Agreement establishes when and how it can assist through its actual capabilities. Any creature that arrives is an independent guest, with the agreed role and duration of service.</p>",

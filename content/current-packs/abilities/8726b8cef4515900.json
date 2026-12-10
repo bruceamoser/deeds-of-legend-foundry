@@ -3,6 +3,7 @@
   "_id": "8726b8cef4515900",
   "name": "Druidcraft",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/growth-leaf.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One ordinary plant or patch of soil within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Open a flower, ripen one already-growing fruit, make a seed sprout, or read whether rain is likely here in the next day. The growth affects one hand-sized part of the plant.</p>",

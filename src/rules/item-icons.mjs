@@ -1,3 +1,5 @@
+import { DEFAULT_SPELL_ICON, spellIcon } from "./spell-icons.mjs";
+
 const ROOT = "systems/heroes-of-legend/assets/";
 const MARKS = new Set(["armor", "arms", "athletics", "calling", "craft", "flame", "frost", "guard", "influence", "life", "marksmanship", "medicine", "mind", "radiance", "scholarship", "storm", "subterfuge", "wilderness"]);
 const equipment = {
@@ -9,7 +11,7 @@ const universal = {
   "a-party-piece": "lute", "another-tongue": "quill", "catch-a-falling-friend": "hands", "catch-that": "hands", "conditioned-body": "fist", "hold-a-conversation": "hands", "keep-your-bearings": "map", "look-over-here": "horn", "message-by-heart": "book", "notice-the-human-detail": "lens", "one-more-dawn": "bandage", "pack-with-purpose": "pack", "quick-exit": "step", "tell-a-worthy-story": "book",
   aid: "hands", "basic-melee": "sword", "basic-ranged": "bow", "basic-throw": "arrow", "basic-unarmed": "fist", "command-a-summon": "summon", "convert-an-action": "exchange", defend: "shield", disengage: "step", force: "fist", "handle-an-item": "hands", move: "step", "opportunity-attack": "sword", "reduce-a-condition": "bandage", "shield-block": "shield", stabilize: "bandage", stand: "step", "use-a-healing-potion": "potion",
 };
-const illustrations = {
+const priorCoreArt = {
   "arrows": "icons/containers/ammunition/arrows-quiver-green-brown.webp",
   "book": "icons/sundries/books/book-worn-green.webp",
   "chain": "icons/commodities/metal/chain-steel.webp",
@@ -52,22 +54,25 @@ const illustrations = {
 };
 const signatures = { arcanist: "scholarship", blade: "arms", intellect: "mind", leader: "influence", odd: "calling", protector: "guard", shadow: "subterfuge", shepherd: "life", unbalanced: "athletics", warden: "wilderness" };
 export const DEFAULT_ABILITY_ICON = `${ROOT}marks/crest.webp`;
-export const DEFAULT_EQUIPMENT_ICON = "icons/commodities/metal/ingot-worn-iron.webp";
-/** Select a reviewed discipline mark or a Foundry core fantasy illustration; never infer mechanics. */
+export const DEFAULT_EQUIPMENT_ICON = `${ROOT}icons/materials.svg`;
+const icon = subject => `${ROOT}icons/${subject}.svg`;
+const actorIcons = { character: icon("character"), creature: icon("creature") };
+/** Select authored Deeds artwork from the catalog identity. */
 export function catalogItemIcon(record, type = record?.kind === "ability" ? "ability" : "equipment") {
   if (type === "ability") {
     if (["fencing", "tactics"].includes(record?.disciplineId))
       return `systems/heroes-of-legend/workshop/assets/${record.disciplineId}.svg`;
-    const discipline = record?.requirements?.find(r => r.kind === "discipline")?.id?.replace(/^discipline-/, "");
+    const discipline = record?.disciplineId ?? record?.requirements?.find(r => r.kind === "discipline")?.id?.replace(/^discipline-/, "") ?? record?.id?.split(":")[0];
+    if (discipline === "spellcraft" || record?.id === "ability-sustain-spell") return DEFAULT_SPELL_ICON;
     if (MARKS.has(discipline)) return `${ROOT}marks/${discipline}.webp`;
     const id = String(record?.id ?? "").replace(/^ability-/, "");
-    if (universal[id]) return illustrations[universal[id]];
+    if (Object.hasOwn(universal, id)) return icon(universal[id]);
     const signature = id.match(/^signature-([a-z]+)-/)?.[1];
-    if (signatures[signature]) return `${ROOT}marks/${signatures[signature]}.webp`;
+    if (Object.hasOwn(signatures, signature)) return `${ROOT}marks/${signatures[signature]}.webp`;
     return DEFAULT_ABILITY_ICON;
   }
   const id = String(record?.id ?? "").replace(/^item-/, "");
-  return illustrations[equipment[id]] ?? DEFAULT_EQUIPMENT_ICON;
+  return Object.hasOwn(equipment, id) ? icon(equipment[id]) : DEFAULT_EQUIPMENT_ICON;
 }
 /** Existing chosen art is never replaced by a catalog default. */
 export function hasGenericItemIcon(img) {
@@ -76,12 +81,36 @@ export function hasGenericItemIcon(img) {
 export function itemIconForData(data, catalogs) {
   const type = data.type;
   if (!["ability", "equipment"].includes(type)) return null;
-  const id = type === "ability" ? data.flags?.["heroes-of-legend"]?.catalogId : data.system?.catalogId;
-  const record = type === "ability" ? catalogs?.choices?.find(r => r.kind === "ability" && r.id === id) : catalogs?.inventory?.equipment?.find(r => r.id === id);
-  const legacyCategory = type === "ability" ? universal[String(id).replace(/^ability-/, "")] : equipment[String(id).replace(/^item-/, "")];
-  const exactLegacyDefault = record && legacyCategory && data.img === `${ROOT}icons/${legacyCategory}.svg`;
-  if (!hasGenericItemIcon(data.img) && !exactLegacyDefault) return null;
+  const flags = data.flags?.["heroes-of-legend"];
+  const id = type === "ability" ? flags?.catalogId : data.system?.catalogId;
+  const spell = type === "ability" && (flags?.spell ?? catalogs?.forge?.spells?.find(record => record.id === id));
+  if (spell || (type === "ability" && flags?.workshopRecord?.kind === "spell")) {
+    return hasGenericItemIcon(data.img) || data.img === DEFAULT_SPELL_ICON
+      ? spellIcon(spell || { id }) : null;
+  }
+  const record = type === "ability"
+    ? catalogs?.choices?.find(record => record.kind === "ability" && record.id === id)
+    : catalogs?.inventory?.equipment?.find(record => record.id === id);
+  const categories = type === "ability" ? universal : equipment;
+  const key = String(id).replace(type === "ability" ? /^ability-/ : /^item-/, "");
+  const subject = Object.hasOwn(categories, key) ? categories[key] : undefined;
+  const exactPriorArt = record && subject && data.img === priorCoreArt[subject];
+  const genericEquipmentArt = type === "equipment" && !id && data.img === priorCoreArt.materials;
+  if (!hasGenericItemIcon(data.img) && !exactPriorArt && !genericEquipmentArt) return null;
   return catalogItemIcon(record ?? { id }, type);
+}
+
+export function actorDefaultArtwork(type) {
+  return Object.hasOwn(actorIcons, type) ? actorIcons[type] : undefined;
+}
+
+export function actorArtworkUpdate(data) {
+  const img = actorDefaultArtwork(data.type);
+  if (!img || (data.img && data.img !== "icons/svg/mystery-man.svg")) return null;
+  const texture = data.prototypeToken?.texture?.src;
+  return !texture || texture === "icons/svg/mystery-man.svg"
+    ? { img, "prototypeToken.texture.src": img }
+    : { img };
 }
 
 /** The same icon on a card and directory, respecting any chosen Item artwork. */

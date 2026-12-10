@@ -3,6 +3,7 @@
   "_id": "463317ff6f981404",
   "name": "Armored Advance I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div></dl><p>Main Action. Move up to your Speed along a legal route. Ignore the extra movement cost of the first square of nonmagical difficult terrain on this move. Gain Stability 1 until your next turn starts. No roll.</p>",

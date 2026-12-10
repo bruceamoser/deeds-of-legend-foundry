@@ -3,6 +3,7 @@
   "_id": "f0ec5a07ae6921d6",
   "name": "Stoneskin",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/earth-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Harden the recipient&#39;s skin like weathered granite. It gains physical resistance 2, using the highest matching resistance.</p>",

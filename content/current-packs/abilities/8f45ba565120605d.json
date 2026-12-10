@@ -3,6 +3,7 @@
   "_id": "8f45ba565120605d",
   "name": "Rooted against the Charge",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Brace a passage up to 3 squares wide while on solid footing. Until your next turn starts, you and up to three willing adjacent allies cannot be forcibly moved or knocked Prone while you remain stationary and they remain adjacent. Each protected creature reduces collision damage by 3 after resistance; this non-attack damage may reach 0. This does not prevent other damage or let creatures pass through blocked squares.</p>",

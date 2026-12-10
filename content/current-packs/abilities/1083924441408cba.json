@@ -3,6 +3,7 @@
   "_id": "1083924441408cba",
   "name": "Stand",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/step.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Movement</dd></div><div><dt>Attribute</dt><dd>None — no roll</dd></div><div><dt>Range</dt><dd>Self, while prone</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Movement · <strong>Attribute:</strong> None — no roll</p><p><strong>Target / range / shape:</strong> Self, while prone</p><p>Spend 2 squares of movement to stand. This spends movement, not a Maneuver.</p><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> None.</p>",

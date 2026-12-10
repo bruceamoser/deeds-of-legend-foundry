@@ -3,6 +3,7 @@
   "_id": "d3d58d91386ac754",
   "name": "On My Signal I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. When a visible enemy within 4 squares ends voluntary movement, cue one willing ally within 4 squares. It may move up to 2 squares without triggering movement reactions from that enemy. No roll.</p>",

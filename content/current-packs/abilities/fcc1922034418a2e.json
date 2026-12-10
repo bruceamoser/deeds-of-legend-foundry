@@ -3,6 +3,7 @@
   "_id": "fcc1922034418a2e",
   "name": "Prepared Retreat II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Prepared Retreat may direct four allies and lets each move 3 squares.</p>",

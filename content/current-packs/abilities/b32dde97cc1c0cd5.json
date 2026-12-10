@@ -3,6 +3,7 @@
   "_id": "b32dde97cc1c0cd5",
   "name": "Magic Mouth — Warning",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/seals-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One fixed object within reach</dd></div><div><dt>Duration</dt><dd>24 hours or until triggered</dd></div></dl><p>Record a warning of up to twenty-five words and a visible or audible trigger within 6 squares. The first matching event speaks the warning loudly enough to hear within 12 squares, then ends the spell.</p>",

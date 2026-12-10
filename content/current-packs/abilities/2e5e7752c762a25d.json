@@ -3,6 +3,7 @@
   "_id": "2e5e7752c762a25d",
   "name": "Ray of Enfeeblement",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/decay-bolt.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant; conditions decay normally</dd></div></dl><p>Draw vigor from the target&#39;s muscles. Apply Slowed 1/2/3; on Strong also apply Dazed 1.</p>",

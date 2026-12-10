@@ -3,6 +3,7 @@
   "_id": "f3d66dc81e45cf7e",
   "name": "The Moving Bulwark",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Once per scene, choose up to four willing allies within 3 squares who can perceive your signal. You and each chosen ally may move 2 squares without movement reactions. Until your next turn starts, you and chosen allies within 3 squares gain 1 Boon on defense and reduce attack damage by 3 after resistance. Leaving range suspends the protection until returning. No roll.</p>",

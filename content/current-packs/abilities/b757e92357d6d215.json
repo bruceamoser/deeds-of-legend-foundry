@@ -3,6 +3,7 @@
   "_id": "b757e92357d6d215",
   "name": "Measured Shot II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Measured Shot deals 3/4/6 physical damage.</p>",

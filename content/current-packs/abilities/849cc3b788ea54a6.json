@@ -3,6 +3,7 @@
   "_id": "849cc3b788ea54a6",
   "name": "Shield Bash II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Shield Bash deals 2/3/4 physical damage.</p>",

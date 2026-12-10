@@ -3,6 +3,7 @@
   "_id": "79f74293f5e7677e",
   "name": "Patient Hand III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Patient Hand takes 5 minutes rather than 10 on intricate locks.</p>",

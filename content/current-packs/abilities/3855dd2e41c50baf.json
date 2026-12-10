@@ -3,6 +3,7 @@
   "_id": "3855dd2e41c50baf",
   "name": "Fabricate",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/shaping-forge.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>Prepared ordinary materials and tools beside you</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Work the materials toward one mundane item or component of Bulk 6 or less whose construction you understand. Each completed ritual adds 3/5/7 progress toward its ordinary crafting objective, using the normal recipe and material quantities. The item is ready when that objective is complete. Finish fine details with the required tools.</p>",

@@ -3,6 +3,7 @@
   "_id": "3f0ee52e92abcabd",
   "name": "Circle of Death",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/decay-burst.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>Every living creature in a 3-square-radius burst within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>A ring of pallor spreads from the chosen point. Deal 5/8/11 life damage and apply Poisoned 1 to each living creature in the burst, including allies. Each creature is affected once. Resolve damage and dying by the ordinary rules.</p>",

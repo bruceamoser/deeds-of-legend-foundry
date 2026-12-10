@@ -3,6 +3,7 @@
   "_id": "e8e4b0b238b24889",
   "name": "Sure Ascent I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div></dl><p>Main Action. Climb up to 2 squares along a surface with usable holds, paying no movement. If danger requires a roll, use Brawn or Agility as appropriate with 1 Boon; a Weak result advances at least 1 square where passage is physically possible, with the DA’s stated complication. You also gain that Boon on ordinary climbing rolls.</p>",

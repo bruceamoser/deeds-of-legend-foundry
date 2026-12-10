@@ -3,6 +3,7 @@
   "_id": "fd18fe2ac8cc8cd4",
   "name": "Passwall — Workshop",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/shaping-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent ordinary wall up to 2 squares thick</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Make a work opening 1 square wide and 2 high through stone or earth. At expiry the opening closes; occupants emerge at the nearest end first. Secure ordinary supports before using it in a load-bearing wall.</p>",

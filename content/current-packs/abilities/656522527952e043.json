@@ -3,6 +3,7 @@
   "_id": "656522527952e043",
   "name": "Pact’s Claim",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Target / range / shape</dt><dd>One visible creature within 8 squares.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Duration</dt><dd>Attack immediate; Slowed uses ordinary decay.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand.</dd></div></dl><p>Cast a binding bolt for 2/3/5 force damage on Weak/Standard/Strong. Before rolling, you may choose to bind as well as wound: on Standard, reduce the damage by 1 and apply Slowed 1; on Strong, reduce the damage by 1 and apply Slowed 2. Weak deals its ordinary damage. Apply resistance and attack minimum normally; Slowed decays normally.</p><p>This is a spell costing 0 SP. If you also know The Bargain, you may use its once-per-scene defense-Bane bargain on this bolt; that remains the same limited use.</p>",

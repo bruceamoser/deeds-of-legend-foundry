@@ -3,6 +3,7 @@
   "_id": "86f70b6ca8419d7d",
   "name": "Exploit the Opening III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Movement</dd></div><div><dt>Equipment</dt><dd>Wield a melee weapon.</dd></div></dl><p>Movement granted by Exploit the Opening avoids reactions from the target of your attack.</p>",

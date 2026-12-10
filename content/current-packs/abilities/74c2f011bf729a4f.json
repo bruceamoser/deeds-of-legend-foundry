@@ -3,6 +3,7 @@
   "_id": "74c2f011bf729a4f",
   "name": "Harm",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/decay-pulse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One living creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Deal 5/8/11 life damage and apply Poisoned 1. Resolve damage and dying by the ordinary rules.</p>",

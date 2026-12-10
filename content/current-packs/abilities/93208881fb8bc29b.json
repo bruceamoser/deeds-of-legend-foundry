@@ -3,6 +3,7 @@
   "_id": "93208881fb8bc29b",
   "name": "Blow the Horn",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Guile</dd></div><div><dt>Target / range / shape</dt><dd>Every enemy within 5 squares that can hear you.</dd></div><div><dt>Duration</dt><dd>Conditions use normal decay.</dd></div><div><dt>Equipment / acquisition</dt><dd>None.</dd></div></dl><p>Make one Guile roll and apply the result to each target. On a Weak result, apply Frightened 1. On a Standard result, apply Frightened 1 and Dazed 1. On a Strong result, apply Frightened 2 and Dazed 1.</p><p>Use once per scene. Roll using the least favorable applicable Boons/Banes. Apply hearing requirements and condition immunities normally.</p>",

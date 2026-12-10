@@ -3,6 +3,7 @@
   "_id": "c32bc5e7cbca1f9e",
   "name": "Cure Wounds",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/restoration-heal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent living creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Close fresh injuries with a warm touch. Restore 3/5/7 HP, applying the recipient&#39;s Life resistance and maximum HP.</p>",

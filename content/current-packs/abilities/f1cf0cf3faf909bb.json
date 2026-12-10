@@ -3,6 +3,7 @@
   "_id": "f1cf0cf3faf909bb",
   "name": "Disguise Self",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/perception-mask.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Change your apparent face, clothing and proportions within your existing size. Your voice and tangible shape remain physical. Touch reveals mismatches; close inspection uses the shared illusion procedure.</p>",

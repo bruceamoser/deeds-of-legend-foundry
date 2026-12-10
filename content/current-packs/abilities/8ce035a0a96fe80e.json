@@ -3,6 +3,7 @@
   "_id": "8ce035a0a96fe80e",
   "name": "Bounding Company",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Once per scene, after moving at least 2 squares, leap up to 5 squares horizontally and guide up to four willing allies initially within 2 squares through the same crossing. Each lands within 2 squares of your landing in a separate legal square. These jumps trigger no movement reactions. All travelers must be able to move; this grants no flight beyond the landing.</p>",

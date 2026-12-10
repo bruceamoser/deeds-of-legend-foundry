@@ -3,6 +3,7 @@
   "_id": "15b50665bf356759",
   "name": "Patient Hand I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Guile</dd></div></dl><p>Main Action · Guile, with lock tools. Examine and manipulate one reachable simple nonmagical fastening; add 1/2/3 progress toward opening it. The DA fixes the objective and work interval first: an intricate lock takes 10 minutes per attempt instead of a Main Action. Impossible mechanisms require another approach.</p>",

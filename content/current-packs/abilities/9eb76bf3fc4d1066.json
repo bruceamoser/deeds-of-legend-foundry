@@ -3,6 +3,7 @@
   "_id": "9eb76bf3fc4d1066",
   "name": "Keep Them Breathing III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Before Keep Them Breathing, move 1 square to reach the patient without movement reactions.</p>",

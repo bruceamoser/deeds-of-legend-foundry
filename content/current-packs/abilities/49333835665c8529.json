@@ -3,6 +3,7 @@
   "_id": "49333835665c8529",
   "name": "Rehearse the Exchange III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Movement</dd></div></dl><p>Movement from Rehearse the Exchange avoids movement reactions from the chosen enemy.</p>",

@@ -3,6 +3,7 @@
   "_id": "c2b8607551e5af58",
   "name": "Riposte II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Riposte deals 3/4/6 physical damage.</p>",

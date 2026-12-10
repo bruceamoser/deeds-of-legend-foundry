@@ -3,6 +3,7 @@
   "_id": "4bcf1d14d918e9d3",
   "name": "Twitch Reflexes",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Attribute</dt><dd>None</dd></div><div><dt>Target / range / shape</dt><dd>Self.</dd></div><div><dt>Duration</dt><dd>Permanent.</dd></div><div><dt>Equipment / acquisition</dt><dd>None.</dd></div></dl><p>Each round you have one additional Reaction usable for an opportunity attack. Your normal Reaction remains available for any reaction you know. If you also know Measured Guard or Return Stroke, you may spend this additional Reaction on either instead. Use one of these guards against a given attack.</p>",

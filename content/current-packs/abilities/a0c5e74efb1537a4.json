@@ -3,6 +3,7 @@
   "_id": "a0c5e74efb1537a4",
   "name": "Charm Person",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/emotion-pulse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares that can hear and understand you</dd></div><div><dt>Duration</dt><dd>Until the social exchange ends, up to 10 minutes</dd></div></dl><p>Offer an appealing introduction. Add 1/2/3 progress toward an attainable social objective involving a friendly hearing or small favor. During the exchange, the target senses you as approachable. The DA establishes the concession and its boundaries before casting.</p>",

@@ -3,6 +3,7 @@
   "_id": "c0099e84ca224803",
   "name": "Bestow Curse",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/decay-fracture.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Speak a curse that burdens its efforts. Apply Poisoned 1/2/3, representing magical frailty, with ordinary decay. While the curse persists, you may spend a Maneuver to renew Poisoned 1 on that target, once on your turn; this costs 0 SP. Remove Curse ends the curse and its remaining contribution immediately. You may have one Bestow Curse active; casting it again ends the earlier curse.</p>",

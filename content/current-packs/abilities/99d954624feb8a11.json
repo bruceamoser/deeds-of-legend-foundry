@@ -3,6 +3,7 @@
   "_id": "99d954624feb8a11",
   "name": "Control Water",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/water-wave.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>A 4-by-4-square area of existing water within 12 squares, up to 2 squares deep</dd></div><div><dt>Duration</dt><dd>Sustained, up to 1 minute</dd></div></dl><p>Part, raise or redirect the water by up to 2 squares. Each upkeep can reshape it within that area. Swimming creatures move with the flow up to 2 squares each upkeep; a creature holding a fixed support stays in place. Released water returns to its natural course.</p>",

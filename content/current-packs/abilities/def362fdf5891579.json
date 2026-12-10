@@ -3,6 +3,7 @@
   "_id": "def362fdf5891579",
   "name": "High Intelligence",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/animation-spark.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 8 hours</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One prepared object beside you; 150 coins of reagents consumed</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl><p>Awaken a mind with Knowledge +3, one language you know and a chosen personality. It hears within 3 squares and remembers its week&#39;s experiences. Within 6 squares, you communicate telepathically and may use its score for Knowledge rolls, including casting, under the fixed-value item rules. Your own attributes determine DP, class qualifications and maximum SP. This replaces your prior intelligent item; physical activity uses separate animation and commands.</p>",

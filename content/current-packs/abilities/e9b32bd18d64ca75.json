@@ -3,6 +3,7 @@
   "_id": "e9b32bd18d64ca75",
   "name": "The Unbroken Gate",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div></dl><p>Main Action, with a held shield. Until your next turn starts, hold your position: you cannot move or be forcibly moved. Once during this stance, when an attacker chooses an adjacent ally as the sole target, you may become the target before the roll if you are a legal target. This interception costs no Reaction. During the stance, reduce attack damage against you by 3 after resistance. Once per scene, when you establish the stance, up to four willing allies within 3 squares may move 2 squares toward you without movement reactions.</p>",

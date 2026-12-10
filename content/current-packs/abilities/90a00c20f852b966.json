@@ -3,6 +3,7 @@
   "_id": "90a00c20f852b966",
   "name": "The Living Bridge",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div></dl><p>Main Action. With a sound rope secured to an anchor you can reach, brace a crossing up to 20 squares long that you have physically established. Until you move, release it or become unable to act, up to eight willing creatures can each traverse the line at normal movement cost with 2 Boons on any required climbing or balance rolls. You may support a load totaling up to twice your normal carrying capacity; greater loads require additional supports. The route and anchor must bear that load.</p>",

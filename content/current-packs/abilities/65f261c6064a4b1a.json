@@ -3,6 +3,7 @@
   "_id": "65f261c6064a4b1a",
   "name": "Greater Channel",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/channeling-transfer.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>Two different creatures within 6 squares with their own SP reserves</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Choose a donor and recipient. Transfer up to 8 existing SP with both parties&#39; consent. If either is unwilling, transfer 3/5/7 instead. Roll once using the least favorable applicable modifiers. Apply the donor&#39;s available and recipient&#39;s missing SP limits after paying your own casting cost.</p>",

@@ -3,6 +3,7 @@
   "_id": "bc8ed96d8153ff6b",
   "name": "Break the Line III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Break the Line pushes 2 squares instead of 1; on Strong each target also becomes Prone.</p>",

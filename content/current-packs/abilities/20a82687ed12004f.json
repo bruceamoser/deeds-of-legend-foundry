@@ -3,6 +3,7 @@
   "_id": "20a82687ed12004f",
   "name": "Draw the Line I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action · One exchange</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div></dl><p>Main Action · One exchange · Brawn. State a credible immediate consequence you can carry out to a listener who perceives and understands the threat; add 1/2/3 progress toward a limited concession established by the DA.</p>",

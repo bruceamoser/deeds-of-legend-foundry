@@ -3,6 +3,7 @@
   "_id": "300a377f4ff487aa",
   "name": "Call the Warning III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>After a Strong defense aided by Call the Warning, the ally may move 1 square without triggering movement reactions from that attacker.</p>",

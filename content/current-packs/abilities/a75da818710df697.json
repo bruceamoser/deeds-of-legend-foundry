@@ -3,6 +3,7 @@
   "_id": "a75da818710df697",
   "name": "Minor Illusion",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/perception-image.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One point within 6 squares; a sound or still image fitting one square</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Create a simple sound or stationary visual image. An image is insubstantial; a sound can be as loud as ordinary speech. Physical interaction reveals the illusion. You can keep one Minor Illusion at a time.</p>",

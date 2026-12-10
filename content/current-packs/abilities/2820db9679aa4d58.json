@@ -3,6 +3,7 @@
   "_id": "2820db9679aa4d58",
   "name": "Correct the Record III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Correct the Record may address up to three listeners with separate acceptance objectives, using one roll.</p>",

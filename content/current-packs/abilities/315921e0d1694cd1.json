@@ -3,6 +3,7 @@
   "_id": "315921e0d1694cd1",
   "name": "Strong Swimmer III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>You may tow one willing or helpless creature no larger than you without additional swimming movement cost.</p>",

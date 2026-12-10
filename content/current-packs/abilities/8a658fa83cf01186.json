@@ -3,6 +3,7 @@
   "_id": "8a658fa83cf01186",
   "name": "Magic Missile",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/telekinesis-bolt.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Up to three creatures within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event.</p>",

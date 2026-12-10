@@ -3,6 +3,7 @@
   "_id": "e5f1e9504870cea2",
   "name": "Read the Pattern I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Observe one visible enemy. Until your next turn starts, gain 1 Boon on the next attack you make against it or the next defense you roll against it, whichever comes first. No roll.</p>",

@@ -3,6 +3,7 @@
   "_id": "857217d6ddaa8acb",
   "name": "Animate Dead",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-skull.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One open square within 3 squares</dd></div><div><dt>Duration</dt><dd>1 minute, with commands</dd></div></dl><p>Shape an Undead energy form rated 1 from Summoned Companions, using nearby bones as a visual focus. It uses its printed profile, immediate Main command, normal commands and six-square tether. Its departure leaves the original bones.</p>",

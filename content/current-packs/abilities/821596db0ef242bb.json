@@ -3,6 +3,7 @@
   "_id": "821596db0ef242bb",
   "name": "Watchful Shot II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Watchful Shot has range 8 squares.</p>",

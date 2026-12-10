@@ -3,6 +3,7 @@
   "_id": "03e807d358dbe703",
   "name": "Antilife Shell",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/sanctuary-burst.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>A 1-square-radius ring centered on you</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>A barrier of repelling force surrounds you. A living creature crossing its boundary spends 2 extra movement and becomes Slowed 1, once per round. The ring moves with you; moving it over a creature applies the same effect rather than pushing it automatically.</p>",

@@ -3,6 +3,7 @@
   "_id": "c5180dfca30e7914",
   "name": "The Fold",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/restoration-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Target / range / shape</dt><dd>A 3 × 3 area centered on a point within 5 squares.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Duration</dt><dd>Until the end of your next turn; sustained one round at a time.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand for casting.</dd></div><div><dt>Frequency</dt><dd>Once per scene to create; later upkeep spends a Maneuver.</dd></div></dl><p>Call divine energy. The area becomes the Fold until the end of your next turn. You and each ally in the Fold gain 1 Boon to all rolls. The Fold does not move. As a Maneuver on a later turn, you can sustain the Fold until the end of your next turn. Sustaining costs the Maneuver and requires you to be able to act.</p><p>This is a spell costing 0 SP. Sustain with a Maneuver and 0 SP, for up to 1 minute; it occupies your one sustained-spell allowance.</p>",

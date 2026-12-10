@@ -3,6 +3,7 @@
   "_id": "6d769a3c0b3b019c",
   "name": "Running Vault II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Running Vault reaches up to 3 squares.</p>",

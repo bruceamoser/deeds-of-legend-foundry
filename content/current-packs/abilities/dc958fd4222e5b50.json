@@ -3,6 +3,7 @@
   "_id": "dc958fd4222e5b50",
   "name": "Longstrider",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/transformation-wing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Increase the recipient&#39;s Speed by 2. Apply the highest magical Speed increase rather than adding repeated castings.</p>",

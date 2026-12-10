@@ -3,6 +3,7 @@
   "_id": "6b6026a6c4b9f468",
   "name": "Mind Palace",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spell.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Passive. Increase maximum SP by another 4; this path now grants +20 maximum SP. Once between safe overnight rests, when you begin a ritual you have learned, reduce its total printed SP cost by 2, minimum 0. For a ritual with daily payments, reduce only its first payment. Declare before beginning; interruption still spends that benefit. Work time, materials and other requirements remain.</p>",

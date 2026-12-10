@@ -3,6 +3,7 @@
   "_id": "51c40d3eb2432fe2",
   "name": "The Perfect Substitution",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Guile</dd></div></dl><p>Maneuver · Guile during an ongoing conversation. Engage a listener who understands you while exchanging an accessible palm-sized object within reach for a similar object you carry. Roll once; add 2/4/6 progress to separately established deception and unnoticed-exchange objectives. The exchange occurs only when its own objective completes. Once per exchange, with a new plausible statement or distraction; repeating it unchanged gives no progress. Held weapons, armor and secured containers remain excluded.</p>",

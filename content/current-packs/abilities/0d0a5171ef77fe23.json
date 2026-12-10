@@ -3,6 +3,7 @@
   "_id": "0d0a5171ef77fe23",
   "name": "Plausible Rejoinder III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Once per objective, add 1 extra progress to Plausible Rejoinder when you give the listener a new reason to believe the account, such as a telling detail, prop or supporting witness.</p>",

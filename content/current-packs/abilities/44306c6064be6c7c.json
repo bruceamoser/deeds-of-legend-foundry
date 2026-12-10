@@ -3,6 +3,7 @@
   "_id": "44306c6064be6c7c",
   "name": "Heavy Armor II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>While wearing trained armor, ignore the extra cost of the first square of nonmagical difficult terrain you enter each turn. Heavy Armor’s carrying benefit lasts until the start of your next turn instead of turn end.</p>",

@@ -3,6 +3,7 @@
   "_id": "20f3b5eb084271b3",
   "name": "Bind the Blade I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Main Action · Agility. Attack an adjacent enemy wielding a melee weapon for 1/2/3 physical damage. On Standard or Strong, that weapon’s next attack takes 1 Bane if made before your next turn starts.</p>",

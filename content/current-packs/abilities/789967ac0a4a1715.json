@@ -3,6 +3,7 @@
   "_id": "789967ac0a4a1715",
   "name": "Hold Monster",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/binding-knot.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Sustained, up to 1 minute</dd></div><div><dt>Hold attribute</dt><dd>Reason</dd></div><div><dt>Escape attribute</dt><dd>Reason</dd></div></dl><p>Close binding bands around the target. Apply Slowed 2/3/4 and Paralyzed 1/1/2. Each upkeep renews this casting’s original ratings rather than adding to them. A conscious target may spend a Main Action to attempt escape using the printed hold and escape attributes, even while the bands restrict its actions. Escape or ending Sustain removes this casting’s conditions from the target.</p>",

@@ -3,6 +3,7 @@
   "_id": "b8ec7e4add4b36f7",
   "name": "Interpose III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Before Interpose you may move 1 square to reach the ally without movement reactions.</p>",

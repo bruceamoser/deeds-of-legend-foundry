@@ -3,6 +3,7 @@
   "_id": "3ef43f0dfbe41eb2",
   "name": "Armored Advance III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Armored Advance grants Stability 2 instead of 1.</p>",

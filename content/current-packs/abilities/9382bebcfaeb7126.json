@@ -3,6 +3,7 @@
   "_id": "9382bebcfaeb7126",
   "name": "Blight",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/decay-leaf.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One living creature or plant within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Wither flesh or foliage for 4/6/9 life damage. An ordinary unattended plant fitting within one square dries into brittle matter.</p>",

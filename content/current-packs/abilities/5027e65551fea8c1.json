@@ -3,6 +3,7 @@
   "_id": "5027e65551fea8c1",
   "name": "Heavy Armor III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Heavy Armor’s carrying Maneuver also lets you move 2 squares with the passenger without movement reactions. Place the passenger in a legal adjacent square when the carrying benefit ends.</p>",

@@ -3,6 +3,7 @@
   "_id": "eede4da7ba4ea3aa",
   "name": "Charm Monster",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/emotion-beast.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares able to understand an offered image or emotion</dd></div><div><dt>Duration</dt><dd>One social objective, up to 10 minutes</dd></div></dl><p>Establish rapport through shared sensations even across a language barrier. Add 2/4/6 progress toward a feasible request stated by the DA. The creature&#39;s needs and motives shape what you can ask of it.</p>",

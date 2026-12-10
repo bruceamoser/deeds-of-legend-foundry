@@ -3,6 +3,7 @@
   "_id": "2ab2a57f0f62f641",
   "name": "Broken Tempo II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Broken Tempo deals 2/4/6 physical damage.</p>",

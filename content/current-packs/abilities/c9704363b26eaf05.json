@@ -3,6 +3,7 @@
   "_id": "c9704363b26eaf05",
   "name": "Sheltering Guard III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Sheltering Guard also gives each protected ally Stability 1 while adjacent.</p>",

@@ -3,6 +3,7 @@
   "_id": "80ee4d4821e7f645",
   "name": "Telepathic Bond",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/thought-knot.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and up to five willing creatures within 6 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Create a shared mental conversation reaching 1 kilometer. Participants exchange words and simple images by intent while conscious. Each participant may leave the link at any time.</p>",

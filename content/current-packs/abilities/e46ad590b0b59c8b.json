@@ -3,6 +3,7 @@
   "_id": "e46ad590b0b59c8b",
   "name": "Mend and Fit III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Mend and Fit’s repair work takes 5 minutes per attempt.</p>",

@@ -3,6 +3,7 @@
   "_id": "a6bef9f288d527d2",
   "name": "Driving Opening III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Driving Opening also applies Slowed 2 on Strong to that target. Before rolling the modified attack against a living creature with positive HP, you may declare it nonlethal: if its damage would reduce the target to 0 HP, leave it at 1 HP and make it Unconscious for 1 minute or until it next takes damage. It falls Prone.</p>",

@@ -3,6 +3,7 @@
   "_id": "dbfc27d97d89d493",
   "name": "Wall of Stone",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/earth-wall.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Six connected unoccupied squares on solid ground within 12 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Raise a stone wall 2 squares high. Each section has 12 HP and physical resistance 2. It can include openings you shape when casting. At expiry the conjured stone crumbles into harmless dust.</p>",

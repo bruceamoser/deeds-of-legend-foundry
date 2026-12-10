@@ -3,6 +3,7 @@
   "_id": "e10c5f1df9496127",
   "name": "True Polymorph — Objects",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/shaping-mask.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended nonmagical object of Bulk 12 or less; 100 coins of reagents consumed</dd></div><div><dt>Duration</dt><dd>Until dismissed or replaced</dd></div></dl><p>Reshape it into one mundane object of equal or smaller Bulk made of stone, wood, glass or common iron. Choose an ordinary function whose construction you understand, with all necessary parts. It has that material’s ordinary qualities and provides no precious substances or learned abilities. Keep one such transformation at a time; dismissing it, completing another, or unraveling it returns the surviving material to its original form. Separated pieces remain parts of the same transformation, not new objects to copy.</p>",

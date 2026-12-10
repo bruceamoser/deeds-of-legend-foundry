@@ -3,6 +3,7 @@
   "_id": "84addcc77be6e5aa",
   "name": "Guarded Passage III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Guarded Passage also reduces damage from that reaction by 1 after resistance.</p>",

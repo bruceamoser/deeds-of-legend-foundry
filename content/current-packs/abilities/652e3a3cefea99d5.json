@@ -3,6 +3,7 @@
   "_id": "652e3a3cefea99d5",
   "name": "Polymorph",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/transformation-beast.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Give the recipient the body of a familiar ordinary Small or Medium animal. It keeps its HP, attributes and mind. Choose walking, swimming or climbing at its normal Speed; use claws or a bite for Basic Unarmed attacks. Worn gear merges into the form. Returning costs a Maneuver; speech, item use and casting resume in the original body.</p>",

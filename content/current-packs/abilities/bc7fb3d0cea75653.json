@@ -3,6 +3,7 @@
   "_id": "bc7fb3d0cea75653",
   "name": "Long Door",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and up to three adjacent willing creatures; a known destination within 100 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Travel to a place you have personally visited. Arrive in open supported squares at that location. If occupied or obstructed, arrive at the nearest safe space within 3 squares; if none exists, the ritual leaves you at your origin.</p>",

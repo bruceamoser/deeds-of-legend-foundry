@@ -3,6 +3,7 @@
   "_id": "107590997a9fe1b1",
   "name": "Plane Shift",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and up to five willing adjacent creatures; one known planar anchor</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Consume 100 coins of tuned incense and travel to an anchor you personally visited or whose attunement you possess. Arrive beside it in safe open space. A sealed or unavailable anchor leaves the party at its origin with an impression of the obstruction.</p>",

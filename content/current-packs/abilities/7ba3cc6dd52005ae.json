@@ -3,6 +3,7 @@
   "_id": "7ba3cc6dd52005ae",
   "name": "Screen the Retreat III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>After Screen the Retreat, you and one willing adjacent ally may each move 1 square without movement reactions from creatures whose sight of you is blocked by the smoke.</p>",

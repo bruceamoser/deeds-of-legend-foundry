@@ -3,6 +3,7 @@
   "_id": "354a7a6b5a19e59f",
   "name": "Catch the Click III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>After identifying a trap through that inspection, gain 1 Boon on Guile rolls to disarm it with suitable tools.</p>",

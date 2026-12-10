@@ -3,6 +3,7 @@
   "_id": "94a2fdaca99c6089",
   "name": "Lead the Herd III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Lead the Herd can guide twelve calm animals, and you gain 1 Boon on handling rolls to keep that herd together in ordinary travel.</p>",

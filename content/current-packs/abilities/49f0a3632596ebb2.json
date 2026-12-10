@@ -3,6 +3,7 @@
   "_id": "49f0a3632596ebb2",
   "name": "Empty-Hand Tempest",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn or Agility</dd></div></dl><p>Main Action · Brawn or Agility. Move up to 4 squares without movement reactions and strike up to three different adjacent creatures along that route. Roll once; each takes 3/5/7 physical damage, and on Strong becomes Prone. You may declare these strikes nonlethal before rolling. Once per scene, after the strikes, move up to 2 further squares without movement reactions.</p>",

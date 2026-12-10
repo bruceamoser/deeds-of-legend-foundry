@@ -3,6 +3,7 @@
   "_id": "766d84bc1a381ff4",
   "name": "Wild Harvest II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Wild Harvest raises the supply by 2/3/4 steps, maximum d8. Its ordinary shelter accommodates four people.</p>",

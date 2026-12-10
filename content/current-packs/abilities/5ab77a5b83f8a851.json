@@ -3,6 +3,7 @@
   "_id": "5ab77a5b83f8a851",
   "name": "Freedom of Movement",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/transformation-wing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>The recipient moves through nonmagical difficult terrain at ordinary cost and immediately reduces Slowed by 3. Once each turn it may spend a Maneuver to reduce Grappled 1 or 2 by 2, using your movement magic to slip a loose hold. Grappled 3 requires release by the grappler or outside help.</p>",

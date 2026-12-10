@@ -3,6 +3,7 @@
   "_id": "f98ab25c0cbdaad0",
   "name": "Burning Hands",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/flame-cone.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Every creature in a 3-square cone from you</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Sweep your hands outward in a fan of flame. Deal 2/3/5 fire damage to each creature in the cone.</p>",

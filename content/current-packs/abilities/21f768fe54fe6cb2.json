@@ -3,6 +3,7 @@
   "_id": "21f768fe54fe6cb2",
   "name": "Keep Them Breathing II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Keep Them Breathing grants 2 Boons.</p>",

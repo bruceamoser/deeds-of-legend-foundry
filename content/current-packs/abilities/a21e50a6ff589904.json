@@ -3,6 +3,7 @@
   "_id": "a21e50a6ff589904",
   "name": "Lead the Way",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None (no roll)</dd></div><div><dt>Target / range / shape</dt><dd>Self; any willing allies within 3 squares who can see or hear you.</dd></div><div><dt>Duration</dt><dd>During your movement.</dd></div><div><dt>Equipment / acquisition</dt><dd>None.</dd></div><div><dt>Frequency</dt><dd>Once on your turn.</dd></div></dl><p>When you move using your Speed, any willing ally within 3 squares who can see or hear you may move with you at the same time, following your path, up to the distance you move, to a maximum of 2 squares. An ally who comes within 3 squares during your movement may join for the remainder of that movement. The allies spend no movement. This movement follows normal opportunity attack rules.</p><p>Spend the Maneuver before beginning the linked movement. Allies follow legal routes along your path and end in separate legal squares.</p>",

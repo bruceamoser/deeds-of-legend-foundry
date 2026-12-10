@@ -3,6 +3,7 @@
   "_id": "ef7b920abc25cb27",
   "name": "Jump",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/transformation-wing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Until the end of its next turn</dd></div></dl><p>The recipient&#39;s next jump can cover up to 4 squares horizontally or 2 vertically using its normal movement. Choose a reachable landing place and spend movement for the distance traveled.</p>",

@@ -3,6 +3,7 @@
   "_id": "858548590d27bb6f",
   "name": "Vicious Mockery",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/emotion-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares that can hear you</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Turn a cutting phrase into a psychic sting. Deal 2/3/5 mental damage.</p>",

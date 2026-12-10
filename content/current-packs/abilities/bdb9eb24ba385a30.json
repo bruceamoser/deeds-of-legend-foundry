@@ -3,6 +3,7 @@
   "_id": "bdb9eb24ba385a30",
   "name": "Shield Canopy II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>When you use Shield Canopy, you may first move 1 square toward an ally without movement reactions; choose protected allies after moving.</p>",

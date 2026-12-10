@@ -3,6 +3,7 @@
   "_id": "d3eb69c5b01d16c8",
   "name": "Banishment",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/binding-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Until your next turn ends</dd></div></dl><p>Deal 3/5/7 radiant damage to a summoned energy form; at 0 HP it disperses. An independent creature instead takes Frightened 1/2/3, with an image of its home as source. On Standard or Strong, a willing extraplanar creature may return to its home plane in place of that fear.</p>",

@@ -3,6 +3,7 @@
   "_id": "44e914f31e7a164f",
   "name": "Catch Them Falling I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. Use a free hand to catch one adjacent falling creature no larger than you. From secure footing, bring it into a free adjacent square. You can instead hang together from a reachable hold that supports you both. No roll.</p>",

@@ -3,6 +3,7 @@
   "_id": "886c549d29794bb2",
   "name": "Strip the Grip II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Strip the Grip imposes 2 Banes instead of 1 when you choose a weapon the target cannot release.</p>",

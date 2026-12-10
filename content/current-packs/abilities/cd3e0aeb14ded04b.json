@@ -3,6 +3,7 @@
   "_id": "cd3e0aeb14ded04b",
   "name": "Disintegrate",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/telekinesis-fracture.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>One creature or unattended object within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>A narrow beam deals 6/9/12 force damage. An unattended nonmagical object of Bulk 3 or less is reduced to dust if this damage destroys it. Living targets follow normal HP and dying rules.</p>",

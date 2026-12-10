@@ -3,6 +3,7 @@
   "_id": "c2cde7d8300e4780",
   "name": "Flowing Hands I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn or Agility</dd></div></dl><p>Main Action · Brawn or Agility. Move up to 2 squares without movement reactions and strike up to two different creatures adjacent at any point of the route. Roll once; each takes 1/2/4 physical damage. You may make each strike nonlethal using Empty-Hand Strike’s declaration before rolling.</p>",

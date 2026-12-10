@@ -3,6 +3,7 @@
   "_id": "fc2d371eb5c164ce",
   "name": "Heat Metal — Forge",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/shaping-forge.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended metal workpiece of Bulk 3 or less within reach</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Heat it evenly to forging temperature or cool it to a safe working temperature. Use suitable tools to shape it with ordinary Craft procedures. The workpiece cools naturally when the duration ends.</p>",

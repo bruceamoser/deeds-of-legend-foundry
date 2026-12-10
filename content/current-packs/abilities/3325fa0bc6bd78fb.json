@@ -3,6 +3,7 @@
   "_id": "3325fa0bc6bd78fb",
   "name": "Outside Measure I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Maneuver. Move up to 3 squares without triggering movement reactions. If you end adjacent to any enemy you were not adjacent to when you began this Maneuver, choose one of them. Gain 1 Boon on your next melee weapon attack against it this turn. No roll.</p>",

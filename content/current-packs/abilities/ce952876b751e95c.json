@@ -3,6 +3,7 @@
   "_id": "ce952876b751e95c",
   "name": "Stand Like Stone II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>While Stand Like Stone lasts, one willing adjacent ally also gains Stability 1 while adjacent.</p>",

@@ -3,6 +3,7 @@
   "_id": "f7b0270fcde8980d",
   "name": "Mend",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/restoration-heal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Target / range / shape</dt><dd>One living ally within 3 squares.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Duration</dt><dd>Immediate.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand.</dd></div></dl><p>pay 1 SP before rolling. You must have enough SP to pay this cost. Requires a free hand. Roll your class’s casting attribute. Weak: restore 3 HP. Standard: restore 6 HP. Strong: restore 9 HP, and the target may stand without spending movement. Reduce the restored amount by the target&#39;s Life resistance, to a minimum of 1 if HP is missing, and never exceed maximum HP. A Dying or stabilized living creature can receive this healing. This does not erase scars or restore the dead.</p><p>This is a spell; use its printed 1 SP cost and ordinary casting rules.</p>",

@@ -3,6 +3,7 @@
   "_id": "20e38d22d09be96c",
   "name": "Foresight",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/portents-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Give the recipient 1 Boon to defenses. Once during the duration, after a defense roll, it may reroll the whole roll and keep either result. Recasting replaces the previous benefit on that creature.</p>",

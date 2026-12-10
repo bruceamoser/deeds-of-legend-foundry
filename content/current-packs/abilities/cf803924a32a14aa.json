@@ -3,6 +3,7 @@
   "_id": "cf803924a32a14aa",
   "name": "Covering Fire III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Covering Fire deals 2/3/5 physical damage and protects that ally’s first 3 squares from the target’s movement reactions.</p>",

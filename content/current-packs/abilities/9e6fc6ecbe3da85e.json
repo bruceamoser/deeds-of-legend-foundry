@@ -3,6 +3,7 @@
   "_id": "9e6fc6ecbe3da85e",
   "name": "Guarded Passage II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Guarded Passage grants 2 Boons instead of 1.</p>",

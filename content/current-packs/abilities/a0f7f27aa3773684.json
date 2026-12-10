@@ -3,6 +3,7 @@
   "_id": "a0f7f27aa3773684",
   "name": "Enchanted Rope — Rigging",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/animation-knot.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended rope up to 12 squares long within 6 squares</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Teach the rope a sequence of up to three knots or anchors in reachable open space. Spend a Maneuver to advance one step. It supports ordinary rope loads after securing itself and retains its normal strength.</p>",

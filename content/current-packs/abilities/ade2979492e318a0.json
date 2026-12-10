@@ -3,6 +3,7 @@
   "_id": "ade2979492e318a0",
   "name": "Direct Thrust II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Direct Thrust deals 2/3/5 physical damage.</p>",

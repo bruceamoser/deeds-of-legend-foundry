@@ -3,6 +3,7 @@
   "_id": "3219a36628823c48",
   "name": "Hamstring",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Target / range / shape</dt><dd>One creature within melee reach that has not noticed you or is adjacent to one of your allies.</dd></div><div><dt>Duration</dt><dd>Attack immediate; conditions use normal decay.</dd></div><div><dt>Equipment / acquisition</dt><dd>A melee weapon.</dd></div></dl><p>Make an Agility roll against the target. On Weak, deal 3 physical damage and apply Slowed 1. On Standard, deal 4 physical damage and apply Bleeding 1 and Slowed 2. On Strong, deal 6 physical damage and apply Bleeding 2 and Slowed 3. This is one attack, not an additional attack. Apply condition immunity and normal decay.</p>",

@@ -3,6 +3,7 @@
   "_id": "a373e2f1ca12d960",
   "name": "Locate Object",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/farseeing-path.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One familiar object within 100 squares</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Sense its direction while holding an item of the same material. Choose a specific object you have handled or the nearest example of a common kind. Magical concealment expressly blocking divination stops the signal.</p>",

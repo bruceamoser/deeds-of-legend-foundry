@@ -3,6 +3,7 @@
   "_id": "6d4fb70da4d3cbab",
   "name": "Item Vision",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/echoes-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One object held throughout the ritual</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>See a brief scene involving its most recent owner within the last month. Weak reveals the owner&#39;s appearance, Standard also the scene&#39;s surroundings, and Strong also one spoken exchange of up to twenty words.</p>",

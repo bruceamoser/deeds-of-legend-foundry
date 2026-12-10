@@ -3,6 +3,7 @@
   "_id": "f5ae0fb46b734816",
   "name": "Meteor Swarm",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/flame-storm.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Up to three visible points within 18 squares; every creature within 1 square of any point</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Call a fall of blazing meteors onto the chosen points. Roll once; every creature within 1 square of a point takes 4/7/10 fire damage, including allies. Overlapping bursts affect a creature once. Exposed unattended flammable objects ignite.</p>",

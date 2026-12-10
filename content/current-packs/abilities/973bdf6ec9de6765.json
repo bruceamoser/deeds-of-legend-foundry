@@ -3,6 +3,7 @@
   "_id": "973bdf6ec9de6765",
   "name": "Vision Behind — Ages",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/echoes-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 8 hours</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent ancient site; 100 coins of rare incense consumed</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Explore one named event up to a thousand years old. Add 3/5/7 progress toward target 7. At completion witness up to one hour from a fixed position and learn one surviving location or object connected to it. Each further attempt requires a new ritual and its costs.</p>",

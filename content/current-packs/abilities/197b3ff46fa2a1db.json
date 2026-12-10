@@ -3,6 +3,7 @@
   "_id": "197b3ff46fa2a1db",
   "name": "Hold Their Attention III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Hold Their Attention can engage five listeners; an immediate obvious danger ends its distraction.</p>",

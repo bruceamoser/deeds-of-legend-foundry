@@ -3,6 +3,7 @@
   "_id": "50a610ae0837abdf",
   "name": "Past Visions",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/echoes-memory.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent fixed place or unattended object</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Receive 1/2/3 sensory impressions of its most recent notable event within the past day. The DA presents concrete sights, sounds or touches from that event.</p>",

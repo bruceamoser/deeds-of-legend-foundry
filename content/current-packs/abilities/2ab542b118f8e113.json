@@ -3,6 +3,7 @@
   "_id": "2ab542b118f8e113",
   "name": "Basic Melee",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/sword.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div><div><dt>Range</dt><dd>One adjacent creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p><strong>Action:</strong> Main Action · <strong>Attribute:</strong> Brawn</p><p><strong>Target / range / shape:</strong> One adjacent creature</p><p>Choose your target and make the attack. Use the printed outcomes if you have learned a technique that uses melee weapons. Without that training, deal 1/1/2 physical damage.</p><ul><li><strong>Weak:</strong> 2 physical damage.</li><li><strong>Standard:</strong> 3 physical damage.</li><li><strong>Strong:</strong> 5 physical damage.</li></ul><p><strong>Duration:</strong> Instant</p><p><strong>Equipment / acquisition:</strong> Requires a melee weapon, Bulk 1; this reference grants none.</p>",

@@ -3,6 +3,7 @@
   "_id": "8ac871fcd119ace7",
   "name": "Field Dressing I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div></dl><p>Main Action, with a free hand and bandaging: reduce an adjacent patient’s Bleeding by 2, minimum 0, without HP restoration or a first-aid attempt. Alternatively spend 10 minutes and roll Knowledge to restore 3/5/7 HP to a patient within reach, consuming its first-aid attempt.</p>",

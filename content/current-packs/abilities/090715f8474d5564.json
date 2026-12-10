@@ -3,6 +3,7 @@
   "_id": "090715f8474d5564",
   "name": "Protection from Evil and Good",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/protection-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Ward the recipient against summoned forms, undead and spirits. It gains 1 Boon to defenses against attacks and hostile spells from those creatures.</p>",

@@ -3,6 +3,7 @@
   "_id": "bee99223993629e0",
   "name": "Screen the Retreat II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Screen the Retreat may place its two flasks within 8 squares.</p>",

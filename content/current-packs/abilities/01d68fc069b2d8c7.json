@@ -3,6 +3,7 @@
   "_id": "01d68fc069b2d8c7",
   "name": "Fireball",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/flame-burst.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Every creature in a 2-square-radius burst centered within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>A bead of fire bursts into a roaring sphere. Deal 3/5/8 fire damage to every creature in the burst, including allies. Exposed unattended flammable material ignites.</p>",

@@ -3,6 +3,7 @@
   "_id": "21b466b0af6455e9",
   "name": "Sure Ascent II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Sure Ascent lets you climb at 1 square per movement spent during ordinary movement. Its Main Action climbs up to 3 squares.</p>",

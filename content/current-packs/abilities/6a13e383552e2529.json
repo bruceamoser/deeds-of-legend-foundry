@@ -3,6 +3,7 @@
   "_id": "6a13e383552e2529",
   "name": "Hurl I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div></dl><p>Main Action · Agility. Throw one held weapon at a creature within 4 squares for 2/3/5 physical damage.</p>",

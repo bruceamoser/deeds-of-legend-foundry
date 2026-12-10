@@ -3,6 +3,7 @@
   "_id": "679a6be8ba8bbbd7",
   "name": "Telekinesis",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/telekinesis-hand.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Brawn</dd></div><div><dt>Range</dt><dd>One creature or unattended object within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Move a creature 1/2/3 squares toward a visible supported destination, applying Stability. Alternatively, automatically move an unattended object of Bulk 6 or less up to 3 squares. The route must be open and wide enough for the target.</p>",

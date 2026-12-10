@@ -3,6 +3,7 @@
   "_id": "9d61abb28bc6f38e",
   "name": "Mind Blank",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/protection-veil.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing adjacent creature</dd></div><div><dt>Duration</dt><dd>8 hours</dd></div></dl><p>Veil its thoughts. Grant mental resistance 3 and 2 Boons to defenses against mental spells. Reading its memories or locating it through divination requires its consent while the veil lasts. Ordinary observation and conversation remain available.</p>",

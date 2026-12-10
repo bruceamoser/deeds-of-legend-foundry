@@ -3,6 +3,7 @@
   "_id": "9932026c7da62ec9",
   "name": "Reckless Charge",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div><div><dt>Target / range / shape</dt><dd>Self, then one enemy within melee reach.</dd></div><div><dt>Duration</dt><dd>Movement and attack immediate; defense penalty until your next turn.</dd></div><div><dt>Equipment / acquisition</dt><dd>A ready melee weapon.</dd></div></dl><p>Once per scene, move up to 2 squares toward a visible enemy, following ordinary opportunity attack rules. Make one Basic Melee attack with your melee weapon against a creature you can reach. Take 1 Bane to defenses until the start of your next turn. This attack is part of the Maneuver and leaves your Main Action available.</p>",

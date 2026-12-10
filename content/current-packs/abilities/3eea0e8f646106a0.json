@@ -3,6 +3,7 @@
   "_id": "3eea0e8f646106a0",
   "name": "Prepare the Remedy I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action · 1 hour</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div></dl><p>Main Action · 1 hour · Knowledge, with ingredients appropriate to a diagnosed toxin. Prepare one dose by adding 1/2/3 progress to the DA’s preparation objective. Administer the completed dose as a Main Action to reduce that toxin’s Poisoned by 2. Consume it on use. Other disease effects require their stated remedy.</p>",

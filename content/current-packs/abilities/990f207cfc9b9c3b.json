@@ -3,6 +3,7 @@
   "_id": "990f207cfc9b9c3b",
   "name": "Prepared Retreat III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>You can also spend a Maneuver to point out an opening against a visible enemy to up to three allies within 6 squares. Each ally who perceives your cue gains 1 Boon on its next attack against that enemy before your next turn ends. Once per creature per scene. This grants no extra attacks or targets.</p>",

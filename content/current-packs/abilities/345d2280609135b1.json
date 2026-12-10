@@ -3,6 +3,7 @@
   "_id": "345d2280609135b1",
   "name": "Lead the Herd II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Lead the Herd adds 1/3/4 progress.</p>",

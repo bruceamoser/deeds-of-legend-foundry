@@ -3,6 +3,7 @@
   "_id": "101ae732437e21d3",
   "name": "Make the Case III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Once per objective, add 1 extra progress to Make the Case when you answer a listener’s concern with a new fact, concrete offer or demonstration.</p>",

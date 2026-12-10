@@ -3,6 +3,7 @@
   "_id": "6fced4a4c54b55a6",
   "name": "On My Signal II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>On My Signal can cue two willing allies within range.</p>",

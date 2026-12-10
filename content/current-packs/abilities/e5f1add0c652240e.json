@@ -3,6 +3,7 @@
   "_id": "e5f1add0c652240e",
   "name": "Smoke in a Bottle III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Smoke in a Bottle flasks last until the end of your second turn after throwing.</p>",

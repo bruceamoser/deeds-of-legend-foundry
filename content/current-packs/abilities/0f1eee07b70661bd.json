@@ -3,6 +3,7 @@
   "_id": "0f1eee07b70661bd",
   "name": "Light Fingers I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Guile</dd></div></dl><p>Maneuver · Guile, with a free hand. Palm or plant one unattended palm-sized object within reach; add 1/2/3 progress toward doing so unnoticed. The DA sets the objective and whether scrutiny permits the attempt. The object moves when that objective completes.</p>",

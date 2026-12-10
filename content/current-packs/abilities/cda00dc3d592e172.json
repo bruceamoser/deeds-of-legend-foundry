@@ -3,6 +3,7 @@
   "_id": "cda00dc3d592e172",
   "name": "Loosen Earth",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/earth-forge.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unoccupied square of loose earth within 6 squares, up to 1 square deep</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Loosen, shift or pile the soil into an adjacent unoccupied square. Work around buried structures and roots. The resulting earth is ordinary material.</p>",

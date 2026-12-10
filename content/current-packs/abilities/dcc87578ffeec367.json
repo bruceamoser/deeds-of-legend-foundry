@@ -3,6 +3,7 @@
   "_id": "dcc87578ffeec367",
   "name": "Spare the Dying",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/restoration-pulse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One adjacent Dying creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Steady the creature&#39;s breathing. Stabilize it at 0 HP and clear both death roll tallies, following the normal stabilization procedure.</p>",

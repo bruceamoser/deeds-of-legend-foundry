@@ -3,6 +3,7 @@
   "_id": "9b3a8bc9b21634c6",
   "name": "Rehearse the Exchange I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>Knowledge</dd></div></dl><p>Maneuver · Knowledge. Study one visible enemy. Move up to 1 square, then gain 1 Boon on your next attack or next defense roll against it before your next turn starts. Choose which when you use this technique. On Strong, you may move up to 2 squares instead. Follow the usual movement reactions.</p>",

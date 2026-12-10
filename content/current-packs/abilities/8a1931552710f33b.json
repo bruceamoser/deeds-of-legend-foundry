@@ -3,6 +3,7 @@
   "_id": "8a1931552710f33b",
   "name": "Set the Formation II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Set the Formation allows every chosen ally to move the square.</p>",

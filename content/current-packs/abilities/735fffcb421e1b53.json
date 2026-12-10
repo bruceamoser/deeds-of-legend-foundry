@@ -3,6 +3,7 @@
   "_id": "735fffcb421e1b53",
   "name": "Teleportation Circle",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and up to five willing creatures beside you; a known circle on the same plane</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Consume 25 coins of chalk and incense to travel to a permanent circle whose exact inscription you have studied. Its receiving area must have space for the party. A blocked destination leaves you at the casting site and reveals the obstruction&#39;s nature.</p>",

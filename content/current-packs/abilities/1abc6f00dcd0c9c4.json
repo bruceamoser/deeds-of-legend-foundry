@@ -3,6 +3,7 @@
   "_id": "1abc6f00dcd0c9c4",
   "name": "Analysis",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/detection-book.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent object, creature or fixed magical effect</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Add 2/4/6 progress toward understanding one magical effect, with target 6. Each completed analysis reveals its purpose, remaining duration, whether it requires Sustain and one named remedy or interruption method. Use further castings for further effects.</p>",

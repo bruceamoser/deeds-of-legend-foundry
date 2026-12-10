@@ -3,6 +3,7 @@
   "_id": "bf9f5f3831df4784",
   "name": "Light Fingers III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Light Fingers can also target an accessible object worn or carried by a distracted creature, other than a held weapon, secured container or worn armor.</p>",

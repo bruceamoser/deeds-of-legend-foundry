@@ -3,6 +3,7 @@
   "_id": "e4938cfc9b40d6dd",
   "name": "Turn Back the Danger I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. When a visible natural hazard is about to affect one willing companion within 3 squares, guide it up to 1 square along a legal safe route before resolution if it perceives you. This triggers no movement reactions. Resolve the hazard at its actual location afterward; it gains 1 Boon on any remaining avoidance roll. Once per hazard event.</p>",

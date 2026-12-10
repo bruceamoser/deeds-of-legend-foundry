@@ -3,6 +3,7 @@
   "_id": "5a19fb0cf514740a",
   "name": "Borrowed Life",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-pulse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Target / range / shape</dt><dd>Self.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Duration</dt><dd>Until scene end.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand.</dd></div></dl><p>Once between safe overnight rests, invite a spirit’s expertise for the scene. Choose one named tool practice or one specific noncombat objective approach, such as interpreting old boundary stones. Gain 3 Boons to rolls using that expertise. The spirit lends mannerisms and speech while you remain in control. Use your own equipment and learned capabilities; the expertise is not weapon training or a spell repertoire.</p>",

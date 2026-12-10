@@ -3,6 +3,7 @@
   "_id": "2c39e546a472efdd",
   "name": "Weird",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/dreams-skull.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>Up to six creatures within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant; conditions decay normally</dd></div></dl><p>Surround the targets with personalized waking terrors. Roll once; each takes 3/5/7 mental damage and gains Frightened 2, with the visions as source until your next turn ends.</p>",

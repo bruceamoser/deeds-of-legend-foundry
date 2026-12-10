@@ -3,6 +3,7 @@
   "_id": "d5229724dc7be4ab",
   "name": "Draw the Line III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Once per objective, add 1 extra progress to Draw the Line when you show or explain how you could carry out the consequence without attacking the listener.</p>",

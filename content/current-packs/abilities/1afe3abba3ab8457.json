@@ -3,6 +3,7 @@
   "_id": "1afe3abba3ab8457",
   "name": "Astral Projection",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/dreams-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and up to three willing creatures beside you</dd></div><div><dt>Duration</dt><dd>8 hours</dd></div></dl><p>Send visible spirit projections into the nearby spirit realm while your bodies sleep. Projections travel together up to 10 kilometers from the bodies, speak with spirits and observe corresponding places. Magical barriers that block spirit travel still apply. They return when the spell ends, a participant chooses to return with a Maneuver, or a body is disturbed. Projections use observation and speech; physical acts and further casting take place after returning to the bodies.</p>",

@@ -2,7 +2,7 @@
   "id": "heroes-of-legend",
   "title": "Deeds of Legend",
   "description": "Deeds of Legend for Foundry VTT V14: guided character creation, discipline learning and spellbooks, compact character and creature sheets, player rolls, HP and spell points, scars and recovery, equipment, and player/DA rulebooks. Specialty effects resolve at the table unless their controls provide an explicit procedure.",
-  "version": "3.9.0",
+  "version": "3.10.0",
   "authors": [
     {
       "name": "Bruce Moser"
@@ -48,6 +48,7 @@
       "label": "Deeds of Legend Abilities",
       "type": "Item",
       "path": "packs/abilities",
+      "banner": "systems/heroes-of-legend/assets/marks/radiance.webp",
       "system": "heroes-of-legend"
     },
     {
@@ -55,6 +56,7 @@
       "label": "Deeds of Legend Equipment",
       "type": "Item",
       "path": "packs/equipment",
+      "banner": "systems/heroes-of-legend/assets/marks/craft.webp",
       "system": "heroes-of-legend"
     },
     {
@@ -62,6 +64,7 @@
       "label": "Deeds of Legend Creatures",
       "type": "Actor",
       "path": "packs/creatures",
+      "banner": "systems/heroes-of-legend/assets/landing/cover-ruins.png",
       "system": "heroes-of-legend"
     },
     {
@@ -69,6 +72,7 @@
       "label": "Deeds of Legend Player Rules",
       "type": "JournalEntry",
       "path": "packs/player-rules",
+      "banner": "systems/heroes-of-legend/assets/marks/crest.webp",
       "system": "heroes-of-legend",
       "ownership": {
         "PLAYER": "OBSERVER",
@@ -82,6 +86,7 @@
       "label": "Deeds of Legend DA Reference",
       "type": "JournalEntry",
       "path": "packs/da-rules",
+      "banner": "systems/heroes-of-legend/assets/marks/calling.webp",
       "system": "heroes-of-legend",
       "ownership": {
         "PLAYER": "NONE",
@@ -103,5 +108,5 @@
     "styles/native-chat.css"
   ],
   "manifest": "https://github.com/bruceamoser/deeds-of-legend-foundry/releases/latest/download/system.json",
-  "download": "https://github.com/bruceamoser/deeds-of-legend-foundry/releases/download/v3.9.0/heroes-of-legend.zip"
+  "download": "https://github.com/bruceamoser/deeds-of-legend-foundry/releases/download/v3.10.0/heroes-of-legend.zip"
 }

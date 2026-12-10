@@ -3,6 +3,7 @@
   "_id": "09f8634c6ede8470",
   "name": "Screen the Retreat I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/craft.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Throw two prepared Smoke in a Bottle flasks at separate visible points within their range. Consume both and resolve each normally.</p>",

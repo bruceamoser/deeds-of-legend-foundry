@@ -3,6 +3,7 @@
   "_id": "f7b6e45a7bb9dfab",
   "name": "Catch Them Falling II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Before Catch Them Falling, move 1 square along a safe surface without movement reactions to reach the falling creature.</p>",

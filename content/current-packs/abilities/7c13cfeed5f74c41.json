@@ -3,6 +3,7 @@
   "_id": "7c13cfeed5f74c41",
   "name": "Sacred Flame",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/protection-bolt.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>One creature within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Call a descending spark of sacred light. Deal 2/3/5 radiant damage.</p>",

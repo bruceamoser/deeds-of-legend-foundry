@@ -3,6 +3,7 @@
   "_id": "75b3b79da5ea0fd5",
   "name": "Vampiric Touch",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/decay-pulse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Fortitude</dd></div><div><dt>Range</dt><dd>One adjacent living creature</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Take strength through a withering touch. Deal 2/4/6 life damage. Restore your HP by the damage actually dealt, up to 2/4/6, after applying your own Life resistance and maximum HP.</p>",

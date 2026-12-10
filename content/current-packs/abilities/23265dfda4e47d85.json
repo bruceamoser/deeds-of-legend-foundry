@@ -3,6 +3,7 @@
   "_id": "23265dfda4e47d85",
   "name": "A Line for Everyone III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>A Line for Everyone can serve up to ten creatures. With secure anchors at both ends that you can physically reach, it can form a supported crossing over open space; it needs enough rope and supports for the load.</p>",

@@ -3,6 +3,7 @@
   "_id": "ec2853d0423942a3",
   "name": "Rune Mastery — Seal",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/seals-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One fixed seal and one known Main Action spell costing at most 2 SP</dd></div><div><dt>Duration</dt><dd>8 hours or until triggered</dd></div></dl><p>Pay the stored spell&#39;s SP in addition to the ritual. Choose its targets relative to the seal and a visible or audible trigger within 3 squares. At the first trigger, release it using your class’s casting attribute and legal targets, then end the seal. Keep one such prepared seal at a time.</p>",

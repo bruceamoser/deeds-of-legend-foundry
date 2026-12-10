@@ -3,6 +3,7 @@
   "_id": "affc71940b480b61",
   "name": "Confusion",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/emotion-spiral.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>Up to three creatures within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant; conditions decay normally</dd></div></dl><p>Scatter attention with conflicting impulses. Apply Dazed 1/1/2. Each affected creature chooses its remaining action categories normally when its turn begins.</p>",

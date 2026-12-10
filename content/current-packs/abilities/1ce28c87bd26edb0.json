@@ -3,6 +3,7 @@
   "_id": "1ce28c87bd26edb0",
   "name": "Comprehend Languages",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/thought-book.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self; spoken words heard or writing touched</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Understand the literal meaning of one language at a time. Read at an ordinary pace. Cultural references, ciphers and deliberate codes retain their own interpretation challenges.</p>",

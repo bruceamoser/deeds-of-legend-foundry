@@ -3,6 +3,7 @@
   "_id": "d3b30992020b594b",
   "name": "Follow My Leap III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Follow My Leap can guide two willing adjacent allies through the jump, each to a different legal square adjacent to your destination.</p>",

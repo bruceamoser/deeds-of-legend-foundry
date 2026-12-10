@@ -3,6 +3,7 @@
   "_id": "75dbdda14177e54a",
   "name": "Tongues",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/thought-voice.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>The recipient can understand and speak the ordinary languages of creatures addressing it. Its voice remains its own. Reading and writing use languages it already knows.</p>",

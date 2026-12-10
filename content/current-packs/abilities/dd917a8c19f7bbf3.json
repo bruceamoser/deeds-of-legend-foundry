@@ -3,6 +3,7 @@
   "_id": "dd917a8c19f7bbf3",
   "name": "Cancel Essence",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/unraveling-bolt.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One ongoing Elements or Force spell within 6 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Read and pull apart its elemental structure. Add 3/4/5 cancellation progress toward target 2 plus the spell&#39;s printed SP cost. Completing the objective ends that casting.</p>",

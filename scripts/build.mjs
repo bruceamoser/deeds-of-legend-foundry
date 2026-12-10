@@ -2,6 +2,7 @@ import { validateCreatureTokenArt } from "./creature-token-art.mjs";
 import { runtimeSourceGraph } from "./runtime-source-graph.mjs";
 import { generateCurrentCreaturePack } from "./generate-current-creature-pack.mjs";
 import { generateCurrentAbilityPack } from "./generate-current-ability-pack.mjs";
+import { writeSpellArt } from "./content/spell-art.mjs";
 import { generateWoundTables } from "./generate-wound-tables.mjs";
 import { cp, mkdir, readFile, rm } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
@@ -21,7 +22,7 @@ import {
 const root = new URL("../", import.meta.url);
 const output = new URL("dist/heroes-of-legend/", root);
 await validateNativeJournals(root);
-await generateCurrentAbilityPack({root,check:true});
+const abilityDocuments = await generateCurrentAbilityPack({root,check:true});
 await generateCurrentCreaturePack({root,check:true});
 await generateWoundTables(root, {check:true});
 const artifacts = buildContentPackArtifacts(
@@ -31,6 +32,7 @@ await verifyAuthoredContentPacks(root, artifacts);
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 await cp(new URL("static/", root), output, { recursive: true });
+await writeSpellArt(output, abilityDocuments);
 // Creature and summon intake catalogs are build inputs; native play reads the
 // Actor packs. Shared Workshop imports retain their pinned normalization inputs.
 for (const name of ["creatures"])

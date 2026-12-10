@@ -3,6 +3,7 @@
   "_id": "1878588e398e8c0a",
   "name": "Dance Through Steel",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Target / range / shape</dt><dd>Up to three distinct adjacent enemies.</dd></div><div><dt>Duration</dt><dd>Damage and movement resolve immediately.</dd></div><div><dt>Equipment / acquisition</dt><dd>Requires a melee weapon; grants one ordinary melee weapon, Bulk 1, if absent.</dd></div></dl><p>Choose up to three distinct adjacent enemies and roll Agility once using the least favorable net Boons/Banes among them.</p><ul><li><strong>Weak:</strong> Deal 4 physical damage to each.</li><li><strong>Standard:</strong> Deal 4 physical damage to each, then you may move up to 1 square without provoking.</li><li><strong>Strong:</strong> Deal 6 physical damage to each, then you may move up to 2 squares without provoking.</li></ul><p>This is one signature attack against all chosen targets. Choose all targets before rolling.</p><p>Use this attack once per scene.</p>",

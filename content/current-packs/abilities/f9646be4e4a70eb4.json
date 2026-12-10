@@ -3,6 +3,7 @@
   "_id": "f9646be4e4a70eb4",
   "name": "Resistance",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/sanctuary-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Until your next turn ends</dd></div></dl><p>Choose fire, cold, lightning or poison. Grant resistance 1 to that type, using the highest matching resistance.</p>",

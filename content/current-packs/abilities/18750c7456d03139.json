@@ -3,6 +3,7 @@
   "_id": "18750c7456d03139",
   "name": "Dominate Person",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/emotion-knot.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares that understands you</dd></div><div><dt>Duration</dt><dd>Until the end of its next turn</dd></div></dl><p>State one brief command: move to a named safe place, release a held object, or perform one ordinary interaction. On its turn the target chooses to perform that command using its own actions or suffer Dazed 1/2/3 from resisting the pressure. Once that choice resolves, the command ends.</p>",

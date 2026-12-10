@@ -15,6 +15,8 @@ import { ATTRIBUTES } from "../rules/character.mjs";
 import { updateOwnedDocument } from "../services/documents.mjs";
 import { formatStoredRuleProse } from "../rules/authored-markdown.mjs";
 import { currentWorkshopReference } from "../rules/current-workshop-items.mjs";
+import { creatureSpellReference } from "../services/creature-spells.mjs";
+import { isSummon } from "../rules/summon-profile.mjs";
 export class AbilitySheet extends foundry.applications.api.HandlebarsApplicationMixin(
   foundry.applications.sheets.ItemSheetV2,
 ) {
@@ -46,6 +48,7 @@ export class AbilitySheet extends foundry.applications.api.HandlebarsApplication
     const spell = reference ? reference.flags["heroes-of-legend"].spell : this.item.getFlag("heroes-of-legend", "spell");
     const workshopRecord = reference?.flags["heroes-of-legend"].workshopRecord ?? this.item.getFlag("heroes-of-legend", "workshopRecord");
     const current = Boolean(spell || this.item.getFlag("heroes-of-legend", "grantKind") === "nativeWorkshop" || workshopRecord);
+    const creatureSpell = this.item.actor?.type === "creature" ? creatureSpellReference(this.item) : null;
     const record = abilityCatalogRecord(this.item, iconCatalogs.choices);
     const system = reference?.system ?? this.item.system;
     const description = current ? formatStoredRuleProse(system.description) : system.description;
@@ -61,17 +64,19 @@ export class AbilitySheet extends foundry.applications.api.HandlebarsApplication
       ...itemCardContext(this.item, iconCatalogs),
       definition,
       spell,
+      creatureSpell,
       currentWorkshop: current,
       ...(workshopRecord ? {cardLevel:workshopRecord.level??1,cardCost:workshopRecord.cost??"—"} : {}),
-      cardKind: spell ? "Spell" : "Ability",
-      spellTiming: spell ? spellActionLabel(spell) : "",
+      cardKind: spell || creatureSpell ? "Spell" : "Ability",
+      spellTiming: creatureSpell?.timing ?? (spell ? spellActionLabel(spell) : ""),
       learnedImprovements,
       manualOutcomes: !description.includes("hol-reference-outcomes") ? ["weak","standard","strong"].filter(tier=>system.outcomes?.[tier]).map(tier=>({label:game.i18n.localize(`HOL.${tier[0].toUpperCase()+tier.slice(1)}`),text:system.outcomes[tier]})) : [],
       cardMark: itemDisplayIcon(this.item.toObject(), iconCatalogs),
       canPost: Boolean(this.item.actor && this.item.isOwner),
       catalogAbility: Boolean(record),
       potionAbility: isPotionAbility(this.item),
-      canUse: Boolean(this.item.actor?.isOwner && !["section", "improvement"].includes(workshopRecord?.kind)),
+      canUse: Boolean(this.item.actor?.isOwner && !["section", "improvement"].includes(workshopRecord?.kind) &&
+        (!creatureSpell || (game.user.isGM && !isSummon(this.item.actor) && !this.item.actor.pack))),
       pendingAutomation:
         !definition &&
         this.item.getFlag("heroes-of-legend", "automation") === "pending",

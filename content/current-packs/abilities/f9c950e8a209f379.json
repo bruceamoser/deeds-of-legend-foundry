@@ -3,6 +3,7 @@
   "_id": "f9c950e8a209f379",
   "name": "Phantom Steed",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/calling-wing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One open square within 3 squares</dd></div><div><dt>Duration</dt><dd>1 hour, with commands</dd></div></dl><p>Shape a spectral riding horse using the Warhorse summoned profile. Give its immediate Main command. Continue directing it through the normal command procedure; movement carries its rider using the ordinary mounted movement rules and six-square tether.</p>",

@@ -3,6 +3,7 @@
   "_id": "d228ec1623d29102",
   "name": "Enlarge/Reduce — Living",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/transformation-figure.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Change its size by one category, Small to Medium or Medium to Large, or the reverse. Adjust occupied space to 1 or 2 squares on each side as appropriate. Enlarged creatures gain Stability 1; reduced creatures gain 1 Boon to moving through tight spaces. Equipment changes with the body; attacks retain their printed damage.</p>",

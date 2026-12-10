@@ -3,6 +3,7 @@
   "_id": "5632178bb1d28920",
   "name": "Foresight — Shared Vigil",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/portents-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and up to three willing creatures within 6 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Link your awareness of approaching danger. Linked creatures within 12 squares of you receive a warning when any linked member perceives a threat. If it alerts the group before the attack, roll initiative normally. Once each round, after one linked creature rolls a defense, it may reroll the entire roll and keep either result. The group shares this one reroll. The link carries warnings. Keep one Shared Vigil link active; casting another ends the first.</p>",

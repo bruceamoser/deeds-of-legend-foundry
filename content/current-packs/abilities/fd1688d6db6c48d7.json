@@ -3,6 +3,7 @@
   "_id": "fd1688d6db6c48d7",
   "name": "Battering Stroke I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Prepare your next Main Action melee weapon attack against one chosen visible creature before this turn ends. That attack pushes the target 2 squares directly away on any result; resolve collisions normally. On Strong it also applies Dazed 1. This replaces Driving Opening on that attack.</p>",

@@ -3,6 +3,7 @@
   "_id": "66afbd12c6643fc4",
   "name": "Guards and Wards",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/sanctuary-bell.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>A building of up to six connected rooms beside you</dd></div><div><dt>Duration</dt><dd>8 hours</dd></div></dl><p>Ward the rooms with soft warning bells. Name up to six guests. When another creature opens an exterior door or window, you hear its location while within 100 squares. It receives Slowed 1 on first entry, once per creature. Doors remain physically operable and warnings persist even after that slowing ends.</p>",

@@ -1,6 +1,7 @@
-import { itemIconForData } from "../rules/item-icons.mjs";
+import { actorArtworkUpdate, itemIconForData } from "../rules/item-icons.mjs";
 import { loadCatalogs } from "./catalog.mjs";
 import { updateOwnedDocument } from "./documents.mjs";
+import { refreshDefaultEffectIcons } from "./effect-icons.mjs";
 
 /** Cosmetic upgrade of core defaults and exact prior catalog defaults only; chosen artwork and compendiums are untouched. */
 export async function refreshDefaultItemIcons(documents, catalogs) {
@@ -14,6 +15,14 @@ export async function refreshDefaultItemIcons(documents, catalogs) {
   }
   return updated;
 }
+export async function refreshDefaultActorArtwork(actors) {
+  for (const actor of actors) {
+    if (actor.pack || !actor.id || !actor.testUserPermission(game.user, "OWNER")) continue;
+    const update = actorArtworkUpdate(actor.toObject());
+    if (update) await updateOwnedDocument(actor, update);
+  }
+}
+
 export function registerItemIcons() {
   let catalogs;
   Hooks.on("preCreateItem", (document, data) => {
@@ -26,17 +35,22 @@ export function registerItemIcons() {
       // One elected GM upgrades existing defaults. Without a GM, an owner can
       // update only their readable world/embedded Items through normal permissions.
       if (game.users.activeGM && !game.users.activeGM.isSelf) return;
+      await refreshDefaultActorArtwork(game.actors);
       const items = new Map();
       const add = item => items.set(item.uuid, item);
       for (const item of game.items) add(item);
-      for (const actor of game.actors) for (const item of actor.items) add(item);
+      for (const actor of game.actors) {
+        for (const item of actor.items) add(item);
+        await refreshDefaultEffectIcons(actor);
+      }
       for (const scene of game.scenes) for (const token of scene.tokens) {
         if (!token.actor || token.actorLink) continue;
         for (const item of token.actor.items) add(item);
+        await refreshDefaultEffectIcons(token.actor);
       }
       await refreshDefaultItemIcons(items.values(), catalogs);
     } catch (error) {
-      console.warn("heroes-of-legend | Default item artwork could not be refreshed", error);
+      console.warn("heroes-of-legend | Default document artwork could not be refreshed", error);
     }
   });
 }

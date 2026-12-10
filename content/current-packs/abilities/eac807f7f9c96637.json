@@ -3,6 +3,7 @@
   "_id": "eac807f7f9c96637",
   "name": "Take the Blow I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. Before an adjacent ally rolls defense against a single-target attack, become its target if the attacker can legally target you. Roll your defense and receive all effects; the ally receives none.</p>",

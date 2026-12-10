@@ -3,7 +3,7 @@
   "_id": "b60e66a347631994",
   "name": "Glass of Fine Detail",
   "type": "equipment",
-  "img": "icons/tools/navigation/spyglass-telescope-brass.webp",
+  "img": "systems/heroes-of-legend/assets/icons/lens.svg",
   "system": {
     "schemaVersion": 1,
     "catalogId": "item-glass-of-fine-detail",

@@ -3,6 +3,7 @@
   "_id": "d169cfb4ba1d1f5b",
   "name": "Wind Wall",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/air-wall.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Six connected unoccupied squares within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Raise a wind barrier 3 squares high. Physical ranged attacks through it receive 2 Banes. The wall disperses ordinary airborne smoke and gas in its squares. Creatures pass through at an extra movement cost of 1 per wall square.</p>",

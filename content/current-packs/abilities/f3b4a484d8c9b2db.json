@@ -3,6 +3,7 @@
   "_id": "f3b4a484d8c9b2db",
   "name": "Brace I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. While on solid footing, brace yourself to gain Stability 1 until your next turn starts. No roll.</p>",

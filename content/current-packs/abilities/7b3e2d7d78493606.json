@@ -3,6 +3,7 @@
   "_id": "7b3e2d7d78493606",
   "name": "Modify Memory",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/thought-memory.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>10 minutes of conversation; altered memory lasts until restored</dd></div></dl><p>Help the recipient replace or soften one memory covering up to five minutes of a real event. It chooses the replacement account with you. Add 1/2/3 progress toward target 3, with each further conversation attempt taking a Main Action and a new casting. At completion the altered recollection becomes its remembered account. Greater Restoration or a matching consensual working restores the original.</p>",

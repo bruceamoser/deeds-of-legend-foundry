@@ -3,6 +3,7 @@
   "_id": "0f382fd0c9df927f",
   "name": "Recovery II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spell.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>The same single recovery rest restores 2 SP in total.</p>",

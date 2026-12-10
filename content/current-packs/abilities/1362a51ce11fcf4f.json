@@ -3,6 +3,7 @@
   "_id": "1362a51ce11fcf4f",
   "name": "Watch True",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/farseeing-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Up to four fixed points you have visited within 1 kilometer</dd></div><div><dt>Duration</dt><dd>8 hours</dd></div></dl><p>Prepare a network of stationary observation points. A Main Action lets you see and hear from one until your next turn begins. Choose a different point with another Main Action. Magical concealment and ordinary barriers operate at each viewpoint.</p>",

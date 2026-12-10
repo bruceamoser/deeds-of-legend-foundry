@@ -3,6 +3,7 @@
   "_id": "24eb63c6117eea69",
   "name": "Blink",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-veil.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>1 minute or three uses</dd></div></dl><p>After an attack against you resolves, you may spend your Reaction to teleport to an unoccupied supported square within 2 squares that you can see. Each use consumes one of this spell&#39;s three blinks.</p>",

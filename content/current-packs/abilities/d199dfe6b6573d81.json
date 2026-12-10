@@ -3,6 +3,7 @@
   "_id": "d199dfe6b6573d81",
   "name": "Watch II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/farseeing-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Two fixed points within 12 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Mark two observation points. While within 12 squares of either, you may spend a Main Action to see and hear from one until your next turn begins. Switching points takes another Main Action. Each viewpoint follows normal line of sight and hearing.</p>",

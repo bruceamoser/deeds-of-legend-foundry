@@ -3,6 +3,7 @@
   "_id": "d57b556132838ca8",
   "name": "Sight True",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/detection-eye.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>See Invisible targets and recognize visual illusions and disguising magic within 12 squares. Also see the outlines of creatures and magical effects immediately beyond ordinary cover up to 1 square thick, within 6 squares. The outlines reveal position; attacks still require a clear path. Explicit wards against divination retain their protection.</p>",

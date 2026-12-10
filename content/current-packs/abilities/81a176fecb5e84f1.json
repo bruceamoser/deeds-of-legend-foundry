@@ -3,6 +3,7 @@
   "_id": "81a176fecb5e84f1",
   "name": "Fly",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/air-wing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self or one willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>The recipient flies using its normal Speed and movement. On expiry it descends safely up to 3 squares; remaining unsupported distance is a normal fall.</p>",

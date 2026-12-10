@@ -3,6 +3,7 @@
   "_id": "b21cb34a8c7a6f13",
   "name": "Holy Symbol",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One held holy symbol</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>Consecrate it to your chosen spiritual tradition. A bearer holding it gains 1 Boon to its first healing roll or defense against an undead creature, then the blessing ends. You may keep one consecrated symbol at a time.</p>",

@@ -62,3 +62,16 @@ test("current compendium preserves elapsed time and treats each active ability a
  assert.equal(shepherdsCall.system.activity.rollMode, "none");
  assert.equal(shepherdsCall.flags["heroes-of-legend"].workshopRecord.sp, 0);
 });
+
+test("spells with different effects and books have recognizable art subjects", () => {
+ const fireBolt = byId.get("spell:flame:1");
+ const wallOfFire = byId.get("spell:flame:6");
+ const fireShield = byId.get("spell:flame:8");
+ const rayOfFrost = byId.get("spell:water:1");
+ assert.match(fireBolt.img, /\/flame-bolt\.svg$/);
+ assert.match(wallOfFire.img, /\/flame-wall\.svg$/);
+ assert.match(fireShield.img, /\/flame-ward\.svg$/);
+ assert.match(rayOfFrost.img, /\/water-bolt\.svg$/);
+ for (const item of documents.filter(item => item.flags["heroes-of-legend"].spell))
+  assert.match(item.img, /^systems\/heroes-of-legend\/assets\/icons\/spells\/[a-z]+-[a-z]+\.svg$/, item.name);
+});

@@ -3,6 +3,7 @@
   "_id": "c53bb5a3422233fa",
   "name": "Guarded Passage I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. Before an adjacent ally rolls defense against a reaction triggered by its movement, grant that defense 1 Boon. No roll.</p>",

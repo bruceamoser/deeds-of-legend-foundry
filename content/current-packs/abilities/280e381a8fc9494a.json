@@ -3,6 +3,7 @@
   "_id": "280e381a8fc9494a",
   "name": "Folded Aegis",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Target / range / shape</dt><dd>Self.</dd></div><div><dt>Magic</dt><dd>Spell</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Duration</dt><dd>2 hours.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand for casting.</dd></div></dl><p>For 2 hours, you are wrapped in magical heavy armor. You gain physical resistance 3, fire resistance 3 and cold resistance 3. Use the highest matching resistance for each damage type, to the normal cap of 3. The armor is weightless and needs no armor training.</p><p>This is a spell costing 0 SP, usable once between safe overnight rests. Its duration is fixed and requires no Sustain. Cancellation ends the armor; the cancellation progress target is 2.</p>",

@@ -3,6 +3,7 @@
   "_id": "fc2b747e85425b51",
   "name": "Needle Through the Press",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Maneuver. Once per scene, move up to 5 squares without triggering movement reactions, ignoring extra movement cost from difficult terrain. You may pass through occupied squares and must end in a legal unoccupied square. Choose one enemy you passed adjacent to. Gain 2 Boons on your next melee weapon attack against that enemy this turn. This replaces any unused Boons from Outside Measure. No roll.</p>",

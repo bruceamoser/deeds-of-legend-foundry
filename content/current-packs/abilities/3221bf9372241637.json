@@ -3,6 +3,7 @@
   "_id": "3221bf9372241637",
   "name": "Wall of Ice",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/water-wall.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Six connected unoccupied squares within 12 squares</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Raise a solid ice wall 2 squares high. Each square has 8 HP and physical resistance 1; fire damage uses its full value. A destroyed square opens a passage. Existing structures support the wall&#39;s weight.</p>",

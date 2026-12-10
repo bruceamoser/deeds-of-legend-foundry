@@ -3,6 +3,7 @@
   "_id": "426e47124a98a1df",
   "name": "Trail Warning II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Trail Warning reaches 6 squares.</p>",

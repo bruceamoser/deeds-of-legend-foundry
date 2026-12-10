@@ -3,6 +3,7 @@
   "_id": "2de77d7c3cb7177a",
   "name": "Switch the Prize III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Switch the Prize can exchange an object up to the size of a closed book if you have two free hands and a suitable distraction; other restrictions remain.</p>",

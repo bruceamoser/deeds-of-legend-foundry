@@ -3,6 +3,7 @@
   "_id": "039c6c7cd6775f7e",
   "name": "Shatter the Formation",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Brawn</dd></div></dl><p>Main Action · Brawn, with a melee weapon and shield. Attack up to three adjacent enemies. Roll once; each takes 2/4/6 physical damage and is pushed up to 2 squares directly away. On Strong each also becomes Prone. Blocked movement stops the push, not damage or Prone; resolve collisions normally. Each target is struck once.</p>",

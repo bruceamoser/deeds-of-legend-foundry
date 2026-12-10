@@ -3,6 +3,7 @@
   "_id": "09e86675eb571a40",
   "name": "Unessence",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/unraveling-rune.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent permanent enchantment; 100 coins of cleansing reagents consumed</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Unweave one identified magical property while preserving the physical item. Add 6/9/12 progress toward target 12 for an ordinary permanent enchantment, or its own stated removal target. Keep progress against that property across attempts. At completion the property ends; other properties remain. Each attempt consumes the printed reagents. Exceptional artifacts follow their stated remedies.</p>",

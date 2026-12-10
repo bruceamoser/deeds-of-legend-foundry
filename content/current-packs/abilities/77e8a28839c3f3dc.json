@@ -3,6 +3,7 @@
   "_id": "77e8a28839c3f3dc",
   "name": "Conjure Elemental",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/calling-spirit.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One open space within 3 squares</dd></div><div><dt>Duration</dt><dd>1 minute, with commands</dd></div></dl><p>Call one Elemental profile rated 3 or lower. Use its printed statistics, immediate Main command, normal command economy and six-square tether.</p>",

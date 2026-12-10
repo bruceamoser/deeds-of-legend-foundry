@@ -3,6 +3,7 @@
   "_id": "e296a2744255468f",
   "name": "Roads Out",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/tactics.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Reaction</dd></div></dl><p>Reaction. Once per scene, when a visible enemy within 6 squares ends voluntary movement, choose up to three willing allies within 6 squares. You and each chosen ally may move up to 3 squares without triggering movement reactions. Each chosen ally gains 1 Boon on its next defense against that enemy before your next turn starts. No roll.</p>",

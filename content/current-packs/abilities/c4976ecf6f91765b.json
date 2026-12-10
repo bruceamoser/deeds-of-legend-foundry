@@ -3,6 +3,7 @@
   "_id": "c4976ecf6f91765b",
   "name": "Strong Swimmer I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Passive. Gain 1 Boon on Brawn rolls to swim.</p>",

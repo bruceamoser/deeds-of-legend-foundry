@@ -3,6 +3,7 @@
   "_id": "e24d1bf85fae3131",
   "name": "Hurl III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>After Hurl, draw one accessible replacement weapon without spending an action. This does not retrieve the thrown weapon.</p>",

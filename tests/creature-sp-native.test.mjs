@@ -148,7 +148,7 @@ test("manual correction respects range, GM and concurrent payment", async () => 
   actors.summon = { record: { id: "summon" } };
   await assert.rejects(declareCreatureAction(actor, "cast"), /summon attack workflow/);
   await assert.rejects(declareNpcMelee(actor), /summon attack workflow/);
-  await assert.rejects(editCreatureSp(actor, actor.system.sp, {value: 1, max: 6}), /editable creature/);
+  await assert.rejects(editCreatureSp(actor, actor.system.sp, {value: 1, max: 6}), /summon workflow/);
 });
 
 

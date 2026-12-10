@@ -3,6 +3,7 @@
   "_id": "0eda66a35361adb0",
   "name": "One with the Dark",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/subterfuge.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>None (no roll)</dd></div><div><dt>Target / range / shape</dt><dd>Self.</dd></div><div><dt>Duration</dt><dd>Until you attack, are revealed, or enter bright light.</dd></div><div><dt>Equipment / acquisition</dt><dd>None.</dd></div><div><dt>Frequency</dt><dd>Once per scene.</dd></div></dl><p>Once per scene, while you are in dim light or darkness, become Hidden until you attack, are revealed, or enter bright light. While Hidden this way, you always roll with 3 Boons to stay hidden or remain concealed. You can move normally; the DA judges whether the concealment and your route are plausible.</p>",

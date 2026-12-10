@@ -3,6 +3,7 @@
   "_id": "f45dc68631763af5",
   "name": "Quiet Renewal I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spell.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>The same single recovery rest restores 4 SP in total. Learning this step does not grant another use if that rest has already been used.</p>",

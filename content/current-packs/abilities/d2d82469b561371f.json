@@ -3,6 +3,7 @@
   "_id": "d2d82469b561371f",
   "name": "Siphon Power",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/channeling-knot.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One creature within 6 squares with its own SP reserve</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Transfer 1/2/3 of the target&#39;s current SP into your reserve, limited by its available SP and your missing SP after paying the casting cost. Every point received leaves the target&#39;s reserve. An empty reserve transfers 0.</p>",

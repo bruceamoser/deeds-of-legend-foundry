@@ -3,6 +3,7 @@
   "_id": "c07dff3256368fed",
   "name": "Familiar",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/calling-beast.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing ordinary Small animal beside you</dd></div><div><dt>Duration</dt><dd>Until either ends the bond</dd></div></dl><p>Form a companionship bond through food and care. You sense whether the animal is calm, frightened or hurt while within 6 squares. It remains an ordinary independent animal with its own needs. You may keep one Familiar bond; forming another releases the first.</p>",

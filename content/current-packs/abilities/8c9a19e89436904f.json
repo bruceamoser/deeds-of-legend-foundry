@@ -3,6 +3,7 @@
   "_id": "8c9a19e89436904f",
   "name": "Transport via Plants",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/growth-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self and up to five willing creatures beside a living tree</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Travel through the tree to another living tree you personally touched within the past month, up to 100 kilometers away on the same plane. Everyone emerges in safe adjacent squares with carried gear. The destination tree must remain alive and large enough to admit a traveler. An explicit teleportation barrier blocks the journey.</p>",

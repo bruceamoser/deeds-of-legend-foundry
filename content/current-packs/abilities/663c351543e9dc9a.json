@@ -3,6 +3,7 @@
   "_id": "663c351543e9dc9a",
   "name": "Channel Spell",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/channeling-spark.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>As the transmitted spell</dd></div><div><dt>Range</dt><dd>One willing ally within 6 squares; targets measured from that ally</dd></div><div><dt>Duration</dt><dd>As the transmitted spell</dd></div></dl><p>Choose one known Main Action spell from outside the Channeling book costing at most 3 SP. Pay its normal cost plus this spell&#39;s 3 SP. The ally spends its Reaction immediately to release it from its position, choosing legal targets; you make any casting roll with your class’s casting attribute. Resolve it once. You remain responsible for any sustain and duration.</p>",

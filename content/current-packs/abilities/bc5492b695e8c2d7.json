@@ -3,6 +3,7 @@
   "_id": "bc5492b695e8c2d7",
   "name": "Lifegiving",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-renewal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 minute</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing dead person whose intact body is adjacent; death within the past minute</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Consume 100 coins of funerary incense and return the person at 1 HP, with both death roll tallies cleared and fatal injuries closed. The spirit chooses whether to return. Retain scars, spent SP and spent Grit. This uses the person&#39;s one lifetime return through resurrection magic.</p>",

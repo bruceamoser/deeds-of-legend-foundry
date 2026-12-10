@@ -3,6 +3,7 @@
   "_id": "6ac4ba54da21e3bd",
   "name": "Prepared Retreat I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div></dl><p>Maneuver. Once per scene, direct up to three willing allies within 6 squares along a visible or familiar fallback route. Each immediately moves 2 squares without movement reactions. They must perceive your instructions; changed or blocked routes provide no passage. No roll.</p>",

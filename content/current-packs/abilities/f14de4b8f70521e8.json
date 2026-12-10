@@ -3,6 +3,7 @@
   "_id": "f14de4b8f70521e8",
   "name": "Misty Step",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self; an unoccupied supported square you can see within 2 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Step through a curl of mist to the chosen square with your carried gear. This teleportation traverses the intervening space instantly.</p>",

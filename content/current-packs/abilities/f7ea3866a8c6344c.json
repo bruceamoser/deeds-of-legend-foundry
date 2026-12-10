@@ -3,6 +3,7 @@
   "_id": "f7ea3866a8c6344c",
   "name": "Ice Storm",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/water-storm.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>Every creature in a 2-square-radius burst within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant; hail remains until your next turn ends</dd></div></dl><p>Hammer the area with sleet and hail. Deal 3/5/7 cold damage. The ground becomes difficult terrain until your next turn ends.</p>",

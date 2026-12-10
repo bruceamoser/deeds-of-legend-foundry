@@ -3,6 +3,7 @@
   "_id": "6e29d2cbd2ac2ac3",
   "name": "Bridge of Words II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Bridge of Words takes 5 minutes and can include up to three willing speakers who share the unfamiliar language.</p>",

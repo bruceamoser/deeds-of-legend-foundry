@@ -3,6 +3,7 @@
   "_id": "8d95b52aee533c5e",
   "name": "Ricochet I",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div></dl><p>Main Action · Agility. Throw one weapon at two creatures within 4 squares of you and 2 squares of each other. Roll once; each takes 1/2/4 physical damage. The weapon lands beside the second target.</p>",

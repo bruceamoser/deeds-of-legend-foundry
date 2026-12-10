@@ -3,7 +3,7 @@
   "_id": "946c73ef9295821c",
   "name": "Spring-hook Bracer",
   "type": "equipment",
-  "img": "icons/tools/smithing/hammer-sledge-steel-grey.webp",
+  "img": "systems/heroes-of-legend/assets/icons/tools.svg",
   "system": {
     "schemaVersion": 1,
     "catalogId": "item-spring-hook-bracer",

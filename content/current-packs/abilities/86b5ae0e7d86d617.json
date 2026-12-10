@@ -3,6 +3,7 @@
   "_id": "86b5ae0e7d86d617",
   "name": "Test the Hypothesis",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/mind.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action · One minute</dd></div><div><dt>Attribute</dt><dd>None (no roll)</dd></div><div><dt>Target / range / shape</dt><dd>Self and up to three allies who can hear and understand you.</dd></div><div><dt>Duration</dt><dd>The plan and its stated limits remain known; each Boon expires when used or at the end of the scene.</dd></div><div><dt>Equipment / acquisition</dt><dd>None.</dd></div><div><dt>Frequency</dt><dd>Once per scene.</dd></div><div><dt>Time</dt><dd>One minute.</dd></div></dl><p>Spend one minute forming a plan from the evidence and observations available. State the plan. The DA confirms what is true, what remains uncertain, and one contradiction or risk. You and each chosen ally gain 2 Boons to your next roll that directly follows the plan.</p><p>Keep one plan at a time. A new plan replaces the previous plan and its unused Boons.</p>",

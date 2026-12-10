@@ -3,6 +3,7 @@
   "_id": "859767baecb48cfc",
   "name": "Break the Line II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/guard.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Break the Line deals 2/3/4 physical damage.</p>",

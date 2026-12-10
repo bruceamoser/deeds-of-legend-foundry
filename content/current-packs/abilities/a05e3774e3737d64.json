@@ -3,6 +3,7 @@
   "_id": "a05e3774e3737d64",
   "name": "Read the Symptoms III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Read the Symptoms takes 5 minutes per attempt.</p>",

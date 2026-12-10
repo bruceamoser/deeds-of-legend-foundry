@@ -3,6 +3,7 @@
   "_id": "b472078ce697de0e",
   "name": "Guidance",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/portents-spark.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>Until its next roll or your next turn ends</dd></div></dl><p>Offer a useful flash of intuition. Give 1 Boon to the recipient&#39;s next non-attack task roll. A creature can hold one Guidance benefit at a time.</p>",

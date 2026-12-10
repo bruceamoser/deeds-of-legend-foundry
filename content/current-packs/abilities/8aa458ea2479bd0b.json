@@ -3,6 +3,7 @@
   "_id": "8aa458ea2479bd0b",
   "name": "The Unseen Line",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>Attribute</dt><dd>Agility</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>Main Action · Agility. Move up to 4 squares and attack one enemy adjacent at any point along your route for 2/4/7 physical damage. On Strong, apply Dazed 1 and Bleeding 1. You may continue the route after the attack. This movement avoids movement reactions.</p>",

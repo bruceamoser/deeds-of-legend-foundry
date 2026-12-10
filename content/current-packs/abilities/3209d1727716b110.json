@@ -3,6 +3,7 @@
   "_id": "3209d1727716b110",
   "name": "Gate — Calling",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/calling-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One named willing being on another plane; arrival within 3 squares of you</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Send an invitation naming the destination and purpose. If accepted, open a doorway through which that being and its carried possessions may enter once. The door closes after its arrival or after one minute. The guest acts independently; agree on its service through conversation.</p>",

@@ -3,6 +3,7 @@
   "_id": "438907171667a3be",
   "name": "Lord Channels",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/channeling-spark.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>As the funded spell</dd></div><div><dt>Range</dt><dd>Self and up to three willing donors within 6 squares</dd></div><div><dt>Duration</dt><dd>As the funded spell</dd></div></dl><p>Choose one known Main Action spell from outside the Channeling book costing at most 6 SP. Pay this spell&#39;s 5 SP yourself. Each donor spends its Reaction and contributes an agreed amount toward the chosen spell&#39;s cost; you pay the remainder. Cast it once with its normal attribute and targets. Contributions pay the spell directly, and you handle the transmitted spell’s duration and Sustain when it requires it.</p>",

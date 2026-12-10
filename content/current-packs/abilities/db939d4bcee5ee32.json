@@ -3,6 +3,7 @@
   "_id": "db939d4bcee5ee32",
   "name": "Strong Swimmer II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Strong Swimmer removes extra movement cost for swimming in calm water.</p>",

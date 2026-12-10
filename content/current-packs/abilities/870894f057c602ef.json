@@ -3,6 +3,7 @@
   "_id": "870894f057c602ef",
   "name": "Power Lore",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/echoes-book.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>One adjacent magical object</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Learn 1/2/3 historical facts about how its enchantment was made or previously used. Facts concern its actual history, not current activation instructions unless the remembered event demonstrates them.</p>",

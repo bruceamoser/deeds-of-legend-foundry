@@ -3,6 +3,7 @@
   "_id": "3e13381fee6204cf",
   "name": "Broken Tempo III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/workshop/assets/fencing.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div><div><dt>Equipment</dt><dd>Wield a suitable one-handed melee weapon.</dd></div></dl><p>On Strong, Broken Tempo also applies Dazed 1 to the target.</p>",

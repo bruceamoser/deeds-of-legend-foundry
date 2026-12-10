@@ -3,6 +3,7 @@
   "_id": "3d5e0500536b5e63",
   "name": "Counterexample II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/scholarship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Counterexample grants 2 Boons.</p>",

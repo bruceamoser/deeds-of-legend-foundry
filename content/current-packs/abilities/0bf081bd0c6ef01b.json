@@ -3,6 +3,7 @@
   "_id": "0bf081bd0c6ef01b",
   "name": "Empty-Hand Strike III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Empty-Hand Strike also applies Slowed 1 on Strong. Before rolling against a living creature with positive HP, you may declare the strike nonlethal: if its damage would reduce the target to 0 HP, leave it at 1 HP, Prone and Unconscious for 1 minute or until it next takes damage.</p>",

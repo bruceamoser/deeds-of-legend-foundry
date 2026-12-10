@@ -3,6 +3,7 @@
   "_id": "0b802d4d3c733772",
   "name": "Gate — Passage",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-portal.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One portal within 3 squares linking a known planar anchor</dd></div><div><dt>Duration</dt><dd>1 minute</dd></div></dl><p>Consume 100 coins of tuned incense to open a two-way doorway 2 squares wide. Any creature that can reach it may cross while open. Open the far end at an anchor you have visited or whose attunement you possess. A sealed anchor leaves the gate closed. You can close it with a Maneuver.</p>",

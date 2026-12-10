@@ -3,6 +3,7 @@
   "_id": "2829dead68335971",
   "name": "Thought Steal",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/thought-fracture.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One willing adjacent creature</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>Borrow the subject&#39;s remembered experience of one named place, undertaking or field of study. Agree on that topic before casting. You can recall facts and sensory memories the subject actually knows about it as though you had witnessed them, gaining 1 Boon to Knowledge rolls using that borrowed experience. Record the shared topic and one ordinary language the subject knows, which you can speak and read for the duration. The subject retains its memories. Learned abilities and SP remain with their owner; memories preserve the subject&#39;s errors and gaps.</p>",

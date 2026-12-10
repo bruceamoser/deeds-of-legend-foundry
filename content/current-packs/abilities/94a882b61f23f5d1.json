@@ -3,6 +3,7 @@
   "_id": "94a882b61f23f5d1",
   "name": "Demiplane",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/passage-house.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>6</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>An adjacent solid wall; one private 6-by-6-square refuge</dd></div><div><dt>Duration</dt><dd>Permanent refuge; doorway 10 minutes</dd></div></dl><p>Open a doorway on an adjacent solid wall to your private refuge, 6 squares on each side and 3 squares high. It lasts 10 minutes and anyone who reaches it may cross; close it early with a Maneuver. From inside, a Maneuver opens an exit to the last entrance location, or the nearest open square within 3 squares if obstructed. The refuge holds ordinary objects and up to twelve creatures, with air and normal time. Bring food and water. You keep one refuge; recasting reopens it from the new wall. The doorway always returns to its latest entrance, rather than connecting distant places.</p>",

@@ -3,6 +3,7 @@
   "_id": "c3af321a41dc3f11",
   "name": "Over the Top",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/athletics.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None (no roll)</dd></div><div><dt>Target / range / shape</dt><dd>One willing ally your size or smaller within reach.</dd></div><div><dt>Duration</dt><dd>Immediate.</dd></div><div><dt>Equipment / acquisition</dt><dd>A free hand; the ally needs a ready melee weapon or free hand for its Basic Melee attack.</dd></div></dl><p>Throw the ally up to 4 squares in a direction you choose, ignoring difficult terrain and passing over occupied squares. The ally must land standing in a free square. If it lands adjacent to an enemy, it may immediately make one Basic Melee attack against that enemy with 1 Boon. That attack is part of your action, not the ally&#39;s turn. The ally takes no damage from the throw.</p><p>Use once per scene. The landing square must be legal and empty; a granted attack cannot grant further attacks.</p>",

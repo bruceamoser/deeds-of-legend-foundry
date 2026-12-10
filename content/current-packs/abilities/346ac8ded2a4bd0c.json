@@ -3,6 +3,7 @@
   "_id": "346ac8ded2a4bd0c",
   "name": "Hold the Pass II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/marksmanship.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Hold the Pass can choose creatures within 12 squares.</p>",

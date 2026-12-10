@@ -3,6 +3,7 @@
   "_id": "e85115ded712f70b",
   "name": "Battering Stroke III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/arms.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Battering Stroke also sets the target’s movement to 0 until the end of its next turn on Strong. Forced movement still affects it.</p>",

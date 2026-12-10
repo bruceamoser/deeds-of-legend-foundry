@@ -3,6 +3,7 @@
   "_id": "dd4da04ed27711b2",
   "name": "Directed Siphon",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/channeling-transfer.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>3</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Reason</dd></div><div><dt>Range</dt><dd>One donor and one different recipient within 6 squares, each with its own SP reserve</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Transfer 2/3/5 SP from the donor to the recipient. Willing participants may accept the full Strong amount automatically; if either is unwilling, roll once using the least favorable applicable modifiers. Limit transfer to the donor&#39;s current SP and recipient&#39;s missing SP. Pay the casting cost from your own reserve first.</p>",

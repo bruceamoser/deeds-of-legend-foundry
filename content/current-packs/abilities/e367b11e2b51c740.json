@@ -3,6 +3,7 @@
   "_id": "e367b11e2b51c740",
   "name": "Purify Food and Drink",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/water-vessel.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Up to six meals and 10 liters of drinking water within 1 square</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Remove ordinary spoilage, poison and disease from the chosen food and drink. The purified provisions remain subject to later contamination.</p>",

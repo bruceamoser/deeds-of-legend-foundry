@@ -3,6 +3,7 @@
   "_id": "6320ba304b53c54e",
   "name": "Locate Creature",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/farseeing-path.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 10 minutes</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One creature within 100 squares that you know or whose personal possession you hold</dd></div><div><dt>Duration</dt><dd>10 minutes</dd></div></dl><p>Sense its direction and whether it is moving closer or farther away. Name the creature you know or focus on an item it has used as a personal possession. The reading follows its current body.</p>",

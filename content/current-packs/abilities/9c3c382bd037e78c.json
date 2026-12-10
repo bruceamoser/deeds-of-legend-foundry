@@ -3,6 +3,7 @@
   "_id": "9c3c382bd037e78c",
   "name": "Scorching Ray",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/flame-bolt.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Up to three creatures within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Loose three fiery rays. Roll once for a shared total of 4/6/9 fire damage. Divide that total between the chosen targets before resistance, assigning at least 1 to each. Each target takes one damage event.</p>",

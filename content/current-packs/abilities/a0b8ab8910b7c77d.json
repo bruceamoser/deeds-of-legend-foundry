@@ -3,6 +3,7 @@
   "_id": "a0b8ab8910b7c77d",
   "name": "Armor IV",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-ward.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 8 hours</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One suit of armor beside you; 100 coins of enchanting oil consumed</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl><p>Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one Armor IV enchantment at a time.</p>",

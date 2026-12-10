@@ -3,6 +3,7 @@
   "_id": "897170a2197a69ac",
   "name": "Turn the Blow II",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/armor.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Turn the Blow reduces physical damage by 2.</p>",

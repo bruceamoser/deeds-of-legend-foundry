@@ -3,6 +3,7 @@
   "_id": "16588c3606f6d555",
   "name": "Terms of Surrender III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/influence.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Terms of Surrender can address six enemies with a shared motive; otherwise choose one as before.</p>",

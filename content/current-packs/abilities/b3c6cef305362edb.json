@@ -3,6 +3,7 @@
   "_id": "b3c6cef305362edb",
   "name": "Move Earth",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/earth-forge.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>A 10-by-10-square patch of soil within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Grade, trench or mound earth by up to 2 squares of depth or height. Shift it within the chosen patch, preserving volume. Move exposed loose soil around foundations rather than carrying buildings or creatures with it.</p>",

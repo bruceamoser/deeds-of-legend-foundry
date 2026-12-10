@@ -3,6 +3,7 @@
   "_id": "e236f0ff31efa3d0",
   "name": "Borrowed Tongue",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/calling.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>Attribute</dt><dd>None (no roll)</dd></div><div><dt>Target / range / shape</dt><dd>Self; one language you hear spoken.</dd></div><div><dt>Duration</dt><dd>Until the end of the scene.</dd></div><div><dt>Equipment / acquisition</dt><dd>None.</dd></div><div><dt>Frequency</dt><dd>Once per scene; one language at a time.</dd></div></dl><p>A spirit that knows the language possesses you. You understand and speak that language for the scene. You do not read or write it.</p><p>This is a consensual spirit invitation and a spell costing 0 SP. You retain control of your actions.</p>",

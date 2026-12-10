@@ -3,6 +3,7 @@
   "_id": "67b84dfd41efc88a",
   "name": "Calm Emotions",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/emotion-pulse.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>2</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Range</dt><dd>Up to three creatures within 6 squares that can hear you</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Send a steadying hush through the group. Reduce each target&#39;s Frightened by 1/2/3. Willing listeners may also pause an argument long enough for one person to speak.</p>",

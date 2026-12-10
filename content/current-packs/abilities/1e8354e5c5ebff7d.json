@@ -3,6 +3,7 @@
   "_id": "1e8354e5c5ebff7d",
   "name": "Create Undead",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/spirits-skull.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One open space within 3 squares</dd></div><div><dt>Duration</dt><dd>1 minute, with commands</dd></div></dl><p>Shape one Undead energy form rated 7 or lower from Summoned Companions. Give its immediate Main command and use the printed profile, normal commands and six-square tether.</p>",

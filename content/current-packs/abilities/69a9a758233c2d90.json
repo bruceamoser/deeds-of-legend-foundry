@@ -3,6 +3,7 @@
   "_id": "69a9a758233c2d90",
   "name": "Ready the Remedy III",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/marks/medicine.webp",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Ready the Remedy can administer two prepared doses to two different adjacent patients in the same Maneuver, consuming each dose. Each may also receive its bleeding care.</p>",

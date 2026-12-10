@@ -3,6 +3,7 @@
   "_id": "1883f628c0c14272",
   "name": "Light",
   "type": "ability",
+  "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-spark.svg",
   "system": {
     "schemaVersion": 1,
     "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>0</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One unattended object or object held by a willing creature within 6 squares</dd></div><div><dt>Duration</dt><dd>1 hour</dd></div></dl><p>Make it shed bright light to 6 squares and dim light for another 3. Choose the color. You may keep one Light casting at a time and end it with a Maneuver.</p>",
