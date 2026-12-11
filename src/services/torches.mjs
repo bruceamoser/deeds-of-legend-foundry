@@ -21,7 +21,7 @@ export function torchItemActions(actor,item) {
   const state=stateOf(owned);
   return [{action:'torch-toggle',label:state.pendingCheck?'Resolve torch check':state.lit?'Extinguish torch':'Light torch',
     lit:Boolean(state.lit),pendingCheck:Boolean(state.pendingCheck),
-    disabled:!actor.testUserPermission(game.user,'OWNER'),title:state.pendingCheck?'Check the supply die before continuing.':'Maneuver · light within 3 squares'}];
+    disabled:!actor.testUserPermission(game.user,'OWNER'),title:state.pendingCheck?'Check the supply die before continuing.':'Maneuver · bright 3 squares · dim 10 squares'}];
 }
 function representsActor(token,actor) {
   return token?.actor?.uuid===actor.uuid || (!actor.isToken && token?.baseActor?.uuid===actor.uuid);
@@ -138,13 +138,51 @@ registerNativeGameplayHandler('torch-tick',async(actor,{itemId,now},context)=>{
   await tickTorchInternal(actor,item,now,context);
   const result={itemId,lit:stateOf(item).lit};await context.write({},result);return result;
 });
-/** Include unlinked token Actors on every scene, once per document identity. */
-export function torchActors() {
-  const actors=new Map();
-  const add=actor=>{if(actor?.uuid && !actor.pack)actors.set(actor.uuid,actor);};
-  for(const actor of game.actors ?? [])add(actor);
-  for(const scene of game.scenes ?? [])for(const token of scene.tokens ?? [])add(token.actor);
-  return [...actors.values()];
+// Each GM keeps an index so a new relay can resume from persisted torch flags.
+const litTorches=new Map();
+const actorScope=actor=>actor.token?.uuid??actor.uuid;
+function isLitTorch(actor,item) {
+  const state=stateOf(item);
+  if(item?.system.catalogId!=='item-lighting-bundle' || !state.lit)return false;
+  const token=actor.token;
+  if(!token)return true;
+  // An unlinked Actor can inherit a world Actor's flags without owning the burn clock.
+  if(!state.lights?.some(light=>light.uuid===token.uuid))return false;
+  const owner=token.getFlag(ID,'torchItem');
+  if(owner)return owner===item.uuid;
+  const baseItem=token.baseActor?.items.get(item.id);
+  return !same(state,stateOf(baseItem));
+}
+function indexItem(actor,item) {
+  if(!actor?.uuid || actor.pack)return;
+  const scope=actorScope(actor);
+  let entry=litTorches.get(scope);
+  if(isLitTorch(actor,item)) {
+    if(!entry)litTorches.set(scope,entry={actor,items:new Set()});
+    entry.items.add(item.id);
+  }else if(entry) {
+    entry.items.delete(item.id);
+    if(!entry.items.size)litTorches.delete(scope);
+  }
+}
+function indexActor(actor) {
+  if(!actor?.uuid || actor.pack)return;
+  litTorches.delete(actorScope(actor));
+  for(const item of actor.items)indexItem(actor,item);
+}
+function indexToken(token) {
+  litTorches.delete(token.uuid);
+  if(!token.actorLink)indexActor(token.actor);
+}
+function* trackedTorches() {
+  for(const [scope,{actor:previous,items}] of litTorches) {
+    const actor=previous.token ? previous.token.actor : previous;
+    if(!actor || actorScope(actor)!==scope)continue;
+    for(const id of items) {
+      const item=actor.items.get(id);
+      if(isLitTorch(actor,item))yield {actor,item};
+    }
+  }
 }
 let scheduled=false, rerun=false, rewindFrom=null;
 function scheduleTicks() {
@@ -153,7 +191,8 @@ function scheduleTicks() {
   scheduled=true;
   void (async()=>{
     const rewind=rewindFrom;rewindFrom=null;
-    for(const actor of torchActors())for(const item of actor.items)if(stateOf(item).lit) {
+    for(const {actor,item} of [...trackedTorches()]) {
+      if(!executor())break;
       const state=stateOf(item), tracked=tracksConsumable(item);
       const now=Math.max(game.time.worldTime,rewind??game.time.worldTime);
       // The last timestamp already records the start of the partial hour.
@@ -173,13 +212,50 @@ export function registerTorches() {
   Hooks.on('updateSetting',setting=>{if(setting.key===`${ID}.actionRelay`)scheduleTicks();});
   Hooks.on('holConsumableTrackingChanged',type=>{
     if(!executor())return;
-    void enqueueCharacterOperation(async()=>{for(const actor of torchActors())for(const item of actor.items)if(stateOf(item).lit && (!type||type===consumableType(item))){
+    void enqueueCharacterOperation(async()=>{for(const {item} of [...trackedTorches()])if(executor()&&(!type||type===consumableType(item))){
       const state=stateOf(item),now=game.time.worldTime;
       const clock=torchClock(state,Math.max(now,state.lastWorldTime??now),!tracksConsumable(item));
       await item.update({[`flags.${ID}.torch.lastWorldTime`]:clock.lastWorldTime,[`flags.${ID}.torch.elapsedSeconds`]:clock.elapsedSeconds});
     }});
   });
-  Hooks.on('updateItem',(item,changes)=>{if(stateOf(item).lit && changes.system && (!item.system.carried || !item.system.quantity || (tracksConsumable(item)&&!item.system.inventoryDie)))scheduleTicks();});
-  Hooks.on('deleteItem',item=>{if(executor()&&stateOf(item).lit)void enqueueCharacterOperation(()=>restoreLight(item,{deleted:true})).catch(error=>ui.notifications.warn(error.message));});
-  Hooks.once('ready',scheduleTicks);
+  const itemActor=item=>item.actor??item.parent?.parent?.actor;
+  Hooks.on('createItem',item=>{if(game.user.isGM)indexItem(itemActor(item),item);});
+  Hooks.on('updateItem',(item,changes)=>{
+    if(!game.user.isGM)return;
+    const actor=itemActor(item);
+    const current=actor?.items.get(item.id)??item;
+    indexItem(actor,current);
+    if(actor && isLitTorch(actor,current) && changes.system &&
+        (!current.system.carried || !current.system.quantity || (tracksConsumable(current)&&!current.system.inventoryDie)))scheduleTicks();
+  });
+  Hooks.on('deleteItem',item=>{
+    if(!game.user.isGM)return;
+    const actor=itemActor(item);
+    const scope=actor && actorScope(actor);
+    const entry=litTorches.get(scope);
+    if(entry?.items.delete(item.id) && !entry.items.size)litTorches.delete(scope);
+    if(executor() && actor && isLitTorch(actor,item)) {
+      void enqueueCharacterOperation(()=>restoreLight(item,{deleted:true})).catch(error=>ui.notifications.warn(error.message));
+    }
+  });
+  Hooks.on('createActor',actor=>{if(game.user.isGM)indexActor(actor);});
+  Hooks.on('updateActor',(actor,changes)=>{if(game.user.isGM && changes.items)indexActor(actor);});
+  Hooks.on('deleteActor',actor=>{
+    if(!game.user.isGM)return;
+    litTorches.delete(actorScope(actor));
+    for(const [scope,entry] of litTorches)if(entry.actor.token?.actorId===actor.id)litTorches.delete(scope);
+  });
+  Hooks.on('createToken',token=>{if(game.user.isGM)indexToken(token);});
+  Hooks.on('updateToken',(token,changes)=>{
+    if(game.user.isGM && ('actorId' in changes || 'actorLink' in changes || changes.delta?.items))indexToken(token);
+  });
+  Hooks.on('deleteToken',token=>litTorches.delete(token.uuid));
+  Hooks.on('createScene',scene=>{if(game.user.isGM)for(const token of scene.tokens)indexToken(token);});
+  Hooks.on('deleteScene',scene=>{for(const token of scene.tokens)litTorches.delete(token.uuid);});
+  Hooks.once('ready',()=>{
+    if(!game.user.isGM)return;
+    for(const actor of game.actors)indexActor(actor);
+    for(const scene of game.scenes??[])for(const token of scene.tokens)indexToken(token);
+    scheduleTicks();
+  });
 }

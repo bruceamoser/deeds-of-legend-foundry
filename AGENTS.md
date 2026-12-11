@@ -51,6 +51,10 @@ outside the repository; never include them in prompts, logs or Git.
 
 Use Node 24 (see `.node-version`), `npm ci`, `npx playwright install --with-deps chromium`, then `npm run check` (the card DOM regression uses Chromium). Run `npm run test:runtime` only against an isolated local Foundry development world with `HOL_TEST_URL` set explicitly. See `docs/development.md` for setup and the limits of current runtime evidence. Never use live campaign data for automated testing.
 
+## Beta world data
+
+Bruce uses these builds for playtesting and accepts recreating stale beta content. Apply current defaults when creating or importing documents. Leave historical beta data alone unless Bruce asks for a specific repair. Keep login and reconnect hooks focused on the current session.
+
 ## Current-only character rules
 
 Bruce's #173 correction makes the current approved catalog the only character

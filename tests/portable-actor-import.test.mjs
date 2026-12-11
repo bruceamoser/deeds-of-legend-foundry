@@ -1,5 +1,6 @@
 import test from "node:test";
-import {conditionIcon} from "../src/rules/condition-icons.mjs";
+import {conditionIcon, effectArtworkUpdate} from "../src/rules/condition-icons.mjs";
+import {applyNewItemArtwork} from "../src/services/item-icons.mjs";
 import {actorArtworkUpdate} from "../src/rules/item-icons.mjs";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
@@ -45,6 +46,9 @@ test("incomplete current choices reject before native allocation",()=>{
 async function actorApi() {
   const calls = [];
   class NativeActor {
+    async _preCreate() {}
+    toObject() { return { type: this.type, img: this.img }; }
+    updateSource(changes) { Object.assign(this, changes); }
     static async fromImport(source, context) { calls.push(["native-fromImport", source, context]); return source; }
     static fromSource(source, context) { calls.push(["fromSource", context]); return source; }
     async importFromJSON(json) {
@@ -56,7 +60,7 @@ async function actorApi() {
     }
   }
   const { HOLActor } = await load("../src/documents/actor.mjs", {
-    actorArtworkUpdate, ConditionPanel: class {}, PORTABLE_FORMAT, MAX_CHARACTER_BYTES,
+    actorArtworkUpdate, effectArtworkUpdate, applyNewItemArtwork, ConditionPanel: class {}, PORTABLE_FORMAT, MAX_CHARACTER_BYTES,
     portableActorSource: importer.portableActorSource,
   }, { foundry: { documents: { Actor: NativeActor } }, game: { user: {} } });
   const actor = new HOLActor();
@@ -101,4 +105,34 @@ test("a prior Workshop file uses current-only portable normalization",async()=>{
  const result=importer.buildPortableActorSource(earlier,catalogs,languages);
  assert.equal(result.flags["heroes-of-legend"].nativeWorkshop.portable.schemaVersion,7);
  assert.equal(result.flags["heroes-of-legend"].nativeWorkshop.portable.sourceCommit,catalogs.commit);
+});
+
+test("new Actors get default artwork for their portrait and imported embedded sources", async () => {
+  const { actor } = await actorApi();
+  const source = (data) => ({
+    ...data,
+    toObject() { return data; },
+    updateSource(changes) { Object.assign(this, changes); },
+  });
+  actor.items = [source({ type: "equipment", img: "icons/svg/item-bag.svg" })];
+  actor.effects = [
+    source({ img: "icons/svg/fire.svg", flags: { "heroes-of-legend": { condition: { key: "burning" } } } }),
+    source({ img: "worlds/custom.webp", flags: { "heroes-of-legend": { condition: { key: "blinded" } } } }),
+  ];
+  await actor._preCreate({}, {}, {});
+  assert.match(actor.img, /icons\/character\.svg$/);
+  assert.equal(actor["prototypeToken.actorLink"], true);
+  assert.match(actor.items[0].img, /icons\/materials\.svg$/);
+  assert.equal(actor.effects[0].img, conditionIcon("burning"));
+  assert.equal(actor.effects[1].img, "worlds/custom.webp");
+});
+
+test("an explicit Blade import calculates SP from Knowledge", async () => {
+  const blade = await read("../Build-Offs/revised/builds/fighter-level-1.hol.json");
+  blade.draft.attributes = { ...blade.draft.attributes, brawn: 0, reason: 2 };
+  const reason = importer.buildPortableActorSource(blade, catalogs, languages);
+  blade.draft.attributes = { ...blade.draft.attributes, reason: 0, knowledge: 2 };
+  const knowledge = importer.buildPortableActorSource(blade, catalogs, languages);
+  assert.deepEqual(reason.system.sp, { max: 3, value: 3 });
+  assert.deepEqual(knowledge.system.sp, { max: 7, value: 7 });
 });

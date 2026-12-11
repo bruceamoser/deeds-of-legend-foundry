@@ -27,7 +27,8 @@ export function torchClock(state, worldTime, tracking=true) {
 }
 export function torchLight(previous, distance) {
   if(!Number.isFinite(distance)||distance<=0)throw new Error('The scene needs a positive grid distance.');
-  const radius=3*distance;
-  return {...previous,bright:Math.max(previous?.bright??0,radius),dim:Math.max(previous?.dim??0,radius),
-    ...(Math.max(previous?.bright??0,previous?.dim??0)<radius ? {color:'#ffb35c',alpha:0.25,animation:{type:'torch',speed:3,intensity:3}} : {})};
+  const brightRadius=3*distance;
+  const dimRadius=10*distance;
+  return {...previous,bright:Math.max(previous?.bright??0,brightRadius),dim:Math.max(previous?.dim??0,dimRadius),
+    ...(Math.max(previous?.bright??0,previous?.dim??0)<brightRadius ? {color:'#ffb35c',alpha:0.25,animation:{type:'torch',speed:3,intensity:3}} : {})};
 }
