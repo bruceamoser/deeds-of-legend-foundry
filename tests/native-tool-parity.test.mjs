@@ -19,7 +19,7 @@ test("encounter presentation follows the next side and preserves hidden actors",
  try{
   const {EncounterPanel}=await import("../src/applications/encounter.mjs");
   const {RecoveryPanel}=await import("../src/applications/recovery.mjs");const recovery=Object.create(RecoveryPanel.prototype);recovery.element={querySelector:selector=>({"[name=kind]":{value:"correct"},"[name=hp]":{value:"  "},"[name=amount]":{value:"6"}}[selector]??null)};assert.ok(Number.isNaN(recovery.draft().hp));assert.equal(recovery.draft().amount,6);
-  const combatants=[{id:"visible",name:"Visible",actor:{system:{health:{value:0}},testUserPermission:()=>true},getFlag:()=>"opposition"},{id:"private",name:"Private",actor:{system:{health:{value:17}},testUserPermission:()=>false},getFlag:()=>"players"},{id:"hidden",name:"Hidden",hidden:true,getFlag:()=>"players"}];
+  const combatants=[{id:"visible",visible:true,name:"Visible",actor:{system:{health:{value:0}},testUserPermission:()=>true},getFlag:()=>"opposition"},{id:"private",visible:true,name:"Private",actor:{system:{health:{value:17}},testUserPermission:()=>false},getFlag:()=>"players"},{id:"hidden",visible:false,name:"Hidden",hidden:true,getFlag:()=>"players"}];
   const state={round:1,nextSide:"players",startingSide:"players",roster:[{id:"visible",side:"players",eligibleRound:1},{id:"private",side:"players",eligibleRound:1},{id:"hidden",side:"players",eligibleRound:1}],acted:[]};
   const collection={get:id=>combatants.find(c=>c.id===id),filter:predicate=>combatants.filter(predicate),map:callback=>combatants.map(callback)};
   const app=Object.create(EncounterPanel.prototype);app.combat={combatants:collection,getFlag:()=>state};
