@@ -12,7 +12,10 @@ import { itemDisplayIcon } from "../rules/item-icons.mjs";
 import { requestResupply } from "../services/resupply.mjs";
 import { cardContext, bindCardState, toggleCardEdit } from "./card-state.mjs";
 import { EquipmentPanel } from "../applications/equipment.mjs";
-import { consumeOwnedSupply, depleteOwnedSupply } from "../services/inventory.mjs";
+import { effectiveInventoryDie, WATER_FLASK_MAXIMUM } from "../rules/inventory.mjs";
+import { ORDINARY_AMMUNITION, WATER_FLASK } from "../rules/equipment-identity.mjs";
+import { CRAFTED_AMMUNITION_MAXIMUM, isCraftableAmmunition } from "../rules/ammunition-crafting.mjs";
+import { consumeOwnedSupply, craftOwnedAmmunition, depleteOwnedSupply } from "../services/inventory.mjs";
 import { openPotionPreparation } from "../applications/potions.mjs";
 import { loadWorkshopCatalogs } from "../services/catalog.mjs";
 import { updateOwnedDocument } from "../services/documents.mjs";
@@ -25,6 +28,7 @@ export class EquipmentSheet extends foundry.applications.api.HandlebarsApplicati
       cardEdit: toggleCardEdit,
       torch: EquipmentSheet.torch,
       resupply: EquipmentSheet.resupply,
+      craftAmmunition: EquipmentSheet.craftAmmunition,
       hands: EquipmentSheet.hands,
       supply: EquipmentSheet.supply,
       deplete: EquipmentSheet.deplete,
@@ -63,7 +67,8 @@ export class EquipmentSheet extends foundry.applications.api.HandlebarsApplicati
         : priorSupply,
       hadSupply =
         Number.isSafeInteger(originalSupplyDie) && originalSupplyDie > 0,
-      hasSupply = hadSupply || this.item.system.inventoryDie > 0;
+      currentSupplyDie = effectiveInventoryDie(this.item.system.catalogId, this.item.system.inventoryDie),
+      hasSupply = hadSupply || currentSupplyDie > 0;
     const presentation = itemCardContext(this.item, catalogs);
     let rules = description;
     if (presentation.cardSourcePath) {
@@ -77,7 +82,10 @@ export class EquipmentSheet extends foundry.applications.api.HandlebarsApplicati
         ? await foundry.applications.ux.TextEditor.implementation.enrichHTML(description,{relativeTo:this.item}) : "",
       ...cardContext(this, this.item),
       editableDescription: equipmentEditableDescription(description),
-      supplyDieOptions: [0,4,6,8,10,12,20].map(value=>({value,label:value ? `d${value}` : "Depleted",selected:value===this.item.system.inventoryDie})),
+      currentSupplyDie,
+      supplyDieOptions: [0,4,6,8,10,12,20]
+        .filter(value=>this.item.system.catalogId !== WATER_FLASK || value <= WATER_FLASK_MAXIMUM)
+        .map(value=>({value,label:value ? `d${value}` : "Depleted",selected:value===currentSupplyDie})),
       bonusRows: Object.keys(EQUIPMENT_STAT_BONUSES).map(key => ({ key, label: EQUIPMENT_BONUS_LABELS[key], value: this.item.system.bonuses?.[key] ?? 0 })),
       resistanceRows: DAMAGE_TYPES.map(key => ({ key, label: EQUIPMENT_BONUS_LABELS[key], value: this.item.system.bonuses?.[key] ?? 0 })),
       equipmentEffectSummary: Object.entries(EQUIPMENT_BONUS_LABELS).filter(([key]) => this.item.system.bonuses?.[key] > 0)
@@ -86,7 +94,10 @@ export class EquipmentSheet extends foundry.applications.api.HandlebarsApplicati
       attributeEffectSummary:(this.item.system.attributeEffects??[]).map(effect=>({label:effect.attribute[0].toUpperCase()+effect.attribute.slice(1),value:`${effect.mode === "modifier" ? "" : effect.mode === "set" ? "Set " : "Curse sets "}${effect.value>=0?"+":""}${effect.value}${effect.cursed?" · cursed":""}`})),
       consumableTypeOptions: Object.entries({auto:"From item type",none:"Not a consumable",...CONSUMABLE_TYPES}).map(([value,label])=>({value,label,selected:value===(this.item.system.consumableType??"auto")})),
       supplyTracking: tracksConsumable(this.item),
+      ammunition: this.item.system.catalogId === ORDINARY_AMMUNITION,
       maximumSupplyDie: catalogSupply > 0 ? catalogSupply : null,
+      canCraftAmmunition: this.item.actor?.isOwner && tracksConsumable(this.item) &&
+        isCraftableAmmunition(this.item.system) && this.item.system.inventoryDie < CRAFTED_AMMUNITION_MAXIMUM,
       item: this.item,
       cardMark: itemDisplayIcon(this.item.toObject(), catalogs),
       system: this.item.system,
@@ -105,7 +116,8 @@ export class EquipmentSheet extends foundry.applications.api.HandlebarsApplicati
           this.item.system.inventoryDie > 0 &&
           (this.item.actor.isOwner || game.user.isGM),
       ),
-      canResupply: Boolean(this.item.actor?.isOwner && hasSupply),
+      canResupply: Boolean(this.item.actor?.isOwner && hasSupply &&
+        (this.item.system.catalogId !== ORDINARY_AMMUNITION || this.item.system.inventoryDie < catalogSupply)),
       supplyOut:
         Boolean(this.item.actor) &&
         hadSupply &&
@@ -120,6 +132,14 @@ export class EquipmentSheet extends foundry.applications.api.HandlebarsApplicati
   static async torch() {
     try { await requestTorchToggle(this.item.actor, this.item.id); }
     catch(error) { ui.notifications.error(error.message); }
+  }
+  static async craftAmmunition(_event, target) {
+    target.disabled = true;
+    try {
+      await craftOwnedAmmunition(this.item.actor, this.item);
+      await this.render({force:true});
+    } catch(error) { ui.notifications.error(error.message); }
+    finally { target.disabled = false; }
   }
   static async resupply() {
     try { await requestResupply(this.item.actor, this.item); }

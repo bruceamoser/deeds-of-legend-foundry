@@ -1,6 +1,7 @@
+import { ORDINARY_AMMUNITION } from "./equipment-identity.mjs";
 import { healingPlan } from "./damage.mjs";
 import { conditionEndPlan } from "./conditions.mjs";
-import { inventoryCheck, refillInventory } from "./inventory.mjs";
+import { effectiveInventoryDie, inventoryCheck, refillInventory } from "./inventory.mjs";
 import { healingPotionAdapter, HEALING_POTION_IDS } from "./potions.mjs";
 import { normalizeForgeRecovery } from "./forge-recovery.mjs";
 
@@ -23,7 +24,7 @@ export function workshopSupplyUse({
     if (!Number.isSafeInteger(potion?.healing) || potion.healing < 1)
       throw new Error(`Missing healing amount for ${item.catalogId}.`);
   }
-  const check = inventoryCheck({ die: item.inventoryDie, retained: face });
+  const check = inventoryCheck({ die: effectiveInventoryDie(item.catalogId, item.inventoryDie), retained: face });
   const afterHp = potion ? healingPlan({
     amount: potion.healing, current: hp, max: maxHp,
     unavailableHp: normalizeForgeRecovery(recovery).unavailableHp,
@@ -44,7 +45,7 @@ export function workshopResupply({ item, steps, catalog }) {
   )?.inventoryDie;
   if (![1, 2, 3, 4, 5, 6].includes(steps))
     throw new Error("Choose 1–6 resupply steps.");
-  return refillInventory({ die: item.inventoryDie, steps, maximumDie });
+  return refillInventory({ die: effectiveInventoryDie(item.catalogId, item.inventoryDie), steps, maximumDie, preserveAboveCap: item.catalogId === ORDINARY_AMMUNITION });
 }
 
 /** Apply one condition's combined damage, with resistance once and no decay. */

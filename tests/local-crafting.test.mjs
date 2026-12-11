@@ -26,7 +26,7 @@ test("native derived gear keeps approved provenance and description without requ
   const inventory=JSON.parse(await readFile(new URL("../static/data/inventory.json",import.meta.url)));
   for(const record of inventory.equipment.filter(r=>r.grantOnly)) {
     const item=equipmentItemSource(record,{sourceCommit:inventory.sourceCommit,creationGrant:true});
-    assert.equal(item.system.bulk,1);
+    assert.equal(item.system.bulk, record.id === "item-spring-hook-bracer" ? 0 : 1);
     assert.equal(item.flags["heroes-of-legend"].source.path,record.source.path);
     assert.equal(item.flags["heroes-of-legend"].source.sha256,record.source.sha256);
     assert.ok(item.system.description.includes(record.description));

@@ -1,3 +1,4 @@
+import { effectiveInventoryDie } from "../rules/inventory.mjs";
 import {
   inventoryBasis,
   requestInventoryAbandon,
@@ -50,7 +51,7 @@ export class InventoryPanel extends foundry.applications.api.HandlebarsApplicati
       owner: this.actor.testUserPermission(game.user, "OWNER"),
       gm: game.user.isGM,
       target,
-      die: target?.inventoryDie ?? 0,
+      die: pending ? target.inventoryDie : effectiveInventoryDie(target?.catalogId,target?.inventoryDie) ?? 0,
       out: target?.inventoryDie === 0,
       pending,
       reserved: pending?.phase === "reserved",

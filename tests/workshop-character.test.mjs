@@ -60,6 +60,21 @@ test("grants, supply dice, armor and carried Bulk remain separate from creation 
   assert.equal(unloaded.inventory.bulk, loaded.inventory.bulk - 10);
   assert(unloaded.summary.speed > loaded.summary.speed);
 });
+test("portable clothes are free of Bulk and native projection preserves an existing worn exemption", () => {
+  const draft = borin();
+  draft.shopping.push({ id: "item-travel-clothes", quantity: 2, hands: 0, instanceId: "spares" });
+  const portable = workshopCharacter(draft, catalogs);
+  const clothes = portable.inventory.items.filter(item => item.catalogId === "item-travel-clothes");
+  assert.equal(clothes.length, 2);
+  assert.ok(clothes.every(item => item.bulk === 0));
+  const projectLegacyClothes = (worn) => (items) => ({
+    items: items.map(item => item.catalogId === "item-travel-clothes" ? { ...item, bulk: item.quantity, worn } : item),
+  });
+  const nativeWorn = workshopCharacter(draft, catalogs, undefined, { projectInventory: projectLegacyClothes(true) });
+  const nativeStowed = workshopCharacter(draft, catalogs, undefined, { projectInventory: projectLegacyClothes(false) });
+  assert.equal(nativeWorn.inventory.bulk, portable.inventory.bulk + 2);
+  assert.equal(nativeStowed.inventory.bulk, portable.inventory.bulk + 3);
+});
 test("coin override is explicit and survives transfer without creating coins", () => {
   const d = borin();
   d.shopping.push({ id: "item-ordinary-heavy-armor", quantity: 100, hands: 0 });

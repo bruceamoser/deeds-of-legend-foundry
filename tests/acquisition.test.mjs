@@ -111,7 +111,7 @@ test("recipe grants include prose grants but never create ingredients or finishe
   assert.equal(valid.state.items.length, 1);
   assert.equal(valid.state.recipes.length, 2);
 });
-test("market metadata and Bulk keep containers, supplies and spare clothing visible", () => {
+test("ordinary personal gear is Bulk 0 while containers, supplies and heavy weather gear count", () => {
   assert.equal(catalog.equipment.filter(record => !record.grantOnly).length, 44);
   assert.equal(catalog.recipes.length, 10);
   assert.equal(
@@ -123,14 +123,19 @@ test("market metadata and Bulk keep containers, supplies and spare clothing visi
   );
   const items = [
     { instanceId: "clothes", catalogId: "item-travel-clothes", quantity: 2 },
+    { instanceId: "disguise", catalogId: "item-disguise-clothes", quantity: 1 },
+    { instanceId: "map", catalogId: "item-local-map", quantity: 1 },
+    { instanceId: "lock-tools", catalogId: "item-lock-tools", quantity: 1 },
+    { instanceId: "craft-tools", catalogId: "item-craft-tools", quantity: 1 },
+    { instanceId: "tonic", catalogId: "item-clearing-tonic", quantity: 1 },
+    { instanceId: "signal", catalogId: "item-signal-kit", quantity: 1 },
+    { instanceId: "necessities", catalogId: "item-small-necessities", quantity: 1 },
+    { instanceId: "writing", catalogId: "item-writing-kit", quantity: 1 },
     { instanceId: "pack", catalogId: "item-travel-pack", quantity: 1 },
+    { instanceId: "outerwear", catalogId: "item-weather-clothes", quantity: 1 },
     { instanceId: "ammo", catalogId: "item-ammunition-bundle", quantity: 1 },
   ];
-  assert.equal(
-    inventoryTotals(items, catalog, { wornOutfitId: "clothes" }).bulk,
-    3,
-  );
-  assert.equal(inventoryTotals(items, catalog).bulk, 4);
+  assert.equal(inventoryTotals(items, catalog).bulk, 3);
   assert.throws(
     () => inventoryTotals([{ ...items[0], quantity: -1 }], catalog),
     /quantity/,
@@ -256,7 +261,7 @@ test("High Guard supplies one ordinary shield only when needed, without replacin
 });
 
 test("approved device gear is supplied once with no invented market price", () => {
-  for (const [ability, id] of [["a-marvel-on-wheels","item-folding-launcher"],["spring-in-the-sleeve","item-spring-hook-bracer"]]) {
+  for (const [ability, id, bulk] of [["a-marvel-on-wheels","item-folding-launcher",1],["spring-in-the-sleeve","item-spring-hook-bracer",0]]) {
     const first=acquire({},ability);
     assert.equal(first.valid,true);
     assert.equal(first.state.items[0].catalogId,id);
@@ -264,7 +269,7 @@ test("approved device gear is supplied once with no invented market price", () =
     const owned=acquire({items:[{catalogId:id,instanceId:"owned"}]},ability);
     assert.equal(owned.state.items.length,1);
     const record=catalog.equipment.find(r=>r.id===id);
-    assert.equal(record.bulk,1);
+    assert.equal(record.bulk,bulk);
     assert.equal(record.grantOnly,true);
     assert.equal(record.price,undefined);
   }

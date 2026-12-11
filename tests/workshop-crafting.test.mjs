@@ -5,6 +5,9 @@ import {
   workshopCraft,
   startWorkshopCraft,
 } from "../src/rules/workshop-crafting.mjs";
+import { equipmentItemSource } from "../src/rules/item-construction.mjs";
+import { workshopCharacter } from "../src/rules/workshop-character.mjs";
+import { workshopCatalogs } from "../src/rules/workshop-forge-catalog.mjs";
 import { normalizeWorkshopPlay } from "../src/rules/workshop-play.mjs";
 import {
   writePortableCharacter,
@@ -172,4 +175,47 @@ test("only the printed healing and tonic brewing pairs finish to d4 without a ro
     assert.throws(() => apply({}, "travel-food", undefined, { tier: undefined, abilityId }), /outcome/);
   }
   assert.throws(() => apply({}, "smoke-flask", undefined, { tier: undefined, abilityId: "ability-smoke-in-a-bottle" }), /outcome/);
+});
+
+test("crafted smoke, tonic and healing bottles take their zero Bulk from the current equipment catalog", async () => {
+  const [wounds, forge, references, { party }] = await Promise.all(
+    ["wounds", "forge", "forge-references", "forge-party"].map(name => read(`../static/data/${name}.json`)),
+  );
+  const current = workshopCatalogs(choices, inventory, wounds, forge, references);
+  const { draft } = party[0];
+  const baseline = workshopCharacter(draft, current).inventory.bulk;
+  for (const [id, abilityId] of [
+    ["recipe-smoke-flask", "ability-smoke-in-a-bottle"],
+    ["recipe-clearing-tonic", "ability-the-cleverest-mixture"],
+    ["recipe-lesser-healing-bottle", "ability-bottled-morning"],
+  ]) {
+    const recipe = references.recipes.find(record => record.id === id);
+    const instanceId = "inventory-craft-test";
+    const { play } = workshopCraft({ play: {}, recipe, tier: "strong", abilityId, items: [], instanceId });
+    const preview = workshopCharacter({ ...draft, play }, current);
+    assert.equal(preview.inventory.bulk, baseline);
+    const crafted = preview.inventory.items.find(item => item.instanceId === instanceId);
+    assert.equal(crafted.catalogId, recipe.product);
+    assert.equal(crafted.bulk, 0);
+    const native = equipmentItemSource(crafted.definition, { sourceCommit: references.sourceCommit });
+    assert.equal(native.system.bulk, 0);
+  }
+});
+
+test("Fletched Ammunition raises an existing bundle once per attempt through d20", () => {
+  const supplyId = "inventory-craft-test";
+  const item = { instanceId: supplyId, catalogId: "item-ammunition-bundle", quantity: 1, inventoryDie: 0 };
+  let play = {};
+  for (const [tier, die] of [["strong", 4], ["weak", 6], ["standard", 8], ["strong", 10], ["standard", 12], ["weak", 20]]) {
+    play = apply(play, "fletched-ammunition", tier, { items: [item], supplyId, improved: true });
+    assert.equal(play.inventory.overrides[supplyId].inventoryDie, die);
+    assert.equal(play.crafting["recipe-fletched-ammunition"].active, die < 20);
+    item.inventoryDie = die;
+  }
+  assert.equal(play.inventory.added.length, 0);
+  for (const [tier, die] of [["weak", 4], ["standard", 6], ["strong", 8]]) {
+    const created = apply({}, "fletched-ammunition", tier);
+    assert.equal(created.inventory.overrides[supplyId].inventoryDie, die);
+    assert.equal(created.inventory.added[0].id, item.catalogId);
+  }
 });

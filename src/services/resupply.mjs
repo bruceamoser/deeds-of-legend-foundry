@@ -1,7 +1,8 @@
 import { createActionMessage, shouldProcessRequest } from "./authority.mjs";
 import { ensureAuthorityReady } from "./authority.mjs";
+import { ORDINARY_AMMUNITION } from "../rules/equipment-identity.mjs";
 import { HEALING_POTION_IDS } from "../rules/potions.mjs";
-import { refillInventory } from "../rules/inventory.mjs";
+import { effectiveInventoryDie, refillInventory } from "../rules/inventory.mjs";
 import { loadCatalogs } from "./catalog.mjs";
 import { assertNoPendingTurn } from "./turn-lock.mjs";
 import { inventoryBasis, inventoryActorTargets, validateEmbeddedItems } from "./inventory.mjs";
@@ -23,8 +24,11 @@ export function planResupply(actor, item, steps, inventory) {
   assertSteps(steps);
   const record = inventory.equipment.find(entry => entry.id === item.system.catalogId);
   if (!record || ![4,6,8,10,12,20].includes(record.inventoryDie)) throw new Error("This item has no printed supply maximum.");
-  const result = refillInventory({ die: item.system.inventoryDie, steps, maximumDie: HEALING_POTION_IDS.includes(record.id) ? 4 : record.inventoryDie });
-  return result;
+  return refillInventory({
+    die: effectiveInventoryDie(record.id, item.system.inventoryDie), steps,
+    maximumDie: HEALING_POTION_IDS.includes(record.id) ? 4 : record.inventoryDie,
+    preserveAboveCap: record.id === ORDINARY_AMMUNITION,
+  });
 }
 export async function requestResupply(actor, item, steps = 1, basis = resupplyBasis(actor, item)) {
   if (!actor.testUserPermission(game.user, "OWNER")) throw new Error("Only an owner or the DA can resupply this item.");
@@ -68,9 +72,11 @@ export async function applyResupplyRequest(id) {
   await writeAuthorityDocument(actor,changes);
   if (actor.items.get(item.id)?.system.inventoryDie !== result.after || actor.items.get(item.id)?.system.quantity !== request.basis.item.quantity) throw new Error("Resupply needs reconciliation; do not repeat the change.");
   const label = foundry.utils.escapeHTML(item.name);
-  const content = result.before === result.after && result.capReached
-    ? `${label} is at the maximum d${result.maximumDie}.`
-    : `${label} resupplied to d${result.after}.`;
+  const content = result.after > result.maximumDie
+    ? `${label} is already at d${result.after}. Accessible stock replenishes it up to d${result.maximumDie}.`
+    : result.capReached && result.before === result.after
+      ? `${label} is at the maximum d${result.maximumDie}.`
+      : `${label} resupplied to d${result.after}.`;
   await message.update({content});
   return {status:"complete",replay:false,result};
 }

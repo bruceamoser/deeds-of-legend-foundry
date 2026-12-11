@@ -1,3 +1,4 @@
+import { effectiveInventoryDie } from "./inventory.mjs";
 import { forgeAncestryBenefits } from "./forge-ancestry.mjs";
 import { FORGE_ADVANCEMENT_BASE_DP, forgeAdvancement, forgeArmorRequirement } from "./forge-character.mjs";
 import { isForgeRitual, spellActionLabel } from "./forge-casting.mjs";
@@ -85,6 +86,7 @@ export function workshopCharacter(draft, catalogs, languages, { projectInventory
     const definition = catalogs.inventory.equipment.find(
       (r) => r.id === item.catalogId,
     );
+    const storedInventoryDie = item.inventoryDie ?? definition.inventoryDie;
     const saved = draft.loadout?.[item.instanceId];
     const carried = saved?.carried !== false && item.quantity > 0;
     return {
@@ -92,7 +94,8 @@ export function workshopCharacter(draft, catalogs, languages, { projectInventory
       carried,
       worn: carried && (saved?.worn ?? item.instanceId === "creation-outfit"),
       held: carried && (saved?.held ?? false),
-      inventoryDie: item.inventoryDie ?? definition.inventoryDie,
+      storedInventoryDie,
+      inventoryDie: effectiveInventoryDie(item.catalogId, storedInventoryDie),
       bulk: definition.bulk * item.quantity,
       definition,
     };
@@ -100,12 +103,10 @@ export function workshopCharacter(draft, catalogs, languages, { projectInventory
   const projection = projectInventory?.(mappedItems) ?? { items: mappedItems, additional: [] };
   const items = projection.items;
   const burdenItems = [...items, ...(projection.additional ?? [])];
-  const outfit = items.find(
-    (i) => i.catalogId === "item-travel-clothes" && i.worn,
-  );
-  // Exactly one worn outfit remains descriptive; spare outfits still count.
-  const bulk = Math.max(0, burdenItems.filter(item => item.carried).reduce((sum, item) => sum + item.bulk, 0)
-    - (outfit ? outfit.bulk / outfit.quantity : 0));
+  // Native projection may contain an existing outfit with the old per-item Bulk of 1.
+  const wornLegacyOutfit = burdenItems.some(item =>
+    item.catalogId === "item-travel-clothes" && item.carried && item.worn && item.quantity > 0 && item.bulk === item.quantity);
+  const bulk = burdenItems.filter(item => item.carried).reduce((sum, item) => sum + item.bulk, 0) - Number(wornLegacyOutfit);
   let attributes = { ...draft.attributes };
   if (catalogs.forge && items.some((item) => item.worn && item.catalogId === "item-cincture-of-might"))
     attributes.brawn += 1;

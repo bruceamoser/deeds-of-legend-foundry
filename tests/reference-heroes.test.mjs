@@ -180,7 +180,7 @@ for (const character of fixture.characters)
       character,
       "carried Bulk",
       preview.inventory.bulk,
-      expected.stats.bulk,
+      expected.currentBulk,
     );
     check(
       character,
@@ -251,7 +251,9 @@ for (const character of fixture.characters)
     assert.equal(preview.valid, true, JSON.stringify(preview.errors));
     const stats = text.match(/HP (\d+)\/\d+ · Grit (\d+)\/\d+ · Speed (\d+) squares · Bulk (\d+)\/(\d+)/);
     assert(stats, `${character.name} printed statistics`);
-    assert.deepEqual(stats.slice(1).map(Number), [preview.summary.maximumHp, preview.summary.gritGranted, preview.summary.unencumberedSpeed, preview.inventory.bulk, preview.summary.capacity]);
+    const [hp, grit, speed, printedBulk, capacity] = stats.slice(1).map(Number);
+    assert.equal(printedBulk, character.expected.stats.bulk, "Bulk in the pinned published example");
+    assert.deepEqual([hp, grit, speed, capacity], [preview.summary.maximumHp, preview.summary.gritGranted, preview.summary.unencumberedSpeed, preview.summary.capacity]);
     const sections = [...text.matchAll(/^## Level ([01]) —[^\n]+\n([\s\S]*?)(?=^## |(?![\s\S]))/gm)];
     assert.equal(sections.length, 2);
     for (const [, stageText, section] of sections) {

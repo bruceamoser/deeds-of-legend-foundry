@@ -1656,7 +1656,7 @@
         "path": "design/equipment/book-of-quiet-doors.md",
         "sha256": "2eb2fc988fa75c00f37395a9fe4a98112cc11a5fed90146602ba1f5fbd46aeab"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 150,
       "specialOrder": true,
       "inventoryDie": null,
@@ -1684,7 +1684,7 @@
         "path": "design/equipment/cincture-of-might.md",
         "sha256": "20aa5c5fbc4d12a843987f7a19d5c13fca06aead57eb1294a5f55246f823c9ab"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 500,
       "specialOrder": true,
       "inventoryDie": null,
@@ -1698,7 +1698,7 @@
         "path": "design/equipment/clearing-tonic.md",
         "sha256": "e23eb9d479a8547676146a535bf56d9b2c13dc83ab5b7b5597e3f81844499d8e"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 30,
       "specialOrder": false,
       "inventoryDie": 4,
@@ -1726,7 +1726,7 @@
         "path": "design/equipment/craft-tools.md",
         "sha256": "ffed6d1a46d316f0b9434c6575fd59e9766733c701d2c9c38567984853996edf"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 15,
       "specialOrder": false,
       "inventoryDie": null,
@@ -1754,7 +1754,7 @@
         "path": "design/equipment/disguise-clothes.md",
         "sha256": "eb79e3b0d58ba6d3e29af4c4d701a49c96e1ae342bceb0f95fb53d40d81b69d1"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 10,
       "specialOrder": false,
       "inventoryDie": null,
@@ -1779,7 +1779,7 @@
       "id": "item-first-aid-supplies",
       "name": "First-Aid Supplies",
       "price": 5,
-      "bulk": 1,
+      "bulk": 0,
       "source": {
         "path": "design/equipment/first-aid-supplies.md",
         "sha256": "ba8f81a44116b6fe207fbd52bdad5181bf13be99512725ddd69b90c601878c4a"
@@ -1809,7 +1809,7 @@
         "path": "design/equipment/glass-of-fine-detail.md",
         "sha256": "3ace7427d54c7b622f9314eb4672490bb6d87ffe841d8fa5e942a5baf72bf82d"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 100,
       "specialOrder": true,
       "inventoryDie": null,
@@ -1823,7 +1823,7 @@
         "path": "design/equipment/gravebound-brooch.md",
         "sha256": "261ba1de92ca5ce990992ad8e7975c9620454d30038ac8e1a78b53efb29fcf8e"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 180,
       "specialOrder": true,
       "inventoryDie": null,
@@ -1837,7 +1837,7 @@
         "path": "design/equipment/greater-healing-bottle.md",
         "sha256": "4bf2db73f94f05fedae447810ef59bea829b96f6fd655356c33b324d9b2b85a0"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 50,
       "specialOrder": false,
       "inventoryDie": 4,
@@ -1852,7 +1852,7 @@
         "path": "design/equipment/lesser-healing-bottle.md",
         "sha256": "353fbba306dbd03dd560d1b66d18278cfc9f72e68ae662d15f537dcd19d8c178"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 20,
       "specialOrder": false,
       "inventoryDie": 4,
@@ -1895,7 +1895,7 @@
         "path": "design/equipment/local-map.md",
         "sha256": "013ccd4aca49de93fa83f9cc3f5d9d6807efda78041f7406be83b543aa283b20"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 5,
       "specialOrder": false,
       "inventoryDie": null,
@@ -1909,7 +1909,7 @@
         "path": "design/equipment/lock-tools.md",
         "sha256": "f026f86b2e7da159dc03563d775858ad7ba22947170cc216dcb2c41a8a84bf41"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 20,
       "specialOrder": false,
       "inventoryDie": null,
@@ -2059,7 +2059,7 @@
         "path": "design/equipment/padlock.md",
         "sha256": "2486954008ddd2e6cef47efc32456f759f326c06bec006cc5b6e92b0576cb2b6"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 5,
       "specialOrder": false,
       "inventoryDie": null,
@@ -2101,7 +2101,7 @@
         "path": "design/equipment/signal-kit.md",
         "sha256": "c48685f7a976efb358a4990488cbc565a2714885806ce13cdc959783ecbef8e0"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 4,
       "specialOrder": false,
       "inventoryDie": null,
@@ -2129,7 +2129,7 @@
         "path": "design/equipment/small-necessities.md",
         "sha256": "3e246478e7a9231240b81111def96bd089dbede5f08ad1687761da026a9437c7"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 2,
       "specialOrder": false,
       "inventoryDie": 6,
@@ -2157,7 +2157,7 @@
         "path": "design/equipment/smoke-supply.md",
         "sha256": "cb5f850f7f7463966264bddea0a180f040681f74b875ec6e55a018d64b3e5677"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 15,
       "specialOrder": false,
       "inventoryDie": null,
@@ -2171,7 +2171,7 @@
         "path": "design/equipment/superior-healing-bottle.md",
         "sha256": "f689e243706b257f2d5ab085563250a9c7322bf8a6438db6f60e4c055528a676"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 120,
       "specialOrder": false,
       "inventoryDie": 4,
@@ -2200,7 +2200,7 @@
         "path": "design/equipment/travel-clothes.md",
         "sha256": "08719e82259f870ccac4e5295f139d4694449c0233acf20478ecc00f596dd3ba"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 4,
       "specialOrder": false,
       "inventoryDie": null,
@@ -2231,7 +2231,7 @@
       "bulk": 1,
       "price": 3,
       "specialOrder": false,
-      "inventoryDie": 8,
+      "inventoryDie": 6,
       "handChoices": [],
       "automation": "pending"
     },
@@ -2270,7 +2270,7 @@
         "path": "design/equipment/writing-kit.md",
         "sha256": "21dc1c071c004e87f0f2044faaa27f65b80af14822d09347b0109ea37949d9a6"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 6,
       "specialOrder": false,
       "inventoryDie": 6,

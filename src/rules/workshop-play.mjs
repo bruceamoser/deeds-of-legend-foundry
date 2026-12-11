@@ -325,7 +325,7 @@ export function normalizeWorkshopPlay(
           }
           if (v.waterUnits !== undefined) {
             if (!Number.isSafeInteger(v.waterUnits) || v.waterUnits < 0 || v.waterUnits > 10000) fail();
-            if (!next.inventoryDie) next.inventoryDie = legacyWaterSupplyDie(v.waterUnits);
+            if (next.inventoryDie === undefined) next.inventoryDie = legacyWaterSupplyDie(v.waterUnits);
           }
           return [id, next];
         }),

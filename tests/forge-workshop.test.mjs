@@ -181,12 +181,12 @@ test("an incomplete origin edit preserves learning while a new grant refunds a p
   assert.deepEqual(draft.purchases[1], [{ id: "air:0" }]);
 });
 
-test("canonical example heroes match current book numbers and survive a portable round trip", () => {
-  const printed = [
-    [20, 4, 20, 9], [15, 5, 2, 9], [15, 7, 5, 7],
-    [13, 7, 4, 9], [13, 7, 19, 8], [13, 13, 15, 7],
+test("canonical example heroes use current character and inventory rules on a portable round trip", () => {
+  const expectedStats = [
+    [20, 4, 20, 8], [15, 5, 2, 8], [15, 7, 5, 5],
+    [13, 7, 4, 6], [13, 7, 19, 6], [13, 13, 15, 5],
   ];
-  for (const [{ draft, id }, expected] of party.map((entry, index) => [entry, printed[index]])) {
+  for (const [{ draft, id }, expected] of party.map((entry, index) => [entry, expectedStats[index]])) {
     const preview = workshopCharacter(draft, catalogs);
     assert(preview.valid, `${id}: ${JSON.stringify(preview.errors)}`);
     assert.deepEqual([
@@ -197,6 +197,7 @@ test("canonical example heroes match current book numbers and survive a portable
     assert.deepEqual(loaded.preview.state.learned, preview.state.learned);
     assert.deepEqual(loaded.preview.state.recipes, preview.state.recipes);
     assert.deepEqual(loaded.preview.ledger, preview.ledger);
+    assert.equal(loaded.preview.inventory.bulk, preview.inventory.bulk);
   }
 });
 

@@ -1,7 +1,7 @@
 import { EQUIPMENT_STAT_BONUSES } from "../rules/equipment-bonuses.mjs";
 import { DAMAGE_TYPES } from "../rules/damage.mjs";
 import { WATER_FLASK } from "../rules/equipment-identity.mjs";
-import { legacyWaterSupplyDie } from "../rules/inventory.mjs";
+import { effectiveInventoryDie, legacyWaterSupplyDie } from "../rules/inventory.mjs";
 import { CONSUMABLE_TYPES } from '../rules/consumables.mjs';
 import {ITEM_EFFECT_ATTRIBUTES,ITEM_EFFECT_MODES,validateItemAttributeEffects} from "../rules/effective-attributes.mjs";
 import { StrictNumberField as NumberField } from "./fields.mjs";
@@ -18,7 +18,9 @@ const integer = (initial, min, max) =>
 export class EquipmentData extends foundry.abstract.TypeDataModel {
   static migrateData(source) {
     if (source.catalogId === WATER_FLASK && (source.schemaVersion ?? 1) === 1) {
-      source.inventoryDie = source.inventoryDie || legacyWaterSupplyDie(source.waterUnits);
+      source.inventoryDie = source.inventoryDie
+        ? effectiveInventoryDie(source.catalogId, source.inventoryDie)
+        : legacyWaterSupplyDie(source.waterUnits);
       source.schemaVersion = 2;
       delete source.waterUnits;
     }

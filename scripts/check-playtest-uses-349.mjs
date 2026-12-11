@@ -118,7 +118,7 @@ try {
   const water = sheet.getByRole("row").filter({hasText:"Water Flask"});
   await water.getByRole("button",{name:"Use Water Flask",exact:true}).click();
   const supply = sheet.getByRole("dialog",{name:"Water Flask",exact:true});
-  await expect(supply).toContainText("Maximum supply die: d8");
+  await expect(supply).toContainText("Maximum supply die: d6");
   await supply.getByRole("button",{name:"Close",exact:true}).click();
   const food = sheet.getByRole("row").filter({hasText:"Food Bundle"});
   const lower = food.getByRole("button",{name:"Lower Food Bundle supply",exact:true});
@@ -135,7 +135,7 @@ try {
   await expect(water.locator("input[type=number]")).toHaveValue("1");
   assert.deepEqual(errors,[]);
   console.info("Verified Wild Harvest is a Main Action. A total of 10 posts 2 supply die steps and changes an empty Food Bundle to d6.");
-  console.info("Verified the Water Flask shows its d8 maximum. Inventory lowers the selected supply by one step per click, without a dialog or change to quantity.");
+  console.info("Verified the Water Flask shows its d6 maximum. Inventory lowers the selected supply by one step per click, without a dialog or change to quantity.");
 } finally {
   await player?.close();
   await gm?.evaluate(async ()=>{

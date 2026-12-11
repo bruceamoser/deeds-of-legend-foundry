@@ -6,7 +6,7 @@ import vm from 'node:vm';
 import {readFile} from 'node:fs/promises';
 import * as effects from '../src/rules/effective-attributes.mjs';
 import {WATER_FLASK} from "../src/rules/equipment-identity.mjs";
-import {legacyWaterSupplyDie} from "../src/rules/inventory.mjs";
+import {effectiveInventoryDie,legacyWaterSupplyDie} from "../src/rules/inventory.mjs";
 import {CONSUMABLE_TYPES} from '../src/rules/consumables.mjs';
 import * as character from '../src/rules/character.mjs';
 import {normalizeForgeRecovery} from "../src/rules/forge-recovery.mjs";
@@ -17,7 +17,7 @@ const item=(name,attribute,mode,value,cursed=false)=>({_id:name,id:name,name,typ
 async function model(path){
  class Field {constructor(...args){this.args=args;}}
  const context=vm.createContext({structuredClone,foundry:{data:{fields:Object.fromEntries(['ArrayField','SchemaField','StringField','BooleanField','HTMLField'].map(key=>[key,Field]))},abstract:{TypeDataModel:class{static migrateData(source){return source;}}}}});
- const exports={...equipmentBonuses,DAMAGE_TYPES,WATER_FLASK,legacyWaterSupplyDie,CONSUMABLE_TYPES,...effects,...character,normalizeRecovery,normalizeForgeRecovery,StrictNumberField:Field};
+ const exports={...equipmentBonuses,DAMAGE_TYPES,WATER_FLASK,effectiveInventoryDie,legacyWaterSupplyDie,CONSUMABLE_TYPES,...effects,...character,normalizeRecovery,normalizeForgeRecovery,StrictNumberField:Field};
  const mod=new vm.SourceTextModule(await readFile(new URL(path,import.meta.url),'utf8'),{context});
  await mod.link(async()=>new vm.SyntheticModule(Object.keys(exports),function(){for(const[key,value]of Object.entries(exports))this.setExport(key,value);},{context}));await mod.evaluate();return mod.namespace;
 }
@@ -52,12 +52,13 @@ test('native equipment upgrades old filled or empty flasks once',async()=>{
  const migrate=(schemaVersion,inventoryDie,waterUnits)=>EquipmentData.migrateData({
   schemaVersion,catalogId:WATER_FLASK,inventoryDie,...(waterUnits===undefined?{}:{waterUnits}),
  });
- for(const [die,units,converted] of [[0,1,8],[0,0,0],[0,undefined,8],[6,1,6]]){
+ for(const [die,units,converted] of [[0,1,6],[0,0,0],[0,undefined,6],[8,1,6],[6,1,6]]){
   const item=migrate(1,die,units);
   assert.equal(item.schemaVersion,2);assert.equal(item.inventoryDie,converted);
   assert(!Object.hasOwn(item,'waterUnits'));
  }
  assert.equal(migrate(2,0).inventoryDie,0);
+ assert.equal(migrate(2,8).inventoryDie,8);
 });
 test('owned native Item write refuses a second equipped set before mutation and allows removing a conflicting effect',async()=>{
  const a=item('Crown','reason','set',3),b=item('Circlet','reason','set',4);b.system.worn=false;let writes=0;

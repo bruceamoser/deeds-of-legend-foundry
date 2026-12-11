@@ -5,16 +5,16 @@
   "type": "equipment",
   "img": "systems/heroes-of-legend/assets/icons/flask.svg",
   "system": {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "catalogId": "item-water-flask",
     "quantity": 1,
     "bulk": 1,
     "hands": 0,
-    "inventoryDie": 0,
+    "inventoryDie": 6,
     "carried": true,
     "held": false,
     "worn": false,
-    "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p><strong>Market price:</strong> 3 coins.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/24e545e6d860e8c1b03a21356fd22cae1c039785/design/equipment/water-flask.md\" target=\"_blank\" rel=\"noopener\">design/equipment/water-flask.md</a> at <code>24e545e6d860e8c1b03a21356fd22cae1c039785</code>.</p></section>"
+    "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p><strong>Market price:</strong> 3 coins.</p><p><strong>Normal supply die:</strong> d6.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/24e545e6d860e8c1b03a21356fd22cae1c039785/design/equipment/water-flask.md\" target=\"_blank\" rel=\"noopener\">design/equipment/water-flask.md</a> at <code>24e545e6d860e8c1b03a21356fd22cae1c039785</code>.</p></section>"
   },
   "effects": [],
   "folder": null,

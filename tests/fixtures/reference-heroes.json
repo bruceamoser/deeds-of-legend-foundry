@@ -181,6 +181,7 @@
         ]
       },
       "expected": {
+        "currentBulk": 9,
         "identity": {
           "attributes": {
             "brawn": 1,
@@ -442,6 +443,7 @@
         ]
       },
       "expected": {
+        "currentBulk": 9,
         "identity": {
           "attributes": {
             "brawn": 0,
@@ -711,6 +713,7 @@
         ]
       },
       "expected": {
+        "currentBulk": 5,
         "identity": {
           "attributes": {
             "brawn": 0,
@@ -998,6 +1001,7 @@
         "borrowedTraitId": "trait-dwarf-maker-s-eye"
       },
       "expected": {
+        "currentBulk": 7,
         "identity": {
           "attributes": {
             "brawn": 0,
@@ -1286,6 +1290,7 @@
         ]
       },
       "expected": {
+        "currentBulk": 7,
         "identity": {
           "attributes": {
             "brawn": 0,
@@ -1564,6 +1569,7 @@
         ]
       },
       "expected": {
+        "currentBulk": 6,
         "identity": {
           "attributes": {
             "brawn": -1,

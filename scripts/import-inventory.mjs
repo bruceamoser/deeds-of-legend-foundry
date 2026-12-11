@@ -1,3 +1,5 @@
+import { WATER_FLASK_MAXIMUM } from "../src/rules/inventory.mjs";
+import { catalogEquipmentBulk } from "./content/equipment-bulk.mjs";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { readFile, writeFile } from "node:fs/promises";
@@ -30,6 +32,7 @@ const mixing = [
 const supplies = {
   "ammunition-bundle": 8,
   "food-bundle": 8,
+  "water-flask": WATER_FLASK_MAXIMUM,
   "lighting-bundle": 6,
   "material-bundle": 6,
   "small-necessities": 6,
@@ -93,9 +96,9 @@ for (const source of lock.records.filter((r) =>
     );
     const grant = {
       "ability-a-marvel-on-wheels": ["item-folding-launcher", "Folding Launcher", "One reusable folding launcher (Bulk 1), built on learning and supplied if needed."],
-      "ability-spring-in-the-sleeve": ["item-spring-hook-bracer", "Spring-hook Bracer", "One reusable spring-hook bracer (Bulk 1), built on learning and supplied if needed."],
+      "ability-spring-in-the-sleeve": ["item-spring-hook-bracer", "Spring-hook Bracer", "One reusable spring-hook bracer, built on learning and supplied if needed."],
     }[adapter.id];
-    if (grant) equipment.push({ id: grant[0], name: grant[1], description: grant[2], source: { path: source.path, sha256: source.sha256 }, bulk: 1, grantOnly: true, inventoryDie: null, handChoices: [], automation: "pending" });
+    if (grant) equipment.push({ id: grant[0], name: grant[1], description: grant[2], source: { path: source.path, sha256: source.sha256 }, bulk: catalogEquipmentBulk(grant[0], 1), grantOnly: true, inventoryDie: null, handChoices: [], automation: "pending" });
     continue;
   }
   const id = text.match(/\*\*ID:\*\* ([a-z0-9-]+)/)?.[1];
@@ -113,7 +116,7 @@ for (const source of lock.records.filter((r) =>
     const key = id.slice(5);
     equipment.push({
       ...record,
-      bulk,
+      bulk: catalogEquipmentBulk(id, bulk),
       price,
       specialOrder: text.includes("special-order benchmark"),
       inventoryDie: supplies[key] ?? null,

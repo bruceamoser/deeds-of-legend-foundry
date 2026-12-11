@@ -517,9 +517,9 @@ try {
     await expect(panel.locator(".inventory-stats")).toContainText("Armor DR 1");
     await byLabel("Ammunition for Ordinary Ranged Weapon").selectOption("shop-test-ammunition");
     const water = panel.locator('tr[data-instance="shop-starter-water-flask"]');
-    await expect(water).toContainText("d8");
+    await expect(water).toContainText("d6");
     await water.getByRole("button", { name: "Resupply Water Flask", exact: true }).click();
-    await expect(dialog).toContainText("Water Flask is at the maximum d8.");
+    await expect(dialog).toContainText("Water Flask is at the maximum d6.");
     await dialog.getByRole("button", { name: "Close", exact: true }).click();
     await page.evaluate(() => {
       const original = crypto.getRandomValues.bind(crypto);
@@ -530,14 +530,14 @@ try {
     });
     await water.getByRole("button", { name: "Use Water Flask", exact: true }).click();
     await dialog.getByRole("button", { name: "Use & roll supply", exact: true }).click();
-    await expect(dialog.locator("#supply-roll-result")).toContainText("Water Flask: d8 → 1 · d6");
-    await expect(water).toContainText("d6");
+    await expect(dialog.locator("#supply-roll-result")).toContainText("Water Flask: d6 → 1 · d4");
+    await expect(water).toContainText("d4");
     await page.reload();
-    await expect(water).toContainText("d6");
+    await expect(water).toContainText("d4");
     await expect(byLabel("Ammunition for Ordinary Ranged Weapon")).toHaveValue("shop-test-ammunition");
     await water.getByRole("button", { name: "Resupply Water Flask", exact: true }).click();
     await dialog.getByRole("button", { name: "Resupply", exact: true }).click();
-    await expect(water).toContainText("d8");
+    await expect(water).toContainText("d6");
     await noOverflow("Inventory");
     await tab("Abilities");
     await filter("Basic actions").click();
@@ -560,7 +560,7 @@ try {
     await dialog.getByLabel("Water to replenish").selectOption(waterInstance);
     await dialog.getByRole("button", { name: "Roll", exact: true }).click();
     const harvestResult = dialog.locator("#recipe-roll-result");
-    await expect(harvestResult).toContainText("Water Flask restored to d8");
+    await expect(harvestResult).toContainText("Water Flask restored to d6");
     const rolledTier = (await harvestResult.locator(":scope > strong").textContent()).split(" · ")[0];
     const supplySteps = {Weak: 2, Standard: 3, Strong: 4}[rolledTier];
     const restoredFoodDie = rolledTier === "Weak" ? "d6" : "d8";
@@ -569,7 +569,7 @@ try {
     await dialog.getByRole("button", { name: "Close", exact: true }).click();
     await tab("Inventory");
     await expect(panel.locator(`tr[data-instance="${foodInstance}"]`)).toContainText(restoredFoodDie);
-    await expect(water).toContainText("d8");
+    await expect(water).toContainText("d6");
 
     const historical = JSON.parse(await readFile("Build-Offs/revised/builds/rogue-level-1.hol.json", "utf8"));
     const learnedSword = "inventory-learned-ordinary-melee-weapon";

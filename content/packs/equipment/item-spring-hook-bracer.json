@@ -8,13 +8,13 @@
     "schemaVersion": 1,
     "catalogId": "item-spring-hook-bracer",
     "quantity": 1,
-    "bulk": 1,
+    "bulk": 0,
     "hands": 0,
     "inventoryDie": 0,
     "carried": true,
     "held": false,
     "worn": false,
-    "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p>One reusable spring-hook bracer (Bulk 1), built on learning and supplied if needed.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/24e545e6d860e8c1b03a21356fd22cae1c039785/design/cards/spring-in-the-sleeve.md\" target=\"_blank\" rel=\"noopener\">design/cards/spring-in-the-sleeve.md</a> at <code>24e545e6d860e8c1b03a21356fd22cae1c039785</code>.</p></section>"
+    "description": "<section class=\"hol-item-reference\"><p class=\"hol-automation-label\"><strong>Automation:</strong> Market reference · acquisition and use automation in progress</p><p>One reusable spring-hook bracer, built on learning and supplied if needed.</p><p class=\"hol-reference-source\"><strong>Source:</strong> <a href=\"https://github.com/bruceamoser/heroes-of-legend/blob/24e545e6d860e8c1b03a21356fd22cae1c039785/design/cards/spring-in-the-sleeve.md\" target=\"_blank\" rel=\"noopener\">design/cards/spring-in-the-sleeve.md</a> at <code>24e545e6d860e8c1b03a21356fd22cae1c039785</code>.</p></section>"
   },
   "effects": [],
   "folder": null,

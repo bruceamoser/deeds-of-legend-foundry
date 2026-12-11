@@ -1,3 +1,4 @@
+import { craftAmmunition, CRAFTED_AMMUNITION_MAXIMUM, FLETCHED_AMMUNITION_RECIPE } from "./ammunition-crafting.mjs";
 import { refillInventory } from "./inventory.mjs";
 
 /** Only these reviewed ability/recipe pairs brew without an attribute roll. */
@@ -36,7 +37,7 @@ export function workshopCraft({
   improved = false,
 }) {
   const automatic = noRollBrew(abilityId, recipe);
-  const steps = automatic ? 1 : { weak: 1, standard: improved ? 3 : 2, strong: improved ? 4 : 3 }[tier];
+  let steps = automatic ? 1 : { weak: 1, standard: improved ? 3 : 2, strong: improved ? 4 : 3 }[tier];
   if (!steps) throw new Error("Choose a crafting outcome.");
   const next = structuredClone(play);
   next.crafting ??= {};
@@ -72,12 +73,14 @@ export function workshopCraft({
     if (supplyId && !item)
       throw new Error("Choose an existing matching supply or a new supply.");
     const before = item?.inventoryDie ?? 0;
-    // A recipe capped below an existing die never reduces that supply.
-    const after =
-      before >= recipe.maximumDie
-        ? before
-        : refillInventory({ die: before, steps, maximumDie: recipe.maximumDie })
-            .after;
+    const improvingAmmunition = recipe.id === FLETCHED_AMMUNITION_RECIPE && item;
+    const maximumDie = improvingAmmunition ? CRAFTED_AMMUNITION_MAXIMUM : recipe.maximumDie;
+    let after = before;
+    if (improvingAmmunition) {
+      ({after, steps} = craftAmmunition(item));
+    } else if (before < maximumDie) {
+      after = refillInventory({ die: before, steps, maximumDie }).after;
+    }
     const target = item?.instanceId ?? add();
     next.inventory.overrides ??= {};
     next.inventory.overrides[target] = {
@@ -85,7 +88,7 @@ export function workshopCraft({
       inventoryDie: after,
     };
     state.supplyId = target;
-    state.active = after < recipe.maximumDie;
+    state.active = after < maximumDie;
     if (!state.active) state.completed += 1;
     message = `${before ? "d" + before : "Empty"} → d${after}`;
   } else {

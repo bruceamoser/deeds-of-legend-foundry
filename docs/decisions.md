@@ -462,3 +462,11 @@ while learned abilities and live resources are preserved.
 
 Foundry’s development draft lets players undo a level increase before saving.
 Undo returns the prior level budget and clears learning made at the discarded level.
+
+## December 11 — Daily travel supplies (#400)
+
+A full Water Flask starts at d6. When supplies are tracked, the player
+checks one carried Water Flask and one carried Food Bundle per person-day.
+Travel on the character sheet makes both checks together. Each check uses
+the normal supply rule. A 1 lowers the die one size, and the last use works.
+An accessible safe water source can refill a flask to d6.

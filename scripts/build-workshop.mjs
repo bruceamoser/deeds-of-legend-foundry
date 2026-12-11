@@ -1,3 +1,4 @@
+import { currentReferenceMarkdown } from "./content/current-reference.mjs";
 import { applyForgePlaytest, applyForgePlaytestJournals } from "../src/rules/forge-playtest-catalog.mjs";
 import { workshopCatalogs } from "../src/rules/workshop-forge-catalog.mjs";
 import { workshopPlaytestParty } from "./workshop-playtest-party.mjs";
@@ -93,13 +94,25 @@ const [baseCreatures, creatureOverrides, sheetArt] = await Promise.all(
     JSON.parse(await readFile(new URL(path, root))),
   ),
 );
+function currentReference(record) {
+  return { ...record, markdown: currentReferenceMarkdown(record.markdown, record.source.path) };
+}
+const currentJournals = forge.rulesRevision === 299 ? forgeJournals : applyForgePlaytestJournals(forgeJournals);
+const withCurrentReferences = catalog => ({
+  ...catalog,
+  records: Object.fromEntries(Object.entries(catalog.records).map(([id, record]) => [id, currentReference(record)])),
+});
 const playtest = applyForgePlaytest(forge, forgeReferences);
 const wounds = JSON.parse(await readFile(new URL("static/data/wounds.json", root)));
 const party = workshopPlaytestParty(forgeParty.party, workshopCatalogs(choices, inventory, wounds, playtest.forge, playtest.references));
 for (const [name, data] of Object.entries({
   forge: playtest.forge,
-  "forge-journals": forge.rulesRevision === 299 ? forgeJournals : applyForgePlaytestJournals(forgeJournals),
-  "forge-references": playtest.references,
+  references: withCurrentReferences(references),
+  "forge-journals": {
+    ...currentJournals,
+    records: currentJournals.records.map(currentReference),
+  },
+  "forge-references": withCurrentReferences(playtest.references),
   creatures: workshopCreatureCatalog(baseCreatures, creatureOverrides, sheetArt, forgeLock.commit),
   example: party[0].draft, party,
 

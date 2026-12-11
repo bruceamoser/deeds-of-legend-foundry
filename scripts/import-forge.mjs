@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { readFile, writeFile } from "node:fs/promises";
+import { wildHarvestSupplyCaps } from "./content/water-references.mjs";
 import { parseForge } from "./content/forge.mjs";
 
 const repository = process.env.HOL_BOOK_REPOSITORY;
@@ -44,6 +45,10 @@ if (process.argv.includes("--refresh-lock")) {
   );
 } else
   assert.deepEqual(sourceRecords, records, "Forge rulebook source lock drift");
+for (const node of catalog.nodes) {
+  if (node.id === "wilderness:provisioning:1" || node.id === "wilderness:provisioning:2")
+    node.effect = wildHarvestSupplyCaps(node.effect);
+}
 const serialized = JSON.stringify(catalog, null, 2) + "\n";
 if (check)
   assert.equal(

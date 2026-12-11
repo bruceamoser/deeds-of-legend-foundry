@@ -147,7 +147,7 @@ export function acquireAbility(
   });
   return { valid: true, state: next, errors: [], replayed: false };
 }
-export function inventoryTotals(items, catalog, { wornOutfitId = null } = {}) {
+export function inventoryTotals(items, catalog) {
   let bulk = 0;
   for (const item of items) {
     const definition = catalog.equipment.find((d) => d.id === item.catalogId);
@@ -155,12 +155,6 @@ export function inventoryTotals(items, catalog, { wornOutfitId = null } = {}) {
     if (!Number.isSafeInteger(item.quantity) || item.quantity < 1)
       throw new Error("Invalid quantity");
     bulk += definition.bulk * item.quantity;
-    // Exactly one ordinary worn outfit is descriptive; spare outfits still count.
-    if (
-      item.instanceId === wornOutfitId &&
-      item.catalogId === "item-travel-clothes"
-    )
-      bulk -= definition.bulk;
   }
   return { bulk };
 }
