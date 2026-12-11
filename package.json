@@ -1,6 +1,6 @@
 {
   "name": "heroes-of-legend-foundry",
-  "version": "3.11.0",
+  "version": "3.12.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -33,7 +33,7 @@
     "validate:creature-packs": "node scripts/generate-creature-packs.mjs --check",
     "import:inventory": "node scripts/import-inventory.mjs",
     "validate:inventory": "node scripts/import-inventory.mjs --check",
-    "test:combat": "node scripts/check-combat.mjs",
+    "test:combat": "node scripts/check-tracker-sync.mjs",
     "test:conditions": "node scripts/check-conditions.mjs",
     "test:budgets": "node scripts/check-budgets.mjs",
     "test:defend-maneuver": "node scripts/check-defend-maneuver.mjs",

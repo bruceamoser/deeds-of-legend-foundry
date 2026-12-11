@@ -11,7 +11,7 @@ async function fixture({faces=[4,4,4],gm=false}={}) {
  const combat={uuid:'Combat.test',id:'test',documentName:'Combat',combatants:roster,turns:roster,getFlag:(_,key)=>flags[key]};
  const game={user:player,messages,users:[player]};
  const ctx=vm.createContext({Map,Set,Promise,JSON,Number,Error,structuredClone,game,fromUuid:async()=>combat,foundry:{data:{operators:{ForcedReplacement:{create:value=>value}}},utils:{escapeHTML:s=>s},dice:{Roll:class{constructor(formula){this.formula=formula;this.dice=[{faces:6,results:faces.map(result=>({result,active:true}))}];}async evaluate(){draws++;return this;}}}}});
- const exports={...encounter,...turnBudget,expireStaleBenefits:async()=>{},settleSummonExpiry:async()=>{},summonState:()=>null,settleTurnConditions:async()=>{conditionSettlements++;return {name:'Hero',events:[],changes:[]};},turnEndContent:()=> 'Finished',ensureAuthorityReady:async()=>{},shouldProcessRequest:()=>true,isCreationAuthority:()=>true,enqueueCharacterOperation:run=>run(),writeAuthorityDocument:async(document,changes,options={})=>{worldTime+=options.worldTime?.delta??0;for(const[path,value]of Object.entries(changes)){if(!path.startsWith('flags.'))continue;const keys=path.split('.').slice(2);let valueAt=flags;for(const key of keys.slice(0,-1))valueAt=valueAt[key]??={};valueAt[keys.at(-1)]=structuredClone(value);}},createActionMessage:async data=>{const message={...data,id:`message${++serial}`,author:{...game.user},getFlag:(_,key)=>data.flags?.['heroes-of-legend']?.[key],update:async change=>Object.assign(message,change)};messages.set(message.id,message);return message;}};
+ const exports={...encounter,...turnBudget,expireStaleBenefits:async()=>{},settleSummonExpiry:async()=>{},summonState:()=>null,settleTurnConditions:async()=>{conditionSettlements++;return {name:'Hero',events:[],changes:[]};},turnEndContent:()=> 'Finished',ensureAuthorityReady:async()=>{},shouldProcessRequest:()=>true,isCreationAuthority:()=>true,enqueueCharacterOperation:run=>run(),writeAuthorityDocument:async(document,changes,options={})=>{worldTime+=options.worldTime?.delta??0;for(const[path,value]of Object.entries(changes)){if(!path.startsWith('flags.')){document[path]=value;continue;}const keys=path.split('.').slice(2);let valueAt=flags;for(const key of keys.slice(0,-1))valueAt=valueAt[key]??={};valueAt[keys.at(-1)]=structuredClone(value);}},createActionMessage:async data=>{const message={...data,id:`message${++serial}`,author:{...game.user},getFlag:(_,key)=>data.flags?.['heroes-of-legend']?.[key],update:async change=>Object.assign(message,change)};messages.set(message.id,message);return message;}};
  const mod=new vm.SourceTextModule(await readFile(new URL('../src/services/combat.mjs',import.meta.url),'utf8'),{context:ctx});
  await mod.link(async()=>new vm.SyntheticModule(Object.keys(exports),function(){for(const[key,value]of Object.entries(exports))this.setExport(key,value);},{context:ctx}));await mod.evaluate();
  const action=async(kind,payload)=>{const message=await mod.namespace.requestCombat(combat,kind,payload);await mod.namespace.resolveCombatRequest(message.id);return message;};
@@ -71,4 +71,150 @@ test('the active owner can cancel an unused turn without spending a turn or chan
  assert.equal(f.flags.encounter.budgets.hero.turnId,'test_2');
  f.flags.encounter.revision++;
  await assert.rejects(f.action('cancel'),/unused turn/);
+});
+
+test("uneven native rosters reopen each round with the same winning side after reconnect", async () => {
+  const f = await fixture();
+  const foe = f.combat.combatants.get("foe");
+  f.combat.combatants.push({ ...foe, id: "reserve", name: "Reserve" });
+  await f.action("start");
+  for (const [id, isGM] of [["hero", false], ["foe", true], ["reserve", true]]) {
+    f.game.user.isGM = isGM;
+    await f.action("choose", { id });
+    await f.action("finish");
+  }
+  assert.equal(f.flags.encounter.round, 2);
+  assert.equal(f.flags.encounter.nextSide, "players");
+  assert.equal(f.worldTime, 6);
+
+  // A snapshot can retain the fallback side calculated before the winner's
+  // roster returned. The persisted opening survives reconnect and core turn state.
+  const snapshot = JSON.parse(JSON.stringify(f.flags.encounter));
+  f.flags.encounter = { ...snapshot, nextSide: "opposition" };
+  Object.assign(f.combat, { round: 8, turn: 1 });
+  assert.deepEqual([...encounter.eligibleEncounterIds(f.api.liveEncounterState(f.combat))], ["hero"]);
+  await assert.rejects(f.action("choose", { id: "foe" }), /current side/);
+  f.game.user.isGM = false;
+  await f.action("choose", { id: "hero" });
+  assert.equal(f.flags.encounter.nextSide, "players");
+  assert.equal(f.flags.encounter.round, 2);
+  assert.equal(f.combat.round, 2);
+  assert.equal(f.combat.turn, 0);
+  await f.action("finish");
+  assert.equal(f.flags.encounter.nextSide, "opposition");
+  assert.equal(f.worldTime, 6);
+
+  for (const id of ["reserve", "foe"]) {
+    f.game.user.isGM = true;
+    await f.action("choose", { id });
+    await f.action("finish");
+  }
+  assert.equal(f.flags.encounter.round, 3);
+  assert.equal(f.flags.encounter.nextSide, "players");
+  assert.equal(f.worldTime, 12);
+  assert.equal(f.draws, 1);
+});
+
+test("roster joins restore the opening winner while a round is untouched", () => {
+  const hero = { id: "hero", side: "players" };
+  const foe = { id: "foe", side: "opposition" };
+  let state = encounter.startEncounter([hero, foe], [3, 3, 3]);
+  state = encounter.finishTurn(encounter.chooseParticipant(state, "foe"));
+  state = encounter.finishTurn(encounter.chooseParticipant(state, "hero"));
+  const temporarilyAlone = encounter.reconcileTurnRoster(state, [hero]);
+  assert.equal(temporarilyAlone.nextSide, "players");
+  const returned = encounter.reconcileTurnRoster(temporarilyAlone, [hero, foe]);
+  assert.equal(returned.round, 2);
+  assert.equal(returned.nextSide, "opposition");
+  assert.deepEqual([...encounter.eligibleEncounterIds(returned)], ["foe"]);
+});
+
+test("a legacy opening can recover its winner without interrupting a current or completed turn", () => {
+  const roster = [{ id: "hero", side: "players" }, { id: "foe", side: "opposition" }];
+  let state = encounter.startEncounter(roster, null, { ambushSide: "opposition" });
+  state = encounter.chooseParticipant(state, "foe");
+  delete state.startingSide;
+  const reloaded = encounter.reconcileTurnRoster(state, roster);
+  assert.equal(reloaded.current, "foe");
+  assert.equal(reloaded.startingSide, "opposition");
+  assert.equal(reloaded.serial, 1);
+  assert(!encounter.eligibleEncounterIds(reloaded).size);
+  const ended = encounter.finishTurn(reloaded);
+  delete ended.nextSide;
+  const replaced = encounter.reconcileTurnRoster(ended, [roster[0], { id: "newFoe", side: "opposition" }]);
+  assert.equal(replaced.round, 1);
+  assert.deepEqual(replaced.acted, []);
+  assert.equal(replaced.nextSide, "players", "The removed enemy already acted this round");
+  assert.deepEqual([...encounter.eligibleEncounterIds(replaced)], ["hero"]);
+  assert.equal(encounter.reconcileTurnRoster(replaced, replaced.roster).nextSide, "players");
+});
+
+test("removing the last eligible participant opens the next round for arrivals without double-advancing", () => {
+  const hero = { id: "hero", side: "players" }, foe = { id: "foe", side: "opposition" };
+  let state = encounter.startEncounter([hero, foe], [5, 5, 5]);
+  state = encounter.changeRoster(state, { id: "next", side: "players", mode: "join-next-round" });
+  state = encounter.finishTurn(encounter.chooseParticipant(state, "hero"));
+  const roster = [hero, { id: "next", side: "players" }];
+  const next = encounter.reconcileTurnRoster(state, roster);
+  assert.equal(next.round, 2);
+  assert.equal(next.nextSide, "players");
+  assert.deepEqual([...encounter.eligibleEncounterIds(next)], ["hero", "next"]);
+  assert.equal(encounter.reconcileTurnRoster(next, roster).round, 2);
+});
+
+test("unrestricted legacy encounters without proof of an opening keep their selection rules", () => {
+  const roster = [{ id: "hero", side: "players" }, { id: "foe", side: "opposition" }];
+  const state = encounter.reconcileTurnRoster(encounter.startTurnSelection(roster), roster);
+  assert.equal(state.startingSide, undefined);
+  assert.deepEqual([...encounter.eligibleEncounterIds(state)], ["hero", "foe"]);
+});
+
+test("recorded initiative overrides a conflicting starting side only for future openings", () => {
+  const roster = [{ id: "hero", side: "players" }, { id: "foe", side: "opposition" }];
+  let saved = encounter.startEncounter(roster, [3, 3, 3]);
+  saved = encounter.chooseParticipant(saved, "foe");
+  saved.startingSide = "players";
+  saved.opening.total = 18;
+  const underway = encounter.reconcileTurnRoster(saved, roster);
+  assert.equal(underway.startingSide, "opposition", "Actual recorded dice decide the opening");
+  assert.equal(underway.current, "foe");
+  assert.equal(underway.serial, saved.serial);
+  const betweenTurns = encounter.finishTurn(underway);
+  assert.equal(betweenTurns.nextSide, "players");
+  const futureRound = encounter.finishTurn(encounter.chooseParticipant(betweenTurns, "hero"));
+  assert.equal(futureRound.round, 2);
+  assert.equal(futureRound.nextSide, "opposition");
+  const ambush = encounter.startEncounter(roster, null, { ambushSide: "opposition" });
+  const restored = encounter.reconcileTurnRoster({ ...ambush, startingSide: "players", nextSide: "players" }, roster);
+  assert.equal(restored.nextSide, "opposition");
+});
+
+test("native withdrawal excludes the participant until explicit admission and keeps spent turns", async () => {
+  const f = await fixture({ gm: true });
+  const hero = f.combat.combatants.get("hero");
+  const foe = f.combat.combatants.get("foe");
+  f.combat.combatants.push({ ...foe, id: "reserve", name: "Reserve" });
+  await f.action("ambush", { side: "players" });
+  await f.action("roster", { id: "hero", mode: "withdraw" });
+  assert.equal(f.flags.encounter.roster.find(member => member.id === "hero").withdrawn, true);
+  assert.deepEqual([...encounter.eligibleEncounterIds(f.api.liveEncounterState(f.combat))], ["foe", "reserve"]);
+  f.combat.combatants.splice(0, 1);
+  const withoutHero = f.api.liveEncounterState(f.combat);
+  assert.equal(withoutHero.roster.find(member => member.id === "hero").withdrawn, true);
+  f.flags.encounter = withoutHero;
+  f.combat.combatants.unshift(hero);
+  assert.deepEqual([...encounter.eligibleEncounterIds(f.api.liveEncounterState(f.combat))], ["foe", "reserve"]);
+  await f.action("roster", { id: "hero", mode: "join-now" });
+  assert.deepEqual([...encounter.eligibleEncounterIds(f.api.liveEncounterState(f.combat))], ["hero"]);
+  await f.action("choose", { id: "hero" });
+  await f.action("finish");
+  await f.action("roster", { id: "hero", mode: "withdraw" });
+  await f.action("roster", { id: "hero", mode: "join-next-round" });
+  assert(f.flags.encounter.acted.includes("hero"));
+  for (const id of ["foe", "reserve"]) {
+    await f.action("choose", { id });
+    await f.action("finish");
+  }
+  assert.equal(f.flags.encounter.round, 2);
+  assert.deepEqual([...encounter.eligibleEncounterIds(f.api.liveEncounterState(f.combat))], ["hero"]);
 });
