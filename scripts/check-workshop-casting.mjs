@@ -203,7 +203,12 @@ try {
   const nativeFixture=JSON.parse(writePortableCharacter(hostedCaster,catalogs,{ready:true}));
   await page.evaluate(character=>localStorage.setItem("hol.workshop.v1",JSON.stringify({character,mode:"sheet",tab:"Spellbooks"})),nativeFixture);
   await page.reload();
-  await expect(page.getByRole("button",{name:"Cast Boil Liquid",exact:true})).toBeDisabled();
+  const atZeroHp = page.getByRole("button",{name:"Cast Boil Liquid",exact:true});
+  await expect(atZeroHp).toBeEnabled();
+  await atZeroHp.click();
+  await expect(page.getByLabel("Current SP",{exact:true})).toHaveValue("0");
+  await close();
+  await expect(atZeroHp).toBeDisabled();
   const incapacitatedCast=await page.evaluate(async character=>{
     const {mountWorkshop}=await import("./workshop-mount.mjs");
     const element=document.createElement("div");document.body.append(element);
