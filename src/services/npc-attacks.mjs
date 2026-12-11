@@ -30,7 +30,7 @@ export async function declareNpcMelee(actor, { blockable } = {}) {
     throw new Error("Invalid blockability hint.");
   const snapshot = {
     actorUuid: actor.uuid, attackerName: actor.name, title: "Basic Melee",
-    perspective: "defender", resolution: "numeric", attributeKey: "agility",
+    perspective: "defender", resolution: "numeric", attributeKey: actor.system.basicMelee.defenseAttribute ?? "agility",
     threat: { boons: actor.system.threat.boons, banes: actor.system.threat.banes },
     damage: Object.fromEntries(["weak", "standard", "strong"].map(tier => [tier, actor.system.basicMelee[tier]])),
     damageType: "physical", suggestedDefenderTokenUuids,
@@ -114,7 +114,9 @@ export async function declareCreatureSpell(actor, itemId, selectedCost) {
     if (actor.system.sp.value < spCost) throw new Error(`This spell requires ${spCost} SP.`);
     await ensureAuthorityReady({ shared: true, coordinated: true });
   }
+  const defense=(await import("./character-npc-attacks.mjs")).spellDefenseReference(actor.items.get(itemId).getFlag(ID,"spell"));
   return postCreatureAction(actor, {
+    ...(spCost!==null && defense ? {...defense,threat:{boons:actor.system.threat?.boons??0,banes:actor.system.threat?.banes??0}} : {}),
     ...spell, spCost, actorUuid: actor.uuid, attackerName: actor.name,
     costLabel: spCost === null ? "Apply the printed spell costs and procedure." : `${spCost} SP`,
   }, JSON.stringify(spell));

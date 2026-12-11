@@ -27,6 +27,28 @@ export function combatSide(combatant) {
   if (["players", "opposition"].includes(override)) return override;
   return combatant.actor?.type === "character" ? "players" : "opposition";
 }
+export function combatTurnParticipants(combat) {
+  return combat.combatants.filter(c => !summonState(c.actor)?.record)
+    .map(c => ({ id: c.id, side: combatSide(c) }));
+}
+
+export function liveEncounterState(combat) {
+  const saved = combat.getFlag(ID, "encounter");
+  return saved ? reconcileTurnRoster(saved, combatTurnParticipants(combat)) : null;
+}
+
+export function combatantVisible(combatant, user = game.user) {
+  return Boolean(combatant && (user === game.user ? combatant.visible :
+    (!combatant.hidden || combatant.testUserPermission(user, "OWNER"))));
+}
+
+function ownsVisibleParticipant(combat, user) {
+  return combatTurnParticipants(combat).some(({ id }) => {
+    const combatant = combat.combatants.get(id);
+    return combatantVisible(combatant, user) && combatant.actor?.testUserPermission(user, "OWNER");
+  });
+}
+
 function tokenPosition(combat, id) {
   const token = combat.combatants.get(id)?.token;
   return token ? [token.x, token.y, token.elevation, token._stats?.modifiedTime ?? null] : null;
@@ -41,7 +63,7 @@ export async function requestCombat(combat, kind, payload = {}) {
   let openingRoll;
   if (kind === "start") {
     if (combat.getFlag(ID,"encounter")) throw new Error("This encounter has already started.");
-    if (!game.user.isGM && !combat.combatants.some(participant=>participant.actor?.testUserPermission(game.user,"OWNER"))) throw new Error("Join this encounter with a character you own before starting it.");
+    if (!game.user.isGM && !ownsVisibleParticipant(combat, game.user)) throw new Error("Join this encounter with a character you own before starting it.");
     openingRoll = await new foundry.dice.Roll("3d6").evaluate();
   }
   return createActionMessage({
@@ -98,7 +120,8 @@ async function apply(id, combatUuid) {
     await presentResult(message, combat);
     return { status: "complete", replay: true };
   }
-  const state = combat.getFlag(ID, "encounter"),
+  const saved = combat.getFlag(ID, "encounter"),
+    state = liveEncounterState(combat),
     combatant = combat.combatants.get(
       request.kind === "choose"
         ? (request.id ?? state?.current)
@@ -108,11 +131,11 @@ async function apply(id, combatUuid) {
   if (["choose", "cancel", "finish"].includes(request.kind)) {
     if (
       !message.author.isGM &&
-      (combatant?.hidden || !actor?.testUserPermission(message.author, "OWNER"))
+      (!combatantVisible(combatant, message.author) || !actor?.testUserPermission(message.author, "OWNER"))
     )
       throw new Error("Manage a visible participant you own, or ask the DA.");
   } else if (request.kind === "start") {
-    if (!message.author.isGM && !combat.combatants.filter(participant => participant.actor?.testUserPermission(message.author, "OWNER")).length)
+    if (!message.author.isGM && !ownsVisibleParticipant(combat, message.author))
       throw new Error("Join this encounter with a character you own before starting it.");
   } else if (!message.author.isGM)
     throw new Error("Only the DA can change the encounter roster.");
@@ -124,7 +147,7 @@ async function apply(id, combatUuid) {
       "The encounter changed. Choose again.",
     );
   let next,turnEnd;
-  const participants = () => combat.combatants.filter(c=>!summonState(c.actor)?.record).map(c=>({id:c.id,side:combatSide(c)}));
+  const participants = () => combatTurnParticipants(combat);
   if (["start", "ambush"].includes(request.kind)) {
     if (state) throw new Error("This encounter has already started.");
     if (request.kind === "ambush") next = startEncounter(participants(), null, {ambushSide: request.side});
@@ -140,24 +163,21 @@ async function apply(id, combatUuid) {
     if (summonState(actor)?.record) throw new Error("Summons act through their controller's commands. Choose the controller's turn.");
     if (!combat.combatants.has(request.id)) throw new Error("That participant is no longer in the encounter.");
     if (!state) throw new Error("Make the opening roll, or have the DA resolve an ambush first.");
-    const current = reconcileTurnRoster(state,participants());
-    next = current.startingSide ? chooseParticipant(current,request.id) : selectTurn(current, request.id);
+    next = state.startingSide ? chooseParticipant(state, request.id) : selectTurn(state, request.id);
     const prepared=prepareParticipantBudget(combat,next,request.id,request,message.author);
     next.budgets={...(next.budgets??{}),[request.id]:prepared.budget};
     next.speedProfiles={...(next.speedProfiles??{}),[request.id]:prepared.profile};
     if(prepared.ruling)next.speedRulings={...(next.speedRulings??{}),[request.id]:prepared.ruling};
     next.turnSelection.position=tokenPosition(combat,request.id);
   } else if (request.kind === "cancel") {
-    const current=state && reconcileTurnRoster(state,participants());
-    if (!canCancelParticipantTurn(combat,current))
+    if (!canCancelParticipantTurn(combat, state))
       throw new Error("Only an unused turn can be cancelled.");
-    next = cancelTurn(current);
+    next = cancelTurn(state);
   } else if (request.kind === "finish") {
-    if (!state) throw new Error("Choose a participant first.");
-    const current=reconcileTurnRoster(state,participants());
+    if (!state?.current) throw new Error("Choose a participant first.");
     await settleSummonExpiry(combat,actor,state);
     turnEnd=await settleTurnConditions(actor,`${combat.id}-${state.serial}-${state.current}`,{author:message.author});
-    next = current.startingSide ? finishTurn(current) : finishSelectedTurn(current);
+    next = state.startingSide ? finishTurn(state) : finishSelectedTurn(state);
   } else {
     if (!state) throw new Error("Choose a participant first.");
     if (request.mode !== "withdraw" && !combat.combatants.has(request.id)) throw new Error("Add the combatant first.");
@@ -186,7 +206,7 @@ async function apply(id, combatUuid) {
       ...(turnEnd?{turnEnd}:{}),
     },
   };
-  const completedRounds = state ? Math.max(0,next.round-state.round) : 0;
+  const completedRounds = saved ? Math.max(0, next.round - saved.round) : 0;
   await writeAuthorityDocument(combat, commit, completedRounds ? {worldTime:{delta:6*completedRounds}} : {});
   if (!canCancelParticipantTurn(combat, next)) await expireStaleBenefits(combat);
   await presentResult(message, combat);

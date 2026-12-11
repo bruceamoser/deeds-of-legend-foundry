@@ -160,6 +160,43 @@ try {
     );
     await page.screenshot({ path: `${output}/chat-${width}.png` });
   }
+  // Force the renderer to fit a sidebar narrower than the default chat card.
+  const longNames = await page.evaluate(async () => {
+    const { attackCard, rollCard } = await import("./chat-cards.mjs");
+    const actor = "OverlongActor".repeat(14), title = "OverlongAttack".repeat(14), target = "OverlongTarget".repeat(14);
+    const portrait = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+    const container = document.createElement("aside");
+    container.className = "chat-layout-probe";
+    container.innerHTML = attackCard({
+      actor, portrait, action: { name: title, defense: { sourceText: "Agility" }, outcomes: { weak: 5, standard: 3, strong: 2 } },
+      target, suggestions: [target],
+    }) + rollCard({
+      actor, title, target, portrait, mode: "ability", attribute: "knowledge",
+      roll: { faces: [1, 2, 3], retainedIndices: [0, 1, 2], plan: { net: 0, count: 3, attribute: 0 }, result: { tier: "weak", total: 6, natural: "none" } },
+    });
+    document.querySelector(".chat-log").append(container);
+    return { actor, title, target };
+  });
+  const narrow = page.locator(".chat-layout-probe");
+  for (const width of [240, 280, 330]) {
+    await page.setViewportSize({ width: 420, height: 950 });
+    await narrow.evaluate((element, width) => { element.style.width = `${width}px`; }, width);
+    const fits = await narrow.evaluate((container, names) => {
+      const selectors = [".hol-chat-header small", ".hol-chat-header h3", ".hol-chat-description", ".hol-chat-targets span", ".hol-chat-bar b"];
+      return [...container.querySelectorAll(selectors.join(","))].every(text => {
+        const range = document.createRange();
+        range.selectNodeContents(text);
+        const rects = [...range.getClientRects()];
+        const bounds = text.closest(".hol-chat-card").getBoundingClientRect();
+        return Object.values(names).some(name => text.textContent.includes(name)) &&
+          new Set(rects.map(rect => rect.top)).size > 1 &&
+          rects.every(rect => rect.left >= bounds.left && rect.right <= bounds.right);
+      }) && [...container.querySelectorAll(".hol-chat-header img")].every(image => image.getBoundingClientRect().width === 31);
+    }, longNames);
+    assert(fits, `Chat names and portrait fit ${width}px cards without clipping`);
+    await narrow.screenshot({ path: `${output}/chat-long-names-${width}.png` });
+  }
+  await narrow.evaluate((element) => element.remove());
   // All public text, including incoming creature names and effect prose, is escaped.
   await page.evaluate(async () => {
     const { resourceCard } = await import("./chat-cards.mjs");
@@ -183,7 +220,7 @@ try {
   );
   assert.deepEqual(failures, []);
   console.log(
-    "PASS chat cards: pinned defense outcomes, multiple suggestions, repeat Defend, six-die duplicate-face retention, player effects, healing final dose, supply, naturals, escaping and 760/390/320px layouts; zero browser errors.",
+    "PASS chat cards: pinned defense outcomes, multiple suggestions, repeat Defend, six-die duplicate-face retention, player effects, healing final dose, supply, naturals, escaping, 760/390/320px layouts and unbroken names in 240/280/330px cards; zero browser errors.",
   );
 } catch (e) {
   await page.screenshot({ path: `${output}/failure.png`, fullPage: true });

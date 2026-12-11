@@ -5,6 +5,7 @@ import {
   workshopCharacter,
   mainActions,
   actionTiming,
+  abilityLibraryGroups,
   craftingActions,
   emptyLevelDraft,
 } from "../src/rules/workshop-character.mjs";
@@ -266,4 +267,29 @@ test("raw learned spells group by their casting action on the playable sheet", (
   assert.deepEqual(actionTiming({ action: "Maneuver" }), ["Maneuver"]);
   assert.deepEqual(actionTiming({ action: "Reaction" }), ["Reaction"]);
   assert.deepEqual(actionTiming({ action: "Ritual", actionText: "Ritual · 10 minutes" }), ["Main Action"]);
+});
+
+
+test("the ability library groups and alphabetizes all timings without repeating cards", () => {
+  const records = [
+    { name: "Veil", action: "Reaction" },
+    { name: "Shelter", action: "Ritual · 10 minutes" },
+    { name: "Pathfinding", action: "Passive" },
+    { name: "Convert an Action", action: "Action conversion" },
+    { name: "Repair", action: "One minute" },
+    { name: "Aid", action: "Maneuver" },
+    { name: "Basic Melee", action: "Main Action" },
+    { name: "Move", action: "Movement" },
+    { name: "Changed timing", action: "Main Action", currentAction: "Maneuver" },
+  ];
+  const inputOrder = records.map(record => record.name);
+  assert.deepEqual(abilityLibraryGroups(records).map(([timing, cards]) => [timing, cards.map(record => record.name)]), [
+    ["Main Action", ["Basic Melee", "Convert an Action", "Repair"]],
+    ["Maneuver", ["Aid", "Changed timing"]],
+    ["Reaction", ["Veil"]],
+    ["Movement", ["Move"]],
+    ["Passive", ["Pathfinding"]],
+    ["Ritual", ["Shelter"]],
+  ]);
+  assert.deepEqual(records.map(record => record.name), inputOrder);
 });

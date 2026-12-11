@@ -5,6 +5,7 @@
     11.06px/1.35 system-ui,
     sans-serif;
   color: var(--ink);
+  overflow-wrap: anywhere;
   background: var(--paper);
   border: 1px solid #b7aa8b;
   border-radius: 4px;
@@ -21,12 +22,14 @@
   color: var(--paper);
   border-bottom: 2px solid var(--gold);
 }.message-content .hol-chat-card .hol-chat-header img {
+  align-self: flex-start;
+  flex: 0 0 auto;
   width: 31px;
   height: 35px;
   object-fit: contain;
   background: #e9e0cc;
   border-radius: 2px;
-}.message-content .hol-chat-card .hol-chat-header > div {
+}.message-content .hol-chat-card .hol-chat-header > :is(div, h3) {
   min-width: 0;
 }.message-content .hol-chat-card .hol-chat-header small {
   font-size: 9.1px;
@@ -36,7 +39,6 @@
     600 13.3px/1.2 "HOL Cinzel",
     serif;
   margin: 1px 0 0;
-  overflow-wrap: anywhere;
 }.message-content .hol-chat-card .hol-chat-bar {
   display: flex;
   gap: 4px 10px;
@@ -346,4 +348,22 @@ body.hol-theme #sidebar .message-content .hol-chat-card .hol-reference-rules :is
   padding: 4px 8px;
   border-top: 1px solid var(--line);
   background: #ece5d5;
+}
+
+
+/* A native speaker alias shares the header with the timestamp and controls. */
+.chat-message .message-header {
+  column-gap: 6px;
+}
+.chat-message .message-header .message-sender {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.chat-message .message-header .message-metadata {
+  flex: 0 0 auto;
+}
+.chat-message .message-header :is(.flavor-text, .whisper-to) {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }

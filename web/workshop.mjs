@@ -60,6 +60,7 @@ import {
   mainActions,
   actionTiming,
   actionTimingLabel,
+  abilityLibraryGroups,
   craftingActions,
 } from "./rules/workshop-character.mjs";
 import { rollPlan, classifyRoll } from "./rules/roll.mjs";
@@ -462,14 +463,17 @@ function matchesLibrary(record) {
 function abilitiesLibrary() {
   const known = knownCards().filter(r => !r.page && !r.universal);
   const basic = catalogs.choices.filter(r => r.universal);
-  const groups = [["Learned",known],["Basic actions",basic]];
+  const visible = [
+    ...(libraryScope === "basic" ? [] : known),
+    ...(libraryScope === "learned" ? [] : basic),
+  ].filter(matchesLibrary);
+  const groups = abilityLibraryGroups(visible);
   return `<div class="library-heading"><h2>Abilities</h2><small>${known.length} learned · ${basic.length} basic</small><small>★ On Main · ☆ Add to Main</small></div>
     <div class="compact-library-filters"><input id="search" aria-label="Search abilities" type="search" placeholder="Search abilities…" value="${esc(query)}">
     ${[["all","All"],["learned","Learned"],["basic","Basic actions"],["favorites","Favorites"]].map(([scope,label]) => button(label,"library-scope",`data-scope="${scope}" aria-pressed="${libraryScope===scope}"`,libraryScope===scope?"selected":"")).join("")}</div>
-    <div id="results">${groups.filter(([label]) => libraryScope !== "learned" || label === "Learned").filter(([label]) => libraryScope !== "basic" || label === "Basic actions").map(([label,records]) => {
-      const entries=records.filter(matchesLibrary).map(record=>({record,basic:Boolean(record.universal),visible:true}));
-      return `<section class="action-group"><h3>${label}</h3>${entries.length?actionTable(entries,false):'<p class="empty">No matching abilities.</p>'}</section>`;
-    }).join("")}</div>`;
+    <div id="results">${groups.map(([timing, records]) =>
+      `<section class="action-group" aria-label="${timing}"><h3>${timing}</h3>${actionTable(records.map(record => ({ record, basic: Boolean(record.universal), visible: true })))}</section>`
+    ).join("") || '<p class="empty">No matching abilities.</p>'}</div>`;
 }
 
 function spellProfile(record) {
@@ -580,6 +584,13 @@ async function castFromSheet(id, optionId = null) {
       if (host?.postUse && !sustainLimit(record)) return;
     }
     popup(record.name, `${record.page ? spellProfile(record) : signatureRulesMarkup(record)}<p>${payment.cost} SP spent. Finish the printed casting time before resolving the effect.</p>${automatic && !sustainLimit(record) ? "" : `<div class="dialog-actions">${button(automatic ? "Complete Ritual" : "Roll when the Ritual ends", "finish-ritual", `data-id="${esc(id)}"`, "primary")}</div>`}`);
+    return;
+  }
+  if (host?.usesNpcSpellDefense?.(record)) {
+    const paid=await payCast(record,optionId);
+    draft.play=beginTrackedSustain(paid,record);
+    persist();render();await pendingSave;
+    await host.postNpcSpell(record);
     return;
   }
   if (!automatic) {
@@ -2721,6 +2732,10 @@ async function action(target) {
     const record = get(target.dataset.id);
     $("#reference").close();
     const attribute = castingAttribute(record);
+    if (host?.usesNpcSpellDefense?.(record)) {
+      draft.play=beginTrackedSustain(playDraft(),record);persist();render();await pendingSave;
+      return host.postNpcSpell(record);
+    }
     if (attribute) return openSheetRoll({ id: record.id, key: attribute, finishRitual: true });
     draft.play = beginTrackedSustain(playDraft(), record);
     persist();

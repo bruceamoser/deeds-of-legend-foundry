@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createContext,SourceTextModule,SyntheticModule} from 'node:vm';
-import {torchClock,torchLight,TORCH_CHECK_SECONDS} from '../src/rules/consumables.mjs';
+import {consumableType,torchClock,torchLight,TORCH_CHECK_SECONDS} from '../src/rules/consumables.mjs';
 const ID='heroes-of-legend';
 const clone=value=>structuredClone(value);
 class ForcedDeletion {}
@@ -29,7 +29,7 @@ async function fixture({tracked=true,after=6}={}){
   requests.push({flags:{[ID]:{torchRequest:{...payload,kind}}}});
   const execute=()=>handlers.get(kind)(target,payload,{author:game.user,operationId,write:changes=>target.update(changes),executeNested:(_kind,nested)=>consumeOwnedSupply(target,target.items.get(nested.itemId),{operationId:nested.options.operationId,label:nested.label})});
   pending=pending.catch(()=>{}).then(execute);return pending;
- },assertCurrentGameplayActor,nativeItemForWorkshopInstance,assertSupplyActionAvailable:actor=>{if(actor.getFlag(ID,"pendingInventory"))throw new Error("Finish the unfinished supply check first.");},torchClock,torchLight,TORCH_CHECK_SECONDS,tracksConsumable:()=>tracked,consumeOwnedSupply,createActionMessage:async source=>{requests.push(source);return source;},shouldProcessRequest:()=>true,enqueueCharacterOperation:operation=>{pending=pending.catch(()=>{}).then(operation);return pending;}};
+ },assertCurrentGameplayActor,nativeItemForWorkshopInstance,assertSupplyActionAvailable:actor=>{if(actor.getFlag(ID,"pendingInventory"))throw new Error("Finish the unfinished supply check first.");},consumableType,torchClock,torchLight,TORCH_CHECK_SECONDS,tracksConsumable:()=>tracked,consumeOwnedSupply,createActionMessage:async source=>{requests.push(source);return source;},shouldProcessRequest:()=>true,enqueueCharacterOperation:operation=>{pending=pending.catch(()=>{}).then(operation);return pending;}};
  const controlled=[];
  const context=createContext({structuredClone,game,canvas:{tokens:{controlled}},fromUuid:async uuid=>docs.get(uuid),foundry:{data:{operators:{ForcedDeletion}},utils:{randomID:()=>`torch-${++counter}`,escapeHTML:value=>value},applications:{api:{DialogV2:{confirm:async()=>true}}}},ui:{notifications:{warn:value=>warnings.push(value),error:value=>warnings.push(value)}},Hooks:{on:(name,fn)=>hooks.set(name,fn),once:(name,fn)=>hooks.set(name,fn)}});
  const module=new SourceTextModule(await readFile(new URL('../src/services/torches.mjs',import.meta.url),'utf8'),{context});
@@ -159,4 +159,13 @@ test('two held weapons leave their arrangements intact when using a lighting bun
  for(const id of ["first-sword","second-sword"])f.actor.items.push({id,type:"equipment",system:{catalogId:"item-ordinary-melee-weapon",quantity:1,carried:true,held:true,hands:0}});
  await f.command('light');assert.equal(f.item.getFlag(ID,'torch').lit,true);
  assert.deepEqual(f.actor.items.slice(1).map(item=>[item.system.held,item.system.hands]),[[true,0],[true,0]]);
+});
+
+test("ordinary six-second rounds create no torch documents before the hourly check",async()=>{
+ const f=await fixture();await f.command('light');
+ const before=f.requests.length;
+ for(let round=1;round<600;round++){f.game.time.worldTime=round*6;f.hooks.get('updateWorldTime')(round*6,6);await Promise.resolve();}
+ await f.settled();assert.equal(f.requests.length,before);
+ f.game.time.worldTime=3600;f.hooks.get('updateWorldTime')(3600,6);await f.settled();
+ assert.equal(f.requests.length,before+1);assert.equal(f.checks.length,1);
 });

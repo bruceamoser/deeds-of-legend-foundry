@@ -2,6 +2,12 @@ import {ensureAuthorityReady,createActionMessage,shouldProcessRequest,enqueueCha
 import * as state from './native-workshop-state.mjs';
 const ID='heroes-of-legend';
 const pending=new Map();
+// Foundry broadcasts these documents after applying updates. Each outstanding
+// request watches its own receipt; no polling or socket traffic while idle.
+const waiting = new Map();
+function notifyActor(actor) {
+ if (actor && waiting.size) for (const job of waiting.values()) if (job.actorUuid === actor.uuid) job.check();
+}
 const gameplayHandlers=new Map();
 export function registerNativeGameplayHandler(kind,handler){if(gameplayHandlers.has(kind))throw new Error('Duplicate managed gameplay handler.');gameplayHandlers.set(kind,handler);}
 export async function reconcileNativeGameplayOperation(actor){
@@ -47,15 +53,26 @@ async function request(actor,kind,payload={},options={}) {
  const record={id:message.id,signature,authorId:game.user.id};
  if(mutatesCharacter)pending.set(actor.uuid,record);
  const acknowledge=()=>{if(pending.get(actor.uuid)?.id===record.id)pending.delete(actor.uuid);};
- const deadline=Date.now()+30000;
- while(Date.now()<deadline) {
-  const saved=receipt(actor,message.id);
-  if(saved&&(kind!=='gameplay'||saved.status==='complete')){validateReceipt(saved,signature,record.authorId);acknowledge();return resultFor(actor,kind,saved);}
-  const status=game.messages.get(message.id)?.getFlag(ID,'nativeWorkshopStatus');
-  if(status?.status==='failed'){acknowledge();throw new Error(status.error);}
-  await new Promise(done=>setTimeout(done,100));
- }
- throw new Error('Foundry did not confirm this Workshop action. The original request was saved.');
+ return new Promise((resolve,reject)=>{
+  const finish=(fn,value)=>{waiting.delete(message.id);clearTimeout(timer);fn(value);};
+  const check=()=>{
+   try{
+    const saved=receipt(actor,message.id);
+    if(saved&&(kind!=='gameplay'||saved.status==='complete')){
+     validateReceipt(saved,signature,record.authorId);acknowledge();
+     finish(resolve,resultFor(actor,kind,saved));return true;
+    }
+    const status=game.messages.get(message.id)?.getFlag(ID,'nativeWorkshopStatus');
+    if(status?.status==='failed'){acknowledge();finish(reject,new Error(status.error));return true;}
+   }catch(error){finish(reject,error);return true;}
+   return false;
+  };
+  const timer=setTimeout(()=>{
+   if(!check())finish(reject,new Error('Foundry did not confirm this Workshop action. The original request was saved.'));
+  },30000);
+  waiting.set(message.id,{actorUuid:actor.uuid,check});
+  check(); // The document update may already have arrived before ChatMessage.create returned.
+ });
 }
 export const saveNativeWorkshopState=(actor,saved,options={})=>request(actor,'save',{saved},options);
 export const commitNativeWorkshopCharacter=(actor,portable,options={})=>request(actor,'commit',{portable},options);
@@ -150,6 +167,10 @@ async function apply(id) {
  return resultFor(actor,action.kind,after);
 }
 export function registerNativeWorkshopRequests(){
+ Hooks.on('updateActor',notifyActor);
+ Hooks.on('updateToken',token=>{if(waiting.size)notifyActor(token.actor);});
+ Hooks.on('updateActorDelta',delta=>{if(waiting.size)notifyActor(delta.parent?.actor);});
+ Hooks.on('updateChatMessage',message=>waiting.get(message.id)?.check());
  Hooks.on('createChatMessage',message=>{if(!message.getFlag(ID,'nativeWorkshopRequest')||!shouldProcessRequest(message))return;resolveNativeWorkshopRequest(message.id).catch(async error=>{
   const action=message.getFlag(ID,'nativeWorkshopRequest'),actor=await fromUuid(action.actorUuid).catch(()=>null);
   if(receipt(actor,message.id))return;

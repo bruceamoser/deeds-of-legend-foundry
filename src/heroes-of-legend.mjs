@@ -1,4 +1,5 @@
 import "./services/explicit-damage.mjs";
+import {registerCharacterNpcRole} from "./services/character-npc-attacks.mjs";
 import { registerAuthority } from "./services/authority.mjs";
 import { registerCastingSpMigration } from "./services/casting-sp-migration.mjs";
 import { registerConsumableSettings } from "./services/consumables.mjs";
@@ -36,7 +37,7 @@ import {
 } from "./services/conditions.mjs";
 import { HOLCombat } from "./documents/combat.mjs";
 import { registerCombatRequests } from "./services/combat.mjs";
-import { renderHOLCombatTracker } from "./applications/combat-tracker.mjs";
+import { registerTrackerTokenRefresh, renderHOLCombatTracker } from "./applications/combat-tracker.mjs";
 import { registerLanguageSettings } from "./applications/languages.mjs";
 import { EquipmentData } from "./models/equipment.mjs";
 import { EquipmentSheet } from "./sheets/equipment.mjs";
@@ -53,6 +54,7 @@ Hooks.once("init", () => {
   CONFIG.time.roundTime = 6;
   registerAuthority();
   registerCreatureSp();
+  registerCharacterNpcRole();
   registerCastingSpMigration();
   registerConsumableSettings();
   registerTorches();
@@ -112,6 +114,7 @@ Hooks.on("renderChatMessageHTML", renderRollSummary);
 Hooks.on("renderChatMessageHTML", renderPotionProposal);
 
 Hooks.on("renderCombatTracker", renderHOLCombatTracker);
+registerTrackerTokenRefresh();
 
 
 Hooks.on("renderChatMessageHTML", renderAttackCard);

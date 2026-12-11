@@ -116,8 +116,43 @@ try {
     await expect(row(learned)).toBeVisible();
     await filter("All").click();
     await panel.getByRole("searchbox", { name: "Search abilities" }).fill("");
+    const timingGroups = await panel.locator("#results > section").evaluateAll(sections => sections.map(section => ({
+      timing: section.getAttribute("aria-label"),
+      rows: [...section.querySelectorAll("[data-action-row]")].map(row => ({
+        id: row.dataset.actionRow, name: row.querySelector(".action-name .table-link").textContent,
+      })),
+    })));
+    assert.deepEqual(timingGroups.map(group => group.timing), ["Main Action", "Maneuver", "Reaction", "Movement"]);
+    for (const { timing, rows } of timingGroups) {
+      const names = rows.map(({name}) => name);
+      assert.deepEqual(names, [...names].sort((a, b) => a.localeCompare(b, "en")), `${timing} abilities sort by name`);
+    }
+    const ids = timingGroups.flatMap(group => group.rows.map(({id}) => id));
+    assert.equal(new Set(ids).size, ids.length, "Multi-timing cards render exactly once");
+    await expect(panel.getByRole("region", { name: "Main Action", exact: true }).locator('[data-action-row="ability-convert-an-action"] .timing-cell'))
+      .toHaveText("Main Action / Maneuver");
+    await expect(row(spell)).toHaveCount(0);
     await noOverflow("Abilities");
     await capture("abilities");
+
+    const passivePage = await browser.newPage({ viewport: { width: viewportWidth, height: 800 } });
+    try {
+      await passivePage.route((url) => url.pathname.endsWith("/data/example.json"), async (route) => {
+        const response = await route.fetch({ url: new URL("data/party.json", base).href });
+        const party = await response.json();
+        await route.fulfill({ json: party.find(({ id }) => id === "borin-bridgekeeper").draft });
+      });
+      await passivePage.goto(base);
+      await passivePage.getByRole("tab", { name: "Abilities", exact: true }).click();
+      const passive = passivePage.getByRole("region", { name: "Passive", exact: true });
+      const armor = passive.locator('[data-action-row="armor:harness:1"]');
+      const expand = armor.getByRole("button", { name: /^Expand / });
+      await expand.click();
+      await expect(passive.locator('[data-detail-id="armor:harness:1"]')).toBeVisible();
+      await expect(armor.locator('[data-action="favorite"]')).toBeVisible();
+    } finally {
+      await passivePage.close();
+    }
 
     await tab("Spellbooks");
     await panel.getByRole("searchbox", { name: "Search spells" }).fill("Heat Metal");

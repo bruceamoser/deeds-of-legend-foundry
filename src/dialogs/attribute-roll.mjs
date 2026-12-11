@@ -325,33 +325,6 @@ export class SharedRollDialog extends foundry.applications.api.HandlebarsApplica
       if (this.rendered) this.preview();
     }
   }
-  async waitForAbility(messageId) {
-    const deadline = Date.now() + 15000;
-    while (Date.now() < deadline) {
-      const status = game.messages
-        .get(messageId)
-        ?.getFlag("heroes-of-legend", "abilityStatus");
-      if (
-        status &&
-        ["complete", "interrupted", "failed"].includes(status.status)
-      )
-        return status;
-      const settlement = game.combats.contents
-        .map(
-          (combat) =>
-            combat.getFlag("heroes-of-legend", "operationReceipts")?.[
-              messageId
-            ],
-        )
-        .find((receipt) => receipt?.applied);
-      if (settlement && ["complete", "interrupted"].includes(settlement.status))
-        return settlement;
-      await new Promise((resolve) => setTimeout(resolve, 100));
-    }
-    throw new Error(
-      "Ability settlement is still pending. The DA can resume it from Manage automation without rolling.",
-    );
-  }
   static async useAbility(event, target) {
     if (this.activating) return;
     this.readDraft();

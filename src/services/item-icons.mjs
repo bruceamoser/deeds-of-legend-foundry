@@ -1,3 +1,4 @@
+import { effectArtworkUpdate } from "../rules/condition-icons.mjs";
 import { actorArtworkUpdate, itemIconForData } from "../rules/item-icons.mjs";
 import { loadCatalogs } from "./catalog.mjs";
 import { updateOwnedDocument } from "./documents.mjs";
@@ -25,6 +26,18 @@ export async function refreshDefaultActorArtwork(actors) {
 
 export function registerItemIcons() {
   let catalogs;
+  const id="heroes-of-legend", revision=1;
+  game.settings.register(id,"artworkRevision",{scope:"world",config:false,type:Number,default:0});
+  Hooks.on("preCreateActor",(actor)=>{
+    for(const item of actor.items){
+      const img=itemIconForData(item.toObject(),catalogs);
+      if(img && img!==item.img)item.updateSource({img});
+    }
+    for(const effect of actor.effects){
+      const update=effectArtworkUpdate(effect.toObject());
+      if(update)effect.updateSource(update);
+    }
+  });
   Hooks.on("preCreateItem", (document, data) => {
     const img = itemIconForData({ ...document.toObject(), ...data }, catalogs);
     if (img) document.updateSource({ img });
@@ -32,9 +45,7 @@ export function registerItemIcons() {
   Hooks.once("ready", async () => {
     try {
       catalogs = await loadCatalogs();
-      // One elected GM upgrades existing defaults. Without a GM, an owner can
-      // update only their readable world/embedded Items through normal permissions.
-      if (game.users.activeGM && !game.users.activeGM.isSelf) return;
+      if (!game.user.isGM || !game.users.activeGM?.isSelf || game.settings.get(id,"artworkRevision")>=revision) return;
       await refreshDefaultActorArtwork(game.actors);
       const items = new Map();
       const add = item => items.set(item.uuid, item);
@@ -49,6 +60,7 @@ export function registerItemIcons() {
         await refreshDefaultEffectIcons(token.actor);
       }
       await refreshDefaultItemIcons(items.values(), catalogs);
+      if(game.users.activeGM?.isSelf)await game.settings.set(id,"artworkRevision",revision);
     } catch (error) {
       console.warn("heroes-of-legend | Default document artwork could not be refreshed", error);
     }

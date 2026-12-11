@@ -406,7 +406,7 @@ export class CreatureSheet extends CreatureSheetBase {
         "[data-npc-blockable]",
       )?.value;
       await declareNpcMelee(this.actor, {
-        blockable: blockable === "" ? undefined : blockable === "true",
+        blockable: blockable ? blockable === "true" : undefined,
       });
     } catch (e) {
       ui.notifications.error(e.message);

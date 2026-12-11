@@ -6,11 +6,13 @@ const setting = key => game.settings.get(ID, key);
 export function registerAuthority() {
   game.settings.register(ID, "actionRelay", {scope:"world",config:false,type:Object,default:{}});
   Hooks.once("ready", bindActionRelay);
-  Hooks.on("userConnected", () => bindActionRelay());
+  Hooks.on("userConnected", () => bindActionRelay({keepExisting: true}));
   game.socket?.on?.("connect", () => bindActionRelay());
 }
-export async function bindActionRelay() {
+export async function bindActionRelay({keepExisting = false} = {}) {
   if (!game.user.isGM || !game.users.activeGM?.isSelf) return;
+  const relay = setting("actionRelay");
+  if (!game.socket.id || (relay?.userId === game.user.id && relay.clientId && (keepExisting || relay.clientId === game.socket.id))) return;
   await game.settings.set(ID, "actionRelay", { userId: game.user.id, clientId: game.socket.id });
 }
 export async function ensureAuthorityReady({ shared = false, coordinated = false } = {}) {

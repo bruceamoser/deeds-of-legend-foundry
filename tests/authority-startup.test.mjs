@@ -84,3 +84,13 @@ test("missing or former-GM relay gives an actionable shared retry without blocki
   await assert.rejects(p.api.createActionMessage({}, {shared:true}),/GM is still connecting/);
   assert.ok(await p.api.createActionMessage({}));
 });
+test("another connection does not rewrite or steal an established active GM relay",async()=>{
+ const f=await fixture({isGM:true,activeGM:{id:"gm",isSelf:true},socket:"first"});
+ await f.hooks.get("ready")();
+ f.context.game.socket.id="second";
+ await f.hooks.get("userConnected")();
+ assert.equal(f.values.get("actionRelay").clientId,"first");
+ assert.deepEqual(f.writes,["actionRelay"]);
+ await f.api.bindActionRelay();
+ assert.equal(f.values.get("actionRelay").clientId,"second");
+});

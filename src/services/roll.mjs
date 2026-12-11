@@ -187,7 +187,7 @@ export function renderRollSummary(message, element) {
   const attributeName = game.i18n.localize(`HOL.Attributes.${result.resolvedAttributeKey ?? result.attributeKey}`);
   const incoming = game.messages?.get?.(result.attackMessageId)?.getFlag("heroes-of-legend", "attackCard");
   heading.textContent = result.mode === "defense" ? `Defend${incoming?.title ? ` · ${incoming.title}` : ""}` : result.equipment?.name ?? result.ability?.name ?? "Attribute check";
-  identity.append(heading);
+  identity.append(actorName, heading);
   const actor = typeof fromUuidSync === "function" && result.actorUuid
     ? fromUuidSync(result.actorUuid)
     : game.actors?.get?.(message.speaker?.actor);
@@ -252,7 +252,7 @@ export function renderRollSummary(message, element) {
       : resolvedAttackEffects(damageText,{damageType:result.damageType}));
   if (result.attackOutcome) {
     const outcome = document.createElement("p"); outcome.className = "hol-chat-effect";
-    outcome.textContent = result.attackOutcome.text ?? `${result.attackOutcome.damage} ${result.attackOutcome.type} damage`;
+    outcome.textContent = `${message.speaker?.alias ?? "Defender"} receives: ${result.attackOutcome.text ?? (result.attackOutcome.damage + " " + result.attackOutcome.type + " damage")}`;
     summary.append(outcome);
   }
   if (effects && result.ability) {
@@ -300,6 +300,12 @@ export function renderRollSummary(message, element) {
       if (button.disabled) return;
       button.disabled = true;
       try {
+        if(result.mode==="defense" && result.attackMessageId){
+          const tokens=globalThis.canvas?.tokens?.controlled??[];
+          if(!tokens.length || tokens.some(t=>t.actor?.uuid!==result.actorUuid)){
+            throw new Error("Select the defending token for "+(message.speaker?.alias??"this roll")+" before applying its result.");
+          }
+        }
         const {applySelectedDamage} = await import("./explicit-damage.mjs");
         const applied = await applySelectedDamage(effects.components,{conditions:effects.conditions,sourceMessageId:message.id,label:heading.textContent});
         showApplied(applied.applied);

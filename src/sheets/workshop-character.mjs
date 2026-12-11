@@ -1,3 +1,4 @@
+import {gmCharacterNpc,printedDefenseKey,postNpcSpell} from "../services/character-npc-attacks.mjs";
 import {signatureProse} from '../rules/forge-signatures.mjs';
 import {SharedRollDialog} from '../dialogs/attribute-roll.mjs';
 import {prepareNativeActionCost,activateOwnedAbility,activateDefenseBenefit} from '../services/abilities.mjs';
@@ -290,6 +291,11 @@ export class WorkshopCharacterSheet extends HandlebarsApplicationMixin(foundry.a
           }
           if(event.action==='edit-hero-name') {await this.editWorkshopName(event.state);return true;}
           return false;
+        },
+        usesNpcSpellDefense:record=>gmCharacterNpc(this.actor) && Boolean(printedDefenseKey(record?.defenseAttribute)),
+        postNpcSpell:async record=>{
+          this.assertOwner();
+          return postNpcSpell(this.actor,ownedWorkshopAbility(this.actor,record.id),record);
         },
         postUse:async id=>{
           this.assertOwner();
