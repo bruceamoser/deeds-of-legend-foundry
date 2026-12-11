@@ -1,7 +1,8 @@
+import { attackTokenSnapshot } from "../services/defender-selection.mjs";
 import {gmCharacterNpc,printedDefenseKey,postNpcSpell} from "../services/character-npc-attacks.mjs";
 import {signatureProse} from '../rules/forge-signatures.mjs';
 import {SharedRollDialog} from '../dialogs/attribute-roll.mjs';
-import {prepareNativeActionCost,activateOwnedAbility,activateDefenseBenefit} from '../services/abilities.mjs';
+import {prepareNativeCast,activateOwnedAbility,activateDefenseBenefit} from '../services/abilities.mjs';
 import {postAbilityReference} from '../services/reference-play.mjs';
 import {openPotionPreparation} from '../applications/potions.mjs';
 import {HEALING_POTION_IDS} from '../rules/potions.mjs';
@@ -25,6 +26,7 @@ import { ATTRIBUTES } from '../rules/character.mjs';
 import { forgeSpellCastingAttribute, isForgeSpell } from '../rules/forge-casting.mjs';
 import { inventoryCheck } from '../rules/inventory.mjs';
 import { classifyRoll } from '../rules/roll.mjs';
+import { targetVisibleToRequester } from "../rules/player-attacks.mjs";
 import { resolvedAttackEffects,spellAttackOutcomes } from '../rules/attack-outcomes.mjs';
 import { workshopRollOutcome } from '../rules/workshop-outcomes.mjs';
 import { MAX_CHARACTER_BYTES, PORTABLE_FORMAT, writePortableCharacter } from '../rules/portable-character.mjs';
@@ -182,8 +184,7 @@ export class WorkshopCharacterSheet extends HandlebarsApplicationMixin(foundry.a
             return true;
           }
           if(event.action==='sustain-spell') {
-            this.assertOwner();await this.controller.flush();
-            await prepareNativeActionCost(this.actor,'ability-sustain-spell',foundry.utils.randomID(),'sustain');
+            this.assertOwner();
             return false;
           }
           if(event.action==='evade') {
@@ -199,8 +200,9 @@ export class WorkshopCharacterSheet extends HandlebarsApplicationMixin(foundry.a
             this.assertOwner();
             const item=this.actor.items.find(item=>item.type==='ability'&&item.getFlag(ID,'catalogId')===event.id&&item.getFlag(ID,'grantKind')==='nativeWorkshop');
             if(item) {
+              const targeting = gmCharacterNpc(this.actor) ? attackTokenSnapshot(this.actor) : null;
               await this.controller.flush();
-              if(await activateOwnedAbility(item,{weaponAttackOnly:true}))return true;
+              if(await activateOwnedAbility(item,{weaponAttackOnly:true,targeting}))return true;
             }
           }
           if(event.action==='inline-action' && event.dataset.useAbility==='true' && ['ability-defend','ability-shield-block'].includes(event.id)) {
@@ -293,9 +295,21 @@ export class WorkshopCharacterSheet extends HandlebarsApplicationMixin(foundry.a
           return false;
         },
         usesNpcSpellDefense:record=>gmCharacterNpc(this.actor) && Boolean(printedDefenseKey(record?.defenseAttribute)),
-        postNpcSpell:async record=>{
+        captureAttackTargets:()=>attackTokenSnapshot(this.actor),
+        captureSpellRollTarget:record=>{
+          if (!spellAttackOutcomes(record)) return null;
+          const {attackerTokenUuid, declaredDefenders} = attackTokenSnapshot(this.actor);
+          if (declaredDefenders.length !== 1) return {actorTokenUuid:attackerTokenUuid};
+          const [target] = declaredDefenders;
+          const token = fromUuidSync(target.tokenUuid);
+          if (token?.documentName !== "Token" || !["character", "creature"].includes(token.actor?.type) ||
+              token.actor.uuid !== target.actorUuid || !targetVisibleToRequester(token, game.user))
+            throw new Error("The selected spell target is unavailable.");
+          return {actorTokenUuid:attackerTokenUuid, targetTokenUuid:target.tokenUuid, targetActorUuid:target.actorUuid};
+        },
+        postNpcSpell:async (record,targeting)=>{
           this.assertOwner();
-          return postNpcSpell(this.actor,ownedWorkshopAbility(this.actor,record.id),record);
+          return postNpcSpell(this.actor,ownedWorkshopAbility(this.actor,record.id),record,targeting);
         },
         postUse:async id=>{
           this.assertOwner();
@@ -484,7 +498,7 @@ export class WorkshopCharacterSheet extends HandlebarsApplicationMixin(foundry.a
     const operation={id:foundry.utils.randomID(),status:'prepared',kind};
     try {
       await this.controller?.flush();
-      if(kind==='cast'&&id)await prepareNativeActionCost(this.actor,id,operation.id,'cast');
+      if(kind==='cast'&&id)await prepareNativeCast(this.actor,id,operation.id);
       else await claimNativeWorkshopOperation(this.actor,operation);
       this.preparedRollId=operation.id;
       if(!willRoll) this.pendingRollSave=operation.id;
@@ -546,7 +560,7 @@ export class WorkshopCharacterSheet extends HandlebarsApplicationMixin(foundry.a
       if(kind==='death') {result.tier=result.total<=8 ? 'weak' : result.total<=14 ? 'standard' : 'strong';result.natural='none';}
       const outcomes=spellAttackOutcomes(request.activeRoll?.cast||request.activeRoll?.finishRitual?record:null);
       if(outcomes) {
-        rollSnapshot={mode:'attack',actorUuid:this.actor.uuid,ability:{name:record.name,effect:record.effect,outcomes},
+        rollSnapshot={mode:'attack',actorUuid:this.actor.uuid,...request.targeting,ability:{name:record.name,effect:record.effect,outcomes},
           resolvedEffects:resolvedAttackEffects(outcomes[result.tier]),attributeKey:request.attributeKey,
           attribute,net,count,boons:Math.max(0,net),banes:Math.max(0,-net),dice,retained,...result};
       } else {
@@ -559,7 +573,8 @@ export class WorkshopCharacterSheet extends HandlebarsApplicationMixin(foundry.a
       }
     }
     const flags=rollSnapshot?{roll:rollSnapshot}:{nativeWorkshopRoll:{kind,actorUuid:this.actor.uuid}};
-    await roll.toMessage({speaker:ChatMessage.getSpeaker({actor:this.actor}),...(content?{content}:{}),flags:{[ID]:flags}},{messageMode});
+    const speakerToken = rollSnapshot?.actorTokenUuid ? fromUuidSync(rollSnapshot.actorTokenUuid) : null;
+    await roll.toMessage({speaker:ChatMessage.getSpeaker({actor:this.actor, ...(speakerToken?.actor?.uuid === this.actor.uuid ? {token:speakerToken} : {})}),...(content?{content}:{}),flags:{[ID]:flags}},{messageMode});
     if(kind==='death') this.resolvedImmediateDeathRoll=pendingDeathRoll;
     if(kind==='death' || kind==='supply') this.pendingRollSave=operationId;
     else {

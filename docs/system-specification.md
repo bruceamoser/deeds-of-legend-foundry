@@ -35,7 +35,7 @@ Initially support V14 only. No migration from Neon Relic, legacy HOL or V13 worl
 | Embedded Items and compendiums | Abilities, signatures, origins, gear, recipes, wounds and searchable reference content. | Drag/drop respects acquisition rules; preview and source links remain available. |
 | ApplicationV2, dialogs, detached windows | Character/DA/creature sheets, builder, browsers, reaction and outcome choices. | Native DOM handling, accessibility and pop-out behavior; no sheet-only rules calculations. |
 | Native dice and ChatMessages | Transparent retained dice, outcomes, declarations, defense requests and audit history. | Whisper/blind modes honored; reload does not create fresh rolls or reapply effects. |
-| Combat, Combatants and tracker | Alternating sides, side selection, action budgets, reactions, anchored timers. | No initiative-card or descending-initiative substitute. |
+| Combat, Combatants and tracker | Opening side, alternating sides, combatant turns and effect durations. | No initiative-card or descending-initiative substitute. |
 | ActiveEffects and statuses | Typed contributions, exact expiry, icons and duration labels. | Highest-value rules and temporary/starred contributions are preserved. |
 | Grid, movement and walls | Range, terrain, occupied spaces, jump limits, forced movement and collision sequences. | Waypoint-aware validation and interruption; no wall crossing or extra distance from placement. |
 | Regions, terrain and scene levels | Ability areas, hazards, difficult ground, lasting zones and vertical scene context. | Exact HOL affected-square semantics; levels constrain visibility and eligibility. Cross-level rules need the decision gate below. |
@@ -79,11 +79,9 @@ flowchart LR
 
 ## 5. Action resolution and authority
 
-The common pipeline is: **declare → validate → reserve action → resolve interruptions → revalidate → pay remaining costs → roll or resolve no-roll → choose required outcomes → apply → record → expire/check follow-on effects**.
+Players and the DA adjudicate action timing. A player can use an owned action when another combatant has the turn and can repeat it. Main actions, maneuvers and reactions retain their printed categories. The tracker records who takes a turn and when a timed effect starts or expires.
 
-Targets, damage-type choices and opportunity triggers are fixed before rolling. Additional HP or item costs are paid only if a committed action continues after an interruption. A canceled-before-commit dialog costs nothing; a committed action permanently stopped by an opportunity records its action but not an unspent potion or HP cost. Explicit card exceptions override the general sequence.
-
-Tracked Main/Maneuver/Reaction availability, selected-turn timing and ordinary condition applicability are guidance for deliberate play, not another approval gate (#140). Spend an available counter once and clamp empty counters at zero; record the unavailable tracked cost. An unfunded conversion grants no destination resource. Reuse active defense benefits without another charge. Printed HP/Item resources, exact identities, actual write permissions and uncertain partial-write protections remain strict. Owners may arrange equipment during an encounter; creation/acquisition eligibility remains strict.
+An attack records the acting token and its intended target. A cast checks the spell’s printed SP cost. A ranged weapon checks its assigned ammunition and, when ammunition tracking is enabled, rolls its supply die. Canceling before submission spends nothing. Keep resource payments and damage application safe to retry.
 
 For maximum automation, an authorized owned action applies permitted outcomes automatically. When an outcome changes an unowned target, a designated active GM service validates and applies it. Human approval is required only for a genuine ruling or an explicit world policy, not for every ordinary point of damage.
 

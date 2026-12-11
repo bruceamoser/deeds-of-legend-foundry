@@ -66,3 +66,13 @@ test("payment consumes only chosen benefits, permits low-SP discounted casting a
   assert.equal(rested.soulWellspringUsed,false);
   assert.equal(rested.mindPalaceUsed,false);
 });
+
+test("spell payment checks SP independently of the caster’s health state", () => {
+  const spell = { sp: 1, action: "Main Action" };
+  const play = { hp: 0, sp: 1, dying: true, failedDeathRolls: 3 };
+  const paid = forgeCastPayment(play, limits, state, spell);
+  assert.equal(paid.sp, 0);
+  assert.equal(paid.hp, 0);
+  assert.equal(paid.failedDeathRolls, 3);
+  assert.throws(() => forgeCastPayment(paid, limits, state, spell), /more SP/);
+});

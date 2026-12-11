@@ -62,8 +62,6 @@ registerNativeGameplayHandler("rest", async (actor, draft, context) => {
   const nightlyCleanup = {};
   if (draft.kind === "nights-rest" && storedPlay) {
     const path = `flags.${ID}.nativeWorkshop.portable.draft.play`;
-    if (storedPlay.mainSpent) nightlyCleanup[`${path}.mainSpent`] = false;
-    if (storedPlay.maneuverSpent) nightlyCleanup[`${path}.maneuverSpent`] = false;
     if (storedPlay.sustain) nightlyCleanup[`${path}.-=sustain`] = null;
   }
   await context.write({

@@ -1,6 +1,6 @@
 {
   "name": "heroes-of-legend-foundry",
-  "version": "3.12.1",
+  "version": "3.12.2",
   "private": true,
   "type": "module",
   "engines": {
@@ -35,7 +35,9 @@
     "validate:inventory": "node scripts/import-inventory.mjs --check",
     "test:combat": "node scripts/check-tracker-sync.mjs",
     "test:conditions": "node scripts/check-conditions.mjs",
-    "test:budgets": "node scripts/check-budgets.mjs",
+    "test:native-roll-rules": "node scripts/check-native-roll-rules.mjs",
+    "test:multiplayer-combat": "node scripts/check-multiplayer-combat.mjs",
+    "test:companion-targets": "node scripts/check-companion-targets.mjs",
     "test:defend-maneuver": "node scripts/check-defend-maneuver.mjs",
     "test:shield-block": "node scripts/check-shield-block.mjs",
     "test:high-guard": "node scripts/check-high-guard.mjs",

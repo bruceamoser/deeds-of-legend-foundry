@@ -3,7 +3,6 @@ import test from "node:test";
 import {
   activeForgeSustain,
   beginForgeSustain,
-  convertForgeManeuver,
   endForgeSustain,
   maintainForgeSustain,
   nextForgeTurn,
@@ -13,22 +12,17 @@ import {
 const fog = { id: "spell:air:3", duration: "Sustained, up to 1 minute" };
 const bead = { id: "spell:flame:a2", duration: "Sustained, up to 3 rounds" };
 
-test("Sustain Spell uses one Maneuver without SP starting the turn after casting", () => {
+test("repeating Sustain Spell records upkeep once and never extends the printed duration", () => {
   let hero = beginForgeSustain({ sp: 0 }, fog);
-  assert.throws(() => maintainForgeSustain(hero, fog), /next turn/);
+  assert.equal(maintainForgeSustain(hero, fog), hero);
   hero = nextForgeTurn(hero, fog);
   assert.ok(activeForgeSustain(hero, fog));
-  assert.throws(() => maintainForgeSustain({ ...hero, maneuverSpent: true }, fog), /already been spent/);
-  hero = convertForgeManeuver({ ...hero, maneuverSpent: true });
-  assert.throws(() => convertForgeManeuver(hero), /available Main Action/);
   hero = maintainForgeSustain(hero, fog);
   assert.equal(hero.sp, 0);
-  assert.equal(hero.mainSpent, true);
-  assert.equal(hero.maneuverSpent, true);
-  assert.throws(() => maintainForgeSustain(hero, fog), /already sustained/);
+  assert.equal(Object.hasOwn(hero, "mainSpent"), false);
+  assert.equal(Object.hasOwn(hero, "maneuverSpent"), false);
+  assert.equal(maintainForgeSustain(hero, fog), hero);
   hero = nextForgeTurn(hero, fog);
-  assert.equal(hero.mainSpent, false);
-  assert.equal(hero.maneuverSpent, false);
   assert.ok(activeForgeSustain(hero, fog));
   hero = nextForgeTurn(hero, fog);
   assert.equal(hero.sustain, undefined);

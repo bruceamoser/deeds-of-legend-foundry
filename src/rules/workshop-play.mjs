@@ -94,11 +94,6 @@ export function normalizeWorkshopPlay(
       result[key] = value[key];
     }
     if (catalogs.forge.playtest || catalogs.forge.rulesRevision === 299) {
-      for (const key of ["maneuverSpent", "mainSpent"]) {
-        if (value[key] === undefined) continue;
-        if (typeof value[key] !== "boolean") fail();
-        result[key] = value[key];
-      }
       if (value.sustain !== undefined) {
         if (!object(value.sustain)) fail();
         const { spellId, castTurn, maintainedTurn } = value.sustain;

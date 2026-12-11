@@ -14,7 +14,7 @@ test("table turn selection tracks acted participants and starts the next round a
 });
 test("earlier encounter snapshots retain round participation while shedding side/action restrictions",()=>{
  const old={...startTurnSelection(roster),schemaVersion:1,acted:["hero"],nextSide:"opposition",startingSide:"opposition",budgets:{hero:{remaining:{main:0}}},opening:{total:3}};
- const state=selectTurn(old,"other");assert.equal(state.current,"other");assert.deepEqual(state.acted,["hero"]);for(const key of ["budgets","nextSide","startingSide","opening"])assert.equal(state[key],undefined);
+ const state=selectTurn(old,"other");assert.equal(state.current,"other");assert.deepEqual(state.acted,["hero"]);for(const key of ["nextSide","startingSide","opening"])assert.equal(state[key],undefined);
  assert.equal(old.budgets.hero.remaining.main,0);
 });
 test("Add and Remove level adjust canonical DP only, permit debt, preserve learned choices/resources",()=>{

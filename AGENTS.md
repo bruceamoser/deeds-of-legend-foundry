@@ -51,6 +51,10 @@ outside the repository; never include them in prompts, logs or Git.
 
 Use Node 24 (see `.node-version`), `npm ci`, `npx playwright install --with-deps chromium`, then `npm run check` (the card DOM regression uses Chromium). Run `npm run test:runtime` only against an isolated local Foundry development world with `HOL_TEST_URL` set explicitly. See `docs/development.md` for setup and the limits of current runtime evidence. Never use live campaign data for automated testing.
 
+## Actions at the table
+
+Players and the DA adjudicate action timing and how many actions anyone can take. An owned action can be used outside its actor’s turn or repeated. Keep the printed action category on the sheet. Track resources such as SP and ammunition, and use the tracker for turn order and timed effects. Do not add action counters, timing-based buttons or DA approvals for actions.
+
 ## Beta world data
 
 Bruce uses these builds for playtesting and accepts recreating stale beta content. Apply current defaults when creating or importing documents. Leave historical beta data alone unless Bruce asks for a specific repair. Keep login and reconnect hooks focused on the current session.
@@ -80,8 +84,7 @@ inspect rendered captures and exercise the complete workflow, including validati
 save, returned sheet and reload. Preserve native document permissions and standard
 portrait editing. Report a demonstrated platform limitation before accepting a
 reduced feature. Never substitute a generic native chooser for a specified workflow.
-Defense selects the player's assigned Actor or the GM's selected token Actor; missing
-or ambiguous selection gives an actionable message, without a defender dropdown.
+A declared attack identifies its defending token. For multiple declared targets, the user can select the intended eligible token. For an untargeted attack, use the player's controlled owned token or assigned Actor, or the DA's single selected defending token.
 Release evidence must distinguish individual proven scenarios from untested surfaces.
 Foundry's root font size and global label/input/table rules differ from the web
 app. Port typography with explicit scoped sizes (web `rem` values use a 14px root),

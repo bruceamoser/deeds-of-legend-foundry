@@ -269,13 +269,13 @@ try {
   fixture.creatureAttack = await gm.evaluate(({ f, actionId }) => {
     const message = game.messages.find(message => message.getFlag("heroes-of-legend", "creatureAction")?.actorUuid === `Actor.${f.actors[2]}` && message.getFlag("heroes-of-legend", "creatureAction")?.actionId === actionId);
     const card = message.getFlag("heroes-of-legend", "attackCard");
-    if (JSON.stringify([...card.suggestedDefenderTokenUuids].sort()) !== JSON.stringify(f.tokens.slice(0, 2).map(token => token.uuid).sort())) throw new Error("Native target suggestions changed.");
+    if (JSON.stringify(card.declaredDefenders.map(target => target.tokenUuid).sort()) !== JSON.stringify(f.tokens.slice(0, 2).map(token => token.uuid).sort())) throw new Error("Native declared targets changed.");
     return message.id;
   }, { f: fixture, actionId });
   await gm.evaluate(async f => game.users.get(f.users[0].id).update({character:f.actors[1]}), fixture);
   await owner.waitForFunction(f=>game.user.character?.id===f.actors[1],fixture);
   for (let attempt = 0; attempt < 2; attempt++) {
-    // The player defends as their assigned hero, independently of attack suggestions.
+    // The assigned hero remains an eligible target when the player owns no other declared defender.
     await owner.bringToFront();
     await owner.evaluate(() => { ui.sidebar.expand(); ui.sidebar.changeTab("chat", "primary"); });
     await owner.locator(`#chat [data-message-id="${fixture.creatureAttack}"] .hol-defend-button`).click();

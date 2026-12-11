@@ -21,10 +21,7 @@ import {
 import { registerDefenseResponses } from "./services/defense-responses.mjs";
 import { registerCreatureSp } from "./services/npc-attacks.mjs";
 import { registerItemShortcuts, SHORTCUT_API } from "./services/shortcuts.mjs";
-import {
-  registerPlayerBasicMeleeRequests,
-  renderPlayerBasicMeleeCard,
-} from "./services/player-attacks.mjs";
+import { renderPlayerBasicMeleeCard } from "./services/player-attacks.mjs";
 import { renderAttackCard } from "./dialogs/defender-choice.mjs";
 import { CreatureData } from "./models/creature.mjs";
 import { CreatureSheet } from "./sheets/creature.mjs";

@@ -352,9 +352,6 @@ function plannerInputs({
 export async function previewPotionUse({
   sourceItemUuid,
   bottleItemUuid = null,
-  combatUuid = null,
-  giverParticipantId = null,
-  recipientParticipantId = null,
   continuesAfterInterruption = true,
   recipientTokenUuid = null,
 } = {}) {
@@ -363,16 +360,10 @@ export async function previewPotionUse({
   recognizedPotionSource(sourceItem);
   if (actor.type !== "character")
     throw new Error("Only a character can give or use an ordinary potion.");
-  const { combat, combatant: trackedGiver, encounter } = potionCombatContext(sourceItem),
-    free = combat ? null : await freePlayParticipants(actor, recipientTokenUuid),
-    giverCombatant = combat ? trackedGiver : free.giver,
-    participantId = giverCombatant.id,
-    recipientId = combat ? (recipientParticipantId ?? participantId) : free.recipient.id,
-    recipientCombatant = combat ? combat.combatants.get(recipientId) : free.recipient,
-    giverBudget = encounter?.budgets?.[participantId] ?? null,
-    recipientBudget = encounter?.budgets?.[recipientId] ?? null;
-  if (combat && (combat.active === false || !giverBudget || !recipientCombatant || !recipientBudget))
-    throw new Error("Both potion participants need active encounter budgets.");
+  const { giver: giverCombatant, recipient: recipientCombatant } =
+    await freePlayParticipants(actor, recipientTokenUuid);
+  const participantId = giverCombatant.id,
+    recipientId = recipientCombatant.id;
   const recipientActor = assertWorldActor(
       recipientCombatant.actor,
       "Potion recipient",
@@ -383,7 +374,7 @@ export async function previewPotionUse({
       relation === "self" ? clone(giverBasis) : actorPotionBasis(recipientActor);
   if (relation === "self" && recipientCombatant.id !== giverCombatant.id)
     throw new Error(
-      "Self use must use the giver's own combatant and action budget.",
+      "Self use must target the potion giver.",
     );
   let bottle = null,
     sourceError = null;
@@ -415,8 +406,6 @@ export async function previewPotionUse({
         giverBasis.handCapacity,
       ),
       healing = healingForBasis(potion, recipientBasis),
-      reactionRequired =
-        Boolean(combat) && relation === "other" && recipientBasis.hp > 0,
       previewPlan =
         (bottle.system.inventoryDie === potion.supplyDie || !tracksConsumable(bottle))
           ? planHealingPotion({
@@ -425,23 +414,21 @@ export async function previewPotionUse({
               inventoryDie: bottle.system.inventoryDie,
               trackSupply:tracksConsumable(bottle),
               ...plannerInputs({
-                encounter: Boolean(combat),
-                ownTurn: !combat || encounter.current === participantId,
+                encounter: false,
                 operationId: "potion_preview",
                 giverBasis,
                 recipientBasis,
-                turn: giverBudget,
-                recipientTurn: recipientBudget,
+                turn: null,
+                recipientTurn: null,
                 relation,
                 capable: Boolean(continuesAfterInterruption),
               }),
             })
           : null;
     return {
-      combatUuid: combat?.uuid ?? actor.uuid,
-      outsideCombat: !combat,
+      combatUuid: actor.uuid,
+      outsideCombat: true,
       geometry: relation === "self" ? {known:true,adjacent:true,distance:0} : nativeCombatantAdjacency(giverCombatant, recipientCombatant),
-      combatName: combat?.name ?? "Outside encounter",
       giverParticipantId: participantId,
       giverActorUuid: actor.uuid,
       giverActorName: actor.name,
@@ -458,12 +445,7 @@ export async function previewPotionUse({
       trackingSupply:tracksConsumable(bottle),
       baseHealing: potion.healing,
       healing,
-      reactionRequired,
-      reactionAvailable:
-        !reactionRequired || recipientBudget?.remaining.reaction > 0,
-      maneuverRemaining: giverBudget?.remaining.maneuver ?? null,
       freeHands: layout.free,
-      giverOwnTurn: !combat || encounter.current === participantId,
       conditions: giverBasis.conditions,
       planStatus: previewPlan?.status ?? "unavailable",
       canDeclare: Boolean(previewPlan),
@@ -484,10 +466,9 @@ export async function previewPotionUse({
       }
     }
     return {
-      combatUuid: combat?.uuid ?? actor.uuid,
-      outsideCombat: !combat,
+      combatUuid: actor.uuid,
+      outsideCombat: true,
       geometry: relation === "self" ? {known:true,adjacent:true,distance:0} : nativeCombatantAdjacency(giverCombatant, recipientCombatant),
-      combatName: combat?.name ?? "Outside encounter",
       giverParticipantId: participantId,
       giverActorUuid: actor.uuid,
       giverActorName: actor.name,
@@ -503,12 +484,6 @@ export async function previewPotionUse({
       maximumSupplyDie: potion?.supplyDie ?? null,
       baseHealing: potion?.healing ?? 0,
       healing: potion ? healingForBasis(potion, recipientBasis) : null,
-      reactionRequired: Boolean(combat) && relation === "other" && recipientBasis.hp > 0,
-      reactionAvailable:
-        relation !== "other" ||
-        recipientBasis.hp === 0 ||
-        recipientBudget?.remaining.reaction > 0,
-      maneuverRemaining: giverBudget?.remaining.maneuver ?? null,
       freeHands: (() => {
         try {
           return handLayout(giverBasis.items, giverBasis.handCapacity).free;
@@ -516,7 +491,6 @@ export async function previewPotionUse({
           return 0;
         }
       })(),
-      giverOwnTurn: !combat || encounter.current === participantId,
       conditions: giverBasis.conditions,
       planStatus: "unavailable",
       canDeclare: false,
@@ -903,9 +877,10 @@ function operationObject({
 
 async function createOperation(message, request) {
   validateRequestShapes(request);
+  if (request.outsideCombat !== true)
+    throw new Error("Prepare the potion again from the character sheet.");
   const combat = await fromUuid(request.combatUuid);
-  if (combat?.documentName !== (request.outsideCombat ? "Actor" : "Combat") ||
-      (request.outsideCombat && combat.uuid !== request.giverActorUuid))
+  if (combat?.documentName !== "Actor" || combat.uuid !== request.giverActorUuid)
     throw new Error("The potion operation host is unavailable.");
   const existingForProposal = request.proposalId
     ? Object.values(combat.getFlag(ID, "potionOperations") ?? {}).find(
@@ -922,11 +897,9 @@ async function createOperation(message, request) {
     combat.getFlag(ID, "pendingTurnPhase")
   )
     throw new Error("Resolve the pending encounter operation first.");
-  const state = combat.getFlag(ID, "encounter"),
-    free = request.outsideCombat ? await freePlayParticipants(combat, request.recipientTokenUuid) : null,
-    giverCombatant = free?.giver ?? combat.combatants.get(request.giverParticipantId),
-    recipientCombatant = free?.recipient ?? combat.combatants.get(request.recipientParticipantId),
-    giver = await fromUuid(request.giverActorUuid),
+  const { giver: giverCombatant, recipient: recipientCombatant } =
+    await freePlayParticipants(combat, request.recipientTokenUuid);
+  const giver = await fromUuid(request.giverActorUuid),
     recipient = await fromUuid(request.recipientActorUuid),
     sourceItem = await fromUuid(request.sourceItemUuid),
     bottle = await fromUuid(request.bottleItemUuid);
@@ -950,8 +923,6 @@ async function createOperation(message, request) {
     recipientCombatant?.actor?.uuid !== recipient.uuid ||
     sourceItem?.actor?.uuid !== giver.uuid ||
     bottle?.actor?.uuid !== giver.uuid ||
-    (!request.outsideCombat && (combat.active === false ||
-    request.revision !== state.revision)) ||
     (request.recipientTokenUuid &&
       recipientCombatant.token?.uuid !== request.recipientTokenUuid)
   )
@@ -960,10 +931,6 @@ async function createOperation(message, request) {
     throw new Error(
       "The potion request lacks the giver's authorization or the recipient's attributed consent.",
     );
-  const giverBudget = state?.budgets?.[giverCombatant.id] ?? null,
-    recipientBudget = state?.budgets?.[recipientCombatant.id] ?? null;
-  if (!request.outsideCombat && (!giverBudget || !recipientBudget))
-    throw new Error("Both potion participants need active encounter budgets.");
   const giverBasis = actorPotionBasis(giver),
     recipientBasis =
       giver.uuid === recipient.uuid
@@ -975,7 +942,7 @@ async function createOperation(message, request) {
     throw new Error("The potion target relation changed.");
   if (relation === "self" && recipientCombatant.id !== giverCombatant.id)
     throw new Error(
-      "Self use must use the giver's own combatant and action budget.",
+      "Self use must target the potion giver.",
     );
   const expected = potionExpectation(giverBasis, recipientBasis, bottle);
   if (!same(expected, request.expected))
@@ -1000,13 +967,12 @@ async function createOperation(message, request) {
       inventoryDie: bottle.system.inventoryDie,
       trackSupply:tracksConsumable(bottle),
       ...plannerInputs({
-        encounter: !request.outsideCombat,
-        ownTurn: request.outsideCombat || state.current === giverCombatant.id,
+        encounter: false,
         operationId: message.id,
         giverBasis,
         recipientBasis,
-        turn: giverBudget,
-        recipientTurn: recipientBudget,
+        turn: null,
+        recipientTurn: null,
         relation,
         adjacent: geometry.adjacent,
         willing: true,
@@ -1028,45 +994,14 @@ async function createOperation(message, request) {
       sourceSnapshots,
       bottleBasis,
       plan,
-      beforeBudgets: {
-        giver: clone(giverBudget),
-        recipient: clone(recipientBudget),
-      },
+      beforeBudgets: { giver: null, recipient: null },
       geometry,
-      encounterRevisionAfter: request.outsideCombat ? 0 : state.revision + 1,
-    }),
-    recipientBudgetAfter = clone(plan.recipientTurn ?? recipientBudget),
-    next = clone(state);
-  if (request.outsideCombat) {
-    await writeAuthorityDocument(combat, {
-      [`flags.${ID}.potionOperations.${message.id}`]: operation,
-      [`flags.${ID}.pendingPotion`]: message.id,
+      encounterRevisionAfter: 0,
     });
-    return { combat, operation };
-  }
-  operation.budgets.after.recipient = recipientBudgetAfter;
-  next.budgets[giverCombatant.id] = clone(plan.giverTurn);
-  next.revision++;
-  next.history.push({
-    kind: "potion",
-    operationId: message.id,
-    giverId: giverCombatant.id,
-    recipientId: recipientCombatant.id,
-    relation,
-    status: operation.status,
-    round: state.round,
-    serial: state.serial,
-  });
-  const changes = {
-    [`flags.${ID}.encounter`]: next,
+  await writeAuthorityDocument(combat, {
     [`flags.${ID}.potionOperations.${message.id}`]: operation,
-    [`flags.${ID}.pendingPotion`]:
-      operation.status === "interrupted" ? null : message.id,
-  };
-  if (operation.status === "interrupted")
-    changes[`flags.${ID}.operationReceipts.${message.id}`] =
-      settlementReceipt(operation, "interrupted");
-  await writeAuthorityDocument(combat, changes);
+    [`flags.${ID}.pendingPotion`]: message.id,
+  });
   return { combat, operation };
 }
 

@@ -1,5 +1,4 @@
 import {expireStaleBenefits} from './benefits.mjs';
-import {initialBudgets,prepareParticipantBudget} from './turn-budget.mjs';
 import {settleSummonExpiry} from "./summon-lifecycle.mjs";
 import {summonState} from "../rules/summon-profile.mjs";
 import {settleTurnConditions,turnEndContent} from "./turn-end-conditions.mjs";
@@ -158,16 +157,11 @@ async function apply(id, combatUuid) {
       const faces = roll.dice[0].results.filter(result => result.active !== false).map(result => result.result);
       next = startEncounter(participants(),faces);
     }
-    next.budgets=initialBudgets(combat,next.roster);
   } else if (request.kind === "choose") {
     if (summonState(actor)?.record) throw new Error("Summons act through their controller's commands. Choose the controller's turn.");
-    if (!combat.combatants.has(request.id)) throw new Error("That participant is no longer in the encounter.");
+    if (!actor) throw new Error("That participant is no longer in the encounter.");
     if (!state) throw new Error("Make the opening roll, or have the DA resolve an ambush first.");
     next = state.startingSide ? chooseParticipant(state, request.id) : selectTurn(state, request.id);
-    const prepared=prepareParticipantBudget(combat,next,request.id,request,message.author);
-    next.budgets={...(next.budgets??{}),[request.id]:prepared.budget};
-    next.speedProfiles={...(next.speedProfiles??{}),[request.id]:prepared.profile};
-    if(prepared.ruling)next.speedRulings={...(next.speedRulings??{}),[request.id]:prepared.ruling};
     next.turnSelection.position=tokenPosition(combat,request.id);
   } else if (request.kind === "cancel") {
     if (!canCancelParticipantTurn(combat, state))
@@ -189,11 +183,7 @@ async function apply(id, combatUuid) {
     next = structuredClone(state);
     const changed = next.roster.find(participant => participant.id === request.id);
     changed.withdrawn = mode === "withdraw";
-    if (!changed.withdrawn) {
-      changed.eligibleRound = next.round + Number(mode === "join-next-round");
-      if (!next.budgets?.[request.id])
-        next.budgets = { ...next.budgets, ...initialBudgets(combat, [changed]) };
-    }
+    if (!changed.withdrawn) changed.eligibleRound = next.round + Number(mode === "join-next-round");
     next = reconcileTurnRoster(next, participants());
     next.revision++;
   }

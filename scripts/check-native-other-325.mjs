@@ -7,6 +7,7 @@ import {chromium} from '@playwright/test';
 import {selectTestUser} from './helpers/login.mjs';
 const url=process.env.HOL_TEST_URL,phase=process.env.HOL_NATIVE_PHASE??'all',output=resolve('test-results/native-other-325',phase);
 const requestedChecks=new Set((process.env.HOL_NATIVE_CHECKS??'').split(',').filter(Boolean));
+const recoveryOnly=requestedChecks.size===1&&requestedChecks.has('current-native-recovery-half-grit');
 const phases={cards:['native-consumable-settings-checkboxes','creature-card','native-creature-immunity-edit-and-burning','npc-card','equipment-owner-edit-reload-observer','native-loot-and-custom-cards','current-spell-card-and-use','individual-signatures-330'],play:['standalone-roll-and-chat','native-assigned-defense-cover-targets','main-native-ranged-ammunition','encounter-ambush-alternation','actual-cross-client-workshop-authority','managed-damage-workshop-race','current-native-recovery-half-grit'],supplies:['concurrent-native-supply-checks','native-torch-token-hour-extinguish-untracked','disabled-native-potion-tracking']};
 if(phase!=='all'&&!phases[phase])throw Error('Choose cards, play, supplies or all phase.');
 if(url!=='http://localhost:30025'||process.env.HOL_TEST_ALLOW_WRITES!=='1'||process.env.HOL_TEST_ISOLATED_WORLD!=='1'||process.env.HOL_NATIVE_RUNTIME_LEASE!=='gameplay')throw Error('Requires explicit gameplay runtime lease and isolated http://localhost:30025 world.');
@@ -20,7 +21,7 @@ const server=createServer(async(req,res)=>{try{const path=resolve(root,'.'+new U
 const browser=await chromium.launch(),pages=[],evidence={checks:[],failures:[],captures:[],errors:[]};let gm,player,observer,rival,fixture;
 const web=await browser.newPage({viewport:{width:1440,height:1050}});web.setDefaultTimeout(15000);web.on('pageerror',error=>evidence.errors.push(`web: ${error.message}`));
 const flush=()=>writeFile(resolve(output,'evidence.json'),JSON.stringify(evidence,null,2));
-async function join(name){const page=await browser.newPage({viewport:{width:1440,height:1050}});pages.push(page);page.setDefaultTimeout(15000);page.on('pageerror',error=>evidence.errors.push(`${name} during ${evidence.currentStage??'setup'}: ${error.stack??error.message}`));page.on('console',message=>{if(message.text().includes('{-=torchItem: null}'))evidence.errors.push(`${name}: obsolete torch flag deletion`);});page.on('dialog',dialog=>dialog.accept());await page.goto(url+'/join');await selectTestUser(page,name);await page.locator('button[name=join]').click();await page.waitForFunction(()=>globalThis.game?.ready,null,{timeout:60000});await page.evaluate(()=>foundry.nue.Tour.activeTour?.exit());return page;}
+async function join(name){const page=await browser.newPage({viewport:{width:1440,height:1050}});if(recoveryOnly)await page.addInitScript(()=>localStorage.setItem('core.maxFPS','10'));pages.push(page);page.setDefaultTimeout(15000);page.on('pageerror',error=>evidence.errors.push(`${name} during ${evidence.currentStage??'setup'}: ${error.stack??error.message}`));page.on('console',message=>{if(message.text().includes('{-=torchItem: null}'))evidence.errors.push(`${name}: obsolete torch flag deletion`);});page.on('dialog',dialog=>dialog.accept());await page.goto(url+'/join');await selectTestUser(page,name);await page.locator('button[name=join]').click();await page.waitForFunction(()=>globalThis.game?.ready,null,{timeout:60000});await page.evaluate(()=>foundry.nue.Tour.activeTour?.exit());return page;}
 async function capture(page,selector,name){await page.evaluate(()=>document.fonts.ready);const target=page.locator(selector).first();await target.waitFor({state:'visible'});await target.screenshot({path:resolve(output,`${name}.png`),animations:'disabled',style:'#notifications{visibility:hidden}'});evidence.captures.push(name);}
 async function compare(name,native,reference,width=700){await native.evaluate(async({width})=>{for(const app of foundry.applications.instances.values())if(app.rendered&&app.options?.classes?.some(name=>['hol-creature','hol-equipment','hol-ability','hol-roll-dialog','hol-recovery'].includes(name)))app.setPosition({width,left:35,top:40,height:850});},{width:width+30});await capture(native,reference.native,`native-${name}`);await web.goto(`http://127.0.0.1:${server.address().port}/${reference.page}`);if(reference.open){await web.locator('#reference[open]').waitFor();await web.locator('#reference [data-close]').click();await web.locator(reference.open).click();}await web.locator(reference.web??'#app').waitFor();await web.waitForFunction(()=>![...document.querySelectorAll('[aria-busy]')].some(element=>element.getAttribute('aria-busy')==='true'));await web.locator(reference.web??'#app').evaluate((element,width)=>{element.style.width=`${width}px`;element.style.maxWidth=`${width}px`;},width);await capture(web,reference.web??'#app',`web-${name}`);}
 async function stage(name,run){if((phase!=='all'&&!phases[phase].includes(name))||(requestedChecks.size&&!requestedChecks.has(name)))return;evidence.currentStage=name;console.info('STAGE',name);try{await run();evidence.checks.push(name);console.info('PASS',name);}catch(error){evidence.failures.push({name,error:error.message});console.info('FAIL',name,error.message);await gm?.screenshot({path:resolve(output,`failure-${name.replaceAll(/[^a-z0-9]/gi,'-')}.png`)}).catch(()=>{});for(const page of [gm,player,observer,rival])if(page)await closeApps(page).catch(()=>{});}await flush();}
@@ -50,7 +51,7 @@ try{
   return f;
  },{spellPortable,paladinPortable});
  evidence.fixture=fixture;await flush();
- player=await join(fixture.ownerName);if(!(requestedChecks.size===1&&requestedChecks.has('native-loot-and-custom-cards'))){observer=await join(fixture.observerName);rival=await join(fixture.rivalName);}
+ player=await join(fixture.ownerName);if(!recoveryOnly&&!(requestedChecks.size===1&&requestedChecks.has('native-loot-and-custom-cards'))){observer=await join(fixture.observerName);rival=await join(fixture.rivalName);}
  for(const page of [gm,player,observer,rival])if(page){await page.waitForFunction(id=>canvas.ready&&canvas.scene?.id===id,fixture.scene,{timeout:60000});await page.evaluate(()=>{ui.sidebar.expand();ui.sidebar.changeTab('chat','primary');});}
  await closeApps(gm);
  await stage('native-consumable-settings-checkboxes',async()=>{await gm.evaluate(async()=>game.settings.sheet.render({force:true}));const input=gm.locator('input[name="heroes-of-legend.trackConsumable-potions"]');await input.waitFor({state:'attached'});const settings=await gm.evaluate(()=>Object.fromEntries(['ammunition','lighting','potions','food','water','crafting','other'].map(type=>[type,game.settings.get('heroes-of-legend',`trackConsumable-${type}`)])));for(const type of Object.keys(settings)){const checkbox=gm.locator(`input[name="heroes-of-legend.trackConsumable-${type}"]`);assert.equal(await checkbox.getAttribute('type'),'checkbox');assert.equal(await checkbox.isChecked(),settings[type]);}const root=await input.evaluate(element=>element.closest('.application')?.id);if(root){await gm.locator(`#${root}`).getByText('Deeds of Legend',{exact:true}).click();await input.waitFor({state:'visible'});}if(root){await capture(gm,`#${root}`,'native-consumable-settings');await gm.locator('input[name="heroes-of-legend.trackConsumable-other"]').scrollIntoViewIfNeeded();await capture(gm,`#${root}`,'native-consumable-settings-lower');}evidence.settings=settings;await gm.evaluate(async()=>game.settings.sheet.close());});
@@ -155,7 +156,86 @@ try{
  });
  await stage('native-torch-token-hour-extinguish-untracked',async()=>{const torch=await gm.evaluate(async f=>{await canvas.tokens.get(f.heroToken).document.update({actorLink:false});const ID='heroes-of-legend',actor=game.actors.get(f.hero),catalogs=await(await import('/systems/heroes-of-legend/services/catalog.mjs')).loadCatalogs(),record=catalogs.inventory.equipment.find(record=>record.id==='item-lighting-bundle');__holOther325.settings??={};__holOther325.settings['trackConsumable-lighting']=game.settings.get(ID,'trackConsumable-lighting');await game.settings.set(ID,'trackConsumable-lighting',true);const source=(await import('/systems/heroes-of-legend/rules/item-construction.mjs')).equipmentItemSource(record,{sourceCommit:catalogs.commit,quantity:1,inventoryDie:20,carried:true});const created=await actor.createEmbeddedDocuments('Item',[source]),item=created.find(item=>item.system.catalogId===record.id),token=canvas.tokens.get(f.heroToken);__holOther325.torch=item.id;return {id:item.id,before:token.document.toObject().light,brightRadius:canvas.scene.grid.distance*3,dimRadius:canvas.scene.grid.distance*10};},fixture);await player.waitForFunction(({f,torch})=>game.actors.get(f.hero).items.has(torch.id),{f:fixture,torch});await player.evaluate(async({f,torch})=>{canvas.tokens.releaseAll();const sheet=game.actors.get(f.hero).sheet;await sheet.render({force:true});await sheet.mountReady;},{f:fixture,torch});await player.locator('.hol-workshop-character [role=tab][data-tab=Inventory]').click();const instance=await player.evaluate(async({f,torch})=>(await import('/systems/heroes-of-legend/rules/native-item-identity.mjs')).nativeWorkshopInventoryId(game.actors.get(f.hero).items.get(torch.id)),{f:fixture,torch});const control=player.locator(`.hol-workshop-character .inventory-table [data-command=torch-toggle][data-instance="${instance}"]`);await control.click();await player.waitForFunction(({f,torch})=>game.actors.get(f.hero).items.get(torch.id).getFlag('heroes-of-legend','torch')?.lit,{f:fixture,torch});const lit=await player.evaluate(f=>{const {bright,dim}=canvas.tokens.get(f.heroToken).document.light;return {bright,dim};},fixture);assert.deepEqual(lit,{bright:Math.max(torch.before.bright,torch.brightRadius),dim:Math.max(torch.before.dim,torch.dimRadius)});await capture(player,'.hol-workshop-character','native-torch-lit-item');await capture(player,'#board','native-torch-token-radius');await gm.evaluate(()=>game.time.advance(3600));await gm.waitForFunction(({f,torch})=>game.actors.get(f.hero).items.get(torch.id).getFlag('heroes-of-legend','torch')?.checkIndex===1,{f:fixture,torch});const afterHour=await gm.evaluate(({f,torch})=>{const item=game.actors.get(f.hero).items.get(torch.id);return {pool:item.system.inventoryDie,index:item.getFlag('heroes-of-legend','torch').checkIndex};},{f:fixture,torch});assert(afterHour.pool<=20&&afterHour.pool>0);await gm.evaluate(()=>game.settings.set('heroes-of-legend','trackConsumable-lighting',false));await gm.evaluate(()=>game.time.advance(3600));const afterOff=await gm.evaluate(({f,torch})=>{const item=game.actors.get(f.hero).items.get(torch.id);return {pool:item.system.inventoryDie,index:item.getFlag('heroes-of-legend','torch').checkIndex};},{f:fixture,torch});assert.deepEqual(afterOff,afterHour);await control.click();await player.waitForFunction(({f,torch})=>!game.actors.get(f.hero).items.get(torch.id).getFlag('heroes-of-legend','torch')?.lit,{f:fixture,torch});assert.deepEqual(await player.evaluate(f=>canvas.tokens.get(f.heroToken).document.toObject().light,fixture),torch.before);assert.equal(await player.evaluate(f=>canvas.tokens.get(f.heroToken).document.getFlag('heroes-of-legend','torchItem'),fixture),undefined);await player.waitForFunction(({f,torch})=>{const message=game.messages.contents.filter(message=>message.getFlag('heroes-of-legend','nativeWorkshopRequest')?.kind==='gameplay'&&message.getFlag('heroes-of-legend','nativeWorkshopRequest')?.payload.kind==='torch-toggle'&&message.getFlag('heroes-of-legend','nativeWorkshopRequest')?.payload.payload.itemId===torch.id&&message.getFlag('heroes-of-legend','nativeWorkshopRequest')?.payload.payload.command==='extinguish').at(-1);return message&&game.actors.get(f.hero).getFlag('heroes-of-legend','nativeWorkshopOperations')?.[message.id]?.status==='complete';},{f:fixture,torch});const afterExtinguish=await player.evaluate(({f,torch})=>{const item=game.actors.get(f.hero).items.get(torch.id);return {pool:item.system.inventoryDie,index:item.getFlag('heroes-of-legend','torch').checkIndex};},{f:fixture,torch});assert.deepEqual(afterExtinguish,afterHour);await capture(player,'.hol-workshop-character','native-torch-extinguished');await closeApps(player);evidence.torch={brightRadius:torch.brightRadius,dimRadius:torch.dimRadius,lit,afterHour,afterOff,afterExtinguish};await gm.evaluate(async()=>game.settings.set('heroes-of-legend','trackConsumable-lighting',__holOther325.settings['trackConsumable-lighting']));});
  await stage('disabled-native-potion-tracking',async()=>{const potion=await gm.evaluate(async f=>{const ID='heroes-of-legend',actor=game.actors.get(f.hero),catalogs=await(await import('/systems/heroes-of-legend/services/catalog.mjs')).loadCatalogs(),record=catalogs.inventory.equipment.find(record=>record.id==='item-lesser-healing-bottle');__holOther325.settings??={};__holOther325.settings['trackConsumable-potions']=game.settings.get(ID,'trackConsumable-potions');await game.settings.set(ID,'trackConsumable-potions',false);const source=(await import('/systems/heroes-of-legend/rules/item-construction.mjs')).equipmentItemSource(record,{sourceCommit:catalogs.commit,quantity:1,inventoryDie:0,carried:true});const created=await actor.createEmbeddedDocuments('Item',[source]);await actor.update({'system.health.value':2});return created.find(item=>item.system.catalogId===record.id).id;},fixture);const request=await player.evaluate(async({f,potion})=>{const actor=game.actors.get(f.hero),source=actor.items.get(potion);return(await(await import('/systems/heroes-of-legend/services/potions.mjs')).requestPotionUse({sourceItemUuid:source.uuid})).message.id;},{f:fixture,potion});await player.waitForFunction(({f,request})=>game.actors.get(f.hero).getFlag('heroes-of-legend','potionReceipts')?.[request]?.supply?.waiver?.trackingDisabled,{f:fixture,request});const result=await player.evaluate(({f,potion,request})=>{const actor=game.actors.get(f.hero);return {hp:actor.system.health.value,pool:actor.items.get(potion).system.inventoryDie,rolls:game.messages.get(request).rolls.length};},{f:fixture,potion,request});assert.equal(result.hp,8);assert.equal(result.pool,0);assert.equal(result.rolls,0);await revealChat(player,request);await capture(player,`#chat [data-message-id="${request}"]`,'native-disabled-potion-chat');evidence.untrackedPotion=result;await gm.evaluate(async()=>game.settings.set('heroes-of-legend','trackConsumable-potions',__holOther325.settings['trackConsumable-potions']));});
- await stage('current-native-recovery-half-grit',async()=>{await gm.evaluate(async f=>{const actor=game.actors.get(f.hero);await actor.update({'system.health.value':0,'flags.heroes-of-legend.forgeVitals':{dying:true,failedDeathRolls:2,successfulDeathRolls:1,gritTrigger:'failure',scars:[],immediateDeathRolls:[]}});},fixture);await player.evaluate(async f=>new (await import('/systems/heroes-of-legend/applications/recovery.mjs')).RecoveryPanel(game.actors.get(f.hero)).render({force:true}),fixture);await compare('recovery',player,{native:'.hol-recovery',page:'recovery.html',web:'.tools-content'});assert.equal(await player.locator('.hol-recovery [data-kind=breath]').count(),0);assert.equal(await player.locator('.hol-recovery [data-action=wounds]').count(),0);await player.locator('.hol-recovery [data-action=operation][data-kind=grit]').click();await player.locator('.hol-recovery [data-action=apply]').click();await player.waitForFunction(f=>game.actors.get(f.hero).system.health.value===f.heroGritHp,fixture);assert.equal(await player.evaluate(f=>game.actors.get(f.hero).system.grit.spent,fixture),1);await closeApps(player);});
+ await stage('current-native-recovery-half-grit',async()=>{
+  const system='heroes-of-legend';
+  async function stageDying(failedDeathRolls,successfulDeathRolls,gritTrigger) {
+   await gm.evaluate(async ({fixture,system,failedDeathRolls,successfulDeathRolls,gritTrigger})=>{
+    await game.actors.get(fixture.hero).update({
+     'system.health.value':0,
+     [`flags.${system}.forgeVitals`]:{dying:true,failedDeathRolls,successfulDeathRolls,gritTrigger,scars:[],immediateDeathRolls:[]},
+    });
+   },{fixture,system,failedDeathRolls,successfulDeathRolls,gritTrigger});
+   await player.waitForFunction(({fixture,system,failedDeathRolls,successfulDeathRolls})=>{
+    const actor=game.actors.get(fixture.hero),vitals=actor.getFlag(system,'forgeVitals');
+    return actor.system.health.value===0 && vitals?.dying &&
+     vitals.failedDeathRolls===failedDeathRolls && vitals.successfulDeathRolls===successfulDeathRolls;
+   },{fixture,system,failedDeathRolls,successfulDeathRolls});
+  }
+  function recoveryState(page) {
+   return page.evaluate(({fixture,system})=>{
+    const actor=game.actors.get(fixture.hero),vitals=actor.getFlag(system,'forgeVitals');
+    return {
+     hp:actor.system.health.value,spent:actor.system.grit.spent,
+     dying:vitals.dying,dead:vitals.dead,failed:vitals.failedDeathRolls,successful:vitals.successfulDeathRolls,
+     gritTrigger:vitals.gritTrigger,
+    };
+   },{fixture,system});
+  }
+  await stageDying(2,1,'failure');
+  await player.evaluate(async f=>new (await import('/systems/heroes-of-legend/applications/recovery.mjs')).RecoveryPanel(game.actors.get(f.hero)).render({force:true}),fixture);
+  await compare('recovery',player,{native:'.hol-recovery',page:'recovery.html',web:'.tools-content'});
+  assert.equal(await player.locator('.hol-recovery [data-kind=breath]').count(),0);
+  assert.equal(await player.locator('.hol-recovery [data-action=wounds]').count(),0);
+  await player.locator('.hol-recovery [data-action=operation][data-kind=grit]').click();
+  await player.locator('.hol-recovery [data-action=apply]').click();
+  await player.waitForFunction(f=>game.actors.get(f.hero).system.health.value===f.heroGritHp,fixture);
+  evidence.gritRecovery=await recoveryState(player);
+  assert.deepEqual(evidence.gritRecovery,{hp:fixture.heroGritHp,spent:1,dying:false,dead:false,failed:0,successful:0,gritTrigger:null});
+  await closeApps(player);
+
+  await stageDying(1,2,null);
+  await player.evaluate(async f=>game.actors.get(f.hero).sheet.render({force:true}),fixture);
+  const sheet=player.locator('.hol-workshop-character');
+  await sheet.getByRole('button',{name:'Death roll',exact:true}).click();
+  const deathDialog=sheet.locator('dialog[open]').filter({has:player.locator('[data-action=roll-sheet]')});
+  await deathDialog.locator('[data-action=roll-sheet]').waitFor();
+  await player.evaluate(()=>{
+   globalThis.__recoveryOriginalDice=CONFIG.Dice.randomUniform;
+   CONFIG.Dice.randomUniform=()=>0.5/6;
+  });
+  try {
+   await deathDialog.locator('[data-action=roll-sheet]').click();
+   await deathDialog.getByText('Stabilized at 0 HP. Both tallies cleared.',{exact:true}).waitFor();
+   await gm.waitForFunction(({fixture,system})=>{
+    const actor=game.actors.get(fixture.hero),vitals=actor.getFlag(system,'forgeVitals');
+    return actor.system.health.value===0 && vitals?.dying===false && vitals.gritTrigger==='stable';
+   },{fixture,system});
+  } finally {
+   await player.evaluate(()=>{
+    CONFIG.Dice.randomUniform=globalThis.__recoveryOriginalDice;
+    delete globalThis.__recoveryOriginalDice;
+   });
+  }
+  evidence.stabilization=await recoveryState(gm);
+  assert.deepEqual(evidence.stabilization,{hp:0,spent:1,dying:false,dead:false,failed:0,successful:0,gritTrigger:'stable'});
+  const roll=await player.evaluate(({fixture,system})=>{
+   const message=game.messages.contents.findLast(message=>{
+    const roll=message.getFlag(system,'nativeWorkshopRoll');
+    return roll?.kind==='death' && roll.actorUuid===game.actors.get(fixture.hero).uuid;
+   });
+   return message?.rolls[0]?.dice[0]?.results.filter(die=>die.active).map(die=>die.result);
+  },{fixture,system});
+  assert.deepEqual(roll,[6,6,6]);
+  await closeApps(player);
+  await player.evaluate(async f=>game.actors.get(f.hero).sheet.render({force:true}),fixture);
+  const hp=sheet.getByRole('spinbutton',{name:'Current HP',exact:true});
+  await hp.fill('+2');
+  await hp.press('Tab');
+  await gm.waitForFunction(f=>game.actors.get(f.hero).system.health.value===2,fixture);
+  evidence.recoveredHp=await recoveryState(gm);
+  assert.deepEqual(evidence.recoveredHp,{...evidence.stabilization,hp:2,gritTrigger:null});
+  await closeApps(player);
+ });
 }catch(error){evidence.failures.push({name:'setup',error:error.message});}
 finally{
  evidence.currentStage='cleanup preparation';

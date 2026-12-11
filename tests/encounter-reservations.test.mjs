@@ -27,7 +27,7 @@ async function loadService(name, context, onWrite) {
   return module.namespace;
 }
 
-test("legacy multi-document attack resolvers do not resume through another unfinished potion", async () => {
+test("legacy attack requests cannot start a new reservation", async () => {
   const flags = {
     pendingPotion: "reservedPotion",
     encounter: { revision: 7, budgets: { giver: { remaining: { main: 1, maneuver: 1, reaction: 1 } } } },
@@ -53,14 +53,14 @@ test("legacy multi-document attack resolvers do not resume through another unfin
     itemUuid: "Actor.giver.Item.melee", actorUuid: "Actor.giver", combatUuid: combat.uuid,
     participantId: "giver", basis: {}, draft: {},
   });
-  await assert.rejects(attack.resolvePlayerBasicMeleeRequest("interleaved"), /pending encounter action/);
+  await assert.rejects(attack.resolvePlayerBasicMeleeRequest("interleaved"), /from the character sheet/);
   setRequest("npcAttackRequest", { combatUuid: combat.uuid });
-  await assert.rejects(npc.resolveNpcAttack("interleaved"), /pending encounter action/);
+  await assert.rejects(npc.resolveNpcAttack("interleaved"), /from the creature sheet/);
   assert.equal(writes, 0);
   assert.equal(JSON.stringify(flags), before);
 });
 
-test("potion admission refuses an existing attack/action or turn-phase reservation without mutation", async () => {
+test("new potion use cannot start a Combat-hosted reservation", async () => {
   const flags = { encounter: { revision: 7 } };
   const combat = { documentName: "Combat", uuid: "Combat.reservation", getFlag: (_namespace, key) => flags[key] };
   const request = {
@@ -82,7 +82,7 @@ test("potion admission refuses an existing attack/action or turn-phase reservati
   for (const key of ["pendingAbility", "pendingTurnPhase"]) {
     flags[key] = "reservedOtherOperation";
     const before = JSON.stringify(flags);
-    await assert.rejects(potions.resolvePotionRequest("potion"), /pending encounter operation/);
+    await assert.rejects(potions.resolvePotionRequest("potion"), /from the character sheet/);
     assert.equal(JSON.stringify(flags), before);
     delete flags[key];
   }

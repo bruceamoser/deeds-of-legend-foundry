@@ -7,7 +7,6 @@ import {
   requestCombat,
 } from "../services/combat.mjs";
 import { eligibleEncounterIds, encounterSideLabel, oppositeEncounterSide } from "../rules/encounter.mjs";
-import { chooseCombatParticipant } from "../dialogs/turn-choice.mjs";
 import { finishCombatParticipant } from "../dialogs/turn-end.mjs";
 
 const ID = "heroes-of-legend";
@@ -49,7 +48,7 @@ function renderRow(combat, row, state, eligible) {
 
   if (!game.user.isGM && !participant.actor?.isOwner) return;
   if (eligible.has(participant.id) && participant.actor) {
-    trackerButton(details, "take-turn", "Take Turn", () => chooseCombatParticipant(combat, participant.id),
+    trackerButton(details, "take-turn", "Take Turn", () => requestCombat(combat, "choose", {id: participant.id}),
       `Take Turn · ${participant.name}`);
   } else if (state?.current === participant.id) {
     trackerButton(details, "finish-turn", "Finish Turn", () => finishCombatParticipant(combat));

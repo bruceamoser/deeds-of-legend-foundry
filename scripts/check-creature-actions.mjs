@@ -80,7 +80,7 @@ try {
     }, { actor: fixture.dragon, actionId: action.id });
     assert.equal(posted.rolls, 0);
     assert.equal(Object.hasOwn(posted.reference, "damage"), false);
-    assert.deepEqual(posted.reference.suggestedDefenderTokenUuids, fixture.tokens);
+    assert.deepEqual(posted.reference.declaredDefenders, fixture.tokens.map((tokenUuid, index) => ({tokenUuid, actorUuid: fixture.actors[index]})));
     if (action.attributeKey) {
       assert.equal(posted.card.attributeKey, action.attributeKey);
       assert.equal(Object.hasOwn(posted.card, "combatId"), false);

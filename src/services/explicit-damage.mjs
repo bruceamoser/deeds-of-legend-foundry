@@ -1,4 +1,5 @@
 import {coordinateNativeGameplay,registerNativeGameplayHandler} from './native-workshop-coordinator.mjs';
+import { targetVisibleToRequester } from "../rules/player-attacks.mjs";
 import { CONDITION_KINDS } from "../rules/conditions.mjs";
 import { damageBasis, damagePreview } from "./damage.mjs";
 import { updateOwnedDocument } from "./documents.mjs";
@@ -25,6 +26,9 @@ function executeOwnedDamage(actor, components, {
       (condition.persistence != null && !["temporary","starred","maintained","binary"].includes(condition.persistence))))
     return Promise.reject(new Error("Choose valid conditions and ratings before applying damage."));
   const sourceMessage = sourceMessageId ? game.messages?.get(sourceMessageId) : null;
+  const boundTarget = rolledDamageIdentity(sourceMessage);
+  if (boundTarget && resolveRolledDamageTarget(boundTarget).actor.uuid !== actor.uuid)
+    throw new Error("The damage target does not match the rolled result.");
   const attackMessage = game.messages?.get(sourceMessage?.getFlag(ID,"roll")?.attackMessageId);
   const conditionSource = attackMessage?.getFlag(ID,"attackCard")?.actorUuid
     ?? (sourceMessage?.speaker?.actor ? `Actor.${sourceMessage.speaker.actor}` : label);
@@ -70,6 +74,39 @@ function executeOwnedDamage(actor, components, {
 export async function applySelectedDamage(components, { sourceMessageId = null, label = "Damage", conditions = [] } = {}) {
   const selected = globalThis.canvas?.tokens?.controlled ?? [];
   if (!selected.length) throw new Error("Select one or more tokens, then click Apply Damage.");
+  return applyDamageToTokens(selected, components, {sourceMessageId, label, conditions});
+}
+
+function rolledDamageIdentity(message) {
+  const roll = message?.getFlag(ID, "roll");
+  if (roll?.mode === "defense" && roll.attackMessageId)
+    return { tokenUuid: roll.defenderTokenUuid, actorUuid: roll.actorUuid };
+  const attack = message?.getFlag(ID, "playerAttack") ?? roll;
+  if (attack?.targetTokenUuid)
+    return { tokenUuid: attack.targetTokenUuid, actorUuid: attack.targetActorUuid };
+  return null;
+}
+
+function resolveRolledDamageTarget({ tokenUuid, actorUuid }) {
+  const target = tokenUuid ? fromUuidSync(tokenUuid) : { actor: fromUuidSync(actorUuid) };
+  if ((tokenUuid && target?.documentName !== "Token") || !actorUuid ||
+      target?.actor?.uuid !== actorUuid)
+    throw new Error("The token or actor recorded for this damage is unavailable or changed.");
+  return target;
+}
+
+export function applyRolledDamage(message, components, {label = "Damage", conditions = []} = {}) {
+  if (!message.isContentVisible) throw new Error("This roll result is unavailable.");
+  const options = {sourceMessageId: message.id, label, conditions};
+  const identity = rolledDamageIdentity(message);
+  if (!identity) return applySelectedDamage(components, options);
+  const target = resolveRolledDamageTarget(identity);
+  if (identity.tokenUuid && !targetVisibleToRequester(target, game.user))
+    throw new Error("The recorded damage target is not visible to you.");
+  return applyDamageToTokens([target], components, options);
+}
+
+async function applyDamageToTokens(selected, components, { sourceMessageId, label, conditions }) {
   const actors = new Map(), names = new Map(), skipped = [];
   for (const token of selected) {
     if (!token.actor) { skipped.push(`${token.name ?? "Token"}: no actor`); continue; }

@@ -1,6 +1,6 @@
 import {signatureProse} from "./rules/forge-signatures.mjs";
 import {
-  activeForgeSustain, beginForgeSustain, convertForgeManeuver, endForgeSustain,
+  activeForgeSustain, beginForgeSustain, endForgeSustain,
   maintainForgeSustain, nextForgeTurn, sustainLimit,
 } from "./rules/forge-sustain.mjs";
 import { renderForge, bindForgeInteractions, selectAtlasNode, disciplineTokenPath } from "./forge-view.mjs";
@@ -560,8 +560,6 @@ async function castFromSheet(id, optionId = null) {
   if (!learned || !Number.isInteger(cost)) throw new Error("Learn this working before casting it.");
   if (!preview.limits) throw new Error("Finish creating this hero to track SP.");
   const vitals = liveVitals();
-  if (!host && (vitals.hp <= 0 || vitals.dead)) throw new Error("Regain HP before casting.");
-  if (!host && preview.play.conditionSummary.unconscious.active) throw new Error("Regain consciousness before casting.");
   const options = castOptions(record);
   if (!optionId && options.length > 1) {
     popup(`Cast ${record.name}`, `<p>Choose how to pay for this spell.</p><div class="dialog-actions">${options.map(option => button(`${option.label} · ${option.cost} SP`, "cast-spell", `data-id="${esc(id)}" data-payment="${esc(option.id)}" ${option.cost > vitals.sp ? "disabled" : ""}`)).join("")}</div><small>Soul Wellspring and Mind Palace each renew after a safe overnight rest.</small>`);
@@ -587,10 +585,11 @@ async function castFromSheet(id, optionId = null) {
     return;
   }
   if (host?.usesNpcSpellDefense?.(record)) {
+    const targeting = host.captureAttackTargets?.();
     const paid=await payCast(record,optionId);
     draft.play=beginTrackedSustain(paid,record);
     persist();render();await pendingSave;
-    await host.postNpcSpell(record);
+    await host.postNpcSpell(record,targeting);
     return;
   }
   if (!automatic) {
@@ -741,7 +740,7 @@ function actionUse(entry) {
   if(r.id === "ability-use-a-healing-potion") return button("Use","potion-dialog",'aria-label="Use a healing potion"',"compact-roll");
   if(r.id === "ability-sustain-spell") return button("Sustain","sustain-spell",currentSustain().active ? "" : "disabled", "compact-roll");
   if(Number.isInteger(cost) && isForgeModifier(r)) return button(`Use · ${cost} SP`,'use-modifier',`data-id="${esc(r.id)}" aria-label="Use ${esc(r.name)}" ${liveVitals().sp<cost ? 'disabled' : ''}`,'compact-roll');
-  if(Number.isInteger(cost)) return button(isRitual(r) || !key ? "Cast" : attributeLabel(key),"cast-spell",`data-id="${esc(r.id)}" aria-label="Cast ${esc(r.name)}" ${liveVitals().sp < minimumCastCost(r) || !host && sustainUnavailable() ? "disabled" : ""}`,"compact-roll");
+  if(Number.isInteger(cost)) return button(isRitual(r) || !key ? "Cast" : attributeLabel(key),"cast-spell",`data-id="${esc(r.id)}" aria-label="Cast ${esc(r.name)}" ${liveVitals().sp < minimumCastCost(r) ? "disabled" : ""}`,"compact-roll");
   if (key) {
     const keys = abilityAttributes(r);
     const choice = keys.length > 1;
@@ -1717,7 +1716,7 @@ async function applyRest(kind) {
     });
     Object.assign(playDraft(), updated);
     if (kind === "nights-rest")
-      draft.play = endForgeSustain({ ...playDraft(), mainSpent: false, maneuverSpent: false });
+      draft.play = endForgeSustain(playDraft());
     persist();
     notice(`Restored ${updated.hp - before.hp} HP and ${updated.sp - before.sp} SP.`);
   }
@@ -1850,6 +1849,7 @@ function openSheetRoll({ key, id, death = false, defense = false, cast = false, 
     `
     ${death ? `<section class="death-panel"><div id="death-mark-display">${deathMarks(v)}</div><div class="death-outcomes"><span><b>Weak</b> +1 failure</span><span><b>Standard</b> No change</span><span><b>Strong</b> +1 success</span></div><p class="inline-help">${v.immediateDeathRoll ? "Resolve the roll for the damage just taken." : "Roll at the start of your Dying turn."} Three successes stabilize you at 0 HP.</p>${!v.immediateDeathRoll && forgeCanSpendGrit(v, v.limits, "turn-start") ? button("Spend Grit instead", "confirm-grit", 'data-trigger="turn-start"') : ""}</section>` : ""}
     ${defense ? '<p class="inline-help">Choose the defense attribute named by the attack. Strong defense takes Weak attack effects; Weak defense takes Strong attack effects.</p>' : ""}
+    ${(cast || finishRitual) && /^(?:Every|Each|All)\b/i.test(record?.target ?? "") ? '<p class="inline-help">Set the worst applicable target adjustment. After rolling, control the affected tokens before applying damage.</p>' : ""}
     ${id === wildHarvestId ? harvestTargets() : ""}
     ${ranged ? `<label>Ranged weapon<select id="sheet-ranged-weapon">${weapons.length ? weapons.map(item => option(item.instanceId, itemName(item), false)).join("") : option("", "No carried ranged weapon", true)}</select></label>` : ""}
     ${!death ? [...new Set(conditions.filter(condition=>condition.key==='frightened').map(condition=>condition.source).filter(Boolean))].map(source=>`<label class="inline-toggle"><input type="checkbox" data-perceived-fear="${esc(source)}"> Perceiving ${esc(source)}</label>`).join('') : ''}
@@ -1941,11 +1941,10 @@ async function resolveSheetRoll() {
   const ammo = weapon && preview.inventory.items.find(item => item.instanceId === weapon.ammunitionInstanceId && compatibleAmmunition(weapon, item));
   if (activeRoll.ranged && (!ammo || tracksSupply(ammo) && !ammo.inventoryDie))
     throw new Error(weapon ? `Assign a carried ammunition bundle with supply remaining to ${itemName(weapon)} in Inventory.` : "Carry a ranged weapon and assign its ammunition in Inventory.");
-  if (!host && (activeRoll.cast || activeRoll.finishRitual) && liveVitals().hp <= 0)
-    throw new Error("Regain HP before resolving this working.");
+  const targeting = activeRoll.cast || activeRoll.finishRitual
+    ? host?.captureSpellRollTarget?.(get(activeRoll.id)) : null;
   if (activeRoll.cast) {
     const record = get(activeRoll.id);
-    if (!host && sustainUnavailable()) throw new Error("Regain consciousness before casting.");
     const paid=await payCast(record, activeRoll.payment, true);
     activeRoll.paymentStarted = true;
     draft.play = beginTrackedSustain(paid, record);
@@ -1953,7 +1952,7 @@ async function resolveSheetRoll() {
     render();
   }
   const harvestIds = [...root.querySelectorAll("[data-harvest-supply]")].map(select => select.value).filter(Boolean);
-  const result = await displayDice(preview.attributes[key], undefined, activeRoll.death);
+  const result = await displayDice(preview.attributes[key], undefined, activeRoll.death, targeting);
   const improvements = preview.state.learning.improvements.get(activeRoll.id) ?? [];
   const outcome = workshopRollOutcome(get(activeRoll.id), improvements, result.tier);
   if (outcome.text.length)
@@ -1985,7 +1984,6 @@ async function resolveSheetRoll() {
     render();
   }
   if (activeRoll.finishRitual && sustainLimit(get(activeRoll.id))) {
-    if (!host && sustainUnavailable()) throw new Error("Regain consciousness before completing the Ritual.");
     draft.play = beginTrackedSustain(playDraft(), get(activeRoll.id));
     persist();
     render();
@@ -2127,14 +2125,14 @@ async function rollRecipeDice(id, recipeId) {
   }
 }
 
-async function displayDice(attribute, originalNet, deathRoll = false) {
+async function displayDice(attribute, originalNet, deathRoll = false, targeting = null) {
   const net = originalNet ?? Number($("#recipe-net").value);
   const plan = rollPlan({
     attribute,
     boons: Math.max(0, net),
     banes: Math.max(0, -net),
   });
-  const faces = await nativeDice(plan.count,6,{kind:deathRoll ? "death" : "attribute",attributeKey:$("#sheet-roll-attribute")?.value,attribute,net,activeRoll:$("#sheet-roll-attribute") ? activeRoll : {id:$("[data-action=roll-recipe]")?.dataset.id},equipmentNames:rollItemNames(activeRoll?.id),abilityIds:[...document.querySelectorAll("[data-roll-ability]:checked")].map(node=>node.dataset.rollAbility),plan});
+  const faces = await nativeDice(plan.count,6,{kind:deathRoll ? "death" : "attribute",attributeKey:$("#sheet-roll-attribute")?.value,attribute,net,activeRoll:$("#sheet-roll-attribute") ? activeRoll : {id:$("[data-action=roll-recipe]")?.dataset.id},targeting,equipmentNames:rollItemNames(activeRoll?.id),abilityIds:[...document.querySelectorAll("[data-roll-ability]:checked")].map(node=>node.dataset.rollAbility),plan});
   const retained = [...faces]
     .sort((a, b) => (net < 0 ? a - b : b - a))
     .slice(0, 3);
@@ -2434,7 +2432,7 @@ function showReference(id) {
   const cost = castCost(r);
   const known = r.page ? preview.state.learning.spells.some((entry) => entry.id === id) : preview.state.abilities.includes(id);
   if (Number.isInteger(cost) && known)
-    body += `<div class="dialog-actions">${button(isForgeModifier(r) ? "Use modifier" : isRitual(r) ? "Begin Ritual" : "Cast", isForgeModifier(r) ? "use-modifier" : "cast-spell", `data-id="${esc(id)}" ${preview.limits && (host || isForgeModifier(r) || !sustainUnavailable()) && liveVitals().sp >= minimumCastCost(r) ? "" : "disabled"}`, "primary")}</div>`;
+    body += `<div class="dialog-actions">${button(isForgeModifier(r) ? "Use modifier" : isRitual(r) ? "Begin Ritual" : "Cast", isForgeModifier(r) ? "use-modifier" : "cast-spell", `data-id="${esc(id)}" ${preview.limits && liveVitals().sp >= minimumCastCost(r) ? "" : "disabled"}`, "primary")}</div>`;
   const instrument = preview.state.instruments?.find(
     (entry) => entry.abilityId === id,
   )?.instrument;
@@ -2506,27 +2504,17 @@ async function action(target) {
   if(a === "edit-favorites") return editFavorites();
   if(a === "library-scope") { libraryScope=target.dataset.scope; render(); return; }
 
-  if (["sustain-spell", "end-sustain", "record-maneuver", "record-sustain-main", "sustain-convert", "next-sustain-turn"].includes(a)) {
+  if (["sustain-spell", "end-sustain"].includes(a)) {
     const { play, spell, active } = currentSustain();
-    if (!active && a !== "next-sustain-turn") throw new Error("There is no active sustained spell.");
+    if (!active) throw new Error("There is no active sustained spell.");
     if (a === "sustain-spell") {
       const next = nextForgeTurn(play, spell, sustainUnavailable());
       draft.play = next.sustain ? maintainForgeSustain(next, spell) : next;
-      notice(draft.play.sustain ? `Maneuver upkeep recorded for ${spell.name}. Apply its upkeep effects at the table.` : `${spell.name} has reached its maximum duration.`);
+      notice(draft.play.sustain ? `Upkeep recorded for ${spell.name}. Apply its upkeep effects at the table.` : `${spell.name} has reached its maximum duration.`);
     }
     if (a === "end-sustain") {
       draft.play = endForgeSustain(play);
       notice(`Cleared ${spell.name} from your spell tracker.`);
-    }
-    if (a === "record-maneuver") {
-      if (play.maneuverSpent) throw new Error("Your Maneuver has already been spent this turn.");
-      draft.play = { ...play, maneuverSpent: true };
-    }
-    if (a === "record-sustain-main") draft.play = { ...play, mainSpent: true };
-    if (a === "sustain-convert") draft.play = convertForgeManeuver(play);
-    if (a === "next-sustain-turn") {
-      draft.play = nextForgeTurn(play, spell);
-      if (active && !draft.play.sustain) notice(`${spell.name} ends. Resolve its ending effects at the table.`);
     }
     persist();
     render();
@@ -2556,7 +2544,7 @@ async function action(target) {
     if (a === "hero-last-words") next = forgeFinalizeDeath(playDraft(), v.limits);
     Object.assign(playDraft(), next);
     if (a === "hero-last-words")
-      draft.play = endForgeSustain({ ...playDraft(), mainSpent: false, maneuverSpent: false });
+      draft.play = endForgeSustain(playDraft());
     persist();
     render();
     if (a === "save-scar") return $("#reference").close();
@@ -2728,13 +2716,13 @@ async function action(target) {
     }
   }
   if (a === "finish-ritual") {
-    if (!host && sustainUnavailable()) throw new Error("Regain consciousness before completing the Ritual.");
     const record = get(target.dataset.id);
     $("#reference").close();
     const attribute = castingAttribute(record);
     if (host?.usesNpcSpellDefense?.(record)) {
+      const targeting = host.captureAttackTargets?.();
       draft.play=beginTrackedSustain(playDraft(),record);persist();render();await pendingSave;
-      return host.postNpcSpell(record);
+      return host.postNpcSpell(record,targeting);
     }
     if (attribute) return openSheetRoll({ id: record.id, key: attribute, finishRitual: true });
     draft.play = beginTrackedSustain(playDraft(), record);

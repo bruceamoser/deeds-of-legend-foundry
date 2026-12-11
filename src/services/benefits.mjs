@@ -8,8 +8,9 @@ export function benefitCurrent(effect) {
   if (benefit.manual) return true;
   const combat = game.combats.get(benefit.anchor?.combatId),
     state = combat?.getFlag(ID, "encounter"),
-    budget = state?.budgets?.[benefit.anchor?.participantId];
-  return Boolean(budget && budget.turnId === benefit.anchor.turnId);
+    participantId = benefit.anchor?.participantId;
+  return Boolean(state && combat.combatants.has(participantId) &&
+    (state.turnStarts?.[participantId] ?? 0) === benefit.anchor.turnId);
 }
 export function defenseBenefits(actor, { incomingAttack = false } = {}) {
   const heldShieldUuids = actor.items
