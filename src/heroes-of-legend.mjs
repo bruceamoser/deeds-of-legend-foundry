@@ -37,7 +37,7 @@ import {
 } from "./services/conditions.mjs";
 import { HOLCombat } from "./documents/combat.mjs";
 import { registerCombatRequests } from "./services/combat.mjs";
-import { registerTrackerTokenRefresh, renderHOLCombatTracker } from "./applications/combat-tracker.mjs";
+import { addCombatantSideOptions, registerTrackerTokenRefresh, renderHOLCombatTracker } from "./applications/combat-tracker.mjs";
 import { registerLanguageSettings } from "./applications/languages.mjs";
 import { EquipmentData } from "./models/equipment.mjs";
 import { EquipmentSheet } from "./sheets/equipment.mjs";
@@ -114,6 +114,7 @@ Hooks.on("renderChatMessageHTML", renderRollSummary);
 Hooks.on("renderChatMessageHTML", renderPotionProposal);
 
 Hooks.on("renderCombatTracker", renderHOLCombatTracker);
+Hooks.on("getCombatTrackerContextOptions", addCombatantSideOptions);
 registerTrackerTokenRefresh();
 
 

@@ -317,8 +317,8 @@ beside its name, and the focused item editor displays rich text instead of HTML
 markup. Save description/name and reopen. Actual weapon attack chat heading uses
 that name. Healing a wound to RV disables native effects/icons and returns the
 actual roll to an unmodified pool while retaining the scar. Old completed wounds
-are repaired. The encounter panel and native tracker group Players/Creatures;
-GM's bottom End combat uses native confirmation. Add/Remove level in development
+are repaired. The combat tracker keeps Foundry’s row order. Take Turn appears on eligible
+combatants that the user can control. The GM ends combat with Foundry’s confirmation. Add/Remove level in development
 must not create a false stale warning; genuine concurrent draft edits remain guarded.
 
 ## Direct signature tier choice (#243)

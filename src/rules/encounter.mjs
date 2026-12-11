@@ -95,7 +95,10 @@ export function cancelTurn(state) {
   }
   next.current = null;
   next.turnSelection = null;
-  if (next.startingSide) next.nextSide = availableSide(next, next.nextSide);
+  if (next.startingSide) {
+    const side = next.roster.find(p => p.id === id)?.side ?? next.startingSide;
+    next.nextSide = availableSide(next, side);
+  }
   return audit(next, "cancel", { id });
 }
 export function chooseParticipant(state, id) {
@@ -122,7 +125,7 @@ export function finishTurn(state) {
     delete next.budgets[id].bonusMovement;
     delete next.budgets[id].disengaged;
   }
-  audit(next, "end", { id });
+  audit(next, "end", { id, side });
   next.nextSide = availableSide(next, oppositeEncounterSide(side));
   if (!next.nextSide && next.roster.some((p) => !p.withdrawn)) {
     next.round++;
@@ -175,23 +178,71 @@ export function startTurnSelection(participants) {
   if(!roster.length || new Set(roster.map(p=>p.id)).size!==roster.length)throw new Error("Choose a nonempty unique roster.");
   return {schemaVersion:3,revision:1,round:1,serial:0,current:null,acted:[],roster:roster.map(p=>({...p,withdrawn:false})),history:[]};
 }
-/** Derive the current native roster without mutating the saved encounter.
- * A deleted last participant can complete a round even when nobody can Finish.
- * Display and execution derive from the same saved state, so previews cannot
- * repeatedly advance the persisted round. */
-export function reconcileTurnRoster(state,participants) {
-  const next=structuredClone(state),roster=participants.map(participant);
-  if(new Set(roster.map(p=>p.id)).size!==roster.length)throw new Error("Choose a unique roster.");
-  const ids=new Set(roster.map(p=>p.id));
-  next.roster=roster.map(p=>({...p,...(state.startingSide?{eligibleRound:state.roster.find(old=>old.id===p.id)?.eligibleRound??state.round}:{}),withdrawn:false}));
-  next.acted=[...new Set((next.acted??[]).filter(id=>ids.has(id)))];
-  if(next.current&&!ids.has(next.current)){next.current=null;next.turnSelection=null;}
-  if(!next.current&&roster.length&&roster.every(p=>next.acted.includes(p.id))){next.round++;next.acted=[];if(next.startingSide)next.nextSide=next.startingSide;}
-  if(next.startingSide&&!next.current)next.nextSide=availableSide(next,next.nextSide??next.startingSide);
+function recordedOpeningSide(state) {
+  if (SIDES.includes(state.opening?.ambushSide)) return state.opening.ambushSide;
+  const faces = state.opening?.faces;
+  const total = Array.isArray(faces) && faces.length === 3 &&
+    faces.every(face => Number.isInteger(face) && face >= 1 && face <= 6)
+    ? faces.reduce((sum, face) => sum + face, 0)
+    : faces === undefined ? state.opening?.total : undefined;
+  if (Number.isInteger(total) && total >= 3 && total <= 18)
+    return total >= 12 ? "players" : "opposition";
+  if (SIDES.includes(state.startingSide)) return state.startingSide;
+}
+
+/** Project a native roster onto the saved encounter without advancing it twice. */
+export function reconcileTurnRoster(state, participants) {
+  const next = structuredClone(state);
+  const roster = participants.map(participant);
+  const ids = new Set(roster.map(p => p.id));
+  if (ids.size !== roster.length) throw new Error("Choose a unique roster.");
+  const opening = recordedOpeningSide(state);
+  if (opening) next.startingSide = opening;
+  const savedMembers = new Map(state.roster.map(p => [p.id, p]));
+  next.roster = roster.map(p => {
+    const savedMember = savedMembers.get(p.id);
+    const eligibleRound = savedMember?.eligibleRound ?? (opening ? state.round : undefined);
+    return {
+      ...p, withdrawn: savedMember?.withdrawn === true,
+      ...(eligibleRound === undefined ? {} : { eligibleRound }),
+    };
+  });
+  // An explicit withdrawal is different from losing a native Combatant. Only
+  // an admission can reverse it, even if the same document ID appears again.
+  const withdrawn = state.roster.filter(p => p.withdrawn && !ids.has(p.id));
+  next.roster.push(...withdrawn.map(p => ({ ...p })));
+  const withdrawnIds = new Set(withdrawn.map(p => p.id));
+  next.acted = [...new Set((state.acted ?? []).filter(id => ids.has(id) || withdrawnIds.has(id)))];
+  if (next.current && !ids.has(next.current)) {
+    next.current = null;
+    next.turnSelection = null;
+  }
+  if (next.current) return next;
+  const active = next.roster.filter(p => !p.withdrawn);
+  const eligible = active.filter(p => (p.eligibleRound ?? next.round) <= next.round);
+  if (active.length && eligible.every(p => next.acted.includes(p.id))) {
+    next.round++;
+    next.acted = [];
+    if (opening) next.nextSide = availableSide(next, opening);
+    return next;
+  }
+  if (opening) {
+    // A removed Combatant drops out of acted, but may already have ended a turn.
+    // That round is still in progress even if its remaining roster has no acted IDs.
+    const lastFinish = state.history?.findLast(event => event.kind === "end" && event.round === state.round);
+    const hasCompletedTurn = Boolean(state.acted?.length || lastFinish);
+    const lastSide = lastFinish?.side ?? state.roster.find(p => p.id === lastFinish?.id)?.side;
+    const desired = !hasCompletedTurn ? opening
+      : SIDES.includes(next.nextSide) ? next.nextSide
+      : SIDES.includes(lastSide) ? oppositeEncounterSide(lastSide) : opening;
+    next.nextSide = availableSide(next, desired);
+  }
   return next;
 }
 export function availableTurnParticipants(state) {
-  return state.current?[]:state.roster.filter(p=>!p.withdrawn&&!(state.acted??[]).includes(p.id));
+  return state.current ? [] : state.roster.filter(p =>
+    !p.withdrawn && (p.eligibleRound ?? state.round) <= state.round && !(state.acted ?? []).includes(p.id)
+  );
 }
 export function eligibleEncounterIds(state) {
   if (!state || state.current) return new Set();
@@ -212,6 +263,6 @@ export function finishSelectedTurn(state) {
   delete next.budgets;delete next.opening;delete next.nextSide;delete next.startingSide;
   audit(next,"end",{id});
   const active=next.roster.filter(p=>!p.withdrawn);
-  if(active.length&&active.every(p=>next.acted.includes(p.id))){next.round++;next.acted=[];}
+  if(active.length&&active.every(p=>(p.eligibleRound??next.round)>next.round||next.acted.includes(p.id))){next.round++;next.acted=[];}
   return next;
 }

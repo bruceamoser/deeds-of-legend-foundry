@@ -1,5 +1,6 @@
-import {openEncounterPanel} from "../applications/encounter.mjs";
-import { liveEncounterState, requestCombat } from "../services/combat.mjs";
+import { resolveCombatOpening } from "../dialogs/combat-opening.mjs";
+import { finishCombatParticipant } from "../dialogs/turn-end.mjs";
+import { liveEncounterState } from "../services/combat.mjs";
 export class HOLCombat extends foundry.documents.Combat {
   setupTurns() {
     const state = liveEncounterState(this);
@@ -15,19 +16,29 @@ export class HOLCombat extends foundry.documents.Combat {
     return super.setupTurns();
   }
   async startCombat() {
-    await openEncounterPanel(this);
+    try {
+      if (liveEncounterState(this)) {
+        ui.notifications.info("This encounter has started. Use Take Turn on an eligible combatant.");
+      } else {
+        await resolveCombatOpening(this);
+      }
+    } catch (error) {
+      ui.notifications.error(error.message);
+    }
     return this;
   }
   async nextTurn() {
     if (!this.getFlag("heroes-of-legend", "encounter"))
       return this.startCombat();
     if (!liveEncounterState(this)?.current) {
-      ui.notifications.info(
-        "Choose a participant.",
-      );
+      ui.notifications.info("Use Take Turn on an eligible combatant.");
       return this;
     }
-    await requestCombat(this, "finish");
+    try {
+      await finishCombatParticipant(this);
+    } catch (error) {
+      ui.notifications.error(error.message);
+    }
     return this;
   }
   async nextRound() {
@@ -43,8 +54,7 @@ export class HOLCombat extends foundry.documents.Combat {
     return this.previousTurn();
   }
   async rollInitiative() {
-    await openEncounterPanel(this);
-    return this;
+    return this.startCombat();
   }
   async rollAll() {
     return this.rollInitiative();

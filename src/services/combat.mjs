@@ -180,12 +180,22 @@ async function apply(id, combatUuid) {
     next = state.startingSide ? finishTurn(state) : finishSelectedTurn(state);
   } else {
     if (!state) throw new Error("Choose a participant first.");
-    if (request.mode !== "withdraw" && !combat.combatants.has(request.id)) throw new Error("Add the combatant first.");
-    if(state.current===request.id)throw new Error("Finish the current turn first.");
-    next=structuredClone(state);next.revision++;
-    next.roster=next.roster.filter(participant=>participant.id!==request.id);
-    if(request.mode!=="withdraw")next.roster.push({id:request.id,side:combatSide(combat.combatants.get(request.id)),withdrawn:false});
-    if(request.mode!=="withdraw"&&!next.budgets?.[request.id])next.budgets={...(next.budgets??{}),...initialBudgets(combat,[{id:request.id}])};
+    const mode = request.mode === "join" ? "join-now" : request.mode;
+    if (!["withdraw", "join-now", "join-next-round"].includes(mode)) throw new Error("Unknown roster decision.");
+    const member = state.roster.find(participant => participant.id === request.id);
+    if (!member || (mode !== "withdraw" && !combat.combatants.has(request.id)))
+      throw new Error("Add the combatant first.");
+    if (state.current === request.id) throw new Error("Finish the current turn first.");
+    next = structuredClone(state);
+    const changed = next.roster.find(participant => participant.id === request.id);
+    changed.withdrawn = mode === "withdraw";
+    if (!changed.withdrawn) {
+      changed.eligibleRound = next.round + Number(mode === "join-next-round");
+      if (!next.budgets?.[request.id])
+        next.budgets = { ...next.budgets, ...initialBudgets(combat, [changed]) };
+    }
+    next = reconcileTurnRoster(next, participants());
+    next.revision++;
   }
   if (!isCreationAuthority()) return { status: "authority-lost" };
   const turn = next.current
@@ -213,7 +223,7 @@ async function apply(id, combatUuid) {
   return { status: "complete", replay: false };
 }
 async function presentResult(message, combat) {
-  const state = combat.getFlag(ID, "encounter"),
+  const state = liveEncounterState(combat),
     kind = message.getFlag(ID, "combatRequest").kind;
   if (
     combat.getFlag(ID, "operationReceipts")?.[message.id]?.status ===
@@ -228,8 +238,8 @@ async function presentResult(message, combat) {
   if(result){await message.update({content:turnEndContent(result)});return;}
   const current=combat.combatants.get(state.current);
   const opening=state.opening?.ambushSide ? "Ambush" : state.opening ? `Opening ${state.opening.total}` : "";
-  const side=encounterSideLabel(state.nextSide);
-  await message.update({content:current ? `${foundry.utils.escapeHTML(current.name)}’s turn.` : state.startingSide ? `${opening ? `${opening} · ` : ""}${side} act next. ${encounterSideLabel(state.startingSide)} start each round.` : kind === "finish" ? "Turn finished." : "Encounter ready."});
+  const side = state.nextSide ? `${encounterSideLabel(state.nextSide)} act next.` : "No participants can take a turn.";
+  await message.update({content:current ? `${foundry.utils.escapeHTML(current.name)}’s turn.` : state.startingSide ? `${opening ? `${opening} · ` : ""}${side} ${encounterSideLabel(state.startingSide)} start each round.` : kind === "finish" ? "Turn finished." : "Encounter ready."});
 }
 export function registerCombatRequests() {
   Hooks.on("createChatMessage", (message) => {

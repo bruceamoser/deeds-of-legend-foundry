@@ -7,9 +7,9 @@ test('installed native module graph contains current PC sheet and no retired PC 
  const graph=await runtimeSourceGraph(root),files=[...graph.modules];
  assert.ok(files.some(path=>path.endsWith('/src/sheets/workshop-character.mjs')));
  assert.ok(files.some(path=>path.endsWith('/src/sheets/creature-base.mjs')));
- for(const retired of ['sheets/character.mjs','sheets/character-view.mjs','applications/creation.mjs','applications/advancement.mjs','applications/language-picker.mjs','applications/authority.mjs','services/creation.mjs','services/advancement.mjs'])assert.ok(!files.some(path=>path.endsWith('/src/'+retired)),retired);
- for(const template of ['character.hbs','creation.hbs','advancement.hbs','language-picker.hbs','authority.hbs','wounds.hbs'])assert.ok(!graph.templates.has(template),template);
- for(const template of ['recovery.hbs','encounter.hbs','crafting.hbs','landing-setup.hbs'])assert.ok(graph.templates.has(template),template);
+ for(const retired of ['sheets/character.mjs','sheets/character-view.mjs','applications/creation.mjs','applications/advancement.mjs','applications/language-picker.mjs','applications/authority.mjs','applications/encounter.mjs','services/creation.mjs','services/advancement.mjs'])assert.ok(!files.some(path=>path.endsWith('/src/'+retired)),retired);
+ for(const template of ['character.hbs','creation.hbs','advancement.hbs','language-picker.hbs','authority.hbs','wounds.hbs','encounter.hbs'])assert.ok(!graph.templates.has(template),template);
+ for(const template of ['recovery.hbs','crafting.hbs','landing-setup.hbs'])assert.ok(graph.templates.has(template),template);
  for(const template of graph.templates)assert.ok((await stat(new URL(`static/templates/${template}`,root))).isFile());
  const manifest=JSON.parse(await readFile(new URL('static/system.json',root)));
  assert.ok(!manifest.styles.includes('styles/creation-parity.css'));
