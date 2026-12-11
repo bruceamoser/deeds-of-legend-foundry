@@ -62,16 +62,16 @@ try {
       await drop(freeSource);
       const free = await embedded("Fire Bolt");
       if (index === 0) {
-        // Seed the actual 3.9.0 icon and check the world migration against chosen artwork.
+        // Reconnect with a legacy default and a custom portrait already stored.
         await gm.evaluate(async ({ aid, paid, customArt }) => {
           const actor = game.actors.get(aid);
-          await game.settings.set("heroes-of-legend","artworkRevision",0);
           await actor.items.get(paid).update({ img: "systems/heroes-of-legend/assets/marks/crest.webp" });
           await actor.update({ img: customArt });
         }, { aid, paid, customArt });
         await gm.reload();
         await gm.waitForFunction(() => game.ready);
-        await gm.waitForFunction(({ aid, paid }) => game.actors.get(aid).items.get(paid).img.includes("/icons/spells/"), { aid, paid });
+        assert.equal(await gm.evaluate(({ aid, paid }) => game.actors.get(aid).items.get(paid).img, { aid, paid }),
+          "systems/heroes-of-legend/assets/marks/crest.webp");
         assert.equal(await gm.evaluate(id => game.actors.get(id).img, aid), customArt);
         await gm.evaluate(id => game.actors.get(id).sheet.render({ force: true }).then(() => true), aid);
       }

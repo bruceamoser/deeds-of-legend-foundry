@@ -19,8 +19,10 @@ test('torch accrues lit game time, preserves partial hours and never charges dis
 });
 test('torch radius uses scene units and preserves stronger existing light',()=>{
  const prior={bright:0,dim:0,color:null};const light=torchLight(prior,5);
- assert.equal(light.bright,15);assert.equal(light.dim,15);assert.equal(prior.bright,0);
- assert.equal(torchLight({bright:40,dim:60,color:'#ffffff'},5).bright,40);
+ assert.equal(light.bright,15);assert.equal(light.dim,50);assert.equal(prior.bright,0);
+ assert.deepEqual(torchLight({bright:40,dim:60,color:'#ffffff',animation:{type:'pulse'}},5),
+  {bright:40,dim:60,color:'#ffffff',animation:{type:'pulse'}});
+ assert.deepEqual(torchLight({bright:10,dim:20,color:'#ffffff'},2),{bright:10,dim:20,color:'#ffffff'});
 });
 test('custom equipment name survives normalization without changing catalog identity',()=>{
  const catalogs={choices:[],inventory:{equipment:[],recipes:[]}};

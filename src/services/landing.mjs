@@ -50,27 +50,3 @@ export async function createLandingScene() {
   })();
   try { return await creating; } finally { creating = null; }
 }
-
-const refreshing = new Set();
-
-/** Update the stock legacy title without replacing any placed scene documents. */
-export async function refreshLandingBranding() {
-  const active = () => game.user.isGM && game.users.activeGM?.isSelf;
-  if (!active()) return;
-  for (const scene of game.scenes) {
-    if (!active()) return;
-    if (!scene.getFlag(ID, "landing") || refreshing.has(scene.id)) continue;
-    refreshing.add(scene.id);
-    try {
-      const titles = scene.drawings.filter(drawing => drawing.name === "Title" && drawing.text === "HEROES\nOF LEGEND");
-      if (titles.length === 1)
-        await scene.updateEmbeddedDocuments("Drawing", [{_id: titles[0].id, text: LANDING_TITLE}]);
-      if (active() && scene.name === "Heroes of Legend · The gathering")
-        await scene.update({name: LANDING_NAME});
-    } catch (error) {
-      console.error(`${ID} | Landing title refresh failed for ${scene.id}`, error);
-    } finally {
-      refreshing.delete(scene.id);
-    }
-  }
-}

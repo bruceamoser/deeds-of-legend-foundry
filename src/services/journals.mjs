@@ -1,15 +1,36 @@
 import {loadCatalogs} from "./catalog.mjs";
 import {abilityRuleReferenceHTML} from "../rules/rule-reference-view.mjs";
 const ID = "heroes-of-legend";
+const SOURCE_LINK = 'a[href*="/bruceamoser/heroes-of-legend/blob/"]';
+const UUID_LINKS = `a[data-uuid^="Compendium.${ID}.player-rules."], a[data-uuid^="Compendium.${ID}.da-rules."]`;
+const RULE_LINKS = `${SOURCE_LINK}, ${UUID_LINKS}, a[data-hol-rule-path]`;
 let indexPromise;
+const audienceLookups = new Map();
 const searchDocuments = new Map();
-export async function ruleIndex() {
+async function ruleLookup() {
+  const cached = audienceLookups.get(game.user.isGM);
+  if (cached) return cached;
   indexPromise ??= fetch(`systems/${ID}/data/journal-index.json`).then(response => {
     if (!response.ok) throw new Error("Cannot load local rules index.");
     return response.json();
   }).catch(error => { indexPromise = null; throw error; });
   const index = await indexPromise;
-  return index.records.filter(record => game.user.isGM || record.pack === "player-rules");
+  const isGM = game.user.isGM;
+  // Concurrent renders share the fetch and the first completed lookup for their audience.
+  if (audienceLookups.has(isGM)) return audienceLookups.get(isGM);
+  const records = isGM ? index.records : index.records.filter(record => record.pack === "player-rules");
+  const byPath = new Map(), byUuid = new Map();
+  for (const record of records) {
+    if (!byPath.has(record.path)) byPath.set(record.path, record);
+    byUuid.set(record.uuid, record.path);
+    if (record.legacyUuid) byUuid.set(record.legacyUuid, record.path);
+  }
+  const lookup = {records, byPath, byUuid};
+  audienceLookups.set(isGM, lookup);
+  return lookup;
+}
+export async function ruleIndex() {
+  return (await ruleLookup()).records;
 }
 export async function searchLocalRules(query, collection = "all") {
   const records = (await ruleIndex()).filter(record => collection === "all" || record.path.startsWith(collection));
@@ -27,7 +48,7 @@ export async function searchLocalRules(query, collection = "all") {
 }
 /** Read the installed rulebook page for the user's audience. */
 export async function localRulePage(path) {
-  const record = (await ruleIndex()).find(record => record.path === path);
+  const record = (await ruleLookup()).byPath.get(path);
   if (!record) throw new Error("This rule is unavailable to this user.");
   const page = await fromUuid(record.uuid);
   if (!page?.testUserPermission(game.user, "OBSERVER")) throw new Error("You cannot read this rule reference.");
@@ -76,43 +97,56 @@ export async function renderInlineRule(path, container) {
   await localizeRuleLinks(container);
   return page;
 }
-export function bindLocalRuleLinks(root) {
-  for (const link of root.querySelectorAll('a[data-hol-rule-path]')) {
-    if (link.dataset.holRuleBound) continue;
-    link.dataset.holRuleBound = "true";
-    link.addEventListener("click", event => {
-      event.preventDefault();
-      event.stopPropagation();
-      const existing = link.nextElementSibling;
-      if (existing?.classList.contains("hol-inline-rule")) { existing.remove(); return; }
-      const container = document.createElement("section");
-      container.setAttribute("aria-label", "Rule reference");
-      link.insertAdjacentElement("afterend", container);
-      renderInlineRule(link.dataset.holRulePath, container).catch(error => { container.remove(); ui.notifications.error(error.message); });
-    });
+function bindLocalRuleLink(link) {
+  if (link.dataset.holRuleBound) return;
+  link.dataset.holRuleBound = "true";
+  link.addEventListener("click", event => {
+    event.preventDefault();
+    event.stopPropagation();
+    const existing = link.nextElementSibling;
+    if (existing?.classList.contains("hol-inline-rule")) { existing.remove(); return; }
+    const container = document.createElement("section");
+    container.setAttribute("aria-label", "Rule reference");
+    link.insertAdjacentElement("afterend", container);
+    renderInlineRule(link.dataset.holRulePath, container).catch(error => { container.remove(); ui.notifications.error(error.message); });
+  });
+}
+
+function pinnedRulePath(href) {
+  try {
+    const url = new URL(href);
+    if (url.hostname !== "github.com") return;
+    const match = url.pathname.match(/^\/bruceamoser\/heroes-of-legend\/blob\/[^/]+\/(design\/.+)$/);
+    if (match) return decodeURIComponent(match[1]);
+  } catch {
+    // Malformed URLs are left as authored.
   }
 }
 
 /** Replace pinned source links at the presentation boundary, including wizard references. */
 export async function localizeRuleLinks(root) {
   if (!root?.querySelectorAll) return;
-  const records = await ruleIndex();
-  const paths = new Set(records.map(record => record.path));
-  for (const link of root.querySelectorAll('a[href]')) {
-    let url;
-    try { url = new URL(link.getAttribute("href")); } catch { continue; }
-    if (url.hostname !== "github.com") continue;
-    const match = url.pathname.match(/^\/bruceamoser\/heroes-of-legend\/blob\/[^/]+\/(design\/.+)$/);
-    if (!match || !paths.has(decodeURIComponent(match[1]))) continue;
-    link.dataset.holRulePath = decodeURIComponent(match[1]);
-    link.href = "#";
-    link.removeAttribute("target");
-    link.removeAttribute("rel");
+  const links = root.querySelectorAll(RULE_LINKS);
+  if (!links.length) return;
+  let lookup;
+  for (const link of links) {
+    if (link.matches(SOURCE_LINK)) {
+      const path = pinnedRulePath(link.getAttribute("href"));
+      if (path) {
+        lookup ??= await ruleLookup();
+        if (lookup.byPath.has(path)) {
+          link.dataset.holRulePath = path;
+          link.href = "#";
+          link.removeAttribute("target");
+          link.removeAttribute("rel");
+        }
+      }
+    }
+    if (link.matches(UUID_LINKS)) {
+      lookup ??= await ruleLookup();
+      const path = lookup.byUuid.get(link.dataset.uuid);
+      if (path) { link.dataset.holRulePath = path; link.href = "#"; }
+    }
+    if (link.dataset.holRulePath) bindLocalRuleLink(link);
   }
-  const byUuid = new Map(records.flatMap(record => [[record.uuid, record.path], ...(record.legacyUuid ? [[record.legacyUuid, record.path]] : [])]));
-  for (const link of root.querySelectorAll('a[data-uuid]')) {
-    const path = byUuid.get(link.dataset.uuid);
-    if (path) { link.dataset.holRulePath = path; link.href = "#"; }
-  }
-  bindLocalRuleLinks(root);
 }

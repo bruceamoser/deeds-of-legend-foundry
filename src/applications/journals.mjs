@@ -56,6 +56,7 @@ export function registerRulesLibrary() {
     localizeRuleLinks(root).catch(error => console.error("heroes-of-legend | Local rule links", error));
   };
   Hooks.on("renderApplicationV2", links);
-  Hooks.on("renderJournalEntrySheet", links);
-  Hooks.on("renderChatMessageHTML", links);
+  Hooks.on("renderChatMessageHTML", (message, html) => {
+    if (message.isContentVisible) links(message, html);
+  });
 }

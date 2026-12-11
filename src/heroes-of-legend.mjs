@@ -1,14 +1,12 @@
 import "./services/explicit-damage.mjs";
 import {registerCharacterNpcRole} from "./services/character-npc-attacks.mjs";
 import { registerAuthority } from "./services/authority.mjs";
-import { registerCastingSpMigration } from "./services/casting-sp-migration.mjs";
 import { registerConsumableSettings } from "./services/consumables.mjs";
 import { registerTorches } from "./services/torches.mjs";
 import {registerNativeWorkshopRequests} from "./services/native-workshop-coordinator.mjs";
 import {registerSummonLifecycleRequests} from "./services/summon-lifecycle.mjs";
 import {registerNativeMovement} from "./services/native-movement.mjs";
 import { registerHOLTheme } from "./applications/theme.mjs";
-import { registerItemIcons } from "./services/item-icons.mjs";
 import { registerResupplyRequests } from "./services/resupply.mjs";
 import { registerCraftingRequests } from "./services/crafting.mjs";
 import { registerRulesLibrary } from "./applications/journals.mjs";
@@ -31,6 +29,7 @@ import { renderAttackCard } from "./dialogs/defender-choice.mjs";
 import { CreatureData } from "./models/creature.mjs";
 import { CreatureSheet } from "./sheets/creature.mjs";
 import { HOLActor } from "./documents/actor.mjs";
+import { HOLItem } from "./documents/item.mjs";
 import {
   registerHOLStatuses,
   registerConditionRequests,
@@ -43,6 +42,7 @@ import { EquipmentData } from "./models/equipment.mjs";
 import { EquipmentSheet } from "./sheets/equipment.mjs";
 import { registerTimingPrototype } from "./prototypes/timing.mjs";
 import { renderRollSummary } from "./services/roll.mjs";
+import { registerDamageChatIndex } from "./services/damage-chat-index.mjs";
 import { CharacterData } from "./models/character.mjs";
 import { AbilityData } from "./models/ability.mjs";
 import { WorkshopCharacterSheet, bindNativeWorkshopChat } from "./sheets/workshop-character.mjs";
@@ -55,16 +55,15 @@ Hooks.once("init", () => {
   registerAuthority();
   registerCreatureSp();
   registerCharacterNpcRole();
-  registerCastingSpMigration();
   registerConsumableSettings();
   registerTorches();
   CONFIG.Actor.documentClass = HOLActor;
+  CONFIG.Item.documentClass = HOLItem;
   registerHOLStatuses();
   registerNativeMovement();
   registerConditionRequests();
   registerEquipmentRequests();
   registerInventoryRequests();
-  registerItemIcons();
   registerResupplyRequests();
   registerCraftingRequests();
   registerPotionRequests();
@@ -110,6 +109,7 @@ Hooks.once("ready", () => {
 });
 
 Hooks.on("renderChatMessageHTML", renderRollSummary);
+registerDamageChatIndex();
 
 Hooks.on("renderChatMessageHTML", renderPotionProposal);
 

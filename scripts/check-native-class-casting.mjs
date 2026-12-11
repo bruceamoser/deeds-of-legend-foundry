@@ -78,22 +78,20 @@ try {
   const blade = await createHero('fighter', 'Blade Reserve Test', draft => {
     draft.attributes = { ...draft.attributes, brawn: 0, knowledge: 2 };
   });
-  const max = await page.evaluate(async ({ blade, flags }) => {
+  const reserve = () => page.evaluate(blade => {
     const actor = game.actors.get(blade);
-    const max = actor.toObject().system.sp.max;
-    await actor.update({ 'system.sp.value': 1, 'system.sp.max': max - 4, [`flags.${flags}.-=bladeCastingSpUpdated`]: null });
+    return { value: actor.system.sp.value, max: actor.toObject().system.sp.max };
+  }, blade);
+  assert.deepEqual(await reserve(), { value: 7, max: 7 });
+  await page.evaluate(async blade => {
+    await game.actors.get(blade).update({ 'system.sp.value': 1, 'system.sp.max': 3 });
     Hooks.callAll('userConnected', game.user, true);
-    return max;
-  }, { blade, flags });
-  const reserve = () => page.evaluate(({ blade, flags }) => {
-    const actor = game.actors.get(blade);
-    return { value: actor.system.sp.value, max: actor.toObject().system.sp.max, migrated: actor.getFlag(flags, 'bladeCastingSpUpdated') };
-  }, { blade, flags });
-  await expect.poll(reserve).toEqual({ value: 1, max, migrated: true });
-  await page.evaluate(() => Hooks.callAll('userConnected', game.user, true));
-  assert.deepEqual(await reserve(), { value: 1, max, migrated: true });
+  }, blade);
+  await page.reload();
+  await page.waitForFunction(() => globalThis.game?.ready);
+  assert.deepEqual(await reserve(), { value: 1, max: 3 });
   assert.deepEqual(errors, []);
-  console.info('Existing Blade reserve updated exactly once using Knowledge while leaving spent SP spent.');
+  console.info('Imported Blade reserves use Knowledge. Reconnecting preserves stored SP.');
 } finally {
   try {
     if (ids.length) await page.evaluate(async ({ ids, flags }) => {

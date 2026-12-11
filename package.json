@@ -1,6 +1,6 @@
 {
   "name": "heroes-of-legend-foundry",
-  "version": "3.12.0",
+  "version": "3.12.1",
   "private": true,
   "type": "module",
   "engines": {
@@ -96,6 +96,7 @@
     "test:spell-atlas": "node scripts/check-spell-atlas.mjs",
     "test:workshop-mount": "node scripts/check-workshop-mount.mjs",
     "test:native-workshop": "node scripts/check-workshop-native-runtime.mjs",
+    "test:off-scene-torch": "node scripts/check-off-scene-torch.mjs",
     "test:native-surfaces": "node scripts/check-native-other-325.mjs",
     "test:sheet-prototypes": "node scripts/check-sheet-prototypes.mjs",
     "test:signature-rendering": "node scripts/check-independent-signature-rendering.mjs"

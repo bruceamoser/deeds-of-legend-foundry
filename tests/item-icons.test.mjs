@@ -3,7 +3,6 @@ import assert from "node:assert/strict";
 import { access, readFile } from "node:fs/promises";
 import { actorArtworkUpdate, catalogItemIcon, itemIconForData, itemDisplayIcon, hasGenericItemIcon, DEFAULT_ABILITY_ICON, DEFAULT_EQUIPMENT_ICON } from "../src/rules/item-icons.mjs";
 import { abilityItemSource, equipmentItemSource, authoredItemDocument } from "../src/rules/item-construction.mjs";
-import { refreshDefaultItemIcons } from "../src/services/item-icons.mjs";
 import { spellIcon } from "../src/rules/spell-icons.mjs";
 
 const choices = JSON.parse(await readFile(new URL("../static/data/choices.json", import.meta.url)));
@@ -56,30 +55,44 @@ test("default recognition preserves chosen local, host and remote art", () => {
   }
 });
 
-test("cosmetic refresh touches only owned default world and embedded Items", async () => {
-  const writes = [];
-  globalThis.game = { user: { id: "owner" }, i18n: { localize: key => key } };
-  const item = (id, img, { owner = true, pack = false } = {}) => ({
-    id, uuid: `Item.${id}`, img, pack,
-    testUserPermission: () => owner,
-    toObject: () => ({ type: "equipment", img, system: { catalogId: "item-water-flask" } }),
-    update: async data => writes.push([id, data]),
+test("native item creation fetches the artwork catalog only when needed", async t => {
+  const requests = [];
+  t.mock.method(globalThis, "fetch", async url => {
+    const filename = url.split("/").pop();
+    requests.push(filename);
+    return { ok: true, json: async () => JSON.parse(await readFile(new URL(`../static/data/${filename}`, import.meta.url))) };
   });
-  try {
-    const count = await refreshDefaultItemIcons([
-      item("plain", "icons/svg/item-bag.svg"),
-      item("custom", "worlds/custom.webp"),
-      item("observer", "icons/svg/item-bag.svg", { owner: false }),
-      item("pack", "icons/svg/item-bag.svg", { pack: true }),
-    ], catalogs);
-    assert.equal(count, 1);
-    assert.deepEqual(writes, [["plain", { img: catalogItemIcon({ id: "item-water-flask" }) }]]);
-  } finally {
-    delete globalThis.game;
+  class NativeItem {
+    constructor(data) { Object.assign(this, data); }
+    toObject() { return { ...this }; }
+    updateSource(changes) { Object.assign(this, changes); }
+    async _preCreate() { return true; }
   }
+  globalThis.foundry = { documents: { Item: NativeItem } };
+  t.after(() => delete globalThis.foundry);
+  const { HOLItem } = await import("../src/documents/item.mjs");
+  const create = async data => {
+    const item = new HOLItem(data);
+    await item._preCreate(data, {}, {});
+    return item;
+  };
+
+  const ordinary = await create({ type: "equipment", img: "icons/svg/item-bag.svg" });
+  assert.equal(ordinary.img, DEFAULT_EQUIPMENT_ICON);
+  assert.deepEqual(requests, []);
+
+  const spell = forge.spells.find(record => record.name === "Fire Bolt");
+  const catalogSpell = { type: "ability", img: DEFAULT_ABILITY_ICON, flags: { "heroes-of-legend": { catalogId: spell.id } } };
+  const spellItem = await create(catalogSpell);
+  assert.equal(spellItem.img, spellIcon(spell));
+  assert.equal(requests.length, 5);
+
+  const custom = await create({ ...catalogSpell, img: "worlds/custom.webp" });
+  assert.equal(custom.img, "worlds/custom.webp");
+  assert.equal(requests.length, 5);
 });
 
-test("native cards and legacy Item migration recognize the exact old default", () => {
+test("native cards and explicit creation recognize the exact old Item default", () => {
   const flask = { type: "equipment", system: { catalogId: "item-water-flask" }, img: "icons/sundries/survival/waterskin-leather-brown.webp" };
   assert.equal(itemDisplayIcon(flask, catalogs), catalogItemIcon({ id: "item-water-flask" }));
   flask.img = "icons/consumables/potions/potion-flask-corked-green.webp";

@@ -1,7 +1,7 @@
 import { conditionIcon, retainedStatusIcon } from "../rules/condition-icons.mjs";
 export { conditionIcon };
 import {coordinateNativeGameplay,registerNativeGameplayHandler} from './native-workshop-coordinator.mjs';
-import {assertCurrentGameplayActor,isCurrentCharacter} from "../rules/current-character.mjs";
+import {assertCurrentGameplayActor} from "../rules/current-character.mjs";
 import { createActionMessage, shouldProcessRequest } from "./authority.mjs";
 import { ensureAuthorityReady } from "./authority.mjs";
 import { assertNoPendingTurn } from "./turn-lock.mjs";
@@ -219,9 +219,6 @@ async function apply(id, {message = game.messages.get(id), request = message?.ge
   return { status: "complete", replay: false };
 }
 export function registerConditionRequests() {
-  Hooks.once("ready", () => {
-    void hideRetiredConditionIcons().catch(error => console.warn("heroes-of-legend | Condition icons",error.message));
-  });
   Hooks.on("createChatMessage", (message) => {
     if (message.getFlag(ID, "conditionRequest") && shouldProcessRequest(message))
       resolveConditionRequest(message.id).catch(async (e) => {
@@ -280,17 +277,4 @@ function executeOwnedCondition(actor, key, rating = 1, {operationId = foundry.ut
   conditionQueues.set(actor.uuid,run);
   run.finally(()=>{if(conditionQueues.get(actor.uuid)===run)conditionQueues.delete(actor.uuid);}).catch(()=>{});
   return run;
-}
-
-/** Repair visual remnants of conditions removed by earlier versions. */
-export async function hideRetiredConditionIcons() {
-  const actors = new Map(game.actors.contents.map(actor=>[actor.uuid,actor]));
-  for (const scene of game.scenes) for (const token of scene.tokens) if(token.actor) actors.set(token.actor.uuid,token.actor);
-  for (const actor of actors.values()) {
-    if(actor.type==='character'&&!isCurrentCharacter(actor))continue;
-    if(!actor.testUserPermission(game.user,"OWNER"))continue;
-    const updates=actor.effects.filter(effect=>effect.getFlag(ID,"condition") && (effect.disabled || effect.getFlag(ID,"retired")) && effect.showIcon!==CONST.ACTIVE_EFFECT_SHOW_ICON.NEVER)
-      .map(effect=>({_id:effect.id,showIcon:CONST.ACTIVE_EFFECT_SHOW_ICON.NEVER}));
-    if(updates.length)await actor.updateEmbeddedDocuments("ActiveEffect",updates);
-  }
 }

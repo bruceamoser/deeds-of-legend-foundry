@@ -15,15 +15,21 @@ function document(source){
  doc.update=async changes=>{for(const [key,value] of Object.entries(changes)){const parts=key.split('.');let target=doc;for(const part of parts.slice(0,-1))target=target[part]??={};const final=parts.at(-1);if(value instanceof ForcedDeletion)delete target[final];else target[final]=clone(value);}return doc;};
  return doc;
 }
-async function fixture({tracked=true,after=6}={}){
+async function fixture({tracked=true,after=6,synthetic=false,ready=true}={}){
  const hooks=new Map(),docs=new Map(),requests=[],checks=[],warnings=[],handlers=new Map();let pending=Promise.resolve(),counter=0;
  const actor=document({uuid:'Actor.hero',name:'Hero',type:'character',flags:{[ID]:{nativeWorkshop:{portable:{format:'heroes-of-legend-character',schemaVersion:7,draft:{}}}}},items:[]});actor.testUserPermission=()=>true;
  const item=document({id:'torch',uuid:'Actor.hero.Item.torch',name:'Lighting bundle',type:'equipment',system:{catalogId:'item-lighting-bundle',quantity:1,carried:true,held:false,hands:0,inventoryDie:6},flags:{}});
- actor.items=[item];actor.items.get=id=>actor.items.find(item=>item.id===id);
+ actor.items=[item];actor.items.get=id=>actor.items.find(item=>item.id===id);item.actor=actor;
  const token=document({uuid:'Scene.test.Token.hero',light:{bright:0,dim:0,color:null},flags:{}});token.actor=actor;token.parent={grid:{distance:5}};
  token.toObject=()=>({light:clone(token.light)});token.clone=changes=>({toObject:()=>({light:clone(changes.light)})});actor.getActiveTokens=()=>[token];
+ if(synthetic){
+  actor.uuid=`${token.uuid}.Actor.hero`;actor.isToken=true;actor.token=token;
+  item.uuid=`${actor.uuid}.Item.torch`;
+ }else token.actorLink=true;
  docs.set(actor.uuid,actor);docs.set(token.uuid,token);
- const game={user:{id:'gm',isGM:true},users:[{id:'gm',isGM:true}],socket:{id:'client'},settings:{get:()=>({userId:'gm',clientId:'client'})},time:{worldTime:0},actors:[actor]};
+ const game={user:{id:'gm',isGM:true},users:[{id:'gm',isGM:true}],socket:{id:'client'},settings:{get:()=>({userId:'gm',clientId:'client'})},time:{worldTime:0},actors:synthetic?[]:[actor],scenes:[{tokens:[token]}]};
+ const updateItem=item.update;
+ item.update=async changes=>{await updateItem(changes);hooks.get('updateItem')?.(item,changes);return item;};
  const consumeOwnedSupply=async(actor,item,{operationId})=>{const saved=actor.getFlag(ID,'supplyActions')?.[operationId];if(saved)return saved;checks.push(operationId);const record={after,tracked:true};await item.update({'system.inventoryDie':after});await actor.update({[`flags.${ID}.supplyActions.${operationId}`]:record});return record;};
  const exports={registerNativeGameplayHandler:(kind,handler)=>handlers.set(kind,handler),coordinateNativeGameplay:(target,{kind,operationId,payload})=>{
   requests.push({flags:{[ID]:{torchRequest:{...payload,kind}}}});
@@ -34,14 +40,15 @@ async function fixture({tracked=true,after=6}={}){
  const context=createContext({structuredClone,game,canvas:{tokens:{controlled}},fromUuid:async uuid=>docs.get(uuid),foundry:{data:{operators:{ForcedDeletion}},utils:{randomID:()=>`torch-${++counter}`,escapeHTML:value=>value},applications:{api:{DialogV2:{confirm:async()=>true}}}},ui:{notifications:{warn:value=>warnings.push(value),error:value=>warnings.push(value)}},Hooks:{on:(name,fn)=>hooks.set(name,fn),once:(name,fn)=>hooks.set(name,fn)}});
  const module=new SourceTextModule(await readFile(new URL('../src/services/torches.mjs',import.meta.url),'utf8'),{context});
  await module.link(async()=>{const dep=new SyntheticModule(Object.keys(exports),function(){for(const [key,value] of Object.entries(exports))this.setExport(key,value);},{context});await dep.link(()=>{});await dep.evaluate();return dep;});await module.evaluate();const api=module.namespace;api.registerTorches();
+ if(ready)hooks.get('ready')();
  async function command(command,{id=`message-${++counter}`,author=game.user}={}){return exports.coordinateNativeGameplay(actor,{kind:'torch-toggle',operationId:id,payload:{itemId:item.id,command,tokenUuid:token.uuid}});}
  return {api,actor,item,token,game,checks,warnings,requests,command,hooks,controlled,setTracking:value=>{tracked=value;},settled:async()=>{await pending;await new Promise(resolve=>setTimeout(resolve,0));await pending;}};
 }
-test('torch service checks ownership and lights three squares without occupying a hand',async()=>{
+test('torch lights three bright and ten dim squares without occupying a hand',async()=>{
  const f=await fixture();f.actor.testUserPermission=()=>false;
  await assert.rejects(f.api.requestTorchToggle(f.actor,'torch'),/own/);f.actor.testUserPermission=()=>true;
  f.actor.items.push({id:'greatsword',type:'equipment',system:{quantity:1,carried:true,held:true,hands:2}});
- await f.command('light');assert.equal(f.token.light.bright,15);assert.equal(f.token.light.dim,15);
+ await f.command('light');assert.equal(f.token.light.bright,15);assert.equal(f.token.light.dim,50);
  assert.equal(f.item.system.held,false);assert.equal(f.item.system.hands,0);assert.equal(f.item.getFlag(ID,'torch').pendingLight,false);
 });
 test('owning player can light and extinguish a torch from the world Actor with one visible unlinked token',async()=>{
@@ -115,23 +122,76 @@ test('external supply depletion schedules light restoration immediately',async()
  const f=await fixture();await f.command('light');await f.item.update({'system.inventoryDie':0});f.hooks.get('updateItem')(f.item,{system:{inventoryDie:0}});await f.settled();assert.equal(f.item.getFlag(ID,'torch').lit,false);assert.equal(f.token.light.bright,0);assert.equal(f.checks.length,0);
 });
 
-test('automatic ticks include synthetic scene Actors and deduplicate linked world Actors',async()=>{
- const f=await fixture();await f.command('light');
- f.game.actors=[];f.actor.uuid='Scene.test.Token.hero.Actor.synthetic';f.game.scenes=[{tokens:[{actor:f.actor}]}];
+test('ready indexes lit off-scene synthetic Actors and later ticks never enumerate world or scene collections',async()=>{
+ const saved=await fixture({synthetic:true});await saved.command('light');
+ const f=await fixture({synthetic:true,ready:false});
+ f.item.flags=clone(saved.item.flags);f.token.flags=clone(saved.token.flags);
+ f.game.scenes.unshift({tokens:[]});
+ f.hooks.get('ready')();await f.settled();
+ const noScan={[Symbol.iterator]:()=>assert.fail('periodic tick enumerated a world or scene collection')};
+ f.game.actors=noScan;f.game.scenes=noScan;
  f.game.time.worldTime=3600;f.hooks.get('updateWorldTime')();await f.settled();
  assert.equal(f.checks.length,1);assert.equal(f.item.getFlag(ID,'torch').checkIndex,1);
- f.game.actors=[f.actor];f.game.scenes.push({tokens:[{actor:f.actor},{actor:f.actor}]});
- assert.equal(f.api.torchActors().length,1);
  f.game.time.worldTime=7200;f.hooks.get('updateWorldTime')();await f.settled();assert.equal(f.checks.length,2);
  f.game.time.worldTime=8000;f.hooks.get('holConsumableTrackingChanged')();await f.settled();assert.equal(f.item.getFlag(ID,'torch').lastWorldTime,8000);
 });
-test('two GM clients process automatic torch time only on the designated relay',async()=>{
+test('two GM clients maintain the registry, with automatic ticks following relay handoff',async()=>{
  const authority=await fixture(),other=await fixture();await authority.command('light');
  other.game.socket.id='other-client';other.game.actors=[authority.actor];
+ other.hooks.get('updateItem')(authority.item,{flags:authority.item.flags});
  authority.game.time.worldTime=3600;other.game.time.worldTime=3600;
  other.hooks.get('updateWorldTime')();authority.hooks.get('updateWorldTime')();await Promise.all([authority.settled(),other.settled()]);
  assert.equal(authority.checks.length,1);assert.equal(other.checks.length,0);
  assert.equal(authority.item.getFlag(ID,'torch').checkIndex,1);
+ const relay={userId:'gm',clientId:'other-client'};
+ authority.game.settings.get=other.game.settings.get=()=>relay;
+ authority.game.time.worldTime=other.game.time.worldTime=7200;
+ for(const f of [authority,other])f.hooks.get('updateSetting')({key:`${ID}.actionRelay`});
+ await Promise.all([authority.settled(),other.settled()]);
+ assert.equal(authority.checks.length,1);assert.equal(other.checks.length,1);
+ assert.equal(authority.item.getFlag(ID,'torch').checkIndex,2);
+});
+
+test('synthetic token creation and relinking update the registry without doubling a world torch',async()=>{
+ const world=await fixture();await world.command('light');
+ const f=await fixture({synthetic:true});
+ f.token.baseActor=world.actor;
+ f.item.flags=clone(world.item.flags);f.token.flags=clone(world.token.flags);
+ f.hooks.get('createToken')(f.token);
+ f.game.time.worldTime=3600;f.hooks.get('updateWorldTime')(3600,3600);await f.settled();
+ assert.equal(f.checks.length,0);
+
+ f.token.flags={};f.item.flags={};
+ await f.command('light');
+ f.game.time.worldTime=7200;f.hooks.get('updateWorldTime')(7200,3600);await f.settled();
+ assert.equal(f.checks.length,1);
+
+ f.token.actorLink=true;f.token.actor=world.actor;
+ f.hooks.get('updateToken')(f.token,{actorLink:true});
+ f.game.time.worldTime=10800;f.hooks.get('updateWorldTime')(10800,3600);await f.settled();
+ assert.equal(f.checks.length,1);
+});
+
+test('automatic rewind accounts for a partial hour and does not burn it again on replay',async()=>{
+ const f=await fixture();await f.command('light');
+ f.game.time.worldTime=0;f.hooks.get('updateWorldTime')(0,-1800);await f.settled();
+ assert.equal(f.item.getFlag(ID,'torch').elapsedSeconds,1800);
+ f.game.time.worldTime=1800;f.hooks.get('updateWorldTime')(1800,1800);await f.settled();
+ assert.equal(f.checks.length,0);
+ f.game.time.worldTime=3600;f.hooks.get('updateWorldTime')(3600,1800);await f.settled();
+ assert.equal(f.checks.length,1);
+});
+
+test('synthetic Actor item replacement refreshes the index while token movement leaves it alone',async()=>{
+ const f=await fixture({synthetic:true});await f.command('light');
+ const saved=f.item.flags;
+ f.item.flags={};f.hooks.get('updateActor')(f.actor,{items:[]});
+ f.game.time.worldTime=3600;f.hooks.get('updateWorldTime')(3600,3600);await f.settled();
+ assert.equal(f.checks.length,0);
+ f.item.flags=saved;f.hooks.get('updateActor')(f.actor,{items:[{_id:f.item.id}]});
+ f.hooks.get('updateToken')({get actor(){assert.fail('token movement resolved the synthetic Actor');}},{x:100,y:100});
+ f.hooks.get('updateWorldTime')(3600,0);await f.settled();
+ assert.equal(f.checks.length,1);
 });
 
 

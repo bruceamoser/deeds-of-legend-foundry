@@ -13,6 +13,7 @@ import { incomingOutcome } from "../rules/creature-actions.mjs";
 import { rollBasis, prepareRoll } from "./roll-preparation.mjs";
 import { renderMarkdown } from "../rules/authored-markdown.mjs";
 import { classifyRoll } from "../rules/roll.mjs";
+import { appliedChatDamage } from "./damage-chat-index.mjs";
 
 export async function rollAttribute(actor, attributeKey, draft = {}) {
   const basis = rollBasis(actor, attributeKey);
@@ -157,8 +158,9 @@ async function evaluateRoll(actor,basis,draft,{ability,equipment,references,plan
 }
 
 export function renderRollSummary(message, element) {
+  if (!message.isContentVisible) return;
   const reference = message.getFlag("heroes-of-legend", "abilityReference");
-  if (message.isContentVisible && /\bdamage\b/i.test(reference?.damageText ?? "") && !element.querySelector(".hol-reference-damage")) {
+  if (/\bdamage\b/i.test(reference?.damageText ?? "") && !element.querySelector(".hol-reference-damage")) {
     const button = document.createElement("button"); button.type = "button"; button.className = "hol-reference-damage";
     button.textContent = "Apply Damage…";
     button.addEventListener("click", async () => {
@@ -170,12 +172,7 @@ export function renderRollSummary(message, element) {
     element.querySelector(".hol-reference-card")?.append(button);
   }
   const result = message.getFlag("heroes-of-legend", "roll");
-  if (
-    !result ||
-    !message.isContentVisible ||
-    element.querySelector(".hol-roll-summary")
-  )
-    return;
+  if (!result || element.querySelector(".hol-roll-summary")) return;
   const summary = document.createElement("div");
   summary.className = "hol-roll-summary hol-chat-card";
   summary.dataset.tier = result.tier;
@@ -291,7 +288,7 @@ export function renderRollSummary(message, element) {
     const showApplied = applied => {
       status.textContent = applied.length ? applied.map(entry => `Applied: ${entry.conditions?.length ? entry.conditions.map(c=>`${c.key[0].toUpperCase()+c.key.slice(1)} ${c.rating}`).join(" · ") + " · " : ""}${entry.total} damage → ${entry.name}`).join("; ") : "";
     };
-    showApplied((game.messages?.contents ?? []).filter(m=>m.getFlag("heroes-of-legend","explicitDamageResult")?.sourceMessageId === message.id).flatMap(m=>m.getFlag("heroes-of-legend","explicitDamageResult").applied ?? []));
+    showApplied(appliedChatDamage(message.id));
     outcomePanel.append(status);
     summary.append(outcomePanel);
     const button = document.createElement("button"); button.type = "button";

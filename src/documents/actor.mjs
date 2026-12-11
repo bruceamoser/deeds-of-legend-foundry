@@ -1,4 +1,6 @@
 import { actorArtworkUpdate } from "../rules/item-icons.mjs";
+import { effectArtworkUpdate } from "../rules/condition-icons.mjs";
+import { applyNewItemArtwork } from "../services/item-icons.mjs";
 import { ConditionPanel } from "../applications/conditions.mjs";
 import { PORTABLE_FORMAT, MAX_CHARACTER_BYTES } from "../rules/portable-character.mjs";
 import { portableActorSource } from "../services/portable-actor-import.mjs";
@@ -26,6 +28,11 @@ export class HOLActor extends foundry.documents.Actor {
     if (allowed === false) return false;
     if (["character", "creature"].includes(this.type)) {
       this.updateSource({ ...actorArtworkUpdate(this.toObject()), "prototypeToken.actorLink": this.type === "character" });
+    }
+    await Promise.all(this.items.map(item => applyNewItemArtwork(item)));
+    for (const effect of this.effects) {
+      const update = effectArtworkUpdate(effect.toObject());
+      if (update) effect.updateSource(update);
     }
   }
 
