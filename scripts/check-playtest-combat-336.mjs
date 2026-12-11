@@ -221,6 +221,16 @@ try {
   await gm.waitForFunction(id=>game.actors.get(id).effects.some(effect=>effect.getFlag("heroes-of-legend","condition")?.key==="bleeding"),fixture.adder);
   const condition=await gm.evaluate(id=>game.actors.get(id).effects.find(effect=>effect.getFlag("heroes-of-legend","condition")?.key==="bleeding")?.getFlag("heroes-of-legend","condition"),fixture.adder);
   assert.equal(condition?.rating,1);
+  for (const client of [gm, player]) {
+    await client.waitForFunction(id => game.messages.some(message =>
+      message.getFlag("heroes-of-legend", "explicitDamageResult")?.sourceMessageId === id), cut);
+    const status = await client.evaluate(async id => {
+      const card = await game.messages.get(id).renderHTML();
+      return card.querySelector(".hol-chat-applied-status")?.textContent;
+    }, cut);
+    assert.match(status, /Applied: Bleeding 1.*damage/);
+  }
+  pass("GM and player both see the applied wound when the Measured Cut card renders again");
   await gm.evaluate(({f,hp})=>game.actors.get(f.adder).update({"system.health.value":hp}),{f:fixture,hp:adderBefore});
   await closeSheet(player,fixture.fighter);
   pass("Learned weapon name, damage and Bleeding; exact native dice and dialog closure");
