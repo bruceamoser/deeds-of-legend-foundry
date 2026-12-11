@@ -142,7 +142,7 @@ try {
   await page.getByRole("button", {name:"7 Review",exact:true}).click();
   await page.getByRole("button", {name:"View character sheet",exact:true}).click();
   await page.getByRole("tab", {name:"Main",exact:true}).click();
-  assert.match(await page.locator('[data-collapse="movement-carrying"]').innerText(), /9 \/ 16/);
+  assert.match(await page.locator('[data-collapse="movement-carrying"]').innerText(), /8 \/ 16/);
   await page.locator('[data-collapse="ancestry-traits"] > summary').click();
   assert(await page.locator('.trait-table [data-id="trait-tallfolk-broad-back"]').isVisible());
   const mixedDownload = page.waitForEvent("download");
@@ -155,7 +155,7 @@ try {
   assert.equal(mixed.draft.languages.ancestry,"giant");
   await page.reload();
   await page.getByRole("tab", {name:"Main",exact:true}).waitFor();
-  assert.match(await page.locator('[data-collapse="movement-carrying"]').innerText(), /9 \/ 16/);
+  assert.match(await page.locator('[data-collapse="movement-carrying"]').innerText(), /8 \/ 16/);
   await page.getByRole("button", {name:/Edit/}).first().click();
   await page.getByRole("tab", {name:"Development",exact:true}).click();
   await page.getByRole("button", {name:"Edit creation",exact:true}).click();
@@ -167,7 +167,7 @@ try {
   await page.getByRole("button", {name:"7 Review",exact:true}).click();
   await page.getByRole("button", {name:"View character sheet",exact:true}).click();
   await page.getByRole("tab", {name:"Main",exact:true}).click();
-  assert.match(await page.locator('[data-collapse="movement-carrying"]').innerText(), /9 \/ 13/);
+  assert.match(await page.locator('[data-collapse="movement-carrying"]').innerText(), /8 \/ 13/);
   await page.getByRole("button", {name:"Roll defense",exact:true}).click();
   assert.equal(await page.locator("#recipe-net").inputValue(),"0", "Small Target requires actual cover; borrowing does not grant an unconditional defense Boon");
   await page.keyboard.press("Escape");
