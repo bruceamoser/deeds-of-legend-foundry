@@ -226,12 +226,14 @@ try{
    return message?.rolls[0]?.dice[0]?.results.filter(die=>die.active).map(die=>die.result);
   },{fixture,system});
   assert.deepEqual(roll,[6,6,6]);
-  await player.keyboard.press('Escape');
+  await closeApps(player);
+  await player.evaluate(async f=>game.actors.get(f.hero).sheet.render({force:true}),fixture);
   const hp=sheet.getByRole('spinbutton',{name:'Current HP',exact:true});
   await hp.fill('+2');
   await hp.press('Tab');
   await gm.waitForFunction(f=>game.actors.get(f.hero).system.health.value===2,fixture);
-  assert.deepEqual(await recoveryState(gm),{...evidence.stabilization,hp:2,gritTrigger:null});
+  evidence.recoveredHp=await recoveryState(gm);
+  assert.deepEqual(evidence.recoveredHp,{...evidence.stabilization,hp:2,gritTrigger:null});
   await closeApps(player);
  });
 }catch(error){evidence.failures.push({name:'setup',error:error.message});}
