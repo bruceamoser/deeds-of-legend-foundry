@@ -6,7 +6,7 @@
   "img": "systems/heroes-of-legend/assets/marks/wilderness.webp",
   "system": {
     "schemaVersion": 1,
-    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Wild Harvest raises the supply by 2/3/4 steps, maximum d8. Its ordinary shelter accommodates four people.</p>",
+    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Passive</dd></div></dl><p>Wild Harvest raises the supply by 2/3/4 steps, up to d8 for food or d6 for water. Its ordinary shelter accommodates four people.</p>",
     "activity": {
       "action": "passive",
       "rollMode": "none",
@@ -35,7 +35,7 @@
         "duration": null,
         "attribute": null,
         "defenseAttribute": null,
-        "effect": "Wild Harvest raises the supply by 2/3/4 steps, maximum d8. Its ordinary shelter accommodates four people.",
+        "effect": "Wild Harvest raises the supply by 2/3/4 steps, up to d8 for food or d6 for water. Its ordinary shelter accommodates four people.",
         "improves": "wilderness:provisioning:1",
         "requires": [
           "wilderness:provisioning:1"

@@ -1,9 +1,17 @@
+import { WATER_FLASK } from "./equipment-identity.mjs";
+
+export const WATER_FLASK_MAXIMUM = 6;
+
+export function effectiveInventoryDie(catalogId, die) {
+  return catalogId === WATER_FLASK && die > WATER_FLASK_MAXIMUM ? WATER_FLASK_MAXIMUM : die;
+}
+
 /** Pure supply-die arithmetic. Applying a result belongs to a document service. */
 export const INVENTORY_DIE_LADDER = Object.freeze([20, 12, 10, 8, 6, 4, 0]);
 
 /** Old water tracking recorded a filled or empty flask. */
 export function legacyWaterSupplyDie(waterUnits) {
-  return waterUnits === 0 ? 0 : 8;
+  return waterUnits === 0 ? 0 : WATER_FLASK_MAXIMUM;
 }
 
 const activeDie = (die, label = "Inventory die") => {
@@ -40,12 +48,14 @@ export function inventoryCheck({ die, retained }) {
  * Apply an explicit reviewed recipe step count to one existing supply.
  * This grants no recipe permission and never creates or splits containers.
  */
-export function refillInventory({ die, steps, maximumDie }) {
+export function refillInventory({ die, steps, maximumDie, preserveAboveCap = false }) {
   if (die !== 0) activeDie(die);
   activeDie(maximumDie, "Maximum inventory die");
   whole(steps, "Refill steps");
-  if (die > maximumDie)
+  if (die > maximumDie) {
+    if (preserveAboveCap) return { before: die, steps, maximumDie, after: die, capReached: true };
     throw new Error(`Current d${die} exceeds the d${maximumDie} refill cap.`);
+  }
   const ladder = [...INVENTORY_DIE_LADDER].reverse(),
     current = ladder.indexOf(die),
     maximum = ladder.indexOf(maximumDie),

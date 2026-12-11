@@ -8,7 +8,7 @@
     "schemaVersion": 1,
     "catalogId": "item-clearing-tonic",
     "quantity": 1,
-    "bulk": 1,
+    "bulk": 0,
     "hands": 0,
     "inventoryDie": 4,
     "carried": true,

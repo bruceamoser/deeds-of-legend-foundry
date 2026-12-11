@@ -4,7 +4,9 @@ import {readFile} from 'node:fs/promises';
 import {workshopSupplyUse,workshopResupply,workshopConditionDamage,workshopFavorites} from '../src/rules/workshop-resources.mjs';
 import {workshopCatalogs} from '../src/rules/workshop-forge-catalog.mjs';
 import {applyForgePlaytest} from '../src/rules/forge-playtest-catalog.mjs';
-import {readPortableCharacter} from '../src/rules/portable-character.mjs';
+import { craftAmmunition } from '../src/rules/ammunition-crafting.mjs';
+import { ORDINARY_AMMUNITION } from '../src/rules/equipment-identity.mjs';
+import {readPortableCharacter, writePortableCharacter} from '../src/rules/portable-character.mjs';
 const read=async name=>JSON.parse(await readFile(new URL(`../static/data/${name}.json`,import.meta.url)));
 const [choices,inventory,wounds,forge,references]=await Promise.all(['choices','inventory','wounds','forge','forge-references'].map(read));
 const current=applyForgePlaytest(forge,references),catalogs=workshopCatalogs(choices,inventory,wounds,current.forge,current.references);
@@ -45,4 +47,30 @@ test('current Favorites map learned and universal actions and keep native invent
  assert.ok(favorites.some(row=>row.record.id==='ability-move'));
  assert.equal(favorites.filter(row=>row.record.id==='ability-basic-melee').length,1);
  assert.ok(favorites.some(row=>row.sourceItems.some(item=>item.instanceId===weapon.instanceId)));
+});
+
+test('portable ammunition starts at d8 and preserves a crafted d20 across export and import', async()=>{
+ const portable=JSON.parse(await readFile(new URL('../Build-Offs/revised/builds/ranger-level-1.hol.json',import.meta.url)));
+ const {draft,preview}=readPortableCharacter(portable,catalogs,catalogs.languages);
+ const ammo=preview.inventory.items.find(item=>item.catalogId===ORDINARY_AMMUNITION);
+ const definition=catalogs.inventory.equipment.find(record=>record.id===ORDINARY_AMMUNITION);
+ assert.equal(definition.inventoryDie,8);
+ assert.equal(ammo.inventoryDie,8);
+ draft.play??={};
+ draft.play.inventory??={added:[],removed:[]};
+ draft.play.inventory.overrides??={};
+ for (const inventoryDie of [10,12,20]) {
+  const current=readPortableCharacter(writePortableCharacter(draft,catalogs),catalogs,catalogs.languages);
+  const item=current.preview.inventory.items.find(item=>item.instanceId===ammo.instanceId);
+  assert.equal(craftAmmunition(item).after,inventoryDie);
+  draft.play.inventory.overrides[item.instanceId]={...draft.play.inventory.overrides[item.instanceId],inventoryDie};
+ }
+ const restored=readPortableCharacter(writePortableCharacter(draft,catalogs),catalogs,catalogs.languages);
+ const crafted=restored.preview.inventory.items.find(item=>item.instanceId===ammo.instanceId);
+ assert.equal(crafted.inventoryDie,20);
+ assert.equal(workshopResupply({item:crafted,steps:1,catalog:catalogs.inventory}).after,20);
+ assert.equal(workshopResupply({item:{...crafted,inventoryDie:6},steps:6,catalog:catalogs.inventory}).after,8);
+ assert.equal(workshopSupplyUse({item:crafted,face:1,catalog:catalogs.inventory}).after,12);
+ assert.equal(workshopSupplyUse({item:crafted,face:2,catalog:catalogs.inventory}).after,20);
+ assert.throws(()=>craftAmmunition({...crafted,catalogId:'item-food-bundle'}),/ammunition bundle/);
 });

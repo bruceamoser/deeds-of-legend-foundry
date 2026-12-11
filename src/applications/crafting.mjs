@@ -1,3 +1,4 @@
+import { CRAFTED_AMMUNITION_MAXIMUM, FLETCHED_AMMUNITION_RECIPE } from "../rules/ammunition-crafting.mjs";
 import { rollPlan } from "../rules/roll.mjs";
 import { localRulePage, localizeRuleLinks } from "../services/journals.mjs";
 import { bindNetChoices } from "../dialogs/net-control.mjs";
@@ -30,7 +31,8 @@ export class CraftingPanel extends foundry.applications.api.HandlebarsApplicatio
     const selectedProject=selected?.project;
     const supplyItems=selected?this.actor.items.filter(item=>item.type==="equipment"&&item.system.catalogId===selected.product&&item.system.quantity>0):[];
     const supply=this.supplyId!==undefined?supplyItems.find(item=>item.id===this.supplyId):(supplyItems.find(item=>item.id===selectedProject?.supplyId)??supplyItems[0]);
-    return {name:this.actor.name,productName:catalogs.inventory.equipment.find(item=>item.id===selected?.product)?.name??selected?.name,recipes:recipes.map(recipe=>({...recipe,selected:recipe.id===selected?.id})),selected,metadataHTML,job,
+    const ammunitionMaximum = selected?.id === FLETCHED_AMMUNITION_RECIPE ? CRAFTED_AMMUNITION_MAXIMUM : null;
+    return {name:this.actor.name,ammunitionMaximum,productName:catalogs.inventory.equipment.find(item=>item.id===selected?.product)?.name??selected?.name,recipes:recipes.map(recipe=>({...recipe,selected:recipe.id===selected?.id})),selected,metadataHTML,job,
       jobs:this.jobs.map(job=>({...job,selected:job.id===this.jobId,canResolve:!job.complete&&!job.requestId})),
       abilities:(selected?.abilities??[]).map(ability=>({...ability,selected:ability.id===job?.abilityId})),available:Boolean(selected?.abilities.length),
       supplies:supplyItems.map(item=>({id:item.id,name:item.name,die:item.system.inventoryDie,selected:item.id===supply?.id})),currentDie:supply?.system.inventoryDie??0,currentSupplyId:supply?.id??"",

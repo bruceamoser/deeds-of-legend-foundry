@@ -1,3 +1,4 @@
+import { currentReferenceMarkdown } from "./content/current-reference.mjs";
 import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -47,7 +48,7 @@ const manuscripts = new Map();
 for (const record of records) {
   const markdown = execFileSync("git", ["-C", source, "show", `${lock.commit}:${record.path}`], { encoding: "utf8" });
   if (createHash("sha256").update(markdown).digest("hex") !== record.sha256) throw new Error(`Source mismatch: ${record.path}`);
-  manuscripts.set(record.path, markdown);
+  manuscripts.set(record.path, currentReferenceMarkdown(markdown, record.path));
 }
 const nameOf = path => manuscripts.get(path)?.match(/^# (.+)/m)?.[1] ?? path.split("/").at(-1).replace(".md", "");
 function sectionOf(path) {

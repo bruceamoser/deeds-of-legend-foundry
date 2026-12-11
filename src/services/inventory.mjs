@@ -1,9 +1,11 @@
 import {assertCurrentGameplayActor} from "../rules/current-character.mjs";
 import {coordinateNativeGameplay,registerNativeGameplayHandler} from "./native-workshop-coordinator.mjs";
 import { tracksConsumable } from "./consumables.mjs";
+import { TRAVEL_SUPPLY_CATEGORIES, travelSupply } from "../rules/consumables.mjs";
 import { createActionMessage, shouldProcessRequest } from "./authority.mjs";
 import { ensureAuthorityReady } from "./authority.mjs";
-import { inventoryCheck, lowerInventoryDie } from "../rules/inventory.mjs";
+import { craftAmmunition } from "../rules/ammunition-crafting.mjs";
+import { effectiveInventoryDie, inventoryCheck, lowerInventoryDie } from "../rules/inventory.mjs";
 import { assertNoPendingTurn } from "./turn-lock.mjs";
 import {
   enqueueCharacterOperation,
@@ -700,7 +702,7 @@ async function apply(id, requestedActorUuid) {
       signature,
       originalRequest: request,
       basis: request.basis,
-      target: request.basis.item,
+      target: { ...request.basis.item, inventoryDie: effectiveInventoryDie(item.system.catalogId,item.system.inventoryDie) },
       reason: optionalNote(request.reason),
       phase: "reserved",
     });
@@ -806,6 +808,49 @@ export function consumeOwnedSupply(actor,item,{operationId=foundry.utils.randomI
   return coordinateNativeGameplay(actor,{kind:"supply",operationId,payload:{itemId:item.id,label}});
 }
 registerNativeGameplayHandler("supply",executeOwnedSupply);
+/** Process both daily supplies in one managed action with independent roll receipts. */
+export function consumeTravelSupplies(actor) {
+  return coordinateNativeGameplay(actor,{kind:"travel-supplies",operationId:foundry.utils.randomID(),payload:{}});
+}
+const tracksTravelCategory = category => tracksConsumable({system:{consumableType:category}});
+registerNativeGameplayHandler("travel-supplies",async(actor,payload,context)=>{
+  assertCurrentGameplayActor(actor);
+  const operationId = context.operationId;
+  if (operationId.length > 90) throw new Error("Invalid Travel action identity.");
+  const path = `flags.${ID}.travelSupplyActions.${operationId}`;
+  let plan = actor.getFlag(ID,"travelSupplyActions")?.[operationId];
+  if (!plan) {
+    const equipment = [...actor.items].filter(item=>item.type==="equipment");
+    plan = TRAVEL_SUPPLY_CATEGORIES.map(category=>travelSupply(category,equipment,tracksTravelCategory,tracksConsumable))
+      .map(({category,status,item})=>({category,status,...(item ? {itemId:item.id} : {})}));
+    if (!plan.some(entry=>entry.status==="ready")) return plan;
+    assertSupplyActionAvailable(actor);
+    await context.write({[path]:plan},plan);
+  }
+  const results = [];
+  for (const entry of plan) {
+    const {category,itemId} = entry;
+    if (entry.status !== "ready") {
+      results.push(entry);
+      continue;
+    }
+    const nestedId = `${operationId}-${category}`;
+    const saved = actor.getFlag(ID,"supplyActions")?.[nestedId];
+    if (!saved) {
+      const item = actor.items.get(itemId);
+      const current = travelSupply(category,item?.type === "equipment" ? [item] : [],tracksTravelCategory,tracksConsumable);
+      if (current.status !== "ready") {
+        results.push({category,status:current.status});
+        continue;
+      }
+    }
+    const receipt = await context.executeNested("supply",{
+      itemId,label:"Daily travel",options:{operationId:nestedId},
+    });
+    results.push({category,status:receipt.tracked ? "used" : "untracked"});
+  }
+  return results;
+});
 /** DA correction after inspecting chat and manually setting the actual Item die.
  * This confirms a missing original result; it never evaluates another die. */
 export function reconcileOwnedSupply(actor,item,{operationId}={}) {
@@ -833,9 +878,10 @@ async function executeOwnedSupply(actor,{itemId,label=""},context) {
     if(!item||item.type!=="equipment"||item.actor?.uuid!==actor.uuid)throw new Error("Choose an owned supply item.");
     if(!Number.isSafeInteger(item.system.quantity)||item.system.quantity<1)throw new Error(`${item.name} is depleted.`);
     assertSupplyActionAvailable(actor);
-    const before=item.system.inventoryDie,tracked=tracksConsumable(item);
+    const storedBefore=item.system.inventoryDie,tracked=tracksConsumable(item);
+    const before=tracked ? effectiveInventoryDie(item.system.catalogId,storedBefore) : storedBefore;
     if(tracked)activeInventoryDie(before);
-    record={operationId,authorityOperationId:context.rootOperationId??operationId,itemId,itemName:item.name,actorUuid:actor.uuid,actorName:actor.name,label,tracked,before,after:before,phase:tracked?"rolling":"applied",messageId:null};
+    record={operationId,authorityOperationId:context.rootOperationId??operationId,itemId,itemName:item.name,actorUuid:actor.uuid,actorName:actor.name,label,tracked,before,storedBefore,after:before,phase:tracked?"rolling":"applied",messageId:null};
     await context.write({[`flags.${ID}.supplyActions.${operationId}`]:record},record);
     if(tracked) {
       const roll=await new foundry.dice.Roll(`1d${before}`).evaluate({allowInteractive:false});
@@ -846,8 +892,8 @@ async function executeOwnedSupply(actor,{itemId,label=""},context) {
   } else if(record.phase==="rolling")throw new Error("The original supply die may already have rolled. Do not roll again. Ask the DA to inspect the original use, correct this Item's supply die, and follow the missing-supply-result recovery instructions.");
   if(record.phase==="rolled") {
     item=actor.items.get(itemId);if(!item)throw new Error("The original supply Item is unavailable. Restore it before completing the saved result.");
-    if(![record.before,record.after].includes(item.system.inventoryDie))throw new Error("This supply changed after the saved roll. Ask the DA to reconcile it; do not roll again.");
-    if(item.system.inventoryDie===record.before && record.after!==record.before)await item.update({"system.inventoryDie":record.after});
+    if(![record.storedBefore??record.before,record.after].includes(item.system.inventoryDie))throw new Error("This supply changed after the saved roll. Ask the DA to reconcile it; do not roll again.");
+    if(item.system.inventoryDie!==record.after)await item.update({"system.inventoryDie":record.after});
     record={...record,phase:"applied"};
     await context.write({[`flags.${ID}.supplyActions.${operationId}`]:record,[`flags.${ID}.inventoryRevision`]:(actor.getFlag(ID,"inventoryRevision")??0)+1},record);
   }
@@ -878,17 +924,26 @@ function changeOwnedSupply(actor,item,operationId,stepDown) {
   if(!actor?.testUserPermission(game.user,"OWNER")||item?.actor?.uuid!==actor.uuid)return Promise.reject(new Error("Choose an owned supply item."));
   return coordinateNativeGameplay(actor,{kind:"supply-deplete",operationId,payload:{itemId:item.id,stepDown}});
 }
-registerNativeGameplayHandler("supply-deplete",async(actor,{itemId,stepDown=false},context)=>{
+export function craftOwnedAmmunition(actor,item,{operationId=foundry.utils.randomID()}={}) {
+  if(!actor?.testUserPermission(game.user,"OWNER")||item?.actor?.uuid!==actor.uuid)return Promise.reject(new Error("Choose an owned ammunition bundle."));
+  return coordinateNativeGameplay(actor,{kind:"craft-ammunition",operationId,payload:{itemId:item.id}});
+}
+registerNativeGameplayHandler("craft-ammunition",(actor,{itemId},context)=>
+  applyOwnedSupplyAdjustment(actor,itemId,"craft-ammunition",context,system=>craftAmmunition(system).after));
+registerNativeGameplayHandler("supply-deplete",(actor,{itemId,stepDown=false},context)=>{
+  const item=actor.items.get(itemId);
+  if(typeof stepDown!=="boolean" || (stepDown && (!item?.system.quantity || !tracksConsumable(item))))throw new Error("Choose a consumable with supply tracking enabled.");
+  return applyOwnedSupplyAdjustment(actor,itemId,stepDown ? "manual-step-down" : "manual-deplete",context,system=>stepDown ? lowerInventoryDie(effectiveInventoryDie(system.catalogId,system.inventoryDie)) : 0);
+});
+async function applyOwnedSupplyAdjustment(actor,itemId,kind,context,nextDie) {
   const item=actor.items.get(itemId);
   let record=structuredClone(actor.getFlag(ID,"supplyActions")?.[context.operationId]??null);
   if(!item||item.type!=="equipment"||item.actor?.uuid!==actor.uuid||!actor.testUserPermission(context.author,"OWNER"))throw new Error("Choose an owned supply item.");
-  if(typeof stepDown!=="boolean" || (stepDown && (!item.system.quantity || !tracksConsumable(item))))throw new Error("Choose a consumable with supply tracking enabled.");
-  const kind=stepDown ? "manual-step-down" : "manual-deplete";
   if(!record){
     assertSupplyActionAvailable(actor);
     const before=item.system.inventoryDie;
     if(before!==0)activeInventoryDie(before);
-    record={operationId:context.operationId,itemId,kind,phase:"rolled",before,after:stepDown ? lowerInventoryDie(before) : 0};
+    record={operationId:context.operationId,itemId,kind,phase:"rolled",before,after:nextDie(item.system)};
     await context.write({[`flags.${ID}.supplyActions.${context.operationId}`]:record},record);
   }
   if(record.itemId!==itemId||record.kind!==kind)throw new Error("This saved adjustment belongs to a different action.");
@@ -897,5 +952,5 @@ registerNativeGameplayHandler("supply-deplete",async(actor,{itemId,stepDown=fals
     if(item.system.inventoryDie!==record.after)await item.update({"system.inventoryDie":record.after});
     record={...record,phase:"applied"};await context.write({[`flags.${ID}.supplyActions.${context.operationId}`]:record,[`flags.${ID}.inventoryRevision`]:(actor.getFlag(ID,"inventoryRevision")??0)+1},record);
   }
-  return {status:"complete",changed:record.before!==record.after};
-});
+  return {status:"complete",changed:record.before!==record.after,before:record.before,after:record.after};
+}

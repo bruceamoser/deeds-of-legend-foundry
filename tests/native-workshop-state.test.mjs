@@ -366,6 +366,29 @@ test("explicit commit repairs obsolete choices and preserves live state across d
     await saveNativeWorkshopState(actor,state,{expectedRevision:flags.nativeWorkshop.revision,basePlay});
     assert.ok(!actor.items.includes(embedded));
   });
+  await t.test("a crafted native ammunition die survives a Workshop save and reload", async()=>{
+    const catalogId="item-ammunition-bundle";
+    const instanceId="test-crafted-arrows";
+    const [source]=nativeWorkshopEquipmentItems({inventory:{items:[{catalogId,instanceId,quantity:1,inventoryDie:8,carried:true}]}},catalogs);
+    // An owned Foundry item can predate the Workshop. Load it as existing loot.
+    delete source.flags["heroes-of-legend"].grantKind;
+    await actor.createEmbeddedDocuments("Item",[{...source,_id:instanceId}]);
+    const bundle=actor.items.find(item=>item.id===instanceId);
+    assert.equal(bundle.system.inventoryDie,8);
+    const opened=await loadNativeWorkshopState(actor);
+    const workshopId=nativeWorkshopInventoryId(bundle);
+    assert.equal(opened.character.draft.play.inventory.overrides[workshopId].inventoryDie,8);
+    // Crafting writes the existing embedded Item before the sheet reloads.
+    bundle.system.inventoryDie=20;
+    const reloaded=await loadNativeWorkshopState(actor);
+    const basePlay=structuredClone(reloaded.character.draft.play);
+    const baseLoadout=structuredClone(reloaded.character.draft.loadout);
+    assert.equal(basePlay.inventory.overrides[workshopId].inventoryDie,20);
+    await saveNativeWorkshopState(actor,reloaded,{expectedRevision:reloaded.revision,basePlay,baseLoadout});
+    const saved=await loadNativeWorkshopState(actor);
+    assert.equal(saved.character.draft.play.inventory.overrides[workshopId].inventoryDie,20);
+    assert.equal(bundle.system.inventoryDie,20);
+  });
   await t.test("removing a sheet condition explicitly retires its embedded source",async()=>{
     const state=await loadNativeWorkshopState(actor),basePlay=structuredClone(state.character.draft.play);
     assert.equal(basePlay.conditions.length,1);
@@ -397,7 +420,7 @@ test("explicit commit repairs obsolete choices and preserves live state across d
       const state=await loadNativeWorkshopState(actor);
       return {state, basePlay:structuredClone(state.character.draft.play),baseLoadout:structuredClone(state.character.draft.loadout)};
     };
-    for (const inventoryDie of [0,4,8]) {
+    for (const inventoryDie of [0,4,6]) {
       const {state,basePlay,baseLoadout}=await prepare();
       state.character.draft.play.inventory.overrides[waterId].inventoryDie=inventoryDie;
       await saveNativeWorkshopState(actor,state,{expectedRevision:state.revision,basePlay,baseLoadout});

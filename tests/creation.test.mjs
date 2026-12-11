@@ -61,7 +61,7 @@ test("creation connects origin recipes to later recipe purchases without free pr
     r.inventory.items.map((i) => i.catalogId),
     ["item-travel-clothes", "item-craft-tools"],
   );
-  assert.equal(r.inventory.bulk, 1);
+  assert.equal(r.inventory.bulk, 0);
   assert.equal(
     r.state.acquisitionReceipts.filter(
       (a) => a.abilityId === "ability-trail-workshop",
@@ -124,7 +124,7 @@ test("shopping has exact prices, separate quantities and no free special orders"
   const r = creationPreview(d, choices, inventory);
   assert(r.valid);
   assert.equal(r.inventory.spent, 36);
-  assert.equal(r.inventory.bulk, 4);
+  assert.equal(r.inventory.bulk, 3);
   d.shopping.push({ id: "item-ember-edge", quantity: 1, hands: 1 });
   assert(!creationPreview(d, choices, inventory).valid);
   d.shopping = [{ id: "item-ordinary-heavy-armor", quantity: 10 }];

@@ -228,6 +228,26 @@ try {
     "★",
   );
   await page.screenshot({ path: `${output}/resources-abilities-760.png` });
+  const travel = page.locator(".rest-controls").getByRole("button",{name:"Travel",exact:true});
+  const water = page.locator(".inventory-table tr").filter({hasText:"Water Flask"});
+  await dice([1,1,6]);
+  await travel.click();
+  await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("Food Bundle: d4 rolled 1 · Exhausted"));
+  assert.match(await page.locator("#notice").innerText(), /Water Flask: d6 rolled 1 · d4/);
+  assert.deepEqual(await page.evaluate(()=>globalThis.faces),[6]);
+  await page.getByRole("tab",{name:"Inventory",exact:true}).click();
+  assert.equal(await water.locator(".supply-readout > span").first().innerText(),"d4");
+  assert.equal(await food.locator(".supply-readout > span").first().innerText(),"Empty");
+  await page.reload();
+  await water.waitFor();
+  assert.equal(await water.locator(".supply-readout > span").first().innerText(),"d4");
+  assert.equal(await food.locator(".supply-readout > span").first().innerText(),"Empty");
+  await dice([3,4]);
+  await travel.click();
+  await page.waitForFunction(()=>document.querySelector("#notice").textContent.includes("Food: depleted"));
+  assert.match(await page.locator("#notice").innerText(), /Water Flask: d4 rolled 3 · d4/);
+  assert.deepEqual(await page.evaluate(()=>globalThis.faces),[4]);
+
   await hp.fill("0");
   await hp.press("Tab");
   for (let mark = 1; mark <= 3; mark++) {

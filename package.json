@@ -1,6 +1,6 @@
 {
   "name": "heroes-of-legend-foundry",
-  "version": "3.12.2",
+  "version": "3.13.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -50,6 +50,7 @@
     "test:defense-responses": "node scripts/check-defense-responses.mjs",
     "test:item-packs": "node scripts/check-item-packs.mjs",
     "test:equipment": "node scripts/check-equipment.mjs",
+    "test:travel-supplies": "node scripts/check-travel-supplies.mjs",
     "test:inventory": "node scripts/check-inventory.mjs",
     "test:potions": "node scripts/check-potions.mjs",
     "test:passive-defenses": "node scripts/check-passive-defenses.mjs",

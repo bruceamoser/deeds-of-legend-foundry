@@ -189,7 +189,7 @@ try {
   await page
     .getByLabel("Carry Ordinary Light Armor", { exact: true })
     .uncheck();
-  assert.match(await page.locator(".inventory-stats").innerText(), /8 \/ 13/);
+  assert.match(await page.locator(".inventory-stats").innerText(), /7 \/ 13/);
   await page.getByLabel("Carry Ordinary Light Armor", { exact: true }).check();
   await page.getByRole("tab", { name: "Main", exact: true }).click();
   await page.getByRole("tab", { name: "Abilities", exact: true }).click();

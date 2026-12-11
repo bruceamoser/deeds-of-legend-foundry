@@ -547,7 +547,7 @@ try {
       {
         speed: hero.expected.stats.speed,
         capacity: hero.expected.stats.capacity,
-        bulk: hero.expected.stats.bulk,
+        bulk: hero.expected.currentBulk,
       },
     );
     check(

@@ -8,7 +8,7 @@
     "schemaVersion": 1,
     "catalogId": "item-travel-clothes",
     "quantity": 1,
-    "bulk": 1,
+    "bulk": 0,
     "hands": 0,
     "inventoryDie": 0,
     "carried": true,

@@ -3,11 +3,12 @@ import assert from "node:assert/strict";
 import vm from "node:vm";
 import { readFile } from "node:fs/promises";
 import { HEALING_POTION_IDS } from "../src/rules/potions.mjs";
-import { refillInventory } from "../src/rules/inventory.mjs";
+import { ORDINARY_AMMUNITION } from "../src/rules/equipment-identity.mjs";
+import { effectiveInventoryDie, refillInventory } from "../src/rules/inventory.mjs";
 const ID="heroes-of-legend";
-async function fixture({die=0,quantity=1,maximum=4}={}) {
+async function fixture({die=0,quantity=1,maximum=4,catalogId="equipment-healing"}={}) {
  const flags={};let writes=0;
- const item={id:"bottle",type:"equipment",uuid:"Actor.hero.Item.bottle",name:"Healing bottle",system:{catalogId:"equipment-healing",inventoryDie:die,quantity},getFlag:()=>null};
+ const item={id:"bottle",type:"equipment",uuid:"Actor.hero.Item.bottle",name:"Healing bottle",system:{catalogId,inventoryDie:die,quantity},getFlag:()=>null};
  const actor={documentName:"Actor",id:"hero",uuid:"Actor.hero",items:new Map([[item.id,item]]),system:{},getFlag:(_id,key)=>flags[key],testUserPermission:()=>true,toObject:()=>({items:[{_id:item.id,type:item.type,system:structuredClone(item.system)}]}),validate:()=>true};
  item.actor=actor;
  const user={id:"owner",isGM:false};let created;
@@ -16,9 +17,10 @@ async function fixture({die=0,quantity=1,maximum=4}={}) {
  const context=vm.createContext({game,structuredClone,console,fromUuid:async(uuid)=>uuid===actor.uuid?actor:null,foundry:{utils:{escapeHTML:s=>s,expandObject:v=>v}},ChatMessage:{create:async(data)=>{created=data;return data;}},Hooks:{on:()=>{}},ui:{notifications:{error:()=>{}}}});
  const basis=(a,i)=>{if(i.actor!==a||i.type!=="equipment")throw new Error("wrong item");return {inventoryRevision:flags.inventoryRevision??0,equipmentRevision:0,item:{itemId:i.id,inventoryDie:i.system.inventoryDie,quantity:i.system.quantity,catalogId:i.system.catalogId}};};
  const deps={
- "../rules/inventory.mjs":{refillInventory},
+ "../rules/equipment-identity.mjs":{ORDINARY_AMMUNITION},
+ "../rules/inventory.mjs":{effectiveInventoryDie,refillInventory},
  "../rules/potions.mjs":{HEALING_POTION_IDS},
- "./catalog.mjs":{loadCatalogs:async()=>({inventory:{equipment:[{id:"equipment-healing",inventoryDie:maximum}]}})},
+ "./catalog.mjs":{loadCatalogs:async()=>({inventory:{equipment:[{id:catalogId,inventoryDie:maximum}]}})},
  "./turn-lock.mjs":{assertNoPendingTurn:()=>{}},
  "./inventory.mjs":{inventoryBasis:basis,inventoryActorTargets:()=>[actor],validateEmbeddedItems:()=>{}},
  "./authority.mjs":{ensureAuthorityReady:async()=>{}, createActionMessage: data => context.ChatMessage.create(data), shouldProcessRequest: () => true,enqueueCharacterOperation:async(fn)=>fn(),isCreationAuthority:()=>true,writeAuthorityDocument:async(a,changes)=>{writes++;item.system=changes.items[0].system;for(const [path,value]of Object.entries(changes)){if(path===`flags.${ID}.inventoryRevision`)flags.inventoryRevision=value;const prefix=`flags.${ID}.operationReceipts.`;if(path.startsWith(prefix)){flags.operationReceipts??={};flags.operationReceipts[path.slice(prefix.length)]=value;}}}},
@@ -51,4 +53,26 @@ test("refilling a full supply reports its maximum",async()=>{
  await f.api.applyResupplyRequest("request");
  assert.equal(f.item.system.inventoryDie,8);
  assert.match(message.content,/at the maximum d8/);
+});
+
+
+test("ordinary resupply preserves crafted ammunition above the printed stock cap",async()=>{
+ for(const die of [10,12,20]) {
+  const f=await fixture({die,maximum:8,catalogId:ORDINARY_AMMUNITION});
+  const message=await f.request(2);
+  const result=await f.api.applyResupplyRequest("request");
+  assert.equal(result.result.after,die);
+  assert.equal(f.item.system.inventoryDie,die);
+  assert.match(message.content,new RegExp(`already at d${die}`));
+ }
+});
+
+test("refilling a Water Flask uses d6 for empty, partial and legacy stock",async()=>{
+ for(const die of [0,4,8]) {
+  const f=await fixture({die,maximum:6,catalogId:"item-water-flask"});
+  await f.request(6);
+  await f.api.applyResupplyRequest("request");
+  assert.equal(f.item.system.inventoryDie,6);
+  assert.equal(f.item.system.quantity,1);
+ }
 });

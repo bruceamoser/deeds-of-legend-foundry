@@ -13,9 +13,10 @@ import {
   canCustomizeWorkshopRoll,
   workshopRollSourceId,
 } from "./rules/workshop-ability.mjs";
-import { compatibleAmmunition, ORDINARY_RANGED_WEAPON, WATER_FLASK } from "./rules/equipment-identity.mjs";
+import { compatibleAmmunition, ORDINARY_AMMUNITION, ORDINARY_RANGED_WEAPON, WATER_FLASK } from "./rules/equipment-identity.mjs";
 import { basicAttackDamageProfile } from "./rules/weapon-training.mjs";
-import { lowerInventoryDie } from "./rules/inventory.mjs";
+import { craftAmmunition, CRAFTED_AMMUNITION_MAXIMUM, FLETCHED_AMMUNITION_RECIPE, isCraftableAmmunition } from "./rules/ammunition-crafting.mjs";
+import { inventoryCheck, lowerInventoryDie } from "./rules/inventory.mjs";
 import { missingStartingProvisions, provisionSalePrice } from "./rules/training-equipment.mjs";
 import { abilityRollConfiguration } from "./rules/ability-roll.mjs";
 import { workshopRollOutcome } from "./rules/workshop-outcomes.mjs";
@@ -40,7 +41,7 @@ import {
   workshopConditionDamage,
   workshopFavorites,
 } from "./rules/workshop-resources.mjs";
-import { consumableType } from "./rules/consumables.mjs";
+import { consumableType, TRAVEL_SUPPLY_CATEGORIES, travelSupply } from "./rules/consumables.mjs";
 import { HEALING_POTION_IDS } from "./rules/potions.mjs";
 import {
   advanceForgeVitals, forgeCanSpendGrit, forgeDamage,
@@ -673,8 +674,14 @@ function resupplyButton(item) {
     "icon-button",
   );
 }
-function supplyMaximum(die) {
-  return Number.isSafeInteger(die) && die > 0 ? `<p><strong>Maximum supply die:</strong> d${die}.</p>` : "";
+function supplyMaximum(die, catalogId) {
+  const label = catalogId === ORDINARY_AMMUNITION ? "Starting supply die" : "Maximum supply die";
+  return Number.isSafeInteger(die) && die > 0 ? `<p><strong>${label}:</strong> d${die}.</p>` : "";
+}
+function ammunitionCraftButton(item) {
+  if (!isCraftableAmmunition(item) || !tracksSupply(item) || item.inventoryDie >= CRAFTED_AMMUNITION_MAXIMUM || options.readOnly || host?.readOnly) return "";
+  return button("Craft ammunition", "craft-ammunition",
+    `data-instance="${esc(item.instanceId)}" title="Add one die size during downtime, up to d20"`, "small quiet");
 }
 function inventorySupply(item, controls, inInventory = false) {
   const supply = Number.isInteger(item.inventoryDie);
@@ -848,8 +855,10 @@ function craftingStatus(recipe) {
         (!state?.active || i.instanceId === state.supplyId),
     )
     .map((i) => (i.inventoryDie ? `d${i.inventoryDie}` : "Empty"));
+  const cap = recipe.id === FLETCHED_AMMUNITION_RECIPE && supplies.length
+    ? CRAFTED_AMMUNITION_MAXIMUM : recipe.maximumDie;
   return recipe.maximumDie
-    ? `${supplies.join(", ") || "Empty"} · cap d${recipe.maximumDie}${state ? `<small class="item-source">${state.attempts} attempts</small>` : ""}`
+    ? `${supplies.join(", ") || "Empty"} · cap d${cap}${state ? `<small class="item-source">${state.attempts} attempts</small>` : ""}`
     : `${state?.progress ?? 0} / ${recipe.target}<small class="item-source">${state?.completed ?? 0} completed</small>`;
 }
 function recipeRows() {
@@ -928,7 +937,7 @@ function inventoryTable(controls = false) {
       : button("✎", "rename-item", `data-instance="${id}" aria-label="Rename ${label}" title="Rename item"`, "small quiet");
     const nameCell = controls
       ? (item.nativeId ? "" : favorite("items", item.instanceId)) + title + pencil +
-        nativeItemActions(item) + `<small class="item-source">${esc(sources[item.source] ?? name(item.source))}</small>` + ammunitionSelector(item, items)
+        nativeItemActions(item) + ammunitionCraftButton(item) + `<small class="item-source">${esc(sources[item.source] ?? name(item.source))}</small>` + ammunitionSelector(item, items)
       : title;
     const quantity = controls && !item.nativeId
       ? `<input type="number" class="quantity-input" data-quantity="${id}" aria-label="Quantity ${label}" min="0" max="10000" step="1" value="${item.quantity}">`
@@ -1680,10 +1689,12 @@ function restControls(vitals) {
     `aria-label="Brief Rest" title="Brief Rest · 1 hour"${disabled}`, "rest-control")}
     ${button(nightsRestIcon, "nights-rest",
     `aria-label="Night’s Rest" title="Night’s Rest · 8 hours · Restore HP and SP"${disabled}`, "rest-control")}
+    ${mode === "sheet" && !options.readOnly && !host?.readOnly ? button("Travel", "daily-travel", 'title="Check one day of water and food supplies"', "rest-control") : ""}
     ${status ? button(status, "death-status", "", "vital-link") : ""}</div>`;
 }
 
 let restInFlight = false;
+let travelInFlight = false;
 
 function briefRestDialog() {
   const restoredSp = preview.state.learning?.recoverySp ?? 0;
@@ -1732,7 +1743,9 @@ function resupplyDialog(instance) {
   const item = preview.inventory.items.find(i => i.instanceId === instance);
   if (!item) throw new Error("This supply is no longer in inventory.");
   const maximum = get(item.catalogId)?.inventoryDie;
-  const atMaximum = item.inventoryDie === maximum;
+  if (item.catalogId === ORDINARY_AMMUNITION && item.inventoryDie > maximum)
+    return popup(`Resupply ${itemName(item)}`, `<p>This bundle is at d${item.inventoryDie}. Accessible stock replenishes ammunition up to d${maximum}.</p>`);
+  const atMaximum = item.inventoryDie === maximum && item.storedInventoryDie === maximum;
   const available = atMaximum ? `<p>${esc(itemName(item))} is at the maximum d${maximum}.</p>`
     : `<p>Current supply: ${item.inventoryDie ? `d${item.inventoryDie}` : "Empty"}. Replenish from accessible stock. Each step restores one die size, up to d${maximum}.</p><label>Resupply steps<select id="resupply-steps" aria-label="Resupply steps">${[1, 2, 3, 4, 5, 6].map(n => option(n, `${n} step${n === 1 ? "" : "s"}`, n === 1)).join("")}</select></label><div class="dialog-actions">${button("Resupply", "confirm-resupply", `data-instance="${esc(instance)}"`, "primary")}</div>`;
   popup(`Resupply ${itemName(item)}`, available);
@@ -1744,7 +1757,7 @@ function restoreSupply(items, steps) {
   inventory.overrides ??= {};
   const results = items.map(item => ({item, ...workshopResupply({item, steps, catalog})}));
   for (const {item, before, after} of results) {
-    if (after === before) continue;
+    if (after === (item.storedInventoryDie ?? before)) continue;
     inventory.overrides[item.instanceId] = { ...inventory.overrides[item.instanceId], inventoryDie: after };
   }
   return results;
@@ -1777,7 +1790,7 @@ function supplyDialog(instance) {
   supplyInstance = instance ?? null;
   popup(
     item ? itemName(item) : "Use a healing potion",
-    `${item ? supplyMaximum(get(item.catalogId)?.inventoryDie) + (!tracksSupply(item) ? `<p>Supply tracking is off. Use this owned supply without rolling or depletion.</p>` : `<p>Use this supply, then check d${item.inventoryDie}. A 1 steps it down; the final use still works.</p>`) : potions.length ? `<label>Potion<select id="potion-instance" aria-label="Healing potion">${potions.map((i) => option(i.instanceId, `${itemName(i)} · ${tracksSupply(i) ? `d${i.inventoryDie}` : "Untracked"} · maximum d${get(i.catalogId)?.inventoryDie}`, false)).join("")}</select></label><p>${potions.length && !tracksSupply(potions[0]) ? "Supply tracking is off. Healing is fixed by the bottle; no supply roll or depletion." : "Healing is fixed by the bottle; roll its supply die after use."}</p>` : "<p>No carried healing potion with supply remaining.</p>"}<div id="supply-roll-result" role="status" aria-live="polite"></div><div class="dialog-actions">${button((item ?? potions[0]) && !tracksSupply(item ?? potions[0]) ? "Use supply" : "Use & roll supply", "confirm-supply", item || potions.length ? "" : "disabled", "primary")}</div>`,
+    `${item ? supplyMaximum(get(item.catalogId)?.inventoryDie, item.catalogId) + (!tracksSupply(item) ? `<p>Supply tracking is off. Use this owned supply without rolling or depletion.</p>` : `<p>Use this supply, then check d${item.inventoryDie}. A 1 steps it down; the final use still works.</p>`) : potions.length ? `<label>Potion<select id="potion-instance" aria-label="Healing potion">${potions.map((i) => option(i.instanceId, `${itemName(i)} · ${tracksSupply(i) ? `d${i.inventoryDie}` : "Untracked"} · maximum d${get(i.catalogId)?.inventoryDie}`, false)).join("")}</select></label><p>${potions.length && !tracksSupply(potions[0]) ? "Supply tracking is off. Healing is fixed by the bottle; no supply roll or depletion." : "Healing is fixed by the bottle; roll its supply die after use."}</p>` : "<p>No carried healing potion with supply remaining.</p>"}<div id="supply-roll-result" role="status" aria-live="polite"></div><div class="dialog-actions">${button((item ?? potions[0]) && !tracksSupply(item ?? potions[0]) ? "Use supply" : "Use & roll supply", "confirm-supply", item || potions.length ? "" : "disabled", "primary")}</div>`,
   );
 }
 async function useSupply() {
@@ -1819,6 +1832,44 @@ async function useSupply() {
   if (tracking && result.exhausted)
     $("#reference [data-action=confirm-supply]").disabled = true;
 }
+function travelSupplyMessage({category,status}) {
+  const label = title(category);
+  if (status === "untracked") return `${label}: tracking off`;
+  if (status === "depleted") return `${label}: depleted`;
+  if (status === "missing") return `${label}: no carried supply`;
+  return `${label}: checked`;
+}
+
+async function useTravelSupplies() {
+  const items = preview.inventory.items;
+  const results = TRAVEL_SUPPLY_CATEGORIES.map(category =>
+    travelSupply(category,items,type=>host?.tracking?.[type]!==false,tracksSupply));
+  const changes = [];
+  const messages = [];
+  for (const entry of results) {
+    if (entry.status !== "ready") {
+      messages.push(travelSupplyMessage(entry));
+      continue;
+    }
+    const {item} = entry;
+    const [retained] = await nativeDice(1,item.inventoryDie,{kind:"supply",item});
+    const result = inventoryCheck({die:item.inventoryDie,retained});
+    if ((item.storedInventoryDie ?? result.before) !== result.after) changes.push([item.instanceId,result.after]);
+    messages.push(host?.hideRollResults ? travelSupplyMessage(entry) :
+      `${itemName(item)}: d${result.before} rolled ${retained} · ${result.after ? `d${result.after}` : "Exhausted"}`);
+  }
+  if (changes.length) {
+    const inventory = playDraft().inventory;
+    inventory.overrides ??= {};
+    for (const [id,inventoryDie] of changes)
+      inventory.overrides[id] = {...inventory.overrides[id],inventoryDie};
+    persist();
+    await pendingSave;
+    render();
+  }
+  return messages;
+}
+
 let activeRoll = null;
 function deathMarks(v) {
   return `<p>Failure marks <strong>${v.failedDeathRolls} / 3</strong> · Success marks <strong>${v.successfulDeathRolls} / 3</strong></p>`;
@@ -2071,9 +2122,14 @@ function recipeRoll(id, recipeId) {
   const supplies = preview.inventory.items.filter(
     (i) => i.catalogId === recipe.product && i.quantity > 0,
   );
+  const improved = preview.state.learned.includes("craft:supplies:3") || preview.state.learned.includes("craft:workshop:3");
+  const outcomeSteps = `Weak 1 · Standard ${improved ? "3 · Strong 4" : "2 · Strong 3"} ${recipe.maximumDie ? "supply steps" : "progress"}`;
+  const outcomeText = recipe.id === FLETCHED_AMMUNITION_RECIPE
+    ? `Add one die size to an existing bundle, up to d${CRAFTED_AMMUNITION_MAXIMUM}. For a new bundle, ${outcomeSteps}, up to d${recipe.maximumDie}`
+    : outcomeSteps;
   popup(
     `Craft ${recipe.name}`,
-    `<p><strong>${esc(ability.name)}</strong> · ${title(attribute)} ${signed(preview.attributes[attribute])} · ${recipe.attemptMinutes} min per attempt</p>${recipe.maximumDie ? `<label>Supply<select id="craft-supply">${supplies.map((i) => `<option value="${esc(i.instanceId)}">${esc(itemName(i))} · ${i.inventoryDie ? "d" + i.inventoryDie : "Empty"}</option>`).join("")}<option value="">New supply</option></select></label>` : `<p id="craft-progress">${craftingStatus(recipe)}</p>`}<p>${noRollBrew(id, recipe) ? "Brew to d4 without a roll" : `Weak 1 · Standard ${(preview.state.learned.includes("craft:supplies:3") || preview.state.learned.includes("craft:workshop:3")) ? "3 · Strong 4" : "2 · Strong 3"} ${recipe.maximumDie ? "supply steps" : "progress"}`}. Tools, materials and time follow the recipe.</p>${netControl({ id: "recipe-net", labelId: "roll-net-value" })}<div id="recipe-roll-result" role="status" aria-live="polite"></div><div class="dialog-actions">${button(noRollBrew(id, recipe) ? "Brew" : "Roll", "roll-recipe", `data-id="${esc(id)}" data-recipe-id="${esc(recipeId)}"`, "primary")}</div><details><summary>Recipe rules</summary>${markdown(references.records[recipeId]?.markdown ?? "")}</details>`,
+    `<p><strong>${esc(ability.name)}</strong> · ${title(attribute)} ${signed(preview.attributes[attribute])} · ${recipe.attemptMinutes} min per attempt</p>${recipe.maximumDie ? `<label>Supply<select id="craft-supply">${supplies.map((i) => `<option value="${esc(i.instanceId)}">${esc(itemName(i))} · ${i.inventoryDie ? "d" + i.inventoryDie : "Empty"}</option>`).join("")}<option value="">New supply</option></select></label>` : `<p id="craft-progress">${craftingStatus(recipe)}</p>`}<p>${noRollBrew(id, recipe) ? "Brew to d4 without a roll" : outcomeText}. Tools, materials and time follow the recipe.</p>${netControl({ id: "recipe-net", labelId: "roll-net-value" })}<div id="recipe-roll-result" role="status" aria-live="polite"></div><div class="dialog-actions">${button(noRollBrew(id, recipe) ? "Brew" : "Roll", "roll-recipe", `data-id="${esc(id)}" data-recipe-id="${esc(recipeId)}"`, "primary")}</div><details><summary>Recipe rules</summary>${markdown(references.records[recipeId]?.markdown ?? "")}</details>`,
   );
   if (recipe.maximumDie)
     $("#craft-supply").value = draft.play.crafting[recipeId].supplyId ?? "";
@@ -2424,7 +2480,7 @@ function showReference(id) {
       r.referenceMarkdown ?? references.records[id]?.markdown ??
         "This reference is unavailable in this build.",
     );
-  body = supplyMaximum(r.inventoryDie) + body;
+  body = supplyMaximum(r.inventoryDie, id) + body;
   body += learnedImprovements(id);
   if (id === "ability-sustain-spell") body += sustainPanel();
   if (r.spellIds?.length)
@@ -2482,8 +2538,21 @@ async function action(target) {
       app.inert = false;
     }
   }
+  if (a === "daily-travel") {
+    if (travelInFlight || target.disabled) return;
+    travelInFlight = true;
+    target.disabled = true;
+    try {
+      const results = host?.onTravel ? (await host.onTravel()).map(travelSupplyMessage) : await useTravelSupplies();
+      notice(results.join(" · "));
+    } finally {
+      travelInFlight = false;
+      target.disabled = false;
+    }
+    return;
+  }
   if (host?.onAction && await host.onAction({action:a,id:target.dataset.id,editing:edit,mode,dataset:{...target.dataset},
-    ...(["lower-supply", "confirm-drop-item", "confirm-native-sale"].includes(a) ? { target } : {}),
+    ...(["lower-supply", "craft-ammunition", "confirm-drop-item", "confirm-native-sale"].includes(a) ? { target } : {}),
     state:JSON.parse(writePortableCharacter(draft,catalogs)),preview,record:get(target.dataset.id),
     activeRoll: typeof activeRoll === 'undefined' ? undefined : activeRoll,
     values:Object.fromEntries([...root.querySelectorAll('#reference input,#reference select')].map(node=>[node.id || node.dataset.rollAbility, node.type==='checkbox' ? node.checked : node.value]))})) return;
@@ -2551,6 +2620,18 @@ async function action(target) {
     return survivalDialog();
   }
   if (a === "resupply-dialog") return resupplyDialog(target.dataset.instance);
+  if (a === "craft-ammunition") {
+    const item = preview.inventory.items.find(i => i.instanceId === target.dataset.instance);
+    const {before, after} = craftAmmunition(item);
+    if (before === after) return;
+    const inventory = playDraft().inventory;
+    inventory.overrides ??= {};
+    inventory.overrides[item.instanceId] = { ...inventory.overrides[item.instanceId], inventoryDie: after };
+    persist();
+    render();
+    notice(`${itemName(item)} increased to d${after}.`);
+    return;
+  }
   if (a === "lower-supply") {
     const item = preview.inventory.items.find(i => i.instanceId === target.dataset.instance);
     if (!item || !tracksSupply(item) || !item.quantity || !item.inventoryDie)
@@ -2570,13 +2651,13 @@ async function action(target) {
     target.disabled = true;
     try {
       const [{before, after}] = restoreSupply([item], Number($("#resupply-steps").value));
-      if (before !== after) {
+      if ((item.storedInventoryDie ?? before) !== after) {
         persist();
         if (host) await pendingSave;
       }
       $("#reference").close();
       render();
-      notice(before === after ? `${itemName(item)} is at the maximum d${after}.` : `Supply restored to d${after}.`);
+      notice(before === after ? `${itemName(item)} is already at d${after}.` : `Supply restored to d${after}.`);
     } finally {
       target.disabled = false;
     }

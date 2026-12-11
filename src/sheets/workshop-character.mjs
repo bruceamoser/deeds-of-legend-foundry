@@ -12,7 +12,7 @@ import { nativeItemForWorkshopInstance } from '../rules/native-item-identity.mjs
 import { standardEquipmentSalePrice } from '../rules/equipment-sale.mjs';
 import { setRangedWeaponAmmunition } from '../services/ranged-ammunition.mjs';
 import { consumableTracking,tracksConsumable } from '../services/consumables.mjs';
-import { lowerOwnedSupply } from '../services/inventory.mjs';
+import { consumeTravelSupplies, craftOwnedAmmunition, lowerOwnedSupply } from '../services/inventory.mjs';
 import { requestRest } from '../services/recovery.mjs';
 import { bindPortraitControls,savePortrait,viewPortrait } from './portrait.mjs';
 import { loadWorkshopCatalogs } from '../services/catalog.mjs';
@@ -165,6 +165,11 @@ export class WorkshopCharacterSheet extends HandlebarsApplicationMixin(foundry.a
         captureSaveBase:()=>({basePlay:structuredClone(this.basePlay ?? {}),baseLoadout:structuredClone(this.baseLoadout ?? {})}),
         onChange:(saved,basis)=>this.saveState(saved,basis),
         onCommit:(portable,view)=>this.commitState(portable,view),
+        onTravel:async ()=>{
+          this.assertOwner();
+          await this.controller.flush();
+          return consumeTravelSupplies(this.actor);
+        },
         onAction:async event=>{
           if(event.action==='edit-ability-attribute') {
             await this.editAbilityRollAttribute(event.id);
@@ -222,6 +227,20 @@ export class WorkshopCharacterSheet extends HandlebarsApplicationMixin(foundry.a
             const item=nativeItemForWorkshopInstance(this.actor,event.dataset.instance);
             if(!item)throw new Error('That owned healing bottle no longer exists.');
             await openPotionPreparation(item,{bottleItemUuid:item.uuid});return true;
+          }
+          if(event.action==='craft-ammunition') {
+            this.assertOwner();
+            if(event.target.disabled)return true;
+            event.target.disabled=true;
+            try {
+              await this.controller.flush();
+              const item=nativeItemForWorkshopInstance(this.actor,event.dataset.instance);
+              if(!item)throw new Error('That owned ammunition bundle no longer exists.');
+              const result=await craftOwnedAmmunition(this.actor,item);
+              await this.render({force:true});
+              if(result.changed)ui.notifications.info(`${item.name} increased to d${result.after}.`);
+            } finally {event.target.disabled=false;}
+            return true;
           }
           if(event.action==='lower-supply') {
             this.assertOwner();

@@ -4,9 +4,10 @@ import {
   movementBreakdown,
   movementProfile,
 } from "../src/rules/movement-budget.mjs";
-test("current attributes and all carried Bulk determine speed, excluding one worn ordinary outfit", () => {
+test("current attributes and all carried Bulk determine Speed", () => {
   const items = [
-    { catalogId: "item-travel-clothes", bulk: 1, quantity: 2, worn: true },
+    { catalogId: "item-travel-clothes", bulk: 0, quantity: 2, worn: false },
+    { catalogId: "item-weather-clothes", bulk: 1, quantity: 1, worn: true },
     { catalogId: "pack", bulk: 1, quantity: 1 },
     { catalogId: "gear", bulk: 1, quantity: 12 },
   ];
@@ -34,6 +35,15 @@ test("current attributes and all carried Bulk determine speed, excluding one wor
     movementProfile({ speedBase: 6, agility: 1, brawn: 1, items: [] }).speed,
     7,
   );
+});
+test("a worn native outfit with the old Bulk retains its exemption until its saved Bulk changes", () => {
+  const item = { catalogId: "item-travel-clothes", bulk: 1, quantity: 2, worn: true };
+  const newOutfit = { ...item, bulk: 0 };
+  const profile = (items) => movementProfile({ speedBase: 6, agility: 0, brawn: 0, items });
+  assert.equal(profile([newOutfit, item]).bulk, 1);
+  assert.equal(profile([{ ...item, worn: false }]).bulk, 2);
+  assert.equal(profile([{ ...item, bulk: 2 }]).bulk, 4);
+  assert.equal(profile([newOutfit, { ...newOutfit, worn: false }]).bulk, 0);
 });
 test("lasting wounds reduce current Speed after encumbrance and floor independently to zero", () => {
   const sources = [

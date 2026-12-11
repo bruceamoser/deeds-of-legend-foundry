@@ -8,7 +8,7 @@
     "schemaVersion": 1,
     "catalogId": "item-small-necessities",
     "quantity": 1,
-    "bulk": 1,
+    "bulk": 0,
     "hands": 0,
     "inventoryDie": 6,
     "carried": true,

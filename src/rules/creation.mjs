@@ -104,9 +104,7 @@ export function creationPreview(
       code: "coins",
       text: `Equipment costs ${spent} coins; only ${coins} coins are available.`,
     });
-  const bulk = inventoryTotals(items, inventory, {
-    wornOutfitId: "creation-outfit",
-  }).bulk;
+  const bulk = inventoryTotals(items, inventory).bulk;
   return {
     ...result,
     valid: errors.length === 0,

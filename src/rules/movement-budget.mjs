@@ -17,8 +17,8 @@ export function movementProfile({
     throw new Error("Capacity bonus must be a nonnegative integer.");
   if (!Array.isArray(woundSources))
     throw new Error("Wound movement sources must be an array.");
-  let bulk = 0,
-    wornOutfitExcluded = false;
+  let bulk = 0;
+  let wornOutfitExcluded = false;
   for (const item of items) {
     if (
       !Number.isSafeInteger(item.bulk) ||
@@ -29,12 +29,9 @@ export function movementProfile({
       throw new Error("Invalid carried item Bulk or quantity.");
     if (item.quantity === 0 || item.carried === false) continue;
     bulk += item.bulk * item.quantity;
-    if (
-      !wornOutfitExcluded &&
-      item.worn &&
-      item.catalogId === "item-travel-clothes"
-    ) {
-      bulk -= item.bulk;
+    // Existing native outfits with the old default retain one worn exemption.
+    if (!wornOutfitExcluded && item.worn && item.catalogId === "item-travel-clothes" && item.bulk === 1) {
+      bulk -= 1;
       wornOutfitExcluded = true;
     }
   }

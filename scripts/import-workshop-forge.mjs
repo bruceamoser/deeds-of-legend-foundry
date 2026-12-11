@@ -1,3 +1,6 @@
+import { WATER_FLASK_MAXIMUM } from "../src/rules/inventory.mjs";
+import { WATER_FLASK } from "../src/rules/equipment-identity.mjs";
+import { catalogEquipmentBulk } from "./content/equipment-bulk.mjs";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -51,12 +54,12 @@ const equipment = current.filter((record) => record.source.path.startsWith("desi
   if (isHealingPotion) assert(Number.isInteger(healing) && healing > 0, source.path);
   return {
     ...previous,
-    id, name: markdown.match(/^# (.+)/)[1], price, bulk, source,
+    id, name: markdown.match(/^# (.+)/)[1], price, bulk: catalogEquipmentBulk(id, bulk), source,
     ...(isHealingPotion ? { healing } : {}),
     ...(markdown.match(/\*\*Physical resistance when worn:\*\* (\d+)/) ? { physicalResistance: Number(markdown.match(/\*\*Physical resistance when worn:\*\* (\d+)/)[1]) } : {}),
     specialOrder: markdown.includes("special-order benchmark"),
     handChoices: previous?.handChoices ?? [],
-    inventoryDie: supplyDie ?? (id === "item-first-aid-supplies" ? 6 : id === "item-smoke-supply" ? null : previous?.inventoryDie ?? null),
+    inventoryDie: id === WATER_FLASK ? WATER_FLASK_MAXIMUM : supplyDie ?? (id === "item-first-aid-supplies" ? 6 : id === "item-smoke-supply" ? null : previous?.inventoryDie ?? null),
   };
 });
 const recipes = current.filter((record) => record.source.path.startsWith("design/recipes/")).map(({ markdown, source }) => {

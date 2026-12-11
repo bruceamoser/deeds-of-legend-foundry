@@ -19,12 +19,12 @@
     {
       "id": "item-spring-hook-bracer",
       "name": "Spring-hook Bracer",
-      "description": "One reusable spring-hook bracer (Bulk 1), built on learning and supplied if needed.",
+      "description": "One reusable spring-hook bracer, built on learning and supplied if needed.",
       "source": {
         "path": "design/cards/spring-in-the-sleeve.md",
         "sha256": "1da47d8896a54c4dd508ce9ab9d6895ec585ab6ca5121a4a1e30f215ad7be5d3"
       },
-      "bulk": 1,
+      "bulk": 0,
       "grantOnly": true,
       "inventoryDie": null,
       "handChoices": [],
@@ -51,7 +51,7 @@
         "path": "design/equipment/book-of-quiet-doors.md",
         "sha256": "2eb2fc988fa75c00f37395a9fe4a98112cc11a5fed90146602ba1f5fbd46aeab"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 150,
       "specialOrder": true,
       "inventoryDie": null,
@@ -79,7 +79,7 @@
         "path": "design/equipment/cincture-of-might.md",
         "sha256": "b3481b295d1e2a375daa923cbf2900172b6eb4e5b1bbcfb51232f887d188e53e"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 500,
       "specialOrder": true,
       "inventoryDie": null,
@@ -93,7 +93,7 @@
         "path": "design/equipment/clearing-tonic.md",
         "sha256": "03d95367106bb3d1190b006a01486d854bdd9beeb36b35c357f1b72e79504e6f"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 30,
       "specialOrder": false,
       "inventoryDie": 4,
@@ -121,7 +121,7 @@
         "path": "design/equipment/craft-tools.md",
         "sha256": "ffed6d1a46d316f0b9434c6575fd59e9766733c701d2c9c38567984853996edf"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 15,
       "specialOrder": false,
       "inventoryDie": null,
@@ -149,7 +149,7 @@
         "path": "design/equipment/disguise-clothes.md",
         "sha256": "eb79e3b0d58ba6d3e29af4c4d701a49c96e1ae342bceb0f95fb53d40d81b69d1"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 10,
       "specialOrder": false,
       "inventoryDie": null,
@@ -191,7 +191,7 @@
         "path": "design/equipment/glass-of-fine-detail.md",
         "sha256": "3ace7427d54c7b622f9314eb4672490bb6d87ffe841d8fa5e942a5baf72bf82d"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 100,
       "specialOrder": true,
       "inventoryDie": null,
@@ -205,7 +205,7 @@
         "path": "design/equipment/gravebound-brooch.md",
         "sha256": "261ba1de92ca5ce990992ad8e7975c9620454d30038ac8e1a78b53efb29fcf8e"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 180,
       "specialOrder": true,
       "inventoryDie": null,
@@ -219,7 +219,7 @@
         "path": "design/equipment/greater-healing-bottle.md",
         "sha256": "981b29855f56405816cfb0555dac87d99c205a8a41c63b3aaff1263feb6a85e7"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 50,
       "specialOrder": false,
       "inventoryDie": 4,
@@ -233,7 +233,7 @@
         "path": "design/equipment/lesser-healing-bottle.md",
         "sha256": "0f42396a08389a7ccb921ba2dc398778a0870af8a151238811b66de0c7cb588d"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 20,
       "specialOrder": false,
       "inventoryDie": 4,
@@ -275,7 +275,7 @@
         "path": "design/equipment/local-map.md",
         "sha256": "013ccd4aca49de93fa83f9cc3f5d9d6807efda78041f7406be83b543aa283b20"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 5,
       "specialOrder": false,
       "inventoryDie": null,
@@ -289,7 +289,7 @@
         "path": "design/equipment/lock-tools.md",
         "sha256": "f026f86b2e7da159dc03563d775858ad7ba22947170cc216dcb2c41a8a84bf41"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 20,
       "specialOrder": false,
       "inventoryDie": null,
@@ -436,7 +436,7 @@
         "path": "design/equipment/padlock.md",
         "sha256": "2486954008ddd2e6cef47efc32456f759f326c06bec006cc5b6e92b0576cb2b6"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 5,
       "specialOrder": false,
       "inventoryDie": null,
@@ -478,7 +478,7 @@
         "path": "design/equipment/signal-kit.md",
         "sha256": "c48685f7a976efb358a4990488cbc565a2714885806ce13cdc959783ecbef8e0"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 4,
       "specialOrder": false,
       "inventoryDie": null,
@@ -506,7 +506,7 @@
         "path": "design/equipment/small-necessities.md",
         "sha256": "3e246478e7a9231240b81111def96bd089dbede5f08ad1687761da026a9437c7"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 2,
       "specialOrder": false,
       "inventoryDie": 6,
@@ -534,7 +534,7 @@
         "path": "design/equipment/smoke-supply.md",
         "sha256": "cd0822857564820ad59bdd3600c312833578b6467351e7b62542d89d154ab21d"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 15,
       "specialOrder": false,
       "inventoryDie": 4,
@@ -548,7 +548,7 @@
         "path": "design/equipment/superior-healing-bottle.md",
         "sha256": "dbdf3a0e75e909f6dceee8111d94b0000e7b822179735e9e17ea8e3b0d6f9434"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 120,
       "specialOrder": false,
       "inventoryDie": 4,
@@ -576,7 +576,7 @@
         "path": "design/equipment/travel-clothes.md",
         "sha256": "21a9543719a33322d80883f656a08ac7809b772133da34aba45b5160acd2b9c2"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 4,
       "specialOrder": false,
       "inventoryDie": null,
@@ -607,7 +607,7 @@
       "bulk": 1,
       "price": 3,
       "specialOrder": false,
-      "inventoryDie": null,
+      "inventoryDie": 6,
       "handChoices": [],
       "automation": "pending"
     },
@@ -646,7 +646,7 @@
         "path": "design/equipment/writing-kit.md",
         "sha256": "21dc1c071c004e87f0f2044faaa27f65b80af14822d09347b0109ea37949d9a6"
       },
-      "bulk": 1,
+      "bulk": 0,
       "price": 6,
       "specialOrder": false,
       "inventoryDie": 6,

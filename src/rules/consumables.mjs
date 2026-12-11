@@ -1,3 +1,5 @@
+import { INVENTORY_DIE_LADDER } from "./inventory.mjs";
+
 export const CONSUMABLE_TYPES = Object.freeze({
   ammunition:'Arrows and other ammunition', lighting:'Torches and lighting supplies',
   potions:'Potions and tonics', food:'Food', water:'Water',
@@ -16,6 +18,24 @@ export function consumableType(item) {
   if(id==='item-material-bundle')return 'crafting';
   return 'other';
 }
+export const TRAVEL_SUPPLY_CATEGORIES = Object.freeze(["water", "food"]);
+
+/** Pick one carried supply, leaving other stacks untouched. */
+export function travelSupply(category, items, trackingEnabled, tracksItem) {
+  if (!trackingEnabled(category)) return {category, status:"untracked"};
+  const carried = items.filter(item => {
+    const data = item.system ?? item;
+    return data.quantity > 0 && data.carried !== false &&
+      consumableType(item) === category && tracksItem(item);
+  });
+  const item = carried.find(item => {
+    const die = (item.system ?? item).inventoryDie;
+    return die > 0 && INVENTORY_DIE_LADDER.includes(die);
+  });
+  return item ? {category, status:"ready", item} :
+    {category, status:carried.length ? "depleted" : "missing"};
+}
+
 export const TORCH_CHECK_SECONDS=3600;
 /** Accrue game-time only. Rewinding time never refunds already used fuel. */
 export function torchClock(state, worldTime, tracking=true) {

@@ -1,3 +1,4 @@
+import { effectiveInventoryDie } from "./inventory.mjs";
 import { nativeItemForWorkshopInstance, nativeWorkshopInventoryId } from './native-item-identity.mjs';
 
 /** Read native gear for play presentation without changing portable construction. */
@@ -11,7 +12,8 @@ export function projectNativeWorkshopInventory(actor, knownItems) {
       carried, held: carried && Boolean(system.held), worn: carried && Boolean(system.worn),
       hands: system.hands ?? 0,
       // Keep non-supply catalog entries non-supplies; their native schema uses 0.
-      inventoryDie: prior.inventoryDie == null && !system.inventoryDie ? prior.inventoryDie : system.inventoryDie,
+      storedInventoryDie: system.inventoryDie,
+      inventoryDie: prior.inventoryDie == null && !system.inventoryDie ? prior.inventoryDie : effectiveInventoryDie(system.catalogId, system.inventoryDie),
     };
   };
   const items = knownItems.map(prior => {
