@@ -1,6 +1,3 @@
-import { ensureAuthorityReady } from "./authority.mjs";
-import { selectedReferences } from "./reference-play.mjs";
-import { assertNoPendingActorPotion } from "./turn-lock.mjs";
 import { continueAction, declareAction } from "../rules/actions.mjs";
 import { isMeleeWeaponEquipment } from "../rules/equipment-identity.mjs";
 import { classifyRoll } from "../rules/roll.mjs";
@@ -17,7 +14,6 @@ import {
 import { itemAbilityDefinition } from "./abilities.mjs";
 import {
   enqueueCharacterOperation,
-  isCreationAuthority,
   writeAuthorityDocument,
 } from "./authority.mjs";
 import { actionConditions } from "./turn-budget.mjs";
@@ -558,118 +554,6 @@ function validateRequestShape(request) {
     throw new Error("The Basic Melee request is malformed.");
 }
 
-async function loadFrozenRequest(
-  message,
-  request,
-) {
-  validateRequestShape(request);
-  const actor = await fromUuid(request.actorUuid),
-    item = await fromUuid(request.itemUuid),
-    combat = await fromUuid(request.combatUuid);
-  if (
-    actor?.type !== "character" ||
-    item?.actor?.uuid !== actor.uuid ||
-    combat?.documentName !== "Combat"
-  )
-    throw new Error("The Basic Melee source is unavailable or changed.");
-  if (
-    !message.author ||
-    (!message.author.isGM &&
-      !actor.testUserPermission(message.author, "OWNER"))
-  )
-    throw new Error(
-      "The original Basic Melee author no longer has permission to use this character.",
-    );
-  const definition = definitionFor(item),
-    actorToken = fromUuidSync(request.basis.actorTokenUuid),
-    targetToken = fromUuidSync(request.basis.targetTokenUuid),
-    weapon = fromUuidSync(request.basis.weapon?.uuid),
-    participant = combat.combatants.get(request.participantId),
-    state = combat.getFlag(ID, "encounter");
-  if (
-    actorToken?.documentName !== "Token" ||
-    actorToken.actor?.uuid !== actor.uuid
-  )
-    throw new Error("The exact acting token changed. Prepare Basic Melee again.");
-  if (
-    targetToken?.documentName !== "Token" ||
-    targetToken.actor?.uuid !== request.basis.target?.actorUuid
-  )
-    throw new Error("The selected Basic Melee target changed.");
-  if (!message.author.isGM && targetToken.hidden === true)
-    throw new Error(
-      "The selected Basic Melee target is hidden from its request author. Prepare Basic Melee again or ask the DA to adjudicate.",
-    );
-  if (
-    !actorTokenMatchesParticipant({
-      actor,
-      actorToken,
-      participant,
-    })
-  )
-    throw new Error("The acting character is not that encounter participant.");
-  if (
-    !state ||
-    !Number.isSafeInteger(request.encounterRevision) ||
-    state.revision !== request.encounterRevision
-  )
-    throw new Error("The encounter changed. Prepare Basic Melee again.");
-  const current = buildBasis({
-    actor,
-    actorToken,
-    targetToken,
-    item,
-    definition,
-    weapon,
-    combat,
-    participantId: request.participantId,
-    encounterRevision: request.encounterRevision,
-  });
-  const { geometry: currentGeometry, ...currentFrozen } = current,
-    { geometry: frozenGeometry, ...requestFrozen } = request.basis;
-  if (
-    !frozenGeometry ||
-    !basicMeleeRequestMatches(currentFrozen, requestFrozen)
-  )
-    throw new Error(
-      "The weapon, target, roll sources or adjacency changed. Prepare Basic Melee again.",
-    );
-  const rulingReason =
-      typeof request.ruling?.reason === "string"
-        ? request.ruling.reason.trim()
-        : "",
-    ruling =
-      message.author.isGM && (request.ruling?.choice === "budget-override" || rulingReason)
-        ? { userId: message.author.id, choice: "budget-override", reason: rulingReason }
-        : null;
-  // Range/collision uncertainty is visible guidance, not a required DA form.
-  const action = actionPreview(
-    actor,
-    combat,
-    request.participantId,
-    message.id,
-    ruling,
-  );
-  prepareRoll(current, request.draft);
-  return {
-    actor,
-    actorToken,
-    targetToken,
-    item,
-    weapon,
-    combat,
-    definition,
-    current,
-    action,
-    ruling: ruling
-      ? {
-          ...ruling,
-          geometryStatus: currentGeometry.status,
-        }
-      : null,
-  };
-}
-
 function findPlayerAttackOperation(id) {
   for (const combat of game.combats) {
     const operation = combat.getFlag(ID, "playerAttackOperations")?.[id];
@@ -1207,60 +1091,7 @@ async function apply(id) {
       "This Basic Melee reservation has no authoritative saved result. It will not reroll; the DA must recover the retained dice from Manage automation.",
     );
   }
-  const request = message?.getFlag(ID, "playerAttackRequest");
-  if (!message?.author) throw new Error("The original attack request is unavailable.");
-  validateRequestShape(request);
-  combat = await fromUuid(request.combatUuid);
-  if (combat?.documentName !== "Combat")
-    throw new Error("The Basic Melee encounter is unavailable.");
-  if (
-    combat.getFlag(ID, "pendingAbility") ||
-    combat.getFlag(ID, "pendingPotion") ||
-    combat.getFlag(ID, "pendingTurnPhase")
-  )
-    throw new Error("Resolve the pending encounter action first.");
-  assertNoPendingActorPotion(combat);
-  const checked = await loadFrozenRequest(message, request),
-    requestSignature = JSON.stringify(request),
-    state = structuredClone(checked.action.state);
-  state.budgets[request.participantId] = structuredClone(
-    checked.action.declared,
-  );
-  state.revision++;
-  operation = {
-    status: "declared",
-    kind: "player-basic-melee",
-    operationId: id,
-    authorId: message.author.id,
-    actorUuid: checked.actor.uuid,
-    actorTokenUuid: checked.actorToken.uuid,
-    participantId: request.participantId,
-    combatId: combat.id,
-    encounterRevision: request.encounterRevision,
-    turnId: checked.action.budget.turnId,
-    itemUuid: checked.item.uuid,
-    handler: HANDLER,
-    source: structuredClone(checked.definition.source),
-    requestSignature,
-    request: structuredClone(request),
-    basis: structuredClone(checked.current),
-    draft: structuredClone(request.draft),
-    references: selectedReferences(checked.actor, request.draft, { mode: "attack", user: message.author }),
-    weapon: structuredClone(checked.current.weapon),
-    weaponName: checked.weapon.name,
-    attackerName: checked.actor.name,
-    targetName: checked.targetToken.name,
-    ruling: checked.ruling,
-    actionReceipt: structuredClone(
-      state.budgets[request.participantId].operations[id],
-    ),
-  };
-  await writeAuthorityDocument(combat, {
-    [`flags.${ID}.encounter`]: state,
-    [`flags.${ID}.pendingAbility`]: id,
-    [`flags.${ID}.playerAttackOperations.${id}`]: operation,
-  });
-  return continueAndEvaluate(id, combat);
+  throw new Error("Roll Basic Melee from the character sheet.");
 }
 
 export function recoverPlayerBasicMeleeRequest(id, { retained, reason = "" } = {}) {
@@ -1462,25 +1293,10 @@ export function renderPlayerBasicMeleeCard(message, element) {
     if (button.disabled) return;
     button.disabled = true;
     try {
-      const {applySelectedDamage} = await import("./explicit-damage.mjs");
-      await applySelectedDamage([{type: card.type, amount: card.damage}], {sourceMessageId: message.id, label: "Basic Melee"});
+      const {applyRolledDamage} = await import("./explicit-damage.mjs");
+      await applyRolledDamage(message, [{type: card.type, amount: card.damage}], {label: "Basic Melee"});
     } catch (error) { status.textContent = error.message; }
     finally { button.disabled = false; }
   });
   root.append(button);
-}
-
-export function registerPlayerBasicMeleeRequests() {
-  Hooks.on("createChatMessage", (message) => {
-    if (message.getFlag(ID, "playerAttackRequest") && isCreationAuthority())
-      resolvePlayerBasicMeleeRequest(message.id).catch((error) => {
-        ui.notifications.error(error.message);
-        message
-          .update({
-            content: `Basic Melee needs attention: ${foundry.utils.escapeHTML(error.message)}`,
-            [`flags.${ID}.playerAttackStatus`]: "failed",
-          })
-          .catch(() => {});
-      });
-  });
 }

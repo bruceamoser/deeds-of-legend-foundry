@@ -70,15 +70,12 @@ function audit(state, kind, data) {
   });
   return state;
 }
-/** Remember the actor's previous budget while the new turn can still be cancelled. */
-function beginTurnSelection(next, previous, id) {
+/** Turns anchor timed effects even when the table resolves actions by hand. */
+function beginTurnSelection(next, id) {
   audit(next, "start", { id });
-  next.turnSelection = {
-    id, revision: next.revision,
-    budget: structuredClone(previous.budgets?.[id] ?? null),
-    speedProfile: structuredClone(previous.speedProfiles?.[id] ?? null),
-    speedRuling: structuredClone(previous.speedRulings?.[id] ?? null),
-  };
+  next.turnStarts ??= {};
+  next.turnSelection = { id, revision: next.revision, previousStart: next.turnStarts[id] ?? 0 };
+  next.turnStarts[id] = next.serial;
   return next;
 }
 export function canCancelTurn(state) {
@@ -87,12 +84,9 @@ export function canCancelTurn(state) {
 }
 export function cancelTurn(state) {
   if (!canCancelTurn(state)) throw new Error("Only an unused turn can be cancelled.");
-  const next = structuredClone(state), { id, budget, speedProfile, speedRuling } = next.turnSelection;
-  for (const [key, previous] of [["budgets", budget], ["speedProfiles", speedProfile], ["speedRulings", speedRuling]]) {
-    if (!next[key]) continue;
-    if (previous === null) delete next[key][id];
-    else next[key][id] = previous;
-  }
+  const next = structuredClone(state), { id, previousStart } = next.turnSelection;
+  if (previousStart) next.turnStarts[id] = previousStart;
+  else if (next.turnStarts) delete next.turnStarts[id];
   next.current = null;
   next.turnSelection = null;
   if (next.startingSide) {
@@ -110,7 +104,7 @@ export function chooseParticipant(state, id) {
   const next = structuredClone(state);
   next.current = id;
   next.serial++;
-  return beginTurnSelection(next, state, id);
+  return beginTurnSelection(next, id);
 }
 export function finishTurn(state) {
   if (!state.current) throw new Error("No current turn to finish.");
@@ -121,10 +115,6 @@ export function finishTurn(state) {
   if (!next.acted.includes(id)) next.acted.push(id);
   next.current = null;
   next.turnSelection = null;
-  if (next.budgets?.[id]) {
-    delete next.budgets[id].bonusMovement;
-    delete next.budgets[id].disengaged;
-  }
   audit(next, "end", { id, side });
   next.nextSide = availableSide(next, oppositeEncounterSide(side));
   if (!next.nextSide && next.roster.some((p) => !p.withdrawn)) {
@@ -253,14 +243,14 @@ export function selectTurn(state,id) {
   if(state.current)throw new Error("Finish the current turn before choosing another.");
   if(!availableTurnParticipants(state).some(p=>p.id===id))throw new Error("Choose a participant who has not acted this round.");
   const next=structuredClone(state);next.schemaVersion=3;next.current=id;next.serial=(next.serial??0)+1;next.acted??=[];
-  delete next.budgets;delete next.opening;delete next.nextSide;delete next.startingSide;
-  return beginTurnSelection(next,state,id);
+  delete next.opening;delete next.nextSide;delete next.startingSide;
+  return beginTurnSelection(next,id);
 }
 export function finishSelectedTurn(state) {
   if(!state.current)throw new Error("No current turn to finish.");
   const next=structuredClone(state),id=next.current;next.current=null;next.turnSelection=null;next.schemaVersion=3;
   next.acted=[...new Set([...(next.acted??[]),id])];
-  delete next.budgets;delete next.opening;delete next.nextSide;delete next.startingSide;
+  delete next.opening;delete next.nextSide;delete next.startingSide;
   audit(next,"end",{id});
   const active=next.roster.filter(p=>!p.withdrawn);
   if(active.length&&active.every(p=>(p.eligibleRound??next.round)>next.round||next.acted.includes(p.id))){next.round++;next.acted=[];}

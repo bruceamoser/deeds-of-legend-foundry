@@ -240,7 +240,6 @@ export function forgeSpellcraftRecovery(play, limits, restored) {
 
 export function forgeSpendSp(play, limits, cost) {
   const current = forgeVitals(play, limits);
-  assertLiving(current);
   amount(cost);
   if (cost > current.sp) throw new Error("You need more SP.");
   return { ...current, sp: current.sp - cost };

@@ -1,8 +1,6 @@
+import { attackTokenSnapshot } from "./defender-selection.mjs";
 import {benefitCurrent} from './benefits.mjs';
 import {coordinateNativeGameplay,registerNativeGameplayHandler,nativeWorkshopRoll,workshopRollClaimChanges} from './native-workshop-coordinator.mjs';
-import {writeAuthorityDocument} from './authority.mjs';
-import {declareAction} from '../rules/actions.mjs';
-import {actionConditions} from './turn-budget.mjs';
 import {assertCurrentGameplayActor} from '../rules/current-character.mjs';
 import {abilityRollConfiguration,abilityCatalogRecord} from '../rules/ability-roll.mjs';
 import {loadWorkshopCatalogs} from './catalog.mjs';
@@ -24,22 +22,21 @@ export function itemAbilityDefinition(item) {
  return {id,...action,source:{id,commit:item.getFlag(ID,'sourceCommit')}};
 }
 const shields=actor=>actor.items.filter(item=>isShieldEquipment(item)&&item.system.quantity>0&&item.system.carried!==false&&item.system.held);
-function encounterActionTracking(actor,tokenUuid) {
- const combats=game.combats?.contents??[...(game.combats?.values?.()??game.combats??[])];
- const matches=combats.flatMap(combat=>{
-  const state=combat.getFlag(ID,'encounter');
-  if(!state)return [];
+function defenseTimingAnchor(actor, tokenUuid) {
+ const matches = (game.combats?.contents ?? [...(game.combats?.values?.() ?? [])]).flatMap(combat => {
+  const state = combat.getFlag(ID, 'encounter');
+  if (!state || combat.started === false) return [];
   return [...combat.combatants]
-    .filter(participant=>participant.actor?.uuid===actor.uuid&&(!tokenUuid||participant.token?.uuid===tokenUuid))
-    .map(participant=>({combat,state,participant}));
+   .filter(participant => participant.actor?.uuid === actor.uuid && (!tokenUuid || participant.token?.uuid === tokenUuid))
+   .map(participant => ({
+    combatId: combat.id,
+    participantId: participant.id,
+    turnId: state.turnStarts?.[participant.id] ?? 0,
+   }));
  });
- if(matches.length!==1)return null;
- const match=matches[0],budget=match.state.budgets?.[match.participant.id];
- // There may be no chosen turn yet, or several possible linked participants.
- // In those cases leave timing to the table and attach no automatic action cost.
- return budget ? {...match,budget} : null;
+ return matches.length === 1 ? matches[0] : null;
 }
-export async function activateOwnedAbility(item,{rangedWeaponItemId=null,weaponItemId=null,weaponAttackOnly=false}={}) {
+export async function activateOwnedAbility(item,{rangedWeaponItemId=null,weaponItemId=null,weaponAttackOnly=false,targeting=null}={}) {
  assertCurrentGameplayActor(item.actor);
  if(!item.actor?.testUserPermission?.(game.user,'OWNER'))throw new Error('Use an ability belonging to a character or creature you own.');
  if(item.actor.type==='creature' && isCreatureSpell(item)){
@@ -48,11 +45,13 @@ export async function activateOwnedAbility(item,{rangedWeaponItemId=null,weaponI
  }
  const definition=itemAbilityDefinition(item);
  if(['defend-v1','shield-block-v1'].includes(definition?.handler))return activateDefenseBenefit(item);
+ const npcTargeting = game.user.isGM && item.actor.type === 'character' && item.actor.getFlag(ID,'npc')?.enabled
+  ? targeting ?? attackTokenSnapshot(item.actor) : null;
  const catalogs=await loadWorkshopCatalogs(),record=abilityCatalogRecord(item,catalogs.choices),configuration=abilityRollConfiguration(item,record,catalogs.forge);
  if(weaponAttackOnly && !configuration.weaponKind)return false;
- if(configuration.weaponKind && game.user.isGM && item.actor.type==='character' && item.actor.getFlag(ID,'npc')?.enabled){
+ if(configuration.weaponKind && npcTargeting){
   const {declareCharacterNpcWeapon}=await import('./character-npc-attacks.mjs');
-  return declareCharacterNpcWeapon(item,configuration,record,{weaponItemId,rangedWeaponItemId});
+  return declareCharacterNpcWeapon(item,configuration,record,{weaponItemId,rangedWeaponItemId,targeting:npcTargeting});
  }
  if (item.actor.getFlag(ID,'nativeWorkshop')?.portable && !configuration.forgeWeaponAttack && (record?.attributeChoices || record?.weaponRequirement)) {
   const sheet = item.actor.sheet;
@@ -110,24 +109,14 @@ registerNativeGameplayHandler('defense-benefit',async(actor,payload,context)=>{
   if(needsShield)shieldItemUuid??=held[0]?.uuid;
   if(needsShield&&held.length&&!held.some(item=>item.uuid===shieldItemUuid))throw new Error('The selected shield changed. Choose its replacement.');
   const referenceOnly=needsShield&&!held.length;
-  const match=referenceOnly?null:encounterActionTracking(actor,tokenUuid),budget=match?.budget;
-  if(match&&!payload.remove)declareAction(budget,{operationId:context.operationId,sourceId:definition.id,category:definition.category,ownTurn:match.state.current===match.participant.id,conditions:actionConditions(actor)});
-  record={signature,status:'prepared',sourceId:definition.id,key:definition.id==='ability-shield-block'?'shield-block':'defend',name:item.name,img:item.img,remove:Boolean(payload.remove),shieldItemUuid:shieldItemUuid??null,referenceOnly,
-   ...(match?{combatUuid:match.combat.uuid,participantId:match.participant.id,anchor:{combatId:match.combat.id,participantId:match.participant.id,turnId:budget.turnId},category:definition.category}: {})};
+  const anchor = referenceOnly || payload.remove ? null : defenseTimingAnchor(actor, tokenUuid);
+  record={signature,status:'prepared',sourceId:definition.id,key:definition.id==='ability-shield-block'?'shield-block':'defend',name:item.name,img:item.img,remove:Boolean(payload.remove),shieldItemUuid:shieldItemUuid??null,referenceOnly,anchor};
   await context.write({[key]:record},{status:'prepared'});
  }
  if(record.status!=='applied'&&record.referenceOnly) {
   record={...record,status:'applied'};
   await context.write({[key]:record},{status:'complete'});
  }else if(record.status!=='applied'){
-  if(record.combatUuid&&!record.remove){
-   const combat=await fromUuid(record.combatUuid),state=combat?.getFlag(ID,'encounter'),budget=state?.budgets?.[record.participantId];
-   if(!budget)throw new Error('The saved encounter budget is unavailable. Ask the DA to reconcile the saved defense action.');
-   if(budget.turnId===record.anchor.turnId&&!budget.operations[context.operationId]){
-    const next=structuredClone(state);next.budgets[record.participantId]=declareAction(budget,{operationId:context.operationId,sourceId:record.sourceId,category:record.category,ownTurn:state.current===record.participantId,conditions:actionConditions(actor)});next.revision++;
-    await writeAuthorityDocument(combat,{[`flags.${ID}.encounter`]:next});
-   }
-  }
   const effects=structuredClone(actor.toObject().effects??[]),existing=effects.find(effect=>effect.flags?.[ID]?.benefit?.current===true&&effect.flags[ID].benefit.key===record.key);
   if(record.remove){if(existing)existing.disabled=true;}
   else{
@@ -141,47 +130,29 @@ registerNativeGameplayHandler('defense-benefit',async(actor,payload,context)=>{
 });
 
 const BASIC_ATTACKS=new Set(['ability-basic-melee','ability-basic-ranged','ability-basic-unarmed','ability-basic-throw','ability-opportunity-attack']);
-export const prepareNativeBasicAttack=(actor,itemId,operationId,actorTokenUuid)=>coordinateNativeGameplay(actor,{kind:'action-budget',operationId,payload:{itemId,actorTokenUuid}});
-export const prepareNativeActionCost=(actor,id,operationId,mode='cast')=>coordinateNativeGameplay(actor,{kind:'action-budget',operationId,payload:{id,mode}});
-registerNativeGameplayHandler('action-budget',async(actor,payload,context)=>{
+export const prepareNativeBasicAttack=(actor,itemId,operationId,actorTokenUuid)=>coordinateNativeGameplay(actor,{kind:'prepare-ability-roll',operationId,payload:{itemId,actorTokenUuid}});
+export const prepareNativeCast=(actor,id,operationId)=>coordinateNativeGameplay(actor,{kind:'prepare-ability-roll',operationId,payload:{id}});
+registerNativeGameplayHandler('prepare-ability-roll',async(actor,payload,context)=>{
  assertCurrentGameplayActor(actor);
  const attack=Boolean(payload.itemId),item=attack?actor.items.get(payload.itemId):actor.items.find(item=>item.type==='ability'&&item.getFlag(ID,'catalogId')===payload.id&&item.getFlag(ID,'grantKind')==='nativeWorkshop'),sourceId=item?.getFlag(ID,'catalogId');
- if(actor.type!=='character'||!item||item.getFlag(ID,'grantKind')!=='nativeWorkshop'||item.getFlag(ID,'workshopRecord')?.nodeId!==sourceId)throw new Error('Choose a current owned action.');
- let category;
+ if(actor.type!=='character'||!item||item.getFlag(ID,'grantKind')!=='nativeWorkshop'||item.getFlag(ID,'workshopRecord')?.nodeId!==sourceId)throw new Error('Choose a current owned ability.');
+ if(payload.actorTokenUuid&&fromUuidSync(payload.actorTokenUuid)?.actor?.uuid!==actor.uuid)throw new Error('The attacking token changed.');
  const catalogs=await loadWorkshopCatalogs();
  if(attack){
   const configuration=abilityRollConfiguration(item,abilityCatalogRecord(item,catalogs.choices),catalogs.forge);
   if(!BASIC_ATTACKS.has(sourceId)&&!configuration.forgeWeaponAttack)throw new Error('Choose a current owned weapon attack.');
-  category=configuration.category;
- } else {
-  if(!['cast','sustain'].includes(payload.mode)||(payload.mode==='sustain'&&sourceId!=='ability-sustain-spell'))throw new Error('Unsupported native action cost.');
-  const source=catalogs.choices.find(record=>record.id===sourceId)??catalogs.forge.spells.find(record=>record.id===sourceId);
-  if(!source)throw new Error('That current action no longer exists.');
-  const action=source.action??source.reference?.rules?.details?.find(detail=>detail.label==='Action')?.value??'';
-  category=payload.mode==='sustain'?'maneuver':/^Main Action\b/i.test(action)?'main':/^Maneuver\b/i.test(action)?'maneuver':/^Reaction\b/i.test(action)?'reaction':null;
+ } else if(!catalogs.choices.some(record=>record.id===sourceId)&&!catalogs.forge.spells.some(record=>record.id===sourceId)) {
+  throw new Error('That current spell or ability no longer exists.');
  }
-
- const makesRollClaim=attack||payload.mode==='cast';
+ const source={itemId:item.id,catalogId:sourceId,tokenUuid:payload.actorTokenUuid??null};
  const pending=nativeWorkshopRoll(actor,context.operationId);
- if(pending&&(pending.status!=='prepared'||pending.authorId!==context.author.id))
-  throw new Error('This roll has already advanced. Submit a fresh roll to try again.');
- const key=`flags.${ID}.nativeAttackActions.${context.operationId}`,signature=JSON.stringify(payload);
- let record=actor.getFlag(ID,'nativeAttackActions')?.[context.operationId];
- if(record&&record.signature!==signature)throw new Error('The saved action changed.');
- if(!record){
-  const match=category ? encounterActionTracking(actor,payload.actorTokenUuid) : null,budget=match?.budget;
-  if(match)declareAction(budget,{operationId:context.operationId,sourceId,category,ownTurn:match.state.current===match.participant.id,conditions:actionConditions(actor)});
-  record={signature,status:'prepared',sourceId,category,...(match?{combatUuid:match.combat.uuid,participantId:match.participant.id,turnId:budget.turnId}:{})};
-  await context.write({[key]:record},{status:'prepared'});
+ if(pending){
+  if(pending.status!=='prepared'||pending.authorId!==context.author.id)
+   throw new Error('This roll has already advanced. Submit a fresh roll to try again.');
+  if(JSON.stringify(pending.source)!==JSON.stringify(source))throw new Error('The saved ability changed.');
+  return {status:'prepared',operationId:context.operationId};
  }
- if(record.status!=='paid'){
-  if(record.combatUuid){
-   const combat=await fromUuid(record.combatUuid),state=combat?.getFlag(ID,'encounter'),budget=state?.budgets?.[record.participantId];
-   if(!budget||budget.turnId!==record.turnId)throw new Error('The attacking turn changed before its action completed. Ask the DA to reconcile the paid action; no dice were rolled.');
-   if(!budget.operations[context.operationId]){const next=structuredClone(state);next.budgets[record.participantId]=declareAction(budget,{operationId:context.operationId,sourceId,category:record.category,ownTurn:state.current===record.participantId,conditions:actionConditions(actor)});next.revision++;await writeAuthorityDocument(combat,{[`flags.${ID}.encounter`]:next});}
-  }
-  const operation=makesRollClaim?{id:context.operationId,status:'prepared',kind:attack?'native-basic-attack':'cast',authorId:context.author.id}:null;
-  await context.write({[key]:{...record,status:'paid'},...workshopRollClaimChanges(actor,operation)},{status:'paid'});
- }
- return {status:'paid',operationId:context.operationId};
+ const operation={id:context.operationId,status:'prepared',kind:attack?'native-basic-attack':'cast',authorId:context.author.id,source};
+ await context.write(workshopRollClaimChanges(actor,operation),{status:'prepared'});
+ return {status:'prepared',operationId:context.operationId};
 });

@@ -150,7 +150,7 @@ try {
     f.ammo=ammo.id;
     f.ammoInstance=ammo.getFlag(ID,"acquisitionInstance");
     const tokenKeys=["fighter","sorcerer","guard","adder","ranger"];
-    const scene=await Scene.create({name:"Combat336 isolated encounter",width:900,height:700,padding:0,grid:{type:1,size:100},
+    const scene=await Scene.create({name:"Combat336 isolated encounter",width:900,height:700,padding:0,tokenVision:false,grid:{type:1,size:100},
       tokens:tokenKeys.map((key,i)=>({name:game.actors.get(f[key]).name,actorId:f[key],actorLink:true,x:(i+1)*100,y:200}))});
     f.scene=scene.id;f.tokens={};
     for(const key of tokenKeys)f.tokens[key]=scene.tokens.find(token=>token.actorId===f[key]).id;
@@ -193,7 +193,9 @@ try {
   await openSheet(player,fixture.fighter);
   await player.evaluate(f=>{
     canvas.tokens.get(f.tokens.fighter).control({releaseOthers:true});
-    canvas.tokens.get(f.tokens.adder).setTarget(true,{releaseOthers:true});
+    const adder=canvas.tokens.get(f.tokens.adder);
+    if (!adder.isVisible || adder.document.hidden) throw new Error("The player's Adder target is hidden or out of sight.");
+    adder.setTarget(true,{releaseOthers:true});
   },fixture);
   await player.locator('.hol-workshop-character [data-action="open-roll"][data-id="arms:bladework:1"]').click();
   const native=player.locator(".hol-roll-dialog");
@@ -206,14 +208,17 @@ try {
     await native.waitFor({state:"detached"});
   });
   const cut=await waitForRoll(player,fixture.fighter,"Measured Cut I");
-  await playerTracker.getByRole("button",{name:"Cancel Turn",exact:true}).waitFor({state:"hidden"});
+  assert.equal(await player.evaluate(id=>game.combats.get(id).getFlag("heroes-of-legend","encounter").budgets,fixture.combat),undefined);
   const cutResult=await snapshot(player,cut);
   assert.equal(cutResult.equipment.name,"Playtest336 Blade");
   assert.equal(cutResult.tier,"strong");
   assert.deepEqual(cutResult.resolvedEffects.components,[{type:"physical",amount:6}]);
   assert.deepEqual(cutResult.resolvedEffects.conditions,[{key:"bleeding",rating:1}]);
-  const adderBefore=await getHp(gm,fixture.adder);
-  await gm.evaluate(f=>canvas.tokens.get(f.tokens.adder).control({releaseOthers:true}),fixture);
+  const adderBefore=await getHp(gm,fixture.adder), fighterBefore=await getHp(gm,fixture.fighter);
+  const adderTokenUuid=await gm.evaluate(f=>canvas.tokens.get(f.tokens.adder).document.uuid,fixture);
+  assert.equal(cutResult.targetTokenUuid,adderTokenUuid);
+  assert.equal(cutResult.targetActorUuid,`Actor.${fixture.adder}`);
+  await gm.evaluate(f=>canvas.tokens.get(f.tokens.fighter).control({releaseOthers:true}),fixture);
   const cutChat=await revealChat(gm,cut);
   assert.equal(await cutChat.getByRole("button",{name:"Roll again",exact:true}).count(),0);
   await cutChat.getByRole("button",{name:"Apply Damage",exact:true}).click();
@@ -221,6 +226,7 @@ try {
   await gm.waitForFunction(id=>game.actors.get(id).effects.some(effect=>effect.getFlag("heroes-of-legend","condition")?.key==="bleeding"),fixture.adder);
   const condition=await gm.evaluate(id=>game.actors.get(id).effects.find(effect=>effect.getFlag("heroes-of-legend","condition")?.key==="bleeding")?.getFlag("heroes-of-legend","condition"),fixture.adder);
   assert.equal(condition?.rating,1);
+  assert.equal(await getHp(gm,fixture.fighter),fighterBefore);
   for (const client of [gm, player]) {
     await client.waitForFunction(id => game.messages.some(message =>
       message.getFlag("heroes-of-legend", "explicitDamageResult")?.sourceMessageId === id), cut);
@@ -289,26 +295,53 @@ try {
     "flags.heroes-of-legend.nativeWorkshopPendingRoll":{id:"legacy-cast",status:"prepared",kind:"cast",authorId:Object.keys(game.actors.get(f.sorcerer).ownership).find(id=>id!=="default")},
   }),fixture);
   await openSheet(player,fixture.sorcerer);
+  await player.evaluate(f=>canvas.tokens.setTargets([f.tokens.adder,f.tokens.guard]),fixture);
   const before=await player.evaluate(id=>game.actors.get(id).system.sp.value,fixture.sorcerer);
   await player.locator('.hol-workshop-character [data-action="cast-spell"][data-id="spell:flame:3"]').click();
   const cast=player.locator(".hol-workshop-character #reference[open]");
   await cast.waitFor();
   assert.equal(await cast.locator("details[open]").count(),0);
-  await cast.getByRole("button",{name:/Cast and roll/}).click();
-  await cast.waitFor({state:"hidden"});
+  assert.match(await cast.innerText(), /worst applicable target adjustment/);
+  await cast.locator("#recipe-net").fill("-2");
+  await fixedDice(player,[4,4,4,4,4],async()=>{
+    await cast.getByRole("button",{name:/Cast and roll/}).click();
+    await cast.waitFor({state:"hidden"});
+  });
   const nativeCast=await waitForRoll(player,fixture.sorcerer,"Burning Hands");
   assert(nativeCast);
+  const spellResult=await snapshot(player,nativeCast);
+  assert.equal(spellResult.net,-2);
+  assert.equal(spellResult.targetTokenUuid,undefined);
+  const areaTargets=[fixture.adder,fixture.guard];
+  const beforeAreaDamage=await Promise.all(areaTargets.map(actor=>getHp(gm,actor)));
+  await gm.evaluate(f=>{
+    canvas.tokens.get(f.tokens.guard).control({releaseOthers:true});
+    canvas.tokens.get(f.tokens.adder).control({releaseOthers:false});
+  },fixture);
+  const areaChat=await revealChat(gm,nativeCast);
+  await areaChat.getByRole("button",{name:"Apply Damage",exact:true}).click();
+  await gm.waitForFunction(id=>game.messages.some(message=>
+    message.getFlag("heroes-of-legend","explicitDamageResult")?.sourceMessageId===id),nativeCast);
+  for (const [index,actor] of areaTargets.entries()) assert((await getHp(gm,actor)) < beforeAreaDamage[index]);
+  pass("Burning Hands used one roll at the manually set area adjustment and applied damage to both controlled recipients.");
   const after=await player.evaluate(f=>{
     const actor=game.actors.get(f.sorcerer),encounter=game.combats.get(f.combat).getFlag("heroes-of-legend","encounter");
     return {sp:actor.system.sp.value,pending:Boolean(actor.getFlag("heroes-of-legend","nativeWorkshopPendingRoll")),
       phases:Object.values(actor.getFlag("heroes-of-legend","nativeWorkshopRolls") ?? {}).map(roll=>roll.status).sort(),
-      main:encounter.budgets[f.participants.sorcerer].remaining.main};
+      tracksActions:Object.hasOwn(encounter,"budgets")};
   },fixture);
-  assert.deepEqual(after,{sp:before-1,pending:false,phases:["complete","interrupted"],main:0});
+  assert.deepEqual(after,{sp:before-1,pending:false,phases:["complete","interrupted"],tracksActions:false});
   await closeSheet(player,fixture.sorcerer);
-  pass("First paid spell cast spends one SP and Main Action without a stranded receipt");
+  await gm.evaluate(id=>game.actors.get(id).update({"system.sp.value":0}),fixture.sorcerer);
+  await player.waitForFunction(id=>game.actors.get(id).system.sp.value===0,fixture.sorcerer);
+  await openSheet(player,fixture.sorcerer);
+  const unpaid = player.locator('.hol-workshop-character [data-action="cast-spell"][data-id="spell:flame:3"]');
+  assert.equal(await unpaid.isDisabled(),true);
+  await closeSheet(player,fixture.sorcerer);
+  pass("Burning Hands spent one SP and the player could not cast it again at zero SP");
 
   await gm.evaluate(f=>game.combats.get(f.combat).delete(),fixture);
+  await player.evaluate(f=>canvas.tokens.setTargets([f.tokens.adder]),fixture);
   await openSheet(player,fixture.ranger);
   const rangerSheet=player.locator(".hol-workshop-character");
   await rangerSheet.getByRole("tab",{name:"Inventory",exact:true}).click();
@@ -329,7 +362,21 @@ try {
   assert.equal((await snapshot(player,ranged)).equipment.name,"Playtest336 Bow");
   const supply=await gm.evaluate(({f,ranged})=>game.actors.get(f.ranger).getFlag("heroes-of-legend","supplyActions")?.[ranged],{f:fixture,ranged});
   assert.equal(supply.itemId,fixture.ammo);
-  pass("Native Inventory saves ammunition on the bow, and firing checks that supply once");
+  const attacks = () => player.evaluate(id=>game.messages.filter(message=>{
+    const roll=message.getFlag("heroes-of-legend","roll");
+    return roll?.actorUuid==="Actor."+id && roll.ability?.name==="Basic Ranged";
+  }).length,fixture.ranger);
+  const shots = await attacks();
+  await gm.evaluate(f=>game.actors.get(f.ranger).items.get(f.ammo).update({"system.inventoryDie":0}),fixture);
+  await player.waitForFunction(f=>game.actors.get(f.ranger).items.get(f.ammo).system.inventoryDie===0,fixture);
+  await rangerSheet.locator('[data-action="open-roll"][data-id="ability-basic-ranged"]').click();
+  await native.waitFor();
+  await native.locator('select[name="rangedWeaponItemId"]').selectOption(fixture.bow);
+  await native.locator('[data-action="roll"]').click();
+  await player.waitForFunction(()=>__playtest336Notifications.some(text=>/ammunition|supply remaining/i.test(text)));
+  assert.equal(await attacks(),shots);
+  assert.equal(await player.evaluate(f=>game.actors.get(f.ranger).items.get(f.ammo).system.inventoryDie,fixture),0);
+  pass("The bow checked its assigned ammunition once and refused a second shot from an empty bundle");
   assert.deepEqual(evidence.errors,[]);
 } catch(error) {
   evidence.failure=error.stack;

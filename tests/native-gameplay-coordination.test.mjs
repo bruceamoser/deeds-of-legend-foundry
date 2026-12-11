@@ -80,7 +80,7 @@ async function fixture({realDamage=false}={}) {
   });
   let actualDamage;
   if(realDamage){
-    const exportsFor=spec=>spec==='./native-workshop-coordinator.mjs'?api:spec==='../rules/conditions.mjs'?{CONDITION_KINDS:{slowed:'rated'}}:spec==='./damage.mjs'?{
+    const exportsFor=spec=>spec==='./native-workshop-coordinator.mjs'?api:spec==='../rules/conditions.mjs'?{CONDITION_KINDS:{slowed:'rated'}}:spec==='../rules/player-attacks.mjs'?{targetVisibleToRequester:()=>true}:spec==='./damage.mjs'?{
       damageBasis:target=>({hp:target.system.health.value,revision:0}),
       damagePreview:(_actor,basis,draft)=>{const total=draft.components.reduce((sum,component)=>sum+component.amount,0);return {after:Math.max(0,basis.hp-total),event:{total,components:draft.components}};},
     }:{updateOwnedDocument:async()=>{throw Error('Unexpected uncoordinated write');}};

@@ -83,7 +83,7 @@ These are requirements for future tests and manual Foundry checks. **They have n
 | T60 | Fall five squares | 6 physical before resistance; not 7.5 or 9. |
 | T61 | Large summon nearest square 6 away, farthest 7 | Remains. Nearest becomes 7: immediately disappears. |
 | T62 | Movement path briefly exceeds tether then returns | Disappears at breach, not preserved by final destination. |
-| T63 | Newly summoned free Main command then another paid command | Reject second command for that summon this controller turn. |
+| T63 | Register a summon, then record two commands while another participant acts | Both commands can be recorded. The authorization stays with the registered controller, and the summon stays active through the controller’s next turn end. |
 | T64 | Main command package | Main + Maneuver; approach consumes conversion as needed, no independent extra movement or Reaction. |
 | T65 | Uncommanded summon | No movement, following, lookout or attack; conditions/durations still resolve at controller anchor. |
 | T66 | Summon healer costs 3, controller at 3 versus 4 HP | Reject at 3; at 4 pay once to 1, use summon attribute/outcomes; summon does not also pay. |
@@ -143,8 +143,8 @@ These are requirements for future tests and manual Foundry checks. **They have n
 
 | ID | Scenario | Required result |
 |---|---|---|
-| T103 | GM natively targets A/B, clicks Attack, then targets C | Posted suggestions remain A/B; native multi-target UI is sufficient; C does not silently replace them. |
-| T104 | Wrong player clicks; no target was selected; extra character is affected | Open/cancel/choose another defender without consuming card; no-target case opens chooser; each defense is independent. |
+| T103 | GM targets A/B, declares Attack, then targets C | The declaration retains A/B. The DA controls one declared token to choose which defender rolls. The same roll result applies damage to that defender while the DA controls the attacker. |
+| T104 | A player owns two heroes, or a declaration has no targets | Use the sole owned or assigned target automatically. When several are eligible, control one of those tokens. For an untargeted attack, use one controlled owned hero or the assigned hero. The DA controls one defender for an untargeted attack. |
 | T105 | A rule suggests an ability/defender is ineligible during encounter | Show concise table guidance and allow deliberate ability/defender selection without extra DA approval. Actual source/equipment requirements, mutation permissions and same-operation protection remain intact. |
 
 ## Test organization and evidence
@@ -247,21 +247,17 @@ its linked damage path remain covered by existing regressions.
 Creation learning steps and advancement learning accept readable native ability Items with an exact catalog ID/source match. A drop invokes the existing Add path, including current recipe selections, DP, level, discipline and acquisition validation. Ineligible, inaccessible, stale-source, wrong-type and unsupported-route drops explain the failure without changing the draft. Ancestry/class/discipline compendium drops and equipment shopping drops are not claimed. Eligible options remain first; ineligible options remain visible and disabled with their unmet requirements. Both builders display readable acquisition weapon names while retaining stable values internally.
 
 `npm run test:charactermancer` covers a continuous owner journey from a blank character through guided choices, eligible/ineligible DOM drops, backtracking/reload, normal commit, equipment arrangement, native scene placement and an advancement. It checks current HP/spent Grit preservation, milestone replay and compatible equipment reuse. Run only with an explicitly isolated writable world; static checks do not establish this native acceptance.
-## Tracked action guidance (#140)
+## Table adjudication (#398)
 
-An intentional reviewed action may proceed outside the selected turn or with an empty Main/Maneuver/Reaction counter. Live condition applicability is table guidance rather than another approval form. Record the advice and actual tracked spend, clamp counters at zero and preserve same-operation replay. A conversion with no source counter grants no destination counter or movement allowance. Printed HP/item costs, exact source/target identity, ownership, any-player defense policy and uncertain partial-write recovery remain separate checks. Reuse an already-active defense benefit without another charge. Owners can correct their equipment arrangement during an encounter; anatomy changes still require the actual DA. Character creation/acquisition requirements remain strict.
-
-
-Run the bounded native guidance paths with `HOL_TEST_ADVISORY_ONLY=1` and the isolated-world URL/write authorization: `npm run test:player-attacks`, `npm run test:shield-block`, and `npm run test:potions`. Assert real owner Attack and equipment correction, any-player defensive ability activation/reuse, and potion consent/healing/supply despite empty tracked categories and another selected participant. An unconscious giver is advice; dead/Last Words/unhealable recipients and actual source/item costs remain strict. These runs stop after the targeted assertions and clean exact fixture documents.
+A player can repeat a main action and act while another combatant has the turn. The DA can use an NPC the same way. Confirm the tracker stays on the selected combatant in both cases. Check a paid spell at zero SP, a free spell at zero SP and a bow with an exhausted tracked ammunition bundle. See `scripts/check-multiplayer-combat.mjs` and `scripts/check-playtest-combat-336.mjs`.
 
 ## Explicit actions supersede automatic chains (#232)
 
 The October 20 user direction supersedes earlier automatic settlement expectations
 in this matrix. Rolls post dice/outcomes without mutating HP, wounds or death marks.
-Apply Damage targets controlled tokens only; no selection explains the required action.
+Apply Damage on a defense or targeted attack uses the defender or target captured on the result. Untargeted damage uses controlled tokens and asks for a selection when none are controlled.
 Linked actors receive one update; unlinked tokens receive their own. Direct HP edits
-and wound removal must remain usable after subsequent actions. Ability uses increment
-Actor counters and Reset actions corrects them. Turn selection/finish never applies
+and wound removal must remain usable after subsequent actions. Turn selection/finish never applies
 condition damage or survival procedures. Owned creation/import/save and ordinary rolls
 must work with no GM connected. A shared encounter mutation may use the pinned GM
 relay, with existing author permissions, but no approval gate or global lease.

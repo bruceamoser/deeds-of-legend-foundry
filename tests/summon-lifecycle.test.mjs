@@ -2,14 +2,16 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {summonTurnKey,recordSummonCommand,expireUncommandedSummon} from "../src/rules/summon-lifecycle.mjs";
 import {summonDocument} from "../src/services/summon-lifecycle.mjs";
-const command = (operationId,turnKey,register=false) => ({controllerUuid:"Actor.summoner",turnKey,operationId,register});
+const command = (operationId,turnKey,register=false) => ({controllerUuid:"Actor.summoner",controllerParticipantId:"summoner",combatUuid:"Combat.test",turnKey,operationId,register});
 test("initial free command persists across reload; replay cannot renew it",()=>{
   const initial=recordSummonCommand(null,command("create","turn1",true));
   const saved=JSON.parse(JSON.stringify(initial));
   assert.equal(recordSummonCommand(saved,command("create","turn1",true)),saved);
   assert.throws(()=>recordSummonCommand(saved,command("create","turn2",true)),/receipt changed/);
   assert.throws(()=>recordSummonCommand(saved,command("new","turn2",true)),/already registered/);
-  assert.throws(()=>recordSummonCommand(saved,command("extra","turn1")),/one command/);
+  const repeated = recordSummonCommand(saved,command("extra","turn1"));
+  assert.equal(repeated.commandTurn,"turn1");
+  assert.ok(repeated.receipts.extra);
   assert.equal(recordSummonCommand(saved,command("paid","turn2")).commandTurn,"turn2");
 });
 test("expiry separates controllers and multiple summons; repeated settlement is inert",()=>{
@@ -23,8 +25,8 @@ test("expiry separates controllers and multiple summons; repeated settlement is 
  assert.throws(()=>recordSummonCommand(expired,command("three","turn3")),/disappeared/);
 });
 test("controller and encounter identity must be explicit",()=>{
- assert.throws(()=>summonTurnKey("Combat.one",{serial:1}),/Choose/);
- assert.notEqual(summonTurnKey("Combat.one",{serial:1,current:"pc"}),summonTurnKey("Combat.two",{serial:1,current:"pc"}));
+ assert.throws(()=>summonTurnKey("Combat.one",{round:1}),/unavailable/);
+ assert.notEqual(summonTurnKey("Combat.one",{round:1,current:"pc"}),summonTurnKey("Combat.two",{round:1,current:"pc"}));
  const state=recordSummonCommand(null,command("one","turn1",true));
  assert.throws(()=>recordSummonCommand(state,{...command("two","turn2"),controllerUuid:"Actor.other"}),/another controller/);
 });
@@ -46,7 +48,7 @@ test("authoritative Finish persists synthetic expiry and resumes interrupted hid
    async update(changes){writes++;if(changes.hidden){if(hideFails){hideFails=false;throw new Error("interrupted");}this.hidden=true;}else Object.assign(profile,changes["flags.heroes-of-legend.summon"]);}};
  const actor={isToken:true,token,getFlag:()=>null}; token.actor=actor;
  globalThis.game={user:{isGM:true},actors:{contents:[]},scenes:{contents:[{tokens:{contents:[token]}}]}};
- const combat={uuid:"Combat.test"},controller={uuid:"Actor.summoner"},state={current:"summoner",serial:2};
+ const combat={uuid:"Combat.test"},controller={uuid:"Actor.summoner"},state={current:"summoner",round:2};
  try {
    await assert.rejects(enqueueCharacterOperation(()=>settleSummonExpiry(combat,controller,state)),/interrupted/);
    assert.equal(profile.lifecycle.expired,true); assert.equal(token.hidden,false);
@@ -71,10 +73,10 @@ test("command relay checks author ownership of both summon and controller",async
  const previousGame=globalThis.game, previousResolver=globalThis.fromUuid;
  const profile={record:{id:"test"}};
  const actor={getFlag:()=>profile,testUserPermission:()=>true};
- const controller={testUserPermission:()=>false};
+ const controller={uuid:"Actor.summoner",testUserPermission:()=>false};
  globalThis.game={user:{isGM:true},messages:{get:()=>null}};
- globalThis.fromUuid=async uuid=>({summon:actor,controller,combat:{}}[uuid]);
- const message={id:"request",author:{isGM:false},getFlag:()=>({actorUuid:"summon",controllerUuid:"controller",combatUuid:"combat",register:true})};
+ globalThis.fromUuid=async uuid=>({summon:actor,combat:{combatants:new Map([["summoner",{actor:controller}]])}}[uuid]);
+ const message={id:"request",author:{isGM:false},getFlag:()=>({actorUuid:"summon",controllerUuid:"Actor.summoner",controllerParticipantId:"summoner",combatUuid:"combat",register:true})};
  try {await assert.rejects(resolveSummonCommand(message),/Own both/);}
  finally {globalThis.game=previousGame;globalThis.fromUuid=previousResolver;}
 });
@@ -86,4 +88,40 @@ test("expired summons cannot start generic rolls or either creature attack decla
  assert.throws(()=>rollBasis(actor,"brawn"),/disappeared/);
  await assert.rejects(declareNpcMelee(actor),/disappeared/);
  await assert.rejects(declareCreatureAction(actor,"attack"),/disappeared/);
+});
+
+test("off-turn commands count toward the controller's upcoming turn end", () => {
+  const combat = "Combat.test", state = { round:2,current:"someone-else",acted:[] };
+  assert.equal(summonTurnKey(combat,state,"summoner"),summonTurnKey(combat,{...state,current:"summoner"}));
+  const nextRound = summonTurnKey(combat,{...state,acted:["summoner"]},"summoner");
+  assert.equal(nextRound,summonTurnKey(combat,{...state,round:3,current:"summoner"}));
+});
+
+test("an owner can repeat a registered summon command on another participant's turn", async () => {
+  const {resolveSummonCommand} = await import("../src/services/summon-lifecycle.mjs");
+  const previousGame = globalThis.game, previousResolver = globalThis.fromUuid;
+  const controller = {uuid:"Actor.summoner",testUserPermission:()=>true};
+  const state = {round:2,current:"someone-else",acted:[],roster:[{id:"summoner"}]};
+  const profile = {record:{id:"test"},lifecycle:recordSummonCommand(null,command("created","old",true))};
+  const actor = {uuid:"Actor.summon",getFlag:()=>profile,testUserPermission:()=>true,
+    update:async changes=>Object.assign(profile,changes["flags.heroes-of-legend.summon"])};
+  const combat = {uuid:"Combat.test",combatants:new Map([["summoner",{actor:controller}]]),getFlag:()=>state};
+  const messages = new Map();
+  const owner = {id:"owner",isGM:false};
+  globalThis.game = {user:{id:"gm",isGM:true},socket:{id:"socket"},messages};
+  globalThis.fromUuid = async uuid=>({[actor.uuid]:actor,[combat.uuid]:combat}[uuid]);
+  const request = {actorUuid:actor.uuid,controllerUuid:controller.uuid,controllerParticipantId:"summoner",combatUuid:combat.uuid,register:false};
+  try {
+    for (const id of ["first-command","second-command"]) {
+      const message = {id,author:owner,getFlag:(_id,key)=>key==="actionExecution"
+        ? {userId:"owner",shared:true,executorUserId:"gm",executorClientId:"socket"} : request};
+      messages.set(id,message);
+      assert.deepEqual(await resolveSummonCommand(message),{status:"complete",replay:false});
+    }
+    assert.equal(profile.lifecycle.commandTurn,"Combat.test:2:summoner");
+    assert.equal(expireUncommandedSummon(profile.lifecycle,controller.uuid,profile.lifecycle.commandTurn),profile.lifecycle);
+    state.round++;
+    assert.deepEqual(await resolveSummonCommand(messages.get("second-command")),{status:"complete",replay:true});
+    assert.equal(profile.lifecycle.commandTurn,"Combat.test:2:summoner");
+  } finally {globalThis.game=previousGame;globalThis.fromUuid=previousResolver;}
 });

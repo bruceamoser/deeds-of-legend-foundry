@@ -269,17 +269,6 @@ export class PotionPreparation extends foundry.applications.api.HandlebarsApplic
         : "Healing cannot be calculated.",
     );
     this.setText(
-      "hands",
-      preview.outsideCombat ? "Outside encounter" :
-        `1 Maneuver${preview.maneuverRemaining === 0 ? " · none tracked remaining" : ""}${preview.giverOwnTurn ? "" : " · outside selected turn"}`,
-    );
-    this.setText(
-      "reaction",
-      preview.reactionRequired
-        ? `Recipient: 1 Reaction${preview.reactionAvailable ? "" : " · none tracked remaining"}`
-        : "",
-    );
-    this.setText(
       "supply",
       preview.trackingSupply === false ? "Supply tracking is disabled. Healing still applies; the owned bottle’s pool is unchanged." : preview.inventoryDie
         ? `After successful healing, roll only d${preview.inventoryDie}. A result of 1 lowers supply; the final d4 use still works.`

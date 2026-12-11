@@ -112,20 +112,24 @@ test("concurrent declarations and chat reconciliation cannot charge twice or ove
   assert.equal(actor.system.sp.value, 0);
 });
 
-test("an interrupted, defeated or changed caster does not spend SP", async () => {
+test("the table decides whether a creature continues while defeated or paralyzed", async () => {
   const { actor } = fixture();
   const pending = await declareCreatureAction(actor, "cast");
   actor.system.health.value = 0;
-  await assert.rejects(settlePaidCreatureAction(pending.id), /cannot act/);
-  actor.system.health.value = 12;
   actor.effects.push({
     active: true, id: "paralyzed",
     getFlag: (_scope, key) => key === "condition"
       ? { key: "paralyzed", source: "Opportunity", rating: 1, persistence: "temporary" }
       : undefined,
   });
-  await assert.rejects(settlePaidCreatureAction(pending.id), /cannot act/);
-  actor.effects.pop();
+  await settlePaidCreatureAction(pending.id);
+  assert.equal(actor.system.sp.value, 0);
+  assert.ok(pending.getFlag(ID, "attackCard"));
+});
+
+test("an interrupted or changed creature declaration does not spend SP", async () => {
+  const { actor } = fixture();
+  const pending = await declareCreatureAction(actor, "cast");
   actor.system.actions.entries[0].spCost = 4;
   await assert.rejects(settlePaidCreatureAction(pending.id), /action changed/);
   await settlePaidCreatureAction(pending.id, true);

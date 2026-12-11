@@ -6,7 +6,6 @@ import {
   movementRemaining,
   spendMovement,
 } from "../src/rules/actions.mjs";
-import { finishTurn } from "../src/rules/encounter.mjs";
 import { ABILITY_DEFINITIONS as definitions } from "../src/rules/ability-definitions.mjs";
 import {
   planSimpleAbility,
@@ -56,19 +55,6 @@ test("Quick Exit grants one terrain-costed square per turn, never per movement c
     startTurn({ turnId: "turn2", speed: 4 }).bonusMovement,
     undefined,
   );
-  const ended = finishTurn({
-    current: "hero",
-    roster: [{ id: "hero", side: "players" }],
-    acted: [],
-    startingSide: "players",
-    round: 1,
-    serial: 1,
-    revision: 1,
-    history: [],
-    budgets: { hero: used },
-  });
-  assert.equal(ended.budgets.hero.bonusMovement, undefined);
-  assert.equal(ended.budgets.hero.disengaged, undefined);
   assert.equal(
     movementRemaining(
       planSimpleAbility(initial, {

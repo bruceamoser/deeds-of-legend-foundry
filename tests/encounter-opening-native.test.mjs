@@ -1,4 +1,3 @@
-import * as turnBudget from '../src/services/turn-budget.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -11,17 +10,17 @@ async function fixture({faces=[4,4,4],gm=false}={}) {
  const combat={uuid:'Combat.test',id:'test',documentName:'Combat',combatants:roster,turns:roster,getFlag:(_,key)=>flags[key]};
  const game={user:player,messages,users:[player]};
  const ctx=vm.createContext({Map,Set,Promise,JSON,Number,Error,structuredClone,game,fromUuid:async()=>combat,foundry:{data:{operators:{ForcedReplacement:{create:value=>value}}},utils:{escapeHTML:s=>s},dice:{Roll:class{constructor(formula){this.formula=formula;this.dice=[{faces:6,results:faces.map(result=>({result,active:true}))}];}async evaluate(){draws++;return this;}}}}});
- const exports={...encounter,...turnBudget,expireStaleBenefits:async()=>{},settleSummonExpiry:async()=>{},summonState:()=>null,settleTurnConditions:async()=>{conditionSettlements++;return {name:'Hero',events:[],changes:[]};},turnEndContent:()=> 'Finished',ensureAuthorityReady:async()=>{},shouldProcessRequest:()=>true,isCreationAuthority:()=>true,enqueueCharacterOperation:run=>run(),writeAuthorityDocument:async(document,changes,options={})=>{worldTime+=options.worldTime?.delta??0;for(const[path,value]of Object.entries(changes)){if(!path.startsWith('flags.')){document[path]=value;continue;}const keys=path.split('.').slice(2);let valueAt=flags;for(const key of keys.slice(0,-1))valueAt=valueAt[key]??={};valueAt[keys.at(-1)]=structuredClone(value);}},createActionMessage:async data=>{const message={...data,id:`message${++serial}`,author:{...game.user},getFlag:(_,key)=>data.flags?.['heroes-of-legend']?.[key],update:async change=>Object.assign(message,change)};messages.set(message.id,message);return message;}};
+ const exports={...encounter,expireStaleBenefits:async()=>{},settleSummonExpiry:async()=>{},summonState:()=>null,settleTurnConditions:async()=>{conditionSettlements++;return {name:'Hero',events:[],changes:[]};},turnEndContent:()=> 'Finished',ensureAuthorityReady:async()=>{},shouldProcessRequest:()=>true,isCreationAuthority:()=>true,enqueueCharacterOperation:run=>run(),writeAuthorityDocument:async(document,changes,options={})=>{worldTime+=options.worldTime?.delta??0;for(const[path,value]of Object.entries(changes)){if(!path.startsWith('flags.')){document[path]=value;continue;}const keys=path.split('.').slice(2);let valueAt=flags;for(const key of keys.slice(0,-1))valueAt=valueAt[key]??={};valueAt[keys.at(-1)]=structuredClone(value);}},createActionMessage:async data=>{const message={...data,id:`message${++serial}`,author:{...game.user},getFlag:(_,key)=>data.flags?.['heroes-of-legend']?.[key],update:async change=>Object.assign(message,change)};messages.set(message.id,message);return message;}};
  const mod=new vm.SourceTextModule(await readFile(new URL('../src/services/combat.mjs',import.meta.url),'utf8'),{context:ctx});
  await mod.link(async()=>new vm.SyntheticModule(Object.keys(exports),function(){for(const[key,value]of Object.entries(exports))this.setExport(key,value);},{context:ctx}));await mod.evaluate();
  const action=async(kind,payload)=>{const message=await mod.namespace.requestCombat(combat,kind,payload);await mod.namespace.resolveCombatRequest(message.id);return message;};
  return {api:mod.namespace,combat,flags,messages,action,game,get draws(){return draws;},get worldTime(){return worldTime;},get conditionSettlements(){return conditionSettlements;}};
 }
 test('native opening rolls once, persists verified dice, alternates and replays without rolling again',async()=>{
- const f=await fixture();const message=await f.action('start');assert.equal(f.draws,1);assert.equal(f.worldTime,0);assert.equal(f.flags.encounter.startingSide,'players');assert.equal(f.flags.encounter.nextSide,'players');assert.equal(f.flags.encounter.budgets.hero.remaining.reaction,1);assert.match(f.flags.encounter.budgets.hero.turnId,/initial/);
+ const f=await fixture();const message=await f.action('start');assert.equal(f.draws,1);assert.equal(f.worldTime,0);assert.equal(f.flags.encounter.startingSide,'players');assert.equal(f.flags.encounter.nextSide,'players');assert.equal(f.flags.encounter.budgets,undefined);
  await f.api.resolveCombatRequest(message.id);assert.equal(f.draws,1);assert.equal(f.flags.encounter.revision,1);
  await assert.rejects(f.action('choose',{id:'foe'}),/own|current side/);
- await f.action('choose',{id:'hero'});assert.equal(f.flags.encounter.budgets.hero.turnId,'test_1');assert.equal(f.flags.encounter.budgets.hero.speed,6);await f.action('finish');assert.equal(f.flags.encounter.nextSide,'opposition');assert.equal(f.conditionSettlements,1);assert.equal(f.worldTime,0);
+ await f.action('choose',{id:'hero'});assert.equal(f.flags.encounter.turnStarts.hero,1);await f.action('finish');assert.equal(f.flags.encounter.nextSide,'opposition');assert.equal(f.conditionSettlements,1);assert.equal(f.worldTime,0);
  f.game.user.isGM=true;await f.action('choose',{id:'foe'});await f.action('finish');assert.equal(f.flags.encounter.round,2);assert.equal(f.flags.encounter.nextSide,'players');assert.equal(f.worldTime,6);const finish=[...f.messages.values()].at(-1);await f.api.resolveCombatRequest(finish.id);assert.equal(f.worldTime,6);
 });
 test('DA ambush skips dice while players cannot designate a starting side',async()=>{
@@ -39,17 +38,18 @@ test('native roster reconciliation retains alternating state and handles removed
  const removed=encounter.reconcileTurnRoster(state,[roster[0]]);assert.equal(removed.round,2);assert.equal(removed.nextSide,'players');
 });
 
-test('joining initializes only the missing initial reaction and never refills existing or returning budgets',async()=>{
- const f=await fixture({gm:true});await f.action('ambush',{side:'players'});f.flags.encounter.budgets.hero.remaining.reaction=0;
- const actor={...f.combat.combatants.get('hero').actor};f.combat.combatants.push({id:'joiner',actor,name:'Joiner',getFlag:()=>null});
- await f.action('roster',{id:'joiner',mode:'join'});assert.equal(f.flags.encounter.budgets.joiner.remaining.reaction,1);assert.equal(f.flags.encounter.budgets.hero.remaining.reaction,0);
- f.flags.encounter.budgets.joiner.remaining.reaction=0;await f.action('roster',{id:'joiner',mode:'withdraw'});await f.action('roster',{id:'joiner',mode:'join'});assert.equal(f.flags.encounter.budgets.joiner.remaining.reaction,0);
+test('joining and rejoining a round leaves action allowances at the table',async()=>{
+ const f=await fixture({gm:true});await f.action('ambush',{side:'players'});
+ const actor=f.combat.combatants.get('hero').actor;
+ f.combat.combatants.push({id:'joiner',actor,name:'Joiner',getFlag:()=>null});
+ for(const mode of ['join','withdraw','join'])await f.action('roster',{id:'joiner',mode});
+ assert.equal(f.flags.encounter.roster.find(entry=>entry.id==='joiner').withdrawn,false);
+ assert.equal(f.flags.encounter.budgets,undefined);
 });
 
-test('the active owner can cancel an unused turn without spending a turn or changing prior budgets',async()=>{
+test('the active owner can cancel an unused turn and restore the previous start for timed effects',async()=>{
  const f=await fixture();const hero=f.combat.combatants.get('hero');hero.token={x:0,y:0,elevation:0};
  await f.action('start');
- const initial=structuredClone(f.flags.encounter.budgets.hero);
  await f.action('choose',{id:'hero'});
  assert(f.api.canCancelParticipantTurn(f.combat,f.flags.encounter));
  hero.token.x=100;
@@ -64,11 +64,11 @@ test('the active owner can cancel an unused turn without spending a turn or chan
  assert.equal(f.flags.encounter.round,1);
  assert.equal(f.flags.encounter.nextSide,'players');
  assert.equal(f.flags.encounter.acted.length,0);
- assert.deepEqual(f.flags.encounter.budgets.hero,initial);
+ assert.equal(f.flags.encounter.turnStarts.hero,undefined);
  assert.equal(f.conditionSettlements,0);assert.equal(f.worldTime,0);
  await f.api.resolveCombatRequest(cancelled.id);
  await f.action('choose',{id:'hero'});
- assert.equal(f.flags.encounter.budgets.hero.turnId,'test_2');
+ assert.equal(f.flags.encounter.turnStarts.hero,2);
  f.flags.encounter.revision++;
  await assert.rejects(f.action('cancel'),/unused turn/);
 });

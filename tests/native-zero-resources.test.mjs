@@ -10,11 +10,11 @@ const choices = JSON.parse(await readFile(new URL("../static/data/choices.json",
 test("an active Shield Block or High Guard loses its benefit when the exact shield stack reaches zero", () => {
   const previous = globalThis.game;
   const shield = { type:"equipment", uuid:"Actor.hero.Item.shield", system:{catalogId:"item-ordinary-shield",held:true,quantity:1} };
-  const benefit = {current:true,key:"shield-block",shieldItemUuid:shield.uuid,sourceId:"ability-shield-block",anchor:{combatId:"combat",participantId:"hero",turnId:"turn"}};
+  const benefit = {current:true,key:"shield-block",shieldItemUuid:shield.uuid,sourceId:"ability-shield-block",anchor:{combatId:"combat",participantId:"hero",turnId:1}};
   const effect = {active:true,uuid:"Actor.hero.ActiveEffect.block",getFlag:()=>benefit};
   const actor = {items:[shield],effects:[effect]};
   try {
-    globalThis.game = {combats:new Map([["combat",{getFlag:()=>({budgets:{hero:{turnId:"turn"}}})}]])};
+    globalThis.game = {combats:new Map([["combat",{combatants:new Map([["hero",{}]]),getFlag:()=>({turnStarts:{hero:1}})}]])};
     for (const [sourceId, amount] of [["ability-shield-block",1]]) {
       benefit.sourceId=sourceId;shield.system.quantity=1;
       assert.equal(defenseBenefits(actor,{incomingAttack:true})[0].amount,amount);

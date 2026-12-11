@@ -1,3 +1,4 @@
+import { attackTokenSnapshot } from "./defender-selection.mjs";
 import { spellActionLabel } from "../rules/forge-casting.mjs";
 import { formatStoredRuleProse } from "../rules/authored-markdown.mjs";
 import { isSummon } from "../rules/summon-profile.mjs";
@@ -97,6 +98,7 @@ export async function useCreatureSpell(actor, itemId) {
     if (!selection) return;
     selectedCost = Number(selection.spCost);
   }
+  const targeting = attackTokenSnapshot(actor);
   const { declareCreatureSpell } = await import("./npc-attacks.mjs");
-  return declareCreatureSpell(actor, itemId, selectedCost);
+  return declareCreatureSpell(actor, itemId, selectedCost, targeting);
 }

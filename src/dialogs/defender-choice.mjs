@@ -1,4 +1,5 @@
-import { selectedDefender } from "../services/defender-selection.mjs";
+import { targetVisibleToRequester } from "../rules/player-attacks.mjs";
+import { attackDefender } from "../services/defender-selection.mjs";
 import { promptDefenseRoll } from "./attribute-roll.mjs";
 const ID = "heroes-of-legend";
 export async function chooseDefender(messageId) {
@@ -6,14 +7,12 @@ export async function chooseDefender(messageId) {
     attack = message?.getFlag(ID, "attackCard");
   if (!message?.author?.isGM || !attack || !message.isContentVisible)
     throw new Error("This attack card is unavailable.");
-  const { actor, tokenUuid } = selectedDefender({
-    isGM: game.user.isGM,
+  const { actor, tokenUuid } = attackDefender(attack, {
+    user: game.user,
     controlled: canvas.tokens?.controlled ?? [],
-    character: game.user.character,
+    visible: token => targetVisibleToRequester(token, game.user),
     tokens: [...(game.scenes.viewed?.tokens ?? [])],
   });
-  if (actor.uuid === attack.actorUuid && (!tokenUuid || !attack.suggestedDefenderTokenUuids?.includes(tokenUuid)))
-    throw new Error("The attacker is selected. Select the defending token, then click Defend again.");
   return promptDefenseRoll(actor, attack.attributeKey, {
     attackMessageId: messageId,
     defenderTokenUuid: tokenUuid,

@@ -1,12 +1,12 @@
 import {assertCurrentGameplayActor} from "../rules/current-character.mjs";
 import {effectiveActorAttributeValue} from "../rules/effective-attributes.mjs";
 import {coverRollSources} from "../rules/situational-adjustment.mjs";
-import {assertSummonPresent} from "../rules/summon-profile.mjs";
+import {assertSummonPresent, summonRecord} from "../rules/summon-profile.mjs";
 import { validReferenceAttack } from "../rules/creature-actions.mjs";
 import { numericCreatureAction } from "../rules/numeric-creature-actions.mjs";
 import { ATTRIBUTES } from "../rules/character.mjs";
 import { conditionRollSources } from "../rules/conditions.mjs";
-import { targetEvasionSources } from "../rules/player-attacks.mjs";
+import { defenderEvasionSources, targetEvasionSources, targetVisibleToRequester } from "../rules/player-attacks.mjs";
 import { sourceRollPlan } from "../rules/roll-sources.mjs";
 import { actorContributions } from "./conditions.mjs";
 import { defenseBenefits } from "./benefits.mjs";
@@ -127,7 +127,9 @@ export function rollBasis(
   }
   let actorToken = null,
     targetToken = null,
-    targetActor = null;
+    targetActor = null,
+    targetSelectionError = null,
+    multipleAttackTargets = false;
   if (mode === "attack") {
     actorToken =
       typeof actorTokenUuid === "string"
@@ -137,8 +139,13 @@ export function rollBasis(
     targetToken = typeof targetTokenUuid === "string" ? fromUuidSync(targetTokenUuid)
       : selected.length === 1 ? selected[0].document ?? selected[0] : null;
     targetActor = targetToken?.actor;
-    if (!targetActor || !["character", "creature"].includes(targetActor.type)) {
-      targetToken = null; targetActor = null;
+    multipleAttackTargets = typeof targetTokenUuid !== "string" && selected.length > 1;
+    if (targetToken?.documentName !== "Token" || !["character", "creature"].includes(targetActor?.type) ||
+        !targetVisibleToRequester(targetToken, game.user)) {
+      if (typeof targetTokenUuid === "string" || selected.length === 1)
+        targetSelectionError = "The selected attack target is unavailable.";
+      targetToken = null;
+      targetActor = null;
     }
   }
 
@@ -148,6 +155,14 @@ export function rollBasis(
     if (mode !== "defense" || incoming.attributeKey !== attributeKey)
       throw new Error("The incoming attack is unavailable or changed.");
   }
+  const summon = incoming && actor.type === "creature" ? summonRecord(actor) : null;
+  const evasion = incoming && actor.type === "creature"
+    ? defenderEvasionSources(
+        summon ? summon.defenseModifier : actor.system.evasion,
+        defenderTokenUuid ?? actor.uuid,
+        Boolean(summon),
+      )
+    : [];
   return {
     attackMessageId,
     defenderTokenUuid,
@@ -158,6 +173,8 @@ export function rollBasis(
           actorTokenUuid: actorToken?.uuid ?? null,
           targetTokenUuid: targetToken?.uuid ?? null,
           targetActorUuid: targetActor?.uuid ?? null,
+          targetSelectionError,
+          multipleAttackTargets,
           targetContributions: (targetActor ? actorContributions(targetActor) : []).sort((a, b) =>
             a.id.localeCompare(b.id),
           ),
@@ -171,6 +188,7 @@ export function rollBasis(
     mode,
     attribute: actor.type === "character" ? effectiveActorAttributeValue(actor.system.attributes[attributeKey].base,actor,attributeKey) : actor.system.attributes[attributeKey].effective,
     contributions,
+    ...(evasion.length ? { evasion } : {}),
     benefits: mode==='defense' ? defenseBenefits(actor,{incomingAttack:Boolean(incoming)}) : [],
   };
 }
@@ -193,6 +211,7 @@ export function prepareRoll(basis, draft = {}) {
       targetContributions: basis.targetContributions ?? [],
     }),
     ...basis.benefits,
+    ...(basis.evasion ?? []),
   ];
   if (basis.mode === "attack")
     sources.push(

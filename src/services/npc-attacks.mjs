@@ -1,17 +1,14 @@
+import { attackTokenSnapshot } from "./defender-selection.mjs";
 import { assertSummonPresent, isSummon } from "../rules/summon-profile.mjs";
-import { assertNoPendingActorPotion } from "./turn-lock.mjs";
 import { renderMarkdown } from "../rules/authored-markdown.mjs";
 import { printedCreatureDamageType } from "../rules/creature-actions.mjs";
 import { creatureActionSignature, numericCreatureAction } from "../rules/numeric-creature-actions.mjs";
-import { declareAction, continueAction, isHelpless } from "../rules/actions.mjs";
 import { assertEditableCreature, creatureSpellReference } from "./creature-spells.mjs";
 import { safeReferenceHTML } from "./reference-play.mjs";
-import { actionConditions } from "./turn-budget.mjs";
 import {
   createActionMessage,
   enqueueCharacterOperation,
   ensureAuthorityReady,
-  isCreationAuthority,
   isCurrentActionRelay,
   shouldProcessRequest,
   writeAuthorityDocument,
@@ -20,9 +17,6 @@ const ID = "heroes-of-legend";
 /** Explicit DA-selected NPC perspective, never inferred just from Actor type. */
 export async function declareNpcMelee(actor, { blockable } = {}) {
   assertSummonPresent(actor);
-  const suggestedDefenderTokenUuids = [...game.user.targets].map(
-    (t) => t.document.uuid,
-  );
   if (!game.user.isGM || actor.type !== "creature")
     throw new Error("The DA declares this NPC creature attack.");
   if (isSummon(actor)) throw new Error("Use the summon attack workflow for this creature.");
@@ -33,12 +27,12 @@ export async function declareNpcMelee(actor, { blockable } = {}) {
     perspective: "defender", resolution: "numeric", attributeKey: actor.system.basicMelee.defenseAttribute ?? "agility",
     threat: { boons: actor.system.threat.boons, banes: actor.system.threat.banes },
     damage: Object.fromEntries(["weak", "standard", "strong"].map(tier => [tier, actor.system.basicMelee[tier]])),
-    damageType: "physical", suggestedDefenderTokenUuids,
+    damageType: "physical", ...attackTokenSnapshot(actor),
     blockable: blockable ?? null, hasBlockableJudgment: typeof blockable === "boolean",
   };
   const content = await foundry.applications.handlebars.renderTemplate(
     "systems/heroes-of-legend/templates/attack-card.hbs", {...snapshot, portrait: actor.img});
-  const message = await ChatMessage.create({content, speaker: ChatMessage.getSpeaker({actor}),
+  const message = await ChatMessage.create({content, speaker: ChatMessage.getSpeaker({actor, token: snapshot.attackerTokenUuid ? fromUuidSync(snapshot.attackerTokenUuid) : undefined}),
     flags: {[ID]: {attackCard: snapshot}}});
   return message;
 }
@@ -54,6 +48,7 @@ export async function declareCreatureAction(actor, actionId) {
   if (!action) throw new Error("This creature action is unavailable.");
   const spCost = action.spCost ?? 0;
   if (!Number.isSafeInteger(spCost) || spCost < 0) throw new Error("The creature action has an invalid SP cost.");
+  const targeting = attackTokenSnapshot(actor);
   if (spCost) {
     assertSpActor(actor);
     if (actor.system.sp.value < spCost) throw new Error(`This action requires ${spCost} SP.`);
@@ -90,9 +85,7 @@ export async function declareCreatureAction(actor, actionId) {
     outcomes: action.hasOutcomes ? structuredClone(action.outcomes) : null,
     effect: action.effect,
     referenceMarkdown: action.referenceMarkdown,
-    suggestedDefenderTokenUuids: [...game.user.targets].map(
-      (token) => token.document.uuid,
-    ),
+    ...targeting,
     source: actor.getFlag(ID, "source") ?? null,
     sourceCommit: actor.getFlag(ID, "sourceCommit") ?? null,
   };
@@ -100,7 +93,7 @@ export async function declareCreatureAction(actor, actionId) {
 }
 
 /** The DA uses the printed spell rules and the creature's own reserve. */
-export async function declareCreatureSpell(actor, itemId, selectedCost) {
+export async function declareCreatureSpell(actor, itemId, selectedCost, targeting = attackTokenSnapshot(actor)) {
   assertSpActor(actor);
   if (!game.user.isGM) throw new Error("The DA declares creature and NPC spells.");
   const spell = creatureSpellReference(actor.items.get(itemId));
@@ -108,8 +101,6 @@ export async function declareCreatureSpell(actor, itemId, selectedCost) {
   const spCost = selectedCost ?? (spell.costOptions.length === 1 ? spell.costOptions[0] : null);
   if (spell.costOptions.length ? !spell.costOptions.includes(spCost) : spCost !== null)
     throw new Error("Choose a listed SP cost for this spell.");
-  if (isHelpless(actionConditions(actor)))
-    throw new Error("The creature cannot cast a spell.");
   if (spCost > 0) {
     if (actor.system.sp.value < spCost) throw new Error(`This spell requires ${spCost} SP.`);
     await ensureAuthorityReady({ shared: true, coordinated: true });
@@ -117,7 +108,7 @@ export async function declareCreatureSpell(actor, itemId, selectedCost) {
   const defense=(await import("./character-npc-attacks.mjs")).spellDefenseReference(actor.items.get(itemId).getFlag(ID,"spell"));
   return postCreatureAction(actor, {
     ...(spCost!==null && defense ? {...defense,threat:{boons:actor.system.threat?.boons??0,banes:actor.system.threat?.banes??0}} : {}),
-    ...spell, spCost, actorUuid: actor.uuid, attackerName: actor.name,
+    ...spell, ...targeting, spCost, actorUuid: actor.uuid, attackerName: actor.name,
     costLabel: spCost === null ? "Apply the printed spell costs and procedure." : `${spCost} SP`,
   }, JSON.stringify(spell));
 }
@@ -127,7 +118,7 @@ async function postCreatureAction(actor, reference, signature) {
   const content = await renderCreatureAction(reference, actor.img, paidDeclaration && "pending");
   return ChatMessage.create({
     content,
-    speaker: ChatMessage.getSpeaker({ actor }),
+    speaker: ChatMessage.getSpeaker({ actor, token: reference.attackerTokenUuid ? fromUuidSync(reference.attackerTokenUuid) : undefined }),
     flags: {
       [ID]: paidDeclaration
         ? { paidCreatureAction: paidDeclaration }
@@ -245,8 +236,6 @@ async function applyCreatureSpChange(request) {
         (actor.getFlag(ID, "sourceCommit") ?? null) === reference.sourceCommit;
     if (!Number.isSafeInteger(cost) || cost <= 0 || cost !== reference.spCost || !matches)
       throw new Error("The creature action changed. Interrupt the declaration and declare it again.");
-    if (isHelpless(actionConditions(actor)))
-      throw new Error("The creature cannot act. Interrupt the declaration.");
     const current = actor.system.sp.value;
     if (current < cost) throw new Error(`This action requires ${cost} SP. The creature has ${current} SP.`);
     requireCreatureSpRelay();
@@ -298,96 +287,11 @@ async function apply(id) {
   if (!message?.author?.isGM || combat?.documentName !== "Combat")
     throw new Error("Invalid DA attack declaration.");
   const receipt = combat.getFlag(ID, "operationReceipts")?.[id];
-  let snapshot = combat.getFlag(ID, "attacks")?.[id];
-  if (receipt?.applied) {
-    if (
-      receipt.authorId !== message.author.id ||
-      receipt.request !== JSON.stringify(request) ||
-      !snapshot
-    )
-      throw new Error("The settled attack request changed.");
-  } else {
-    if (
-      combat.getFlag(ID, "pendingAbility") ||
-      combat.getFlag(ID, "pendingPotion") ||
-      combat.getFlag(ID, "pendingTurnPhase")
-    )
-      throw new Error("Resolve the pending encounter action first.");
-    assertNoPendingActorPotion(combat);
-    const actor = await fromUuid(request.actorUuid),
-      state = combat.getFlag(ID, "encounter"),
-      budget = state?.budgets?.[request.participantId];
-    assertSummonPresent(actor);
-    if (
-      actor?.type !== "creature" ||
-      combat.combatants.get(request.participantId)?.actor?.uuid !==
-        actor.uuid ||
-      request.revision !== state.revision ||
-      !budget ||
-      (request.blockable != null && typeof request.blockable !== "boolean")
-    )
-      throw new Error(
-        "The creature's selected turn changed. Review the attack again.",
-      );
-    if (
-      !Array.isArray(request.suggestedDefenderTokenUuids) ||
-      new Set(request.suggestedDefenderTokenUuids).size !==
-        request.suggestedDefenderTokenUuids.length ||
-      request.suggestedDefenderTokenUuids.some(
-        (uuid) =>
-          typeof uuid !== "string" ||
-          !/^Scene\.[^.]+\.Token\.[^.]+$/.test(uuid),
-      )
-    )
-      throw new Error("Invalid suggested token identities.");
-    const declared = declareAction(budget, {
-      operationId: id,
-      sourceId: "npc-basic-melee",
-      category: "main",
-      conditions: actionConditions(actor),
-      ownTurn: state.current === request.participantId,
-    });
-    const next = structuredClone(state);
-    next.budgets[request.participantId] = continueAction(
-      declared,
-      { hp: actor.system.health.value, items: {} },
-      { operationId: id, capable: true },
-    ).state;
-    next.revision++;
-    snapshot = {
-      id,
-      actorUuid: actor.uuid,
-      attackerName: actor.name,
-      guidance: declared.operations[id].audit?.exceptions.join(" ") ?? "",
-      attributeKey: "agility",
-      threat: {
-        boons: actor.system.threat.boons,
-        banes: actor.system.threat.banes,
-      },
-      damage: Object.fromEntries(
-        ["weak", "standard", "strong"].map((key) => [
-          key,
-          actor.system.basicMelee[key],
-        ]),
-      ),
-      suggestedDefenderTokenUuids: [...request.suggestedDefenderTokenUuids],
-      blockable: request.blockable ?? null,
-      hasBlockableJudgment: typeof request.blockable === "boolean",
-      combatId: combat.id,
-      perspective: "defender",
-      title: "Basic Melee",
-    };
-    await writeAuthorityDocument(combat, {
-      [`flags.${ID}.encounter`]: next,
-      [`flags.${ID}.attacks.${id}`]: snapshot,
-      [`flags.${ID}.operationReceipts.${id}`]: {
-        applied: true,
-        authorId: message.author.id,
-        request: JSON.stringify(request),
-        kind: "npc-attack",
-      },
-    });
-  }
+  const snapshot = combat.getFlag(ID, "attacks")?.[id];
+  if (!receipt?.applied)
+    throw new Error("Declare Basic Melee from the creature sheet.");
+  if (receipt.authorId !== message.author.id || receipt.request !== JSON.stringify(request) || !snapshot)
+    throw new Error("The settled attack request changed.");
   const content = await foundry.applications.handlebars.renderTemplate(
     "systems/heroes-of-legend/templates/attack-card.hbs",
     {...snapshot, portrait: (await fromUuid(request.actorUuid))?.img},
@@ -402,17 +306,5 @@ export function registerCreatureSp() {
     if (request && message.author?.isGM && shouldProcessRequest(message))
       enqueueCharacterOperation(() => applyCreatureSpChange(request), { requestId: message.id })
         .catch(error => ui.notifications.error(error.message));
-  });
-}
-
-export function registerNpcAttacks() {
-  Hooks.on("createChatMessage", (message) => {
-    if (message.getFlag(ID, "npcAttackRequest") && isCreationAuthority())
-      resolveNpcAttack(message.id).catch(async (error) => {
-        ui.notifications.error(error.message);
-        await message.update({
-          content: `Attack needs attention: ${foundry.utils.escapeHTML(error.message)}`,
-        });
-      });
   });
 }

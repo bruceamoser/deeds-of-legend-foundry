@@ -243,9 +243,9 @@ test('new hero entry creates a blank Actor without copying invalid character dat
   assert.deepEqual(Object.keys(created).sort(),['name','type']);
 });
 
-test('cast budget rejection leaves no Workshop roll receipt', async()=>{
-  const {sheet}=fixture({prepareNativeActionCost:async()=>{throw new Error('Spend a Main Action on your turn.');}});
-  await assert.rejects(sheet.beginRollOperation('cast',true,'spell:flame:3'),/Spend a Main Action/);
+test('a rejected spell source leaves no Workshop roll receipt', async()=>{
+  const {sheet}=fixture({prepareNativeCast:async()=>{throw new Error('Choose a current owned ability.');}});
+  await assert.rejects(sheet.beginRollOperation('cast',true,'spell:flame:3'),/Choose a current owned ability/);
   assert.equal(sheet.preparedRollId,undefined);
-  assert.equal(sheet.preparedRollId,undefined);
+  assert.equal(sheet.pendingRollSave,undefined);
 });

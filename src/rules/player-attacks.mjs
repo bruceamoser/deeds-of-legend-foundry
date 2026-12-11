@@ -85,29 +85,36 @@ export function woundApplicabilityMatches(snapshot, draft) {
   );
 }
 
-export function targetEvasionSources(evasion, tokenUuid) {
+function evasionSources(evasion, sourceUuid, scope, label, reverse = false) {
   if (!evasion) return [];
-  if (typeof tokenUuid !== "string" || !tokenUuid)
-    throw new Error("Target Evasion needs a target identity.");
+  if (typeof sourceUuid !== "string" || !sourceUuid)
+    throw new Error(`${label} needs a target identity.`);
   const sources = [];
-  for (const [field, kind, label] of [
-    ["boons", "boon", "Target Evasion · Boons"],
-    ["banes", "bane", "Target Evasion · Banes"],
-  ]) {
+  for (const field of ["boons", "banes"]) {
     const amount = evasion[field] ?? 0;
     if (!Number.isSafeInteger(amount) || amount < 0)
-      throw new Error("Target Evasion must use nonnegative whole numbers.");
+      throw new Error(`${label} must use nonnegative whole numbers.`);
+    const kind = (field === "boons") !== reverse ? "boon" : "bane";
     if (amount)
       sources.push({
-        id: `target-evasion-${field}`,
+        id: `${scope}-evasion-${kind}s`,
         kind,
         amount,
-        label,
+        label: `${label} · ${kind === "boon" ? "Boons" : "Banes"}`,
         automatic: true,
-        sourceIds: [tokenUuid],
+        sourceIds: [sourceUuid],
       });
   }
   return sources;
+}
+
+export function targetEvasionSources(evasion, tokenUuid) {
+  return evasionSources(evasion, tokenUuid, "target", "Target Evasion");
+}
+
+/** Bestiary Evasion is written for the attacker. A summon profile is already written for its controller. */
+export function defenderEvasionSources(evasion, defenderUuid, defenseFacing) {
+  return evasionSources(evasion, defenderUuid, "defender", "Defender Evasion", !defenseFacing);
 }
 
 export function nativeBasicMeleeGeometry({

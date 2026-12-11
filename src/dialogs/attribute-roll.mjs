@@ -20,6 +20,8 @@ import {
 } from "../services/abilities.mjs";
 const ID = "heroes-of-legend";
 const netLabel = (n) => n ? `${Math.abs(n)} ${n < 0 ? "Bane" : "Boon"}${Math.abs(n) === 1 ? "" : "s"}` : "Even";
+const signedAttribute = (value) => `${value >= 0 ? "+" : ""}${value}`;
+
 export class SharedRollDialog extends foundry.applications.api.HandlebarsApplicationMixin(
   foundry.applications.api.ApplicationV2,
 ) {
@@ -98,10 +100,15 @@ export class SharedRollDialog extends foundry.applications.api.HandlebarsApplica
       ? (await import("../services/attack-equipment.mjs")).attackEquipmentOptions(this.actor,configuration,configuration.ranged?this.draft.rangedWeaponItemId:this.draft.weaponItemId)
       : [];
     const attackItem = weapons.find(option=>option.selected)?.name;
+    const defenderToken = this.defenderTokenUuid ? fromUuidSync(this.defenderTokenUuid) : null;
+    const attributeName = game.i18n.localize(`HOL.Attributes.${this.attributeKey}`);
+    const baseAttribute = this.actor.system.attributes[this.attributeKey].base;
+    const effectiveAttribute = this.basis.attribute;
     return {
       rollTitle: configuration?.name ?? "Attribute check",
       rules: configuration?.effect,
       attack: this.mode === "attack",
+      multipleAttackTargets: basis.multipleAttackTargets,
       attackItem,
       references: referencePickerOptions(this.actor, this.draft, {
         mode: this.mode,
@@ -113,13 +120,15 @@ export class SharedRollDialog extends foundry.applications.api.HandlebarsApplica
         key, name: game.i18n.localize(`HOL.Attributes.${key}`), selected: key === this.attributeKey,
       })),
       damageTypeOptions: (this.draft.abilityConfiguration?.damageTypes ?? []).map(type => ({value:type,label:DAMAGE_TYPE_LABELS[type],selected:type === this.draft.damageType})),
-      name: this.actor.name,
+      name: defenderToken?.name ?? this.actor.name,
       weaponOptions: configuration?.ranged || configuration?.weaponKind === "unarmed" ? [] : weapons,
       rangedWeaponOptions: configuration?.ranged ? weapons : [],
       incoming: this.basis.incoming,
       pendingResponse: this.pendingResponse,
-      attributeName: game.i18n.localize(`HOL.Attributes.${this.attributeKey}`),
-      attribute: this.basis.attribute,
+      attribute: signedAttribute(effectiveAttribute),
+      attributeModifierDetails: this.mode === "defense" && this.actor.type === "character" && baseAttribute !== effectiveAttribute
+        ? `${attributeName} ${signedAttribute(baseAttribute)} base · ${signedAttribute(effectiveAttribute)} with equipment`
+        : null,
       defense: this.mode === "defense",
       coverOptions: ["attack", "defense"].includes(this.mode) ? [
         {value:"none", label:"No cover"},
@@ -240,7 +249,7 @@ export class SharedRollDialog extends foundry.applications.api.HandlebarsApplica
       this.element.querySelector("[data-roll-keep]").textContent = plan.net ? `Keep ${plan.net > 0 ? "highest" : "lowest"} three` : "Keep all three";
       this.element.querySelector("[data-roll-formula]").textContent = plan.formula;
       const value = this.element.querySelector("[data-roll-value]");
-      value.textContent = `${plan.attribute >= 0 ? "+" : ""}${plan.attribute}`;
+      value.textContent = signedAttribute(plan.attribute);
       const dice = this.element.querySelector("[data-roll-dice]");
       dice.innerHTML = Array.from({ length: plan.count }, (_, i) => `<span class="${i >= 3 ? "extra-die" : ""}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><circle cx="7" cy="7" r="1.4"/><circle cx="17" cy="17" r="1.4"/><circle cx="12" cy="12" r="1.4"/></svg></span>`).join("");
       const net = this.element.querySelector("[data-net-control]");

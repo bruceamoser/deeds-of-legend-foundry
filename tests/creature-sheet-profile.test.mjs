@@ -83,7 +83,7 @@ test("injured summon HP stays on its document across renders, commands and profi
  const actor={type:"creature",system:{health:{value:2,baseMax:5,max:5}},getFlag:()=>state};
  const before=structuredClone(actor.system);
  for(const turnKey of ["turn1","turn2"]){
-   state.lifecycle=recordSummonCommand(state.lifecycle,{controllerUuid:"Actor.controller",turnKey,operationId:turnKey,register:!state.lifecycle});
+   state.lifecycle=recordSummonCommand(state.lifecycle,{controllerUuid:"Actor.controller",controllerParticipantId:"controller",combatUuid:"Combat.test",turnKey,operationId:turnKey,register:!state.lifecycle});
    assert.deepEqual(creatureSheetProfile(actor).health,{value:2,baseMax:5,max:5});
    assert.equal(creatureSheetProfile(actor).health.value,2);
  }

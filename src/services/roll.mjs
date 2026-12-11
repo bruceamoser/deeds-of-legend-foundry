@@ -34,6 +34,7 @@ export async function rollPrepared(actor, basis, draft) {
   );
   if (JSON.stringify(current) !== JSON.stringify(basis))
     throw new Error("Roll sources changed. Review the dialog before rolling.");
+  if (current.targetSelectionError) throw new Error(current.targetSelectionError);
   const ability = await validatedRollAbility(actor,draft);
   const equipment = selectedAttackEquipment(actor,ability,draft,current.attributeKey);
   const prepared = prepareRoll(current,draft);
@@ -60,9 +61,11 @@ export async function rollPrepared(actor, basis, draft) {
       const operation=nativeWorkshopRoll(actor,nativeAttackOperationId);
       await updateNativeWorkshopOperation(actor,{...operation,status:'evaluated',faces:roll.dice[0].results.filter(result=>!result.rerolled).map(result=>result.result),formula:roll.formula});
     }
+    const speakerTokenUuid = current.mode === "defense" ? current.defenderTokenUuid : current.actorTokenUuid;
+    const speakerToken = speakerTokenUuid ? fromUuidSync(speakerTokenUuid) : null;
     const message = await roll.toMessage(
       {
-        speaker: ChatMessage.getSpeaker({ actor }),
+        speaker: ChatMessage.getSpeaker({ actor, ...(speakerToken?.actor?.uuid === actor.uuid ? { token:speakerToken } : {}) }),
         flavor: game.i18n.localize(
           `HOL.Attributes.${prepared.resolvedAttributeKey ?? basis.attributeKey}`,
         ),
@@ -146,6 +149,7 @@ async function evaluateRoll(actor,basis,draft,{ability,equipment,references,plan
     attackMessageId: basis.attackMessageId,
     attackOutcome: incomingOutcome(basis.incoming, result.tier),
     targetTokenUuid: basis.targetTokenUuid ?? null,
+    targetActorUuid: basis.targetActorUuid ?? null,
     attributeKey: basis.attributeKey,
     mode: basis.mode,
     perception: structuredClone(draft.perception ?? {}),
@@ -297,14 +301,8 @@ export function renderRollSummary(message, element) {
       if (button.disabled) return;
       button.disabled = true;
       try {
-        if(result.mode==="defense" && result.attackMessageId){
-          const tokens=globalThis.canvas?.tokens?.controlled??[];
-          if(!tokens.length || tokens.some(t=>t.actor?.uuid!==result.actorUuid)){
-            throw new Error("Select the defending token for "+(message.speaker?.alias??"this roll")+" before applying its result.");
-          }
-        }
-        const {applySelectedDamage} = await import("./explicit-damage.mjs");
-        const applied = await applySelectedDamage(effects.components,{conditions:effects.conditions,sourceMessageId:message.id,label:heading.textContent});
+        const {applyRolledDamage} = await import("./explicit-damage.mjs");
+        const applied = await applyRolledDamage(message,effects.components,{conditions:effects.conditions,label:heading.textContent});
         showApplied(applied.applied);
       } catch(error) { ui.notifications.error(error.message); }
       finally { button.disabled = false; }

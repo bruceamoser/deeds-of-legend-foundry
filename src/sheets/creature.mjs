@@ -347,7 +347,7 @@ export class CreatureSheet extends CreatureSheetBase {
     }
   }
   static async summonCommand() {
-    try { await requestSummonCommand(this.actor, !summonState(this.actor)?.lifecycle); }
+    try { await requestSummonCommand(this.actor); }
     catch (error) { ui.notifications.error(error.message); }
   }
   static async toggleSummon() {
