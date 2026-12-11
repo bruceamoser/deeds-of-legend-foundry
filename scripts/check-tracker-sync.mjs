@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import { mkdir } from "node:fs/promises";
+import path from "node:path";
 import { chromium } from "playwright";
 import { selectTestUser } from "./helpers/login.mjs";
 
@@ -11,12 +13,15 @@ const browser = await chromium.launch({
   args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"],
 });
 const errors = [];
+const evidenceDir = process.env.HOL_TRACKER_EVIDENCE;
+if (evidenceDir) await mkdir(evidenceDir, { recursive: true });
 let gm, player, fixture;
 
 async function join(name) {
   const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
   await context.addInitScript(() => { localStorage.setItem("core.maxFPS", "10"); });
   const page = await context.newPage();
+  page.setDefaultTimeout(12_000);
   page.on("pageerror", error => errors.push(error.message));
   await page.addLocatorHandler(page.locator(".tour-overlay"), async () => {
     await page.evaluate(() => foundry.nue.Tour.activeTour?.exit());
@@ -34,19 +39,87 @@ async function showTracker(page, combatId) {
     ui.sidebar.expand();
     ui.sidebar.changeTab("combat", "primary");
   });
-  await page.waitForFunction(id => ui.combat.viewed?.id === id, combatId);
-}
-
-async function openPanel(page, id) {
-  await page.evaluate(async id => {
-    const { openEncounterPanel } = await import("/systems/heroes-of-legend/applications/encounter.mjs");
-    await openEncounterPanel(game.combats.get(id));
-  }, id);
-  await page.locator(".hol-encounter-panel").waitFor();
+  await page.waitForFunction(id => ui.combat.viewed?.id === id && canvas.ready &&
+    canvas.scene?.id === ui.combat.viewed.scene?.id, combatId);
+  const userConfig = page.locator('.user-config [data-action="close"]:visible');
+  if (await userConfig.count()) await userConfig.click();
 }
 
 const row = (page, id) => page.locator(`.combat-tracker .combatant[data-combatant-id="${id}"]`);
-const panel = page => page.locator(".hol-encounter-panel");
+const control = (container, action) => container.locator(`[data-hol-tracker-action="${action}"]`);
+const playersLabel = { players: "Allies", opposition: "Enemies" };
+
+async function recordTracker(page, label) {
+  if (!evidenceDir) return;
+  const id = await page.evaluate(() => ui.combat.element.id);
+  await page.locator(`[id="${id}"]`).screenshot({ path: path.join(evidenceDir, label + ".png") });
+}
+
+async function expectNativeOrder(page, combatId) {
+  await page.waitForFunction(id => {
+    const combat = game.combats.get(id);
+    const rows = Array.from(ui.combat.element.querySelectorAll(".combatant[data-combatant-id]"),
+      row => row.dataset.combatantId);
+    const native = combat.turns.filter(combatant => combatant.visible).map(combatant => combatant.id);
+    return JSON.stringify(rows) === JSON.stringify(native);
+  }, combatId);
+}
+
+async function chooseSide(page, combatantId, side) {
+  const label = `Move to ${playersLabel[side]}`;
+  await row(page, combatantId).click({ button: "right" });
+  // The native menu can animate while the new scene sidebar settles. Dispatch
+  // its own click handler without relying on the animated screen coordinates.
+  await page.getByText(label, { exact: true }).evaluate(node => node.click());
+  await page.waitForFunction(({ id, side }) =>
+    ui.combat.viewed.combatants.get(id)?.getFlag("heroes-of-legend", "side") === side,
+  { id: combatantId, side });
+}
+
+async function openingRoll(page, combatId, face, gmStarts) {
+  // Keep the native configured Roll implementation, die face mapping, chat
+  // serialization and authoritative result. Only substitute the die RNG.
+  await page.evaluate(face => {
+    globalThis.holTrackerRandomUniform = CONFIG.Dice.randomUniform;
+    CONFIG.Dice.randomUniform = () => (6 - face + 0.5) / 6;
+  }, face);
+  try {
+    if (gmStarts) {
+      await page.locator('.combat-controls [data-action="startCombat"]').click();
+      await page.getByRole("button", { name: "Opening roll", exact: true }).click();
+    } else {
+      await control(page, "opening-roll").click();
+    }
+    await page.waitForFunction(({ combatId, face }) => {
+      const combat = game.combats.get(combatId);
+      const state = combat.getFlag("heroes-of-legend", "encounter");
+      const request = game.messages.find(message => {
+        const action = message.getFlag("heroes-of-legend", "combatRequest");
+        return action?.combatUuid === combat.uuid && action.kind === "start" && message.author.id === game.user.id;
+      });
+      return state?.opening?.total === 3 * face && state.opening.faces.length === 3 &&
+        state.opening.faces.every(value => value === face) && request?.rolls[0]?.formula === "3d6" &&
+        combat.combatants.every(combatant => combatant.initiative === null);
+    }, { combatId, face });
+  } finally {
+    await page.evaluate(() => {
+      CONFIG.Dice.randomUniform = globalThis.holTrackerRandomUniform;
+      delete globalThis.holTrackerRandomUniform;
+    });
+  }
+}
+
+async function readyFor(page, combatId, round, side) {
+  await page.waitForFunction(({ combatId, round }) => {
+    const state = game.combats.get(combatId).getFlag("heroes-of-legend", "encounter");
+    return state?.round === round && state.current === null;
+  }, { combatId, round });
+  await page.waitForFunction(({ round, label }) => {
+    const tracker = ui.combat.element;
+    return tracker.querySelector(".encounter-title")?.textContent.trim() === `Round ${round}` &&
+      tracker.querySelector("[data-hol-tracker-status]")?.textContent.trim() === `${label} act next`;
+  }, { round, label: playersLabel[side] });
+}
 
 async function expectCurrent(page, combatId, expected) {
   await page.waitForFunction(({ combatId, expected }) => {
@@ -69,7 +142,7 @@ try {
     f.owner = user.name;
     const actors = [];
     for (const name of ["Tracker ally", "Tracker reserve", "Tracker hidden", "Tracker summon", "Tracker second scene", "Tracker secret"]) {
-      const actor = await Actor.create({ name, type: "creature", ownership: name === "Tracker secret" ? {} : { [user.id]: 3 },
+      const actor = await Actor.create({ name, type: "creature", system: { speed: 6 }, ownership: name === "Tracker secret" ? {} : { [user.id]: 3 },
         ...(name === "Tracker summon" ? { flags: { [ID]: { summon: { record: {} } } } } : {}) });
       f.actors.push(actor.id);
       actors.push(actor);
@@ -105,7 +178,7 @@ try {
     // Set up the encounter with native combatants. The reserve is added live.
     const [ally, hidden, summon, secret] = await enlist(main, primaryCombat, [actors[0], actors[2], actors[3], actors[5]]);
     const [other] = await enlist(secondary, otherCombat, [actors[4]]);
-    await ally.setFlag(ID, "side", "players");
+
     await hidden.update({ hidden: true, initiative: 20 });
     await secret.update({ hidden: true });
     await summon.setFlag(ID, "side", "players");
@@ -115,21 +188,29 @@ try {
   });
   player = await join(fixture.owner);
   await Promise.all([showTracker(gm, fixture.primary), showTracker(player, fixture.primary)]);
-  await Promise.all([openPanel(gm, fixture.primary), openPanel(player, fixture.primary)]);
+
   await row(gm, fixture.secret).waitFor();
   await row(player, fixture.hidden).waitFor();
-  await panel(player).getByText("Tracker hidden", { exact: true }).waitFor();
   await row(player, fixture.secret).waitFor({ state: "detached" });
-  assert.equal(await panel(player).getByText("Tracker secret", { exact: true }).count(), 0);
+  for (const client of [gm, player]) {
+    assert.equal(await client.locator(".hol-encounter, .hol-encounter-panel").count(), 0);
+  }
+  await row(player, fixture.ally).click({ button: "right" });
+  assert.equal(await player.getByText("Move to Allies", { exact: true }).count(), 0);
+  assert.equal(await player.getByText("Move to Enemies", { exact: true }).count(), 0);
+  await player.keyboard.press("Escape");
+  await chooseSide(gm, fixture.ally, "players");
+  await chooseSide(gm, fixture.ally, "opposition");
+  await chooseSide(gm, fixture.ally, "players");
 
-  await gm.evaluate(async f => {
-    const { requestCombat } = await import("/systems/heroes-of-legend/services/combat.mjs");
-    await requestCombat(game.combats.get(f.primary), "ambush", { side: "players" });
-  }, fixture);
-  await player.locator(".hol-encounter").getByRole("button", { name: "Take Turn · Tracker ally" }).click();
+  await gm.locator('.combat-controls [data-action="startCombat"]').click();
+  await gm.getByRole("button", { name: "Allies start", exact: true }).click();
+  await control(row(player, fixture.ally), "take-turn").waitFor();
+  assert.equal(await control(row(player, fixture.secret), "take-turn").count(), 0);
+  assert.equal(await control(row(gm, fixture.summon), "take-turn").count(), 0);
+  await control(row(player, fixture.ally), "take-turn").click();
   await Promise.all([expectCurrent(gm, fixture.primary, fixture.ally), expectCurrent(player, fixture.primary, fixture.ally)]);
-  assert.equal(await panel(player).locator(`[data-action="choose"][data-id="${fixture.summon}"]`).count(), 0);
-  assert.equal(await gm.locator(".hol-encounter").getByRole("button", { name: "Take Turn · Tracker summon" }).count(), 0);
+  await recordTracker(player, "owner-active-native-row");
 
   fixture.reserve = await gm.evaluate(async f => {
     const actor = game.actors.get(f.actors[1]);
@@ -143,15 +224,13 @@ try {
     return combatant.id;
   }, fixture);
   await row(player, fixture.reserve).waitFor();
-  await panel(player).getByText("Tracker reserve", { exact: true }).waitFor();
+  await Promise.all([expectNativeOrder(gm, fixture.primary), expectNativeOrder(player, fixture.primary)]);
   await Promise.all([expectCurrent(gm, fixture.primary, fixture.ally), expectCurrent(player, fixture.primary, fixture.ally)]);
 
   await gm.evaluate(async f => game.combats.get(f.primary).combatants.get(f.secret).update({ hidden: false }), fixture);
   await row(player, fixture.secret).waitFor();
-  await panel(player).getByText("Tracker secret", { exact: true }).waitFor();
   await gm.evaluate(async f => game.combats.get(f.primary).combatants.get(f.secret).update({ hidden: true }), fixture);
   await row(player, fixture.secret).waitFor({ state: "detached" });
-  await panel(player).getByText("Tracker secret", { exact: true }).waitFor({ state: "detached" });
 
   await gm.evaluate(async f => {
     await game.combats.get(f.primary).combatants.get(f.secret).update({ hidden: false });
@@ -159,14 +238,10 @@ try {
   }, fixture);
   await player.waitForFunction(f => game.scenes.get(f.scene).tokens.get(f.secretToken).hidden, fixture);
   await row(player, fixture.secret).waitFor();
-  await panel(player).getByText("Tracker secret", { exact: true }).waitFor();
 
   await gm.evaluate(async f => game.combats.get(f.primary).deleteEmbeddedDocuments("Combatant", [f.ally]), fixture);
   await row(player, fixture.ally).waitFor({ state: "detached" });
-  await panel(player).getByText("Tracker ally", { exact: true }).waitFor({ state: "detached" });
   await Promise.all([expectCurrent(gm, fixture.primary, null), expectCurrent(player, fixture.primary, null)]);
-  assert.equal(await panel(player).locator(`[data-action="choose"][data-id="${fixture.summon}"]`).count(), 0);
-  assert.equal(await gm.locator(".hol-encounter").getByRole("button", { name: "Take Turn · Tracker summon" }).count(), 0);
   await gm.evaluate(async id => game.scenes.get(id).view(), fixture.otherScene);
   await gm.waitForFunction(id => ui.combat.viewed?.id === id, fixture.secondary);
   await row(gm, fixture.other).waitFor();
@@ -183,13 +258,120 @@ try {
   await expectCurrent(player, fixture.primary, null);
   await row(player, fixture.reserve).waitFor();
   assert.deepEqual(await readPersistent(), saved);
-  await player.locator(".hol-encounter").getByRole("button", { name: "Take Turn · Tracker reserve" }).click();
+  await control(row(player, fixture.reserve), "take-turn").click();
   await Promise.all([expectCurrent(gm, fixture.primary, fixture.reserve), expectCurrent(player, fixture.primary, fixture.reserve)]);
-  await player.locator(".hol-encounter").getByRole("button", { name: "Finish turn", exact: true }).click();
-  await player.locator(".hol-encounter").getByRole("button", { name: "Take Turn · Tracker hidden" }).click();
+  await control(row(player, fixture.reserve), "finish-turn").click();
+  await control(row(player, fixture.hidden), "take-turn").click();
   await Promise.all([expectCurrent(gm, fixture.primary, fixture.hidden), expectCurrent(player, fixture.primary, fixture.hidden)]);
+  console.log("PASS: native enlistment, initiative reorder, owner/hidden visibility, summon exclusion, active removal, scene switching, and reload.");
+  for (const { face, startingSide, gmStarts } of [
+    { face: 4, startingSide: "players", gmStarts: false },
+    { face: 3, startingSide: "opposition", gmStarts: true },
+  ]) {
+    const roundFixture = await gm.evaluate(async ({ f, face }) => {
+      const scene = await Scene.create({ name: `Tracker opening ${3 * face}`, width: 1000, height: 800,
+        navigation: true, tokenVision: false });
+      holTrackerFixture.scenes.push(scene.id);
+      const combat = await Combat.create({ name: scene.name, scene: scene.id, active: true });
+      holTrackerFixture.combats.push(combat.id);
+      const actors = [f.actors[0], f.actors[1], f.actors[5]].map(id => game.actors.get(id));
+      await scene.createEmbeddedDocuments("Token", actors.map((actor, index) => ({
+        name: actor.name, actorId: actor.id, actorLink: true, x: 100 + index * 120, y: 100,
+      })));
+      await foundry.documents.TokenDocument.implementation.createCombatants(scene.tokens.contents, { combat });
+      const [ally, reserve, enemy] = actors.map(actor =>
+        combat.combatants.find(combatant => combatant.actorId === actor.id)?.id);
+      await scene.activate();
+      return { id: combat.id, ally, reserve, enemy };
+    }, { f: fixture, face });
+    const { id, ally, reserve, enemy } = roundFixture;
+    await Promise.all([showTracker(gm, id), showTracker(player, id)]);
+    await chooseSide(gm, ally, "players");
+    await chooseSide(gm, reserve, "players");
+    await openingRoll(gmStarts ? gm : player, id, face, gmStarts);
+    const order = startingSide === "players"
+      ? [[player, ally, "players"], [gm, enemy, "opposition"], [player, reserve, "players"]]
+      : [[gm, enemy, "opposition"], [player, ally, "players"], [gm, reserve, "players"]];
+
+    for (const round of [1, 2, 3]) {
+      for (const [client, combatantId, side] of order) {
+        await Promise.all([readyFor(gm, id, round, side), readyFor(player, id, round, side)]);
+        await expectNativeOrder(player, id);
+        assert.equal(await control(row(player, enemy), "take-turn").count(), 0, "unowned row control");
+        const wrongSide = side === "players" ? [enemy] : [ally, reserve];
+        for (const other of wrongSide) {
+          assert.equal(await control(row(gm, other), "take-turn").count(), 0, "wrong side row control");
+        }
+        if (round === 2 && combatantId === order[0][1]) {
+          const wrongSide = side === "players" ? "opposition" : "players";
+          await gm.evaluate(async ({ id, wrongSide }) => {
+            await game.combats.get(id).update({ "flags.heroes-of-legend.encounter.nextSide": wrongSide });
+          }, { id, wrongSide });
+          await player.reload();
+          await player.waitForFunction(() => globalThis.game?.ready && canvas.ready, null, { timeout: 60_000 });
+          await showTracker(player, id);
+          await readyFor(player, id, round, side);
+          const storedSide = await player.evaluate(id =>
+            game.combats.get(id).getFlag("heroes-of-legend", "encounter").nextSide, id);
+          assert.equal(storedSide, wrongSide, "fixture wrote a stale persisted nextSide");
+          await recordTracker(player, `opening-${3 * face}-round-2-reload`);
+        }
+        await control(row(client, combatantId), "take-turn").click();
+        await Promise.all([expectCurrent(gm, id, combatantId), expectCurrent(player, id, combatantId)]);
+        if (round === 2 && combatantId === order[0][1]) {
+          const corrected = await gm.evaluate(id => game.combats.get(id).getFlag("heroes-of-legend", "encounter").nextSide, id);
+          assert.equal(corrected, side, "native Take Turn persists the corrected nextSide");
+        }
+        if (round === 1 && combatantId === order[0][1]) {
+          assert.equal(await control(row(client, combatantId), "cancel-turn").count(), 1);
+          await control(row(client, combatantId), "cancel-turn").click();
+          await Promise.all([expectCurrent(gm, id, null), expectCurrent(player, id, null)]);
+          await readyFor(client, id, round, side);
+          await control(row(client, combatantId), "take-turn").click();
+          await expectCurrent(client, id, combatantId);
+          await control(row(client, combatantId), "cancel-turn").waitFor();
+          const movement = await gm.evaluate(async ({ id, combatantId }) => {
+            const token = game.combats.get(id).combatants.get(combatantId).token;
+            const x = token.x;
+            const destination = x + token.parent.grid.size;
+            const completed = await token.move({ x: destination, y: token.y }, { animate: false });
+            return { completed, before: x, after: token.x, destination };
+          }, { id, combatantId });
+          assert.equal(movement.completed, true, "native TokenDocument movement completed");
+          assert.notEqual(movement.before, movement.after);
+          assert.equal(movement.after, movement.destination);
+          await player.waitForFunction(({ id, combatantId, x }) =>
+            game.combats.get(id).combatants.get(combatantId).token.x === x,
+          { id, combatantId, x: movement.after });
+          for (const observer of new Set([gm, client])) {
+            await control(row(observer, combatantId), "cancel-turn").waitFor({ state: "detached" });
+            await control(row(observer, combatantId), "finish-turn").waitFor();
+          }
+          await recordTracker(client, `opening-${3 * face}-native-movement`);
+          console.log(`PASS: native token movement ${movement.before} → ${movement.after} removed Cancel Turn while preserving Finish Turn.`);
+        }
+        if (combatantId === enemy) {
+          assert.equal(await control(row(player, enemy), "finish-turn").count(), 0, "unowned finish control");
+        }
+        await control(row(client, combatantId), "finish-turn").click();
+      }
+    }
+    await Promise.all([readyFor(gm, id, 4, startingSide), readyFor(player, id, 4, startingSide)]);
+    const proof = await gm.evaluate(id => {
+      const state = game.combats.get(id).getFlag("heroes-of-legend", "encounter");
+      const end = state.history.filter(event => event.kind === "end");
+      return {
+        total: state.opening.total, faces: state.opening.faces,
+        startingSide: state.startingSide, rounds: [1, 2, 3].map(round =>
+          end.filter(event => event.round === round).map(event => event.id)),
+      };
+    }, id);
+    assert.deepEqual(proof.rounds, Array.from({ length: 3 }, () => order.map(([, id]) => id)));
+    console.log(`PASS: native opening ${proof.total} (${proof.faces.join("/")}), ${startingSide} start rounds 1–3, order ${order.map(([, , side]) => side).join(" → ")}, and corrected stale round-2 side after reload.`);
+    await recordTracker(gm, `opening-${3 * face}-round-4-gm`);
+  }
   assert.deepEqual(errors, []);
-  console.log("PASS: native two-client enlistment, initiative reordering, native owner/hidden visibility, summon exclusion, selected participant removal, scene switching, and reload.");
+  console.log("PASS: native two-client combat controls and synchronized tracker state.");
 } catch (error) {
   const diagnostics = await Promise.all([gm, player].filter(Boolean).map(page =>
     page.evaluate(() => ({
@@ -200,9 +382,10 @@ try {
       rows: Array.from(ui.combat.element?.querySelectorAll(".combat-tracker .combatant") ?? [], row => ({
         id: row.dataset.combatantId, active: row.classList.contains("active"), name: row.querySelector(".token-name")?.textContent.trim(),
       })),
-      panel: document.querySelector(".hol-encounter-panel")?.innerText,
+      tracker: ui.combat.element?.innerText,
       notices: document.querySelector("#notifications")?.innerText,
     })).catch(failure => failure.message)));
+  console.error(error);
   console.error("Tracker diagnostics:", JSON.stringify(diagnostics, null, 2));
   throw error;
 } finally {
