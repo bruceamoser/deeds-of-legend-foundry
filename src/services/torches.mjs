@@ -1,7 +1,7 @@
 import {coordinateNativeGameplay,registerNativeGameplayHandler} from "./native-workshop-coordinator.mjs";
 import {assertCurrentGameplayActor} from "../rules/current-character.mjs";
 import {nativeItemForWorkshopInstance} from "../rules/native-item-identity.mjs";
-import {torchClock,torchLight,TORCH_CHECK_SECONDS} from '../rules/consumables.mjs';
+import {consumableType,torchClock,torchLight,TORCH_CHECK_SECONDS} from '../rules/consumables.mjs';
 import {tracksConsumable} from './consumables.mjs';
 import {assertSupplyActionAvailable} from './inventory.mjs';
 import {enqueueCharacterOperation} from './authority.mjs';
@@ -146,23 +146,38 @@ export function torchActors() {
   for(const scene of game.scenes ?? [])for(const token of scene.tokens ?? [])add(token.actor);
   return [...actors.values()];
 }
-let scheduled=false, rerun=false;
+let scheduled=false, rerun=false, rewindFrom=null;
 function scheduleTicks() {
   if(!executor())return;
   if(scheduled){rerun=true;return;}
   scheduled=true;
   void (async()=>{
+    const rewind=rewindFrom;rewindFrom=null;
     for(const actor of torchActors())for(const item of actor.items)if(stateOf(item).lit) {
-      try{await tickTorch(actor,item);}catch(error){ui.notifications.warn(error.message);}
+      const state=stateOf(item), tracked=tracksConsumable(item);
+      const now=Math.max(game.time.worldTime,rewind??game.time.worldTime);
+      // The last timestamp already records the start of the partial hour.
+      // Do not create a ChatMessage and Actor receipt every six-second round.
+      if(rewind===null && !state.pendingLight && !state.pendingCheck && item.system.carried && item.system.quantity &&
+          (!tracked || item.system.inventoryDie) && !torchClock(state,now,tracked).checksDue)continue;
+      try{await tickTorch(actor,item,now);}catch(error){ui.notifications.warn(error.message);}
     }
   })().finally(()=>{scheduled=false;if(rerun){rerun=false;scheduleTicks();}});
 }
 export function registerTorches() {
-  Hooks.on('updateWorldTime',scheduleTicks);
-  Hooks.on('updateSetting',setting=>{if(setting.key===`${ID}.actionRelay`)scheduleTicks();});
-  Hooks.on('holConsumableTrackingChanged',()=>{
+  Hooks.on('updateWorldTime',(now,delta)=>{
     if(!executor())return;
-    void enqueueCharacterOperation(async()=>{for(const actor of torchActors())for(const item of actor.items)if(stateOf(item).lit)await item.update({[`flags.${ID}.torch.lastWorldTime`]:game.time.worldTime});});
+    if(delta<0)rewindFrom=Math.max(rewindFrom??-Infinity,now-delta);
+    scheduleTicks();
+  });
+  Hooks.on('updateSetting',setting=>{if(setting.key===`${ID}.actionRelay`)scheduleTicks();});
+  Hooks.on('holConsumableTrackingChanged',type=>{
+    if(!executor())return;
+    void enqueueCharacterOperation(async()=>{for(const actor of torchActors())for(const item of actor.items)if(stateOf(item).lit && (!type||type===consumableType(item))){
+      const state=stateOf(item),now=game.time.worldTime;
+      const clock=torchClock(state,Math.max(now,state.lastWorldTime??now),!tracksConsumable(item));
+      await item.update({[`flags.${ID}.torch.lastWorldTime`]:clock.lastWorldTime,[`flags.${ID}.torch.elapsedSeconds`]:clock.elapsedSeconds});
+    }});
   });
   Hooks.on('updateItem',(item,changes)=>{if(stateOf(item).lit && changes.system && (!item.system.carried || !item.system.quantity || (tracksConsumable(item)&&!item.system.inventoryDie)))scheduleTicks();});
   Hooks.on('deleteItem',item=>{if(executor()&&stateOf(item).lit)void enqueueCharacterOperation(()=>restoreLight(item,{deleted:true})).catch(error=>ui.notifications.warn(error.message));});

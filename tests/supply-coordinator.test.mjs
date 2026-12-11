@@ -6,18 +6,19 @@ import {webcrypto} from 'node:crypto';
 const ID='heroes-of-legend';
 async function fixture(){
  const users=[{id:'gm',isGM:true},{id:'owner-a',isGM:false},{id:'owner-b',isGM:false}];users.activeGM={...users[0],isSelf:true};
- const flags={},messages=new Map(),gmHooks=new Map(),formulas=[],items=[{id:'ammo',name:'Arrows',type:'equipment',system:{catalogId:'item-ammunition-bundle',quantity:1,inventoryDie:8}},{id:'armor',name:'Custom Armor',type:'equipment',system:{catalogId:'custom',quantity:1,inventoryDie:0},description:'Keep me'}];
+ const flags={},messages=new Map(),gmHooks=new Map(),listeners=[],formulas=[],items=[{id:'ammo',name:'Arrows',type:'equipment',system:{catalogId:'item-ammunition-bundle',quantity:1,inventoryDie:8}},{id:'armor',name:'Custom Armor',type:'equipment',system:{catalogId:'custom',quantity:1,inventoryDie:0},description:'Keep me'}];
  messages.find=fn=>[...messages.values()].find(fn);let serial=0,failItemAck=false,failRoll=false;
  const actor={uuid:'Actor.hero',type:'creature',pack:null,name:'Hero',getFlag:(_,key)=>flags[key],testUserPermission:user=>users.some(owner=>owner.id===user?.id),items};items.get=id=>items.find(item=>item.id===id);
- actor.update=async changes=>{assert.ok(!Object.hasOwn(changes,'items'),'supply never replaces Actor.items');for(const[key,value]of Object.entries(changes)){const path=key.split('.').slice(2);let target=flags;for(const part of path.slice(0,-1))target=target[part]??={};target[path.at(-1)]=structuredClone(value);}return actor;};
+ actor.update=async changes=>{assert.ok(!Object.hasOwn(changes,'items'),'supply never replaces Actor.items');for(const[key,value]of Object.entries(changes)){const path=key.split('.').slice(2);let target=flags;for(const part of path.slice(0,-1))target=target[part]??={};target[path.at(-1)]=structuredClone(value);}for(const h of listeners)h.get("updateActor")?.(actor);return actor;};
  for(const item of items){item.actor=actor;item.uuid=`Actor.hero.Item.${item.id}`;item.update=async changes=>{assert.deepEqual(Object.keys(changes),['system.inventoryDie']);item.system.inventoryDie=changes['system.inventoryDie'];if(failItemAck){failItemAck=false,failRoll=false;throw Error('Item acknowledgement lost');}return item;};}
  async function client(user){
+  const h=new Map();listeners.push(h);
   const context=vm.createContext({structuredClone,TextEncoder,crypto:webcrypto,setTimeout,clearTimeout,console,Date,Map,Promise,JSON,fromUuid:async uuid=>uuid===actor.uuid?actor:null,
    game:{user,users,socket:{id:user.id==='gm'?'gm-socket':`${user.id}-socket`},settings:{get:()=>({userId:'gm',clientId:'gm-socket'})},messages,actors:[actor],scenes:[],combats:[]},
    foundry:{utils:{randomID:()=>`generated-${++serial}`,escapeHTML:String},dice:{Roll:class{constructor(formula){this.formula=formula;this.dice=[{results:[{active:true,result:1}]}];}async evaluate(){assert.equal(user.id,'gm','only relay evaluates dice');formulas.push(this.formula);if(failRoll){failRoll=false;throw Error('Roll result lost');}items[1].description='Edited while supply roll awaited';await Promise.resolve();return this;}toJSON(){return{formula:this.formula};}static fromData(value){return value;}}}},
-   Hooks:{on:(key,fn)=>{if(user.id==='gm')gmHooks.set(key,fn);},once:()=>{}},ui:{notifications:{error:()=>{},warn:()=>{}}},
+   Hooks:{on:(key,fn)=>{h.set(key,fn);if(user.id==='gm')gmHooks.set(key,fn);},once:()=>{}},ui:{notifications:{error:()=>{},warn:()=>{}}},
   });
-  context.ChatMessage={getSpeaker:()=>({actor:actor.uuid}),create:async data=>{const message={...structuredClone(data),id:`message-${++serial}`,author:user,getFlag(scope,key){return this.flags?.[scope]?.[key];},async update(changes){for(const[key,value]of Object.entries(changes)){const path=key.split('.');let target=this;for(const part of path.slice(0,-1))target=target[part]??={};target[path.at(-1)]=structuredClone(value);}return this;}};messages.set(message.id,message);if(message.getFlag(ID,'nativeWorkshopRequest'))queueMicrotask(()=>gmHooks.get('createChatMessage')?.(message));return message;}};
+  context.ChatMessage={getSpeaker:()=>({actor:actor.uuid}),create:async data=>{const message={...structuredClone(data),id:`message-${++serial}`,author:user,getFlag(scope,key){return this.flags?.[scope]?.[key];},async update(changes){for(const[key,value]of Object.entries(changes)){const path=key.split('.');let target=this;for(const part of path.slice(0,-1))target=target[part]??={};target[path.at(-1)]=structuredClone(value);}for(const h of listeners)h.get("updateChatMessage")?.(this);return this;}};messages.set(message.id,message);if(message.getFlag(ID,'nativeWorkshopRequest'))queueMicrotask(()=>gmHooks.get('createChatMessage')?.(message));return message;}};
   const modules=new Map();
   async function load(name){if(modules.has(name))return modules.get(name);
    const url=new URL(`../src/services/${name}.mjs`,import.meta.url),module=new vm.SourceTextModule(await readFile(url,'utf8'),{context});modules.set(name,module);
@@ -28,7 +29,7 @@ async function fixture(){
     return new vm.SyntheticModule(Object.keys(values),function(){for(const[key,value]of Object.entries(values))this.setExport(key,value);},{context});
    });await module.evaluate();return module;
   }
-  const coordinator=(await load('native-workshop-coordinator')).namespace;if(user.id==='gm')coordinator.registerNativeWorkshopRequests();
+  const coordinator=(await load('native-workshop-coordinator')).namespace;coordinator.registerNativeWorkshopRequests();
   return {api:(await load('inventory')).namespace,coordinator};
  }
  const gm=await client(users[0]),a=await client(users[1]),b=await client(users[2]);

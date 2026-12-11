@@ -193,6 +193,11 @@ export function reconcileTurnRoster(state,participants) {
 export function availableTurnParticipants(state) {
   return state.current?[]:state.roster.filter(p=>!p.withdrawn&&!(state.acted??[]).includes(p.id));
 }
+export function eligibleEncounterIds(state) {
+  if (!state || state.current) return new Set();
+  const available = state.startingSide ? availableParticipants(state) : availableTurnParticipants(state);
+  return new Set(available.map(participant => participant.id));
+}
 export function selectTurn(state,id) {
   if(state.current)throw new Error("Finish the current turn before choosing another.");
   if(!availableTurnParticipants(state).some(p=>p.id===id))throw new Error("Choose a participant who has not acted this round.");

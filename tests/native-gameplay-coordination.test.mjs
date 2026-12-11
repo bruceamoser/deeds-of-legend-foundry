@@ -26,10 +26,10 @@ async function fixture({realDamage=false}={}) {
         resourceWrites++;
         if(failNextResourceAck){failNextResourceAck=false;throw new Error('Resource acknowledgement lost after write');}
       }
-      return this;
+      hooks.get('updateActor')?.(this);return this;
     }};
   const game={user:gm,users,messages,socket:{id:'gm-socket'},settings:{get:()=>({userId:'gm',clientId:'gm-socket'})}};
-  const context=vm.createContext({Map,Set,Promise,JSON,Date,Number,Error,Uint8Array,TextEncoder,structuredClone,crypto:webcrypto,setTimeout,
+  const context=vm.createContext({Map,Set,Promise,JSON,Date,Number,Error,Uint8Array,TextEncoder,structuredClone,crypto:webcrypto,setTimeout,clearTimeout,
     game,Hooks:{on:(name,fn)=>hooks.set(name,fn),once(){}},fromUuid:async uuid=>uuid===actor.uuid?actor:null});
   const authority=new vm.SourceTextModule(await readFile(new URL('../src/services/authority.mjs',import.meta.url),'utf8'),{context});
   await authority.link(()=>{});await authority.evaluate();
@@ -95,6 +95,7 @@ async function fixture({realDamage=false}={}) {
       const entry={...data,id,author,getFlag:(_,key)=>entry.flags[ID][key],update:async changes=>{
         if(loseChatAck)throw new Error('Private chat acknowledgement lost');
         for(const[path,value]of Object.entries(changes))entry.flags[ID][path.split('.').at(-1)]=structuredClone(value);
+        hooks.get('updateChatMessage')?.(entry);
       }};messages.set(id,entry);
       setTimeout(()=>{game.user=gm;hooks.get('createChatMessage')?.(entry);},0);return entry;
     }};

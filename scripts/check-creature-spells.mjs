@@ -30,7 +30,7 @@ try {
         const spells = game.packs.get(system + ".abilities");
         const campaign = game.packs.get("svellheim-deeds-of-legend.campaign-actors");
         const adder = await creatures.getDocument((await creatures.getIndex()).find(row => row.name === "Adder")._id);
-        const source = index === 1 && campaign ? await campaign.getDocument("5cd5d729b85dd018") : adder;
+        const source = index === 1 && campaign ? (await campaign.getDocuments()).find(doc => doc.type==="creature" && doc.getFlag(system,"npc")?.enabled) ?? adder : adder;
         const actor = await Actor.create({
           ...source.toObject(), _id: null, folder: null, name: run + " " + mode,
         }, { renderSheet: false });
@@ -65,6 +65,7 @@ try {
         // Seed the actual 3.9.0 icon and check the world migration against chosen artwork.
         await gm.evaluate(async ({ aid, paid, customArt }) => {
           const actor = game.actors.get(aid);
+          await game.settings.set("heroes-of-legend","artworkRevision",0);
           await actor.items.get(paid).update({ img: "systems/heroes-of-legend/assets/marks/crest.webp" });
           await actor.update({ img: customArt });
         }, { aid, paid, customArt });

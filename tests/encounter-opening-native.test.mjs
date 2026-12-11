@@ -7,7 +7,7 @@ import * as encounter from '../src/rules/encounter.mjs';
 async function fixture({faces=[4,4,4],gm=false}={}) {
  const flags={},messages=new Map();let draws=0,conditionSettlements=0,serial=0,worldTime=0;
  const player={id:'player',isGM:gm},owned={type:'character',effects:[],items:[],system:{health:{value:12},attributes:{agility:{effective:0},brawn:{effective:0}}},getFlag:(_,key)=>({forgeMovement:{speedBase:6},nativeWorkshop:{portable:{format:'heroes-of-legend-character',schemaVersion:7,draft:{traitIds:[]}}}})[key],hasPlayerOwner:true,testUserPermission:user=>user.id==='player'||user.isGM},foe={type:'creature',effects:[],system:{health:{value:8},speed:5},getFlag:()=>null,hasPlayerOwner:false,testUserPermission:user=>user.isGM};
- const roster=[{id:'hero',actor:owned,name:'Hero',getFlag:()=>null},{id:'foe',actor:foe,name:'Foe',getFlag:()=>null}];roster.get=id=>roster.find(row=>row.id===id);roster.has=id=>Boolean(roster.get(id));
+ const roster=[{id:'hero',visible:true,actor:owned,name:'Hero',getFlag:()=>null},{id:'foe',visible:true,actor:foe,name:'Foe',getFlag:()=>null}];roster.get=id=>roster.find(row=>row.id===id);roster.has=id=>Boolean(roster.get(id));
  const combat={uuid:'Combat.test',id:'test',documentName:'Combat',combatants:roster,turns:roster,getFlag:(_,key)=>flags[key]};
  const game={user:player,messages,users:[player]};
  const ctx=vm.createContext({Map,Set,Promise,JSON,Number,Error,structuredClone,game,fromUuid:async()=>combat,foundry:{data:{operators:{ForcedReplacement:{create:value=>value}}},utils:{escapeHTML:s=>s},dice:{Roll:class{constructor(formula){this.formula=formula;this.dice=[{faces:6,results:faces.map(result=>({result,active:true}))}];}async evaluate(){draws++;return this;}}}}});

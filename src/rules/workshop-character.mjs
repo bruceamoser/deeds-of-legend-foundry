@@ -249,6 +249,17 @@ export function actionTimingLabel(record) {
   return action;
 }
 
+/** Each library card has one row; keep all printed timings on that row. */
+export function abilityLibraryGroups(records) {
+  const groups = new Map(["Main Action", "Maneuver", "Reaction", "Movement", "Passive", "Ritual"]
+    .map(timing => [timing, []]));
+  for (const record of [...records].sort((left, right) => left.name.localeCompare(right.name, "en"))) {
+    const timing = isForgeRitual(record) ? "Ritual" : actionTiming(record)[0];
+    groups.get(timing).push(record);
+  }
+  return [...groups].filter(([, cards]) => cards.length);
+}
+
 /** Visible weapon basics derive from owned gear, not the first six learned cards. */
 export function mainActions(character, draft, catalogs) {
   const get = (id) => workshopAbility(character, catalogs.choices.find((r) => r.id === id));

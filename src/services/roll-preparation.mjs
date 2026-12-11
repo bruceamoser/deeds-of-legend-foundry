@@ -46,7 +46,7 @@ export function verifiedIncomingAttackContext(attackMessageId) {
       source = message?.getFlag(ID, "creatureAction"),
       actor = fromUuidSync(attack.actorUuid);
     if (
-      actor?.type !== "creature" ||
+      (actor?.type !== "creature" && !(actor?.type === "character" && attack.characterNpcItemId && actor.getFlag(ID,"npc")?.enabled)) ||
       actor.uuid !== attack.actorUuid ||
       JSON.stringify(source) !== JSON.stringify(attack)
     )

@@ -3,6 +3,7 @@
     0.79rem/1.35 system-ui,
     sans-serif;
   color: var(--ink);
+  overflow-wrap: anywhere;
   background: var(--paper);
   border: 1px solid #b7aa8b;
   border-radius: 4px;
@@ -22,13 +23,15 @@
   border-bottom: 2px solid var(--gold);
 }
 .hol-chat-header img {
+  align-self: flex-start;
+  flex: 0 0 auto;
   width: 31px;
   height: 35px;
   object-fit: contain;
   background: #e9e0cc;
   border-radius: 2px;
 }
-.hol-chat-header > div {
+.hol-chat-header > :is(div, h3) {
   min-width: 0;
 }
 .hol-chat-header small {
@@ -40,7 +43,6 @@
     600 0.95rem/1.2 Cinzel,
     serif;
   margin: 1px 0 0;
-  overflow-wrap: anywhere;
 }
 .hol-chat-bar {
   display: flex;

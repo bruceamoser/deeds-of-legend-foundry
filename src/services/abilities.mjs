@@ -50,6 +50,10 @@ export async function activateOwnedAbility(item,{rangedWeaponItemId=null,weaponI
  if(['defend-v1','shield-block-v1'].includes(definition?.handler))return activateDefenseBenefit(item);
  const catalogs=await loadWorkshopCatalogs(),record=abilityCatalogRecord(item,catalogs.choices),configuration=abilityRollConfiguration(item,record,catalogs.forge);
  if(weaponAttackOnly && !configuration.weaponKind)return false;
+ if(configuration.weaponKind && game.user.isGM && item.actor.type==='character' && item.actor.getFlag(ID,'npc')?.enabled){
+  const {declareCharacterNpcWeapon}=await import('./character-npc-attacks.mjs');
+  return declareCharacterNpcWeapon(item,configuration,record,{weaponItemId,rangedWeaponItemId});
+ }
  if (item.actor.getFlag(ID,'nativeWorkshop')?.portable && !configuration.forgeWeaponAttack && (record?.attributeChoices || record?.weaponRequirement)) {
   const sheet = item.actor.sheet;
   if (!sheet.useWorkshopAbility) throw new Error('Open the current character sheet to use this ability.');

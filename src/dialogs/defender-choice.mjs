@@ -12,6 +12,8 @@ export async function chooseDefender(messageId) {
     character: game.user.character,
     tokens: [...(game.scenes.viewed?.tokens ?? [])],
   });
+  if (actor.uuid === attack.actorUuid && (!tokenUuid || !attack.suggestedDefenderTokenUuids?.includes(tokenUuid)))
+    throw new Error("The attacker is selected. Select the defending token, then click Defend again.");
   return promptDefenseRoll(actor, attack.attributeKey, {
     attackMessageId: messageId,
     defenderTokenUuid: tokenUuid,

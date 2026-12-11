@@ -8,10 +8,10 @@ async function fixture(){
  const users=[gm,owner,other,observer];users.activeGM={id:'gm',isSelf:true};
  const game={user:gm,users,messages,socket:{id:'gm-socket'},settings:{get:()=>({userId:'gm',clientId:'gm-socket'})}};
  const actor={uuid:'Actor.hero',type:'character',system:{sp:{value:10}},getFlag:(_,key)=>flags[key],testUserPermission:user=>user.id!=='observer',update:async changes=>{writes++;for(const[path,value]of Object.entries(changes)){const parts=path.split('.').slice(2);let at=flags;for(const key of parts.slice(0,-1))at=at[key]??={};const last=parts.at(-1);if(last.startsWith('-='))delete at[last.slice(2)];else at[last]=structuredClone(value);}}};
- const handlers=new Map(),hooks={on(name,fn){handlers.set(name,fn);},once(){}},context=vm.createContext({Map,Set,Promise,JSON,Date,Number,Error,Uint8Array,TextEncoder,structuredClone,crypto,setTimeout,game,Hooks:hooks,fromUuid:async()=>actor});
+ const handlers=new Map(),hooks={on(name,fn){handlers.set(name,fn);},once(){}},context=vm.createContext({Map,Set,Promise,JSON,Date,Number,Error,Uint8Array,TextEncoder,structuredClone,crypto,setTimeout,clearTimeout,game,Hooks:hooks,fromUuid:async()=>actor});
  const authority=new vm.SourceTextModule(await readFile(new URL('../src/services/authority.mjs',import.meta.url),'utf8'),{context});await authority.link(()=>{});await authority.evaluate();
  const state={loadNativeWorkshopState:async()=>({revision:flags.nativeWorkshop.revision,character:flags.nativeWorkshop.portable}),loadNativeWorkshopDraft:async()=>flags.nativeWorkshopDraft,
- saveNativeWorkshopState:async(_actor,saved,options)=>{calls++;await new Promise(resolve=>setTimeout(resolve,5));assert.equal(flags.nativeWorkshop.revision,options.expectedRevision);flags.nativeWorkshop={revision:options.expectedRevision+1,portable:saved.character};actor.system.sp.value=saved.character.draft.play.sp;flags.nativeWorkshopOperations??={};flags.nativeWorkshopOperations[options.operationReceipt.id]=structuredClone(options.operationReceipt);},
+ saveNativeWorkshopState:async(_actor,saved,options)=>{calls++;await new Promise(resolve=>setTimeout(resolve,5));assert.equal(flags.nativeWorkshop.revision,options.expectedRevision);flags.nativeWorkshop={revision:options.expectedRevision+1,portable:saved.character};actor.system.sp.value=saved.character.draft.play.sp;flags.nativeWorkshopOperations??={};flags.nativeWorkshopOperations[options.operationReceipt.id]=structuredClone(options.operationReceipt);handlers.get('updateActor')?.(actor);},
  commitNativeWorkshopCharacter:async()=>{},saveNativeWorkshopIdentity:async()=>{},saveNativeWorkshopDraft:async()=>{}};
  const module=new vm.SourceTextModule(await readFile(new URL('../src/services/native-workshop-coordinator.mjs',import.meta.url),'utf8'),{context});await module.link(async spec=>{const exports=spec==='./authority.mjs'?authority.namespace:state;return new vm.SyntheticModule(Object.keys(exports),function(){for(const[key,value]of Object.entries(exports))this.setExport(key,value);},{context});});await module.evaluate();
  const message=(id,kind,payload={},author=owner,revision=flags.nativeWorkshop.revision,options={})=>{const action={actorUuid:actor.uuid,kind,payload,options,expectedRevision:revision};const entry={id,author,getFlag:(_,key)=>key==='nativeWorkshopRequest'?action:key==='actionExecution'?{userId:author.id,clientId:'client',shared:true,executorUserId:'gm',executorClientId:'gm-socket'}:null,update:async()=>{}};messages.set(id,entry);return {entry,action};};
@@ -66,7 +66,7 @@ test('requester returns acknowledged actor state after lost private-chat acknowl
  const f=await fixture();f.enableRequests({failAck:true});const result=await f.api.saveNativeWorkshopState(f.actor,{character:{draft:{play:{sp:7}}}},{expectedRevision:0});assert.equal(result.revision,1);assert.equal(f.calls,1);assert.equal(f.messages.size,1);const message=[...f.messages.values()][0];assert.deepEqual(Array.from(message.whisper),['gm']);assert.equal(message.getFlag(ID,'actionExecution').shared,true);
 });
 test('timed out requester retains its unresolved identity and refuses automatic resubmission',async()=>{
- const f=await fixture();f.enableRequests({process:false});let now=0;f.context.Date=class extends Date{static now(){return now+=30001;}};
+ const f=await fixture();f.enableRequests({process:false});f.context.setTimeout=fn=>setTimeout(fn,0);
  await assert.rejects(f.api.saveNativeWorkshopState(f.actor,{character:{draft:{play:{sp:7}}}},{expectedRevision:0}),/did not confirm this Workshop action/);assert.equal(f.messages.size,1);
  await assert.rejects(f.api.saveNativeWorkshopState(f.actor,{character:{draft:{play:{sp:7}}}},{expectedRevision:0}),/has not confirmed the previous change/);assert.equal(f.messages.size,1);assert.equal(f.calls,0);
 });
@@ -74,10 +74,9 @@ test('timed out requester retains its unresolved identity and refuses automatic 
 test('an unacknowledged roll phase cannot block a fresh character save',async()=>{
  const f=await fixture();
  f.enableRequests({process:false});
- let now=0;
- f.context.Date=class extends Date{static now(){return now+=30001;}};
+ f.context.setTimeout=fn=>setTimeout(fn,0);
  await assert.rejects(f.api.claimNativeWorkshopOperation(f.actor,{id:'lost-claim',status:'prepared',kind:'cast'}),/did not confirm/);
- f.context.Date=Date;
+ f.context.setTimeout=setTimeout;
  f.enableRequests();
  const result=await f.api.saveNativeWorkshopState(f.actor,{character:{draft:{play:{sp:7}}}},{expectedRevision:0});
  assert.equal(result.revision,1);
