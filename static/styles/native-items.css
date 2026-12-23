@@ -65,6 +65,7 @@
 .heroes-of-legend .hol-approved-item-card .hol-item-rule-body a.content-link{display:inline;padding:0;border:0;background:transparent;color:#15221c;font:inherit;text-decoration:underline dotted;box-shadow:none}
 .heroes-of-legend .hol-approved-item-card .hol-item-supply{font-family:"HOL Garamond",Georgia,serif}
 .heroes-of-legend .hol-approved-item-card .hol-item-metadata :is(dt,dd){color:#28251c;text-shadow:none;filter:none}
+.heroes-of-legend.hol-ability .hol-approved-item-card .hol-reference-details :is(dt,dd){color:#28251c;text-shadow:none;filter:none}
 .heroes-of-legend .hol-approved-item-card .hol-item-metadata dt{font-weight:600}
 .heroes-of-legend .hol-approved-item-card .hol-card-toolbar{min-height:37px;align-items:center;background:#f7f3e9;border-bottom:1px solid #d6cdb9}
 .heroes-of-legend .hol-approved-item-card .hol-card-toolbar button{min-height:27px;color:#28251c;background:transparent;border:1px solid transparent;font-weight:600}
