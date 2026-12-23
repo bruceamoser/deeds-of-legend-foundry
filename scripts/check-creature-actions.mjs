@@ -31,7 +31,7 @@ try {
     const source = await game.packs.get("heroes-of-legend.creatures").getDocument("6822f0096090dbe5");
     const data = source.toObject();
     delete data._id; delete data.folder;
-    const dragon = await Actor.create({ ...data, name: "Reference Red Dragon" });
+    const dragon = await Actor.create({ ...data, name: "Reference Crownfire Dragon" });
     track.actors.push(dragon.id);
     if (JSON.stringify(dragon.system.actions.entries) !== JSON.stringify(source.system.actions.entries))
       throw new Error("Native import changed typed creature actions.");
@@ -181,7 +181,7 @@ try {
   assert.equal(shieldOption.available, true);
   assert.equal(shieldOption.reasons.length, 0);
   assert.deepEqual(errors, []);
-  console.info("PASS native Red Dragon pack import/roundtrip, exact breath/bite defense outcomes, distinct attributes/Threat, native GM multi-target snapshot, non-owner fresh/repeated Defend without Combat, no-roll maneuver, reference damage refusal, existing-encounter Shield Block availability without numeric attack receipts and zero page errors.");
+  console.info("PASS native Crownfire Dragon pack import/roundtrip, exact breath/bite defense outcomes, distinct attributes/Threat, native GM multi-target snapshot, non-owner fresh/repeated Defend without Combat, no-roll maneuver, reference damage refusal, existing-encounter Shield Block availability without numeric attack receipts and zero page errors.");
 } finally {
   if (gm?.page && !gm.page.isClosed()) await gm.page.evaluate(async () => {
     const f = globalThis.hol138Fixture;

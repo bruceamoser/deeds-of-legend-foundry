@@ -29,7 +29,8 @@ try {
       actors: [], scene: null, previous: canvas.scene?.id,
     };
     const pack = game.packs.get("heroes-of-legend.creatures");
-    fixture.source = pack.index.find((entry) => entry.name === "Red Dragon")._id;
+    const index = await pack.getIndex({fields: ["flags.heroes-of-legend.catalogId"]});
+    fixture.source = index.find(entry => entry.flags?.["heroes-of-legend"]?.catalogId === "creature-red-dragon")._id;
     fixture.hook = Hooks.on("createActor", (actor) => {
       if (actor.getFlag("heroes-of-legend", "catalogId") === "creature-red-dragon")
         fixture.actors.push(actor.id);
@@ -86,7 +87,7 @@ try {
     };
   });
   assert.deepEqual(result, {
-    name: "Red Dragon", type: "creature", catalog: "creature-red-dragon",
+    name: "Crownfire Dragon", type: "creature", catalog: "creature-red-dragon",
     hp: 56, created: true, width: 3, height: 3,
     ring: true, subject: "systems/heroes-of-legend/assets/creature-token-subjects/creature-red-dragon.webp",
   });
@@ -126,4 +127,4 @@ try {
   }
 }
 assert.deepEqual(errors, []);
-console.info("PASS: native compendium drop creates a strictly valid Red Dragon Actor and 3x3 Token; normal/narrow sheet references captured; fixtures cleaned; zero page errors.");
+console.info("PASS: native compendium drop creates a strictly valid Crownfire Dragon Actor and 3x3 Token; normal/narrow sheet references captured; fixtures cleaned; zero page errors.");

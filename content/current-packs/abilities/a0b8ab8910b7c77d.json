@@ -1,12 +1,12 @@
 {
   "_key": "!items!a0b8ab8910b7c77d",
   "_id": "a0b8ab8910b7c77d",
-  "name": "Armor IV",
+  "name": "Anoint the Armor",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-ward.svg",
   "system": {
     "schemaVersion": 1,
-    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 8 hours</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One suit of armor beside you; 100 coins of enchanting oil consumed</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl><p>Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one Armor IV enchantment at a time.</p>",
+    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 8 hours</dd></div><div><dt>SP</dt><dd>5</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One suit of armor beside you; 100 coins of enchanting oil consumed</dd></div><div><dt>Duration</dt><dd>7 days</dd></div></dl><p>Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one casting of Anoint the Armor active at a time.</p>",
     "activity": {
       "action": "ritual",
       "rollMode": "none",
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:imbuement:a2",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -35,7 +35,7 @@
         "duration": "7 days",
         "attribute": "None",
         "defenseAttribute": null,
-        "effect": "Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one Armor IV enchantment at a time.",
+        "effect": "Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one casting of Anoint the Armor active at a time.",
         "improves": null,
         "requires": [
           "imbuement:4"
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:imbuement:a2",
-        "name": "Armor IV",
+        "name": "Anoint the Armor",
         "bookId": "imbuement",
         "page": "A2",
         "section": "VI",
@@ -59,7 +59,7 @@
         "escapeAttribute": null,
         "target": "One suit of armor beside you; 100 coins of enchanting oil consumed",
         "duration": "7 days",
-        "effect": "Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one Armor IV enchantment at a time."
+        "effect": "Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one casting of Anoint the Armor active at a time."
       }
     }
   },

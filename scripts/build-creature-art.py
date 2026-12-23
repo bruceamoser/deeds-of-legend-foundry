@@ -25,7 +25,7 @@ except ImportError as error:  # pragma: no cover - dependency failure is environ
 
 
 ROOT = Path(__file__).resolve().parent.parent
-LOCK_PATH = ROOT / "content" / "source-lock.json"
+LOCK_PATH = ROOT / "content" / "creature-art-source-lock.json"
 ART_DIR = ROOT / "static" / "assets" / "creatures"
 MANIFEST_PATH = ART_DIR / "manifest.json"
 RUNTIME_PREFIX = "assets/creatures"
@@ -264,8 +264,28 @@ def expected_manifest(lock: dict[str, Any], repository: Path, workers: int = 8) 
         elif source_notes[source_hash] != note:
             raise ArtError(f"Shared source metadata disagrees for {record['id']}")
 
-    print(f"Validated {len(records)} pinned portrait sources; encoding {len(inputs)} assets with {workers} workers.", file=sys.stderr, flush=True)
-    for index, (source_hash, encoded, decoded) in enumerate(encode_assets(list(inputs.values()), workers), 1):
+    previous = json.loads(MANIFEST_PATH.read_text(encoding="utf-8")) if MANIFEST_PATH.is_file() else {}
+    previous_assets = {asset["sourceSha256"]: asset for asset in previous.get("assets", []) + previous.get("retainedAssets", [])}
+    encoder = {"pillow": Image.__version__, "webp": features.version("webp")}
+    if encoder != {"pillow": PILLOW_ENCODER_VERSION, "webp": WEBP_ENCODER_VERSION}:
+        raise ArtError("Use the pinned Pillow and WebP encoders to regenerate portraits")
+    if previous_assets and previous["encoding"]["libraries"] != encoder:
+        raise ArtError("Existing portrait encoder does not match the pinned encoder")
+    for source_hash, asset in previous_assets.items():
+        filename = f"{source_hash}.webp"
+        data = (ART_DIR / filename).read_bytes()
+        if sha256(data) != asset["sha256"] or len(data) != asset["bytes"]:
+            raise ArtError(f"Existing portrait derivative mismatch: {filename}")
+        if source_hash in inputs:
+            _, source_data, label, note = inputs[source_hash]
+            dimensions = derived_dimensions(note["width"], note["height"])
+            if dimensions != (asset["width"], asset["height"]) or note["alpha"] != asset["hasAlpha"] or asset["sourceBytes"] != len(source_data):
+                raise ArtError(f"Existing portrait metadata mismatch: {label}")
+            assets_by_source_hash[source_hash] = asset
+            generated[filename] = data
+    pending = [task for source_hash, task in inputs.items() if source_hash not in assets_by_source_hash]
+    print(f"Validated {len(records)} pinned portrait sources; encoding {len(pending)} changed assets with {workers} workers.", file=sys.stderr, flush=True)
+    for index, (source_hash, encoded, decoded) in enumerate(encode_assets(pending, workers), 1):
         filename = f"{source_hash}.webp"
         runtime_path = f"{RUNTIME_PREFIX}/{filename}"
         asset = {
@@ -281,8 +301,8 @@ def expected_manifest(lock: dict[str, Any], repository: Path, workers: int = 8) 
         }
         assets_by_source_hash[source_hash] = asset
         generated[filename] = encoded
-        if index % 16 == 0 or index == len(inputs):
-            print(f"Encoded {index}/{len(inputs)} creature-art assets.", file=sys.stderr, flush=True)
+        if index % 16 == 0 or index == len(pending):
+            print(f"Encoded {index}/{len(pending)} creature-art assets.", file=sys.stderr, flush=True)
 
     for record in records:
         source_hash = record["sha256"]
@@ -297,6 +317,12 @@ def expected_manifest(lock: dict[str, Any], repository: Path, workers: int = 8) 
 
     assets = sorted(
         assets_by_source_hash.values(), key=lambda item: item["runtimePath"]
+    )
+    # Keep previously published content-addressed paths available to existing
+    # Actors. They are checked separately from the 192 current portraits.
+    retained = sorted(
+        (asset for source_hash, asset in previous_assets.items() if source_hash not in assets_by_source_hash),
+        key=lambda item: item["runtimePath"],
     )
     total_bytes = sum(asset["bytes"] for asset in assets)
     manifest = {
@@ -318,6 +344,7 @@ def expected_manifest(lock: dict[str, Any], repository: Path, workers: int = 8) 
             "quality": WEBP_QUALITY,
         },
         "portraits": sorted(portraits, key=lambda item: item["id"]),
+        "retainedAssets": retained,
         "report": {
             "mappingCountsByProvenance": dict(sorted(mapping_counts.items())),
             "sourceBytes": unique_source_bytes,
@@ -331,7 +358,7 @@ def expected_manifest(lock: dict[str, Any], repository: Path, workers: int = 8) 
         "source": {
             "access": "git-blob",
             "commit": commit,
-            "lockPath": "content/source-lock.json",
+            "lockPath": "content/creature-art-source-lock.json",
             "lockSha256": sha256(LOCK_PATH.read_bytes()),
             "repository": lock["repository"],
         },
@@ -378,14 +405,14 @@ def validate_artifacts() -> dict[str, Any]:
     source = manifest.get("source", {})
     if (
         source.get("access") != "git-blob"
-        or source.get("lockPath") != "content/source-lock.json"
+        or source.get("lockPath") != "content/creature-art-source-lock.json"
         or source.get("repository") != lock["repository"]
     ):
         raise ArtError("Creature-art source provenance is invalid")
     if source.get("commit") != lock["commit"]:
         raise ArtError("Creature art and source lock commits differ")
     if source.get("lockSha256") != sha256(LOCK_PATH.read_bytes()):
-        raise ArtError("Creature art manifest is stale for source-lock.json")
+        raise ArtError("Creature art manifest is stale for creature-art-source-lock.json")
     encoding = manifest.get("encoding", {})
     expected_encoding = {
         "format": "webp",
@@ -448,13 +475,16 @@ def validate_artifacts() -> dict[str, Any]:
     if mapped_ids != set(lock_records):
         raise ArtError("Portrait mappings do not cover the source lock")
 
+    retained = manifest.get("retainedAssets", [])
+    if retained != sorted(retained, key=lambda item: item["runtimePath"]):
+        raise ArtError("Retained creature assets are not sorted")
     actual_names: set[str] = set()
     for path in sorted(ART_DIR.iterdir(), key=lambda item: item.name):
         if not path.is_file() or path.is_symlink():
             raise ArtError(f"Unexpected creature-art entry: {path.name}")
         actual_names.add(path.name)
     expected_names = {"manifest.json"} | {
-        PurePosixPath(asset["runtimePath"]).name for asset in assets
+        PurePosixPath(asset["runtimePath"]).name for asset in assets + retained
     }
     missing = sorted(expected_names - actual_names)
     extra = sorted(actual_names - expected_names)
@@ -466,7 +496,7 @@ def validate_artifacts() -> dict[str, Any]:
     referenced_paths: set[str] = set()
     source_bytes = 0
     total_bytes = 0
-    for asset in assets:
+    for asset in assets + retained:
         runtime_path = asset.get("runtimePath")
         source_hash = asset.get("sourceSha256")
         repository_path = asset.get("repositoryPath")
@@ -503,8 +533,10 @@ def validate_artifacts() -> dict[str, Any]:
         ):
             raise ArtError(f"Derived asset metadata mismatch: {runtime_path}")
         mapped = [portrait for portrait in portraits if portrait["asset"] == runtime_path]
-        if not mapped:
+        if not mapped and asset not in retained:
             raise ArtError(f"Unreferenced creature-art asset: {runtime_path}")
+        if asset in retained and mapped:
+            raise ArtError(f"Retained portrait is a current asset: {runtime_path}")
         for portrait in mapped:
             if (
                 derived_dimensions(portrait["width"], portrait["height"]) != (info["width"], info["height"])
@@ -512,8 +544,9 @@ def validate_artifacts() -> dict[str, Any]:
             ):
                 raise ArtError(f"Source/output resize policy differs: {portrait['id']}")
         referenced_paths.add(runtime_path)
-        source_bytes += asset["sourceBytes"]
-        total_bytes += len(data)
+        if asset not in retained:
+            source_bytes += asset["sourceBytes"]
+            total_bytes += len(data)
     if referenced_paths != asset_paths:
         raise ArtError("Creature-art asset references are incomplete")
 
@@ -592,15 +625,12 @@ def main() -> int:
         manifest, generated = expected_manifest(lock, args.book_repository, workers=args.workers)
 
         ART_DIR.mkdir(parents=True, exist_ok=True)
-        expected_names = {"manifest.json"} | set(generated)
-        unexpected = sorted(
-            path.name for path in ART_DIR.iterdir() if path.name not in expected_names
-        )
+        expected_names = {"manifest.json"} | set(generated) | {
+            PurePosixPath(asset["runtimePath"]).name for asset in manifest["retainedAssets"]
+        }
+        unexpected = sorted(path.name for path in ART_DIR.iterdir() if path.name not in expected_names)
         if unexpected:
-            raise ArtError(
-                "Unexpected files exist in the generated creature-art directory: "
-                + ", ".join(unexpected)
-            )
+            raise ArtError("Unexpected files exist in the generated creature-art directory: " + ", ".join(unexpected))
         for filename in sorted(generated):
             write_if_changed(ART_DIR / filename, generated[filename])
         write_if_changed(MANIFEST_PATH, manifest_bytes(manifest))

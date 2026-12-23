@@ -65,13 +65,31 @@ export async function readContentPackCatalogs(root) {
   const read = async (path) =>
     JSON.parse(await readFile(new URL(path, root), "utf8"));
   const lockBytes = await readFile(new URL("content/source-lock.json", root));
+  const lock = JSON.parse(lockBytes);
+  const lockSha256 = createHash("sha256").update(lockBytes).digest("hex");
+  const currentArt = await read("static/assets/creatures/manifest.json");
+  // The retained derivatives keep legacy Actor references resolvable while
+  // the current pack uses its own approved portrait pin.
+  const assets = new Map([...currentArt.assets, ...(currentArt.retainedAssets ?? [])]
+    .map(asset => [asset.sourceSha256, asset]));
+  const art = {
+    schemaVersion: currentArt.schemaVersion,
+    rights: currentArt.rights,
+    source: { commit: lock.commit, repository: lock.repository, lockSha256 },
+    assets: lock.assets.map(record => assets.get(record.sha256)),
+    portraits: lock.assets.map(record => ({
+      id: record.id, asset: `assets/creatures/${record.sha256}.webp`,
+      sourcePath: record.path, sourceSha256: record.sha256, provenance: record.provenance,
+      width: record.width, height: record.height, alpha: record.alpha,
+    })),
+  };
   return {
-    lockSha256: createHash("sha256").update(lockBytes).digest("hex"),
-    art: await read("static/assets/creatures/manifest.json"),
+    lockSha256,
+    art,
     choices: await read("static/data/choices.json"),
     inventory: await read("static/data/inventory.json"),
     creatures: await read("static/data/creatures.json"),
-    lock: await read("content/source-lock.json"),
+    lock,
   };
 }
 

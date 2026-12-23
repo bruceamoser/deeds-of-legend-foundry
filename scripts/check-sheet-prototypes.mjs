@@ -197,9 +197,9 @@ try {
   await page
     .getByRole("button", { name: "Choose creature", exact: true })
     .click();
-  await choose("Red Dragon", "creature-red-dragon");
+  await choose("Crownfire Dragon", "creature-red-dragon");
   await page
-    .getByRole("heading", { name: "Red Dragon", exact: true })
+    .getByRole("heading", { name: "Crownfire Dragon", exact: true })
     .waitFor();
   assert.equal(await page.getByRole("tab").count(), 0);
   assert.match(
@@ -244,7 +244,7 @@ try {
   await choose("Adder", "creature-adder");
   await page.locator("#sheet-import").setInputFiles(file);
   await page
-    .getByRole("heading", { name: "Red Dragon", exact: true })
+    .getByRole("heading", { name: "Crownfire Dragon", exact: true })
     .waitFor();
   const maneuvers = page.locator('[data-collapse="maneuvers"]');
   await maneuvers.locator("summary").click();

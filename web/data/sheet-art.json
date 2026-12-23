@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "24e545e6d860e8c1b03a21356fd22cae1c039785",
+  "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
   "records": [
     {
       "id": "creature-adder",
@@ -207,9 +207,9 @@
     {
       "id": "creature-cavern-lurker",
       "asset": "assets/bestiary/creature-cavern-lurker.webp",
-      "sourceSha256": "5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68",
-      "sha256": "7b86feab0b728fd101440a9775f6ae6afcafe76747ef9f1119cd8a795e111cdf",
-      "bytes": 66368
+      "sourceSha256": "d534b9bf0fa7ff80596643874e838fd9cadd4e3de3368293be955e641ee3e155",
+      "sha256": "237364b65983965e1bed43358caa6f77214b3b74710672cd3c63617fa0898be0",
+      "bytes": 38874
     },
     {
       "id": "creature-centaur-scout",
@@ -235,9 +235,9 @@
     {
       "id": "creature-chorus-maw",
       "asset": "assets/bestiary/creature-chorus-maw.webp",
-      "sourceSha256": "b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57",
-      "sha256": "584e86574f66253eef97e041bff21d5a03aa3f240c49709f352e6e612f93eb31",
-      "bytes": 47400
+      "sourceSha256": "437ab051220212b406f94b51748b7a896981716183f3c9cb5b780a336c3c05eb",
+      "sha256": "8183ca171598727c9194dd621aa3f36538a5be421b2fa24c751f8a19b9088a17",
+      "bytes": 40852
     },
     {
       "id": "creature-cinder-imp",
@@ -410,9 +410,9 @@
     {
       "id": "creature-gelatinous-cube",
       "asset": "assets/bestiary/creature-gelatinous-cube.webp",
-      "sourceSha256": "4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e",
-      "sha256": "587c2e46f44ec53db4b62b555b5e1e1c2e1fd5a16bc4e18a7527e2518e8d1f4c",
-      "bytes": 56880
+      "sourceSha256": "7408fa9a7ba9ac125aec1e9c750d78b870203b803bbd3ad429c19007983d8bfa",
+      "sha256": "c018bfe3fb905ee6c2f3a4c2e77b935adc9bdab7d53a25272d2dc5bd613df57a",
+      "bytes": 55560
     },
     {
       "id": "creature-ghast",
@@ -676,9 +676,9 @@
     {
       "id": "creature-hook-beak",
       "asset": "assets/bestiary/creature-hook-beak.webp",
-      "sourceSha256": "5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887",
-      "sha256": "16876db0cf759982aa1aa6884ab4588899ab2ed154c0424a87e2f3e1b4f16aaf",
-      "bytes": 53230
+      "sourceSha256": "740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2",
+      "sha256": "e8b96505b6194d919cc59e11d1dc1d286888d001c5d59441684eaa9d5e50d2c0",
+      "bytes": 49122
     },
     {
       "id": "creature-horned-devil",
@@ -802,9 +802,9 @@
     {
       "id": "creature-mimic-chest",
       "asset": "assets/bestiary/creature-mimic-chest.webp",
-      "sourceSha256": "37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6",
-      "sha256": "117d849164fb65564a55e810a35dd1d7b2a5f7881a45453fb93e95104a424547",
-      "bytes": 57498
+      "sourceSha256": "977811993f3c641c3263bf36b214e9f3c449b485c9929c7afdaad40343b505bf",
+      "sha256": "74efab82313246451102df8322310d0105acde73a8b9bb486a31bf8c5931f338",
+      "bytes": 50950
     },
     {
       "id": "creature-minotaur",
@@ -935,9 +935,9 @@
     {
       "id": "creature-owlbear",
       "asset": "assets/bestiary/creature-owlbear.webp",
-      "sourceSha256": "a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae",
-      "sha256": "a2ba33e9ff675e1ae9564ddae684aa6ed0c4f9286ece6c2a259d79bf225a26aa",
-      "bytes": 53902
+      "sourceSha256": "1f44ec2eb77a92f6c0e179387be68a6a952e985d79f91dec6de0eca1d7703e51",
+      "sha256": "71019215061bb5c0a32bc41086530a82c7f4bc1dcf22d174af8baa8dc0a6809d",
+      "bytes": 63750
     },
     {
       "id": "creature-pact-broker",
@@ -1047,9 +1047,9 @@
     {
       "id": "creature-rust-eater",
       "asset": "assets/bestiary/creature-rust-eater.webp",
-      "sourceSha256": "9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee",
-      "sha256": "516f06342dc919feaa509b87c699e5c69ad0ac533479077b3a7b0c0ecc88288c",
-      "bytes": 75204
+      "sourceSha256": "fc5914857bffe29307ed01a66f3c0c43006dd3d9bf32703a6a0620267c560d83",
+      "sha256": "05632addd309b4cd089e2bb2057ab82081cd15a89083939466c71b7233006ae0",
+      "bytes": 39340
     },
     {
       "id": "creature-satyr",

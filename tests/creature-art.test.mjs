@@ -4,6 +4,7 @@ import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
   cp,
+  copyFile,
   mkdtemp,
   readFile,
   rename,
@@ -20,6 +21,7 @@ import {
   formatCreatureArtReport,
   readWebpInfo,
   validateCreatureArt,
+  writeCreaturePortraitAliases,
 } from "../scripts/creature-art.mjs";
 
 const execFileAsync = promisify(execFile);
@@ -70,14 +72,16 @@ async function fixture(t) {
 
 test("pinned source lock and runtime manifest cover every portrait deterministically", async () => {
   const lock = JSON.parse(
-    await readFile(new URL("content/source-lock.json", root), "utf8"),
+    await readFile(new URL("content/creature-art-source-lock.json", root), "utf8"),
   );
   const manifest = JSON.parse(
     await readFile(new URL("manifest.json", artDirectory), "utf8"),
   );
   assert.equal(manifest.source.commit, lock.commit);
+  const forge = JSON.parse(await readFile(new URL("static/data/forge-creatures.json", root)));
+  assert.equal(lock.commit, forge.sourceCommit);
   assert.equal(manifest.source.lockSha256, createHash("sha256")
-    .update(await readFile(new URL("content/source-lock.json", root)))
+    .update(await readFile(new URL("content/creature-art-source-lock.json", root)))
     .digest("hex"));
   assert.deepEqual(manifest.summary, {
     portraitMappings: 192,
@@ -121,12 +125,47 @@ test("pinned source lock and runtime manifest cover every portrait deterministic
     new Set(manifest.portraits.map((portrait) => portrait.asset)),
     new Set(manifest.assets.map((asset) => asset.runtimePath)),
   );
+  const legacy = JSON.parse(await readFile(new URL("content/source-lock.json", root)));
+  const retained = new Map(manifest.retainedAssets.map(asset => [asset.runtimePath, asset]));
+  const published = new Map(manifest.assets.map(asset => [asset.runtimePath, asset]));
+  assert.equal(retained.size, 7);
+  for (const asset of legacy.assets) {
+    const actor = JSON.parse(await readFile(new URL(`content/packs/creatures/${asset.id}.json`, root)));
+    const portrait = actor.flags["heroes-of-legend"].portrait;
+    assert.equal(portrait.sourceSha256, asset.sha256);
+    const installed = published.get(portrait.asset) ?? retained.get(portrait.asset);
+    assert.equal(installed?.sha256, portrait.sha256, portrait.asset);
+    assert.equal(createHash("sha256").update(await readFile(new URL(portrait.asset, artRoot))).digest("hex"), portrait.sha256);
+  }
   assert.equal(manifest.rights.distributionLicense, "undecided");
   const report = await validateCreatureArt(artRoot);
   assert.equal(report.mappings, 192);
   assert.equal(report.assets, 192);
   assert.equal(report.totalBytes, manifest.report.totalBytes);
   assert.match(formatCreatureArtReport(report), /192 portrait mappings/);
+});
+
+test("release portraits preserve legacy URLs using only current approved art", async (t) => {
+  const directory = await fixture(t);
+  const sourceManifest = JSON.parse(await readFile(new URL("manifest.json", artDirectory)));
+  const historicalLock = JSON.parse(await readFile(new URL("content/source-lock.json", root)));
+  await assert.rejects(validateCreatureArt(directory, { distribution: true }), /without superseded assets/);
+  await writeCreaturePortraitAliases(directory, sourceManifest, historicalLock);
+  const published = JSON.parse(await readFile(new URL("assets/creatures/manifest.json", directory)));
+  const report = await validateCreatureArt(directory, { distribution: true });
+  assert.equal(report.aliases, 7);
+  assert.equal(published.retainedAssets, undefined);
+  const superseded = new Set(sourceManifest.retainedAssets.map(asset => asset.sha256));
+  const retiredIds = new Map(historicalLock.assets.map(asset => [`assets/creatures/${asset.sha256}.webp`, asset.id]));
+  for (const alias of published.aliases) {
+    assert.equal(alias.id, retiredIds.get(alias.runtimePath));
+    assert.deepEqual(await readFile(new URL(alias.runtimePath, directory)), await readFile(new URL(alias.target, directory)));
+    assert(superseded.has(alias.supersededSha256));
+    assert(!superseded.has(alias.sha256));
+  }
+  const aliasPath = new URL(published.aliases[0].runtimePath, directory);
+  await copyFile(new URL(published.aliases[0].runtimePath, artRoot), aliasPath);
+  await assert.rejects(validateCreatureArt(directory, { distribution: true }), /alias bytes differ/);
 });
 
 test("Pillow decodes every derivative and preserves bounded dimensions and alpha", async () => {

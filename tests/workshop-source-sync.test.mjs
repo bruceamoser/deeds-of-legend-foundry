@@ -17,10 +17,11 @@ test("Workshop generated catalogs share the immutable Forge source pin", () => {
 });
 
 test("Workshop preserves current spell actions and complete effects", () => {
-  const spell = name => graph.spells.find(record => record.name === name);
-  assert.match(spell("Goodberry").effect, /1 HP/);
-  assert.equal(spell("Plant Growth").action, "Main Action");
-  assert.match(spell("Plant Growth").effect, /difficult terrain/);
-  assert.equal(spell("Shapechange").action, "Main Action");
-  assert.match(spell("Shapechange").effect, /Main Action to bite or claw one adjacent creature/);
+  const spell = id => graph.spells.find(record => record.id === id);
+  assert.equal(spell("spell:growth:3").name, "Wayfarer’s Berries");
+  assert.match(spell("spell:growth:3").effect, /1 HP/);
+  assert.equal(spell("spell:growth:6").action, "Main Action");
+  assert.match(spell("spell:growth:6").effect, /difficult terrain/);
+  assert.equal(spell("spell:transformation:a2").action, "Main Action");
+  assert.match(spell("spell:transformation:a2").effect, /Main Action to bite or claw one adjacent creature/);
 });

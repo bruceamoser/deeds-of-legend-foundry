@@ -1,0 +1,1749 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/bruceamoser/heroes-of-legend",
+  "commit": "edae17546e8ec53e0a389882094598d456b937ac",
+  "approval": "Approved spell and creature names and creature imagery, Foundry #402.",
+  "counts": {
+    "portraits": 192
+  },
+  "records": [
+    {
+      "path": "design/bestiary/art/manifest.json",
+      "sha256": "1242e910467d246431d833ce5d4ec027dd5a9b6a8d49ac70cf057627add5b698"
+    },
+    {
+      "path": "design/bestiary/art/prompts.json",
+      "sha256": "223b9cf8f140adbdbbe90aa2a7ae9f47f45408d9c104b75124306be741dd025e"
+    }
+  ],
+  "assets": [
+    {
+      "id": "creature-adder",
+      "path": "design/player-book/art/interior/summon-adder.png",
+      "sha256": "b232e35496ee5169277e577bc41f89422be72c3373f3dd3550e5feedba345bc7",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-air-elemental",
+      "path": "design/player-book/art/interior/summon-air-elemental.png",
+      "sha256": "f5b6c68e7c5683ae5844d5fec415ff6a18ac9547f8ef1ce3b6d9afb7a34a2694",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-ancestor-guardian",
+      "path": "design/player-book/art/interior/summon-ancestor-guardian.png",
+      "sha256": "aefb2e5c8636a766c9649a374fdf4cc87baf4447183da0877d9b21effbec7994",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-ancient-mammoth",
+      "path": "design/player-book/art/interior/summon-ancient-mammoth.png",
+      "sha256": "6b4aa3d560fa8d8e35060bc08bec4321c24f2d4aee99b4aadeb579cdc975e9b4",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-animated-armor",
+      "path": "design/player-book/art/interior/summon-animated-armor.png",
+      "sha256": "3bd17234404aa871566cb6bec36791ec99bc0cf90cc6e7ed355e38ced0c5911d",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-animated-statue",
+      "path": "design/player-book/art/interior/summon-animated-statue.png",
+      "sha256": "47235a7a27468885b95fc10b63d94ef3a60a875a354cb2e626c0cc4a3cbc659e",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-ash-demon",
+      "path": "design/bestiary/art/creatures/ash-demon.png",
+      "sha256": "72ebffeb31d0334d430c2d205e7af85f2d8af12ae8fe4c01e728df51097e6077",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-ash-revenant",
+      "path": "design/bestiary/art/creatures/ash-revenant.png",
+      "sha256": "991195627ce641c0a293beee325a1dc6531c6470abe85f4b92adbad008ad1976",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-bandit-bow",
+      "path": "design/bestiary/art/creatures/bandit-bow.png",
+      "sha256": "f2590d8d79cd7958d00bc67986841f5faca954c09221ddddceb7dbe29d29ebed",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-banshee",
+      "path": "design/bestiary/art/creatures/banshee.png",
+      "sha256": "94c63f860f4713941ff94bbbb0a531932d912e845838235a5d03d2005da20a9b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-barrow-guard",
+      "path": "design/player-book/art/interior/summon-barrow-guard.png",
+      "sha256": "e8980afe63e23d4e1a65e54412654234ca5ce14e49bd063e47e79afe8dd30533",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-basilisk",
+      "path": "design/bestiary/art/creatures/basilisk.png",
+      "sha256": "99d918c4d67e87cc55882898997ab677bd37b0f012c9011c1570619748a0bd69",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-battle-chaplain",
+      "path": "design/bestiary/art/creatures/battle-chaplain.png",
+      "sha256": "75f452a65e6d53bba934bde783f70ef2d9b6e555d95506d19553e9c5a42e87f0",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-black-dragon",
+      "path": "design/bestiary/art/creatures/black-dragon.png",
+      "sha256": "f9d773b0ba726bb32a3de58821f4e3c78e6fd55bd4246c22e2cb0176c7cc17dc",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-black-pudding",
+      "path": "design/bestiary/art/creatures/black-pudding.png",
+      "sha256": "45fa942554e9d6543430e620b96f2f6ac160881df1a9b3f4c098666c8e4e8a53",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-blood-bat-swarm",
+      "path": "design/bestiary/art/creatures/blood-bat-swarm.png",
+      "sha256": "447d56df9f23531674ca0c13dfcd5ada266192e8d4127a6fe1fa1bab73a55fb8",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-blood-courtier",
+      "path": "design/bestiary/art/creatures/blood-courtier.png",
+      "sha256": "3937aacf74393578126c437cf882cfe4adafc56633445c634e0108e035af4ea0",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-blue-dragon",
+      "path": "design/bestiary/art/creatures/blue-dragon.png",
+      "sha256": "271d9c66c6d39a3cddd5ac04bacae2e671650117103144ede6d34cbf80568411",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-bone-archer",
+      "path": "design/player-book/art/interior/summon-bone-archer.png",
+      "sha256": "03589b953adf87663f23ebd9be397814d7b75066fa3211df691a39b9f90878fa",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-bone-colossus",
+      "path": "design/player-book/art/interior/summon-bone-colossus.png",
+      "sha256": "4e35042f9556df408a325ad62ba1b7315306b44627901e33b5531110ae4b3ffa",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-bone-sentry",
+      "path": "design/player-book/art/interior/summon-bone-sentry.png",
+      "sha256": "45cf4323933eb577398b95c1adcfcdf96d9ffc6a842a4279f08b738d4c6b695d",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-briar-knight",
+      "path": "design/player-book/art/interior/summon-briar-knight.png",
+      "sha256": "31c7be82591fbf873e1de96a162075d9cfde5ed150811cd96a846d613eb1da58",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-bridge-troll",
+      "path": "design/bestiary/art/creatures/bridge-troll.png",
+      "sha256": "25ebefc770cfb421747236971317913dcc6e9412010310d6ded36ecf6124bfc9",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-bronze-dragon",
+      "path": "design/bestiary/art/creatures/bronze-dragon.png",
+      "sha256": "aa00259075dc9a87a5e75428025665b93079e8d5ac6855cd04cdf295bf25c98b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-brown-bear",
+      "path": "design/player-book/art/interior/summon-brown-bear.png",
+      "sha256": "e965f69da6674a7c6298fd663e373b43fac6d134fce326cf58fe673ac1b04a53",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-bugbear-ambusher",
+      "path": "design/bestiary/art/creatures/bugbear-ambusher.png",
+      "sha256": "d866ab9ca5f6c087982f9f7d2e8d79ddcca05f2a1f027348019711ad852d3af7",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-burrowing-maw",
+      "path": "design/bestiary/art/creatures/burrowing-maw.png",
+      "sha256": "1fc8c755acac0aa4702db9c283c8795897e0d03e2a8593b80feab94793ea84be",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-carrion-rat-swarm",
+      "path": "design/bestiary/art/creatures/carrion-rat-swarm.png",
+      "sha256": "bc079998621b182b69b8120d805df0eb90d669d1cf9c4f77b03c2b934e6c88fd",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-cave-bat",
+      "path": "design/player-book/art/interior/summon-cave-bat.png",
+      "sha256": "161908d012340107dcd59943625c7106ccbd4211e801ecb94edd7b2f5700e086",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-cavern-lurker",
+      "path": "design/bestiary/art/creatures/cavern-lurker.png",
+      "sha256": "d534b9bf0fa7ff80596643874e838fd9cadd4e3de3368293be955e641ee3e155",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-centaur-scout",
+      "path": "design/bestiary/art/creatures/centaur-scout.png",
+      "sha256": "656300d3e73e566da07ad2e947c171ed96b6ea62188da433bb470da3f199efb3",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-chain-jailer",
+      "path": "design/bestiary/art/creatures/chain-jailer.png",
+      "sha256": "14f545e0c4982f8fde6bc41975b00b44a124546962af75ad6fc4bb65224965b5",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-chimera",
+      "path": "design/bestiary/art/creatures/chimera.png",
+      "sha256": "175e8445f46d8dd767b7f735001bfd10f390396bc8e62cc9de6d932e32614de9",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-chorus-maw",
+      "path": "design/bestiary/art/creatures/chorus-maw.png",
+      "sha256": "437ab051220212b406f94b51748b7a896981716183f3c9cb5b780a336c3c05eb",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-cinder-imp",
+      "path": "design/bestiary/art/creatures/cinder-imp.png",
+      "sha256": "889a59124f681bec257d27b5173e872dbfae07129245fdc95f250b526853e3b3",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-cinder-strider",
+      "path": "design/player-book/art/interior/summon-cinder-strider.png",
+      "sha256": "b08d5790a77161b8a69cfbd35f50f7a2f303914d68c8c2f4fe2c2e9d0d0fba2c",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-clay-golem",
+      "path": "design/player-book/art/interior/summon-clay-golem.png",
+      "sha256": "7da763fdeeafbaac3e6ecb862d1071c3b0fbd5ab6637c2961744ff9e0c2b043d",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-clay-helper",
+      "path": "design/player-book/art/interior/summon-clay-helper.png",
+      "sha256": "554ab23299f22d8d9560cee3fc9a508bf5a1f0fc89f602fcfee324ec48b3c51c",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-clockwork-scout",
+      "path": "design/player-book/art/interior/summon-clockwork-scout.png",
+      "sha256": "a41d63d045d85d13eb44dc00f1acfcb895f62e8942a7385dbe2db240a6846237",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-cloud-giant",
+      "path": "design/bestiary/art/creatures/cloud-giant.png",
+      "sha256": "37a59e13a5424eb91fb899277325f8895a59604c29b9a4e4fd43d921c1a4f81f",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-cockatrice",
+      "path": "design/bestiary/art/creatures/cockatrice.png",
+      "sha256": "f41149a42b53a48c8f7d7b6f2ed13c6f94f203846198f2b93049f18adb7b5f2e",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-crypt-ghoul",
+      "path": "design/player-book/art/interior/summon-crypt-ghoul.png",
+      "sha256": "6b3a9a59ba40274638c22babc2c01d1c25127f4f530a07e28196ef0f263cc1bb",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-crystal-ooze",
+      "path": "design/bestiary/art/creatures/crystal-ooze.png",
+      "sha256": "ede1dd70d1bf0eb6f4841252287c83c759233e302d0c25aa3856d59fd67f6e7e",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-cyclops",
+      "path": "design/bestiary/art/creatures/cyclops.png",
+      "sha256": "1278229fbdd753ebf26129d5c4733201274cbec36b31afc60561455362896290",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-dawn-emissary",
+      "path": "design/bestiary/art/creatures/dawn-emissary.png",
+      "sha256": "1f299b8114e834c4c3f4bd7879c6480a638da06f2fd66c072a4b50a22b00d9fe",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-death-knight",
+      "path": "design/bestiary/art/creatures/death-knight.png",
+      "sha256": "aaafd85d8ad750f0c0f9c9bc9d3df6a7683b4e9a6b2b2a75bdc89dbda3871201",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-deep-elf-webweaver",
+      "path": "design/bestiary/art/creatures/deep-elf-webweaver.png",
+      "sha256": "8199e291b8e362fa953c5614a3f8cfa969d2bea423967f05a404fdd7ae53f028",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-dire-wolf",
+      "path": "design/player-book/art/interior/summon-dire-wolf.png",
+      "sha256": "caec96cfddc79d3a8cbc7af4e8b4701d60f307c724c45ad9f59759ae712da7ec",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-dryad",
+      "path": "design/player-book/art/interior/summon-dryad.png",
+      "sha256": "ea3b3b69e1deaa98f22187652af73619d4b586ebcf67e4ee983194b25a62b7cd",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-earth-elemental",
+      "path": "design/player-book/art/interior/summon-earth-elemental.png",
+      "sha256": "b3fb01f0cf8129e8efe06c6f32317de8c19ba6ea84a7e6fcdf70df83e6fcc68b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-emberling",
+      "path": "design/player-book/art/interior/summon-emberling.png",
+      "sha256": "f321164fa89396da97b48f9722ae8e39682d6de3bd42ae385210814524d26b4c",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-ettin",
+      "path": "design/bestiary/art/creatures/ettin-v2.png",
+      "sha256": "9ccd819e9a3ebd0190b901283bc3ea4839dd8d1797032ddb0d89ef0130cb3823",
+      "width": 1145,
+      "height": 1374,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-faceless-envoy",
+      "path": "design/bestiary/art/creatures/faceless-envoy.png",
+      "sha256": "8f6bbb98290b189c0de80cac5719a0944d9f1d04360adba27e2a222c82649423",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-fire-giant",
+      "path": "design/bestiary/art/creatures/fire-giant.png",
+      "sha256": "e5f4e9e2b6812fc0cbe24785369d237920688b9ebe0a4310be3ec5b2a7905c3a",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-flesh-golem",
+      "path": "design/player-book/art/interior/summon-flesh-golem.png",
+      "sha256": "85423a395845c6b9554e9d81dedcd7fb555cf8d913352c249560ffeb3e21b3ee",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-frost-giant",
+      "path": "design/bestiary/art/creatures/frost-giant.png",
+      "sha256": "19de84db73dfead1c158ecb52d72929fd24977f8791a20f7009d65bf9d186d29",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-gargoyle",
+      "path": "design/bestiary/art/creatures/gargoyle.png",
+      "sha256": "3156b5624d0c91c5c4c17e6523a0ca7d64242febe23f7fca0623bdfe5eaca9e9",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-gate-archon",
+      "path": "design/bestiary/art/creatures/gate-archon.png",
+      "sha256": "e311b8f2d2cfa4eaa994d340797a32f495f9d1e8b5ea4f9c0df19675eb7e933a",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-gelatinous-cube",
+      "path": "design/bestiary/art/creatures/gelatinous-cube.png",
+      "sha256": "7408fa9a7ba9ac125aec1e9c750d78b870203b803bbd3ad429c19007983d8bfa",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-ghast",
+      "path": "design/player-book/art/interior/summon-ghast.png",
+      "sha256": "6dd94d5650819088efd4d7e99eade30274c055a26637e1e416de782580c7c843",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-giant-boar",
+      "path": "design/player-book/art/interior/summon-giant-boar.png",
+      "sha256": "32dac82ef4076d8e0863cac2ab05845e97c9bfbf37011e2a8d34768ab3e6a196",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-giant-constrictor",
+      "path": "design/player-book/art/interior/summon-giant-constrictor.png",
+      "sha256": "f266ae6fb9dc1a78cbe9dfb9103915d4eb4e8a0df5915bc552c3fef08c0aad80",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-giant-eagle",
+      "path": "design/player-book/art/interior/summon-giant-eagle.png",
+      "sha256": "9896ade7804145f875389753f8afcf883b3c129c9eddbe98ee576f36379c3f40",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-giant-flytrap",
+      "path": "design/bestiary/art/creatures/giant-flytrap.png",
+      "sha256": "d20e24cea3341fa7402eebf80d67baf2c0b9155cca4554a6bf4fe42a842d6be2",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-giant-octopus",
+      "path": "design/player-book/art/interior/summon-giant-octopus.png",
+      "sha256": "5b0d8572dee71f65a6f7e38c0293238d048419fac84760a684d9771564545d65",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-giant-rat",
+      "path": "design/player-book/art/interior/summon-giant-rat.png",
+      "sha256": "e1d3fa6cde0dea5757f5349e90b95ddc9f1d9707aaa5548c2e5c4ed6fa801158",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-giant-scorpion",
+      "path": "design/player-book/art/interior/summon-giant-scorpion.png",
+      "sha256": "901e91f6037b07dd9d8a11822d6a70b82840e7829a4384b33f7f4ad108c75c2e",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-giant-spider",
+      "path": "design/player-book/art/interior/summon-giant-spider.png",
+      "sha256": "d14f3ee17369cbb845952358e269117295cf168d78e921cd33580cde4d22cc5c",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-glass-sentinel",
+      "path": "design/player-book/art/interior/summon-glass-sentinel.png",
+      "sha256": "283a69f30e2789d77837592c8194ef482f2aa51757ae3f7f8fe8c570735fd0a6",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-gnoll-bonecaller",
+      "path": "design/bestiary/art/creatures/gnoll-bonecaller.png",
+      "sha256": "3ee7aab66279e2ae832512d5059fe44c179127eda287a7bf9c2db3a8edcd9786",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-gnoll-tracker",
+      "path": "design/bestiary/art/creatures/gnoll-tracker.png",
+      "sha256": "52e437d913ac182d9d4b3e9e6f6a6214a7ecf7ddde2f4b1b4d4484db01d16cbe",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-goblin-boss",
+      "path": "design/bestiary/art/creatures/goblin-boss.png",
+      "sha256": "3497671b1a5eaac88f7542a9b49d7d7a866c441a6a49d658f56e006ce0c0b8be",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-goblin-firestarter",
+      "path": "design/bestiary/art/creatures/goblin-firestarter.png",
+      "sha256": "a14c8100421a4c27169f94c736da8c417c6432c12e3f248e49cc3a4ff953a1d3",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-goblin-rattlechanter",
+      "path": "design/bestiary/art/creatures/goblin-rattlechanter.png",
+      "sha256": "7d68d441284417e700b72808b823568463e1ceaf8a45665e50309a48e01295c0",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-goblin-scrapper",
+      "path": "design/bestiary/art/creatures/goblin-scrapper.png",
+      "sha256": "3f4fe745b94e9c46f405f87c2ab6c9949cfe5227701f2a596897dd7b03bb1dc4",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-goblin-smoke-slinger",
+      "path": "design/bestiary/art/creatures/goblin-smoke-slinger.png",
+      "sha256": "1cfee132d00a29e6b4a8e310e9729a8f738a3d58a47b737a17baa0b69eb47e3d",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-goblin-spearhand",
+      "path": "design/bestiary/art/creatures/goblin-spearhand.png",
+      "sha256": "9bbd23f53fa3a44feae6fcebd8eb0bcac03c61e62bb7ffc1730bef67f3ef7248",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-gold-dragon",
+      "path": "design/bestiary/art/creatures/gold-dragon.png",
+      "sha256": "7322c023ded24d6fa1a7af3e574e43cb21a4235a03f3bed35fd1c18bdb995bf6",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-grave-cultist",
+      "path": "design/bestiary/art/creatures/grave-cultist.png",
+      "sha256": "0c8937fcdfe9bfd784151d2531ea1cf9b02715fc60e74d4f9ad63548d03fd395",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-grave-wisp",
+      "path": "design/player-book/art/interior/summon-grave-wisp.png",
+      "sha256": "88baa473cee3375b2367803a1493c814f19a8d4e6851694d66ce3bbbac102aae",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-great-cat",
+      "path": "design/player-book/art/interior/summon-great-cat.png",
+      "sha256": "a74271222f0172880f523e2d542bb09426c178d551343be8493cde58834db3aa",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-great-stag",
+      "path": "design/player-book/art/interior/summon-great-stag.png",
+      "sha256": "736a58085e838b140638ef5b352430ab185d42c1275650450f9d6cb71173809c",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-green-dragon",
+      "path": "design/bestiary/art/creatures/green-dragon.png",
+      "sha256": "b913b4aaedfdc76837766d06ba1f84c704fe7d488187fcac53f036e375bb50ac",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-green-hag",
+      "path": "design/bestiary/art/creatures/green-hag.png",
+      "sha256": "74b708323b06d94f25e362846fd4c9d81a68f2c648369cac04a40d104b501450",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-griffin",
+      "path": "design/bestiary/art/creatures/griffin.png",
+      "sha256": "a6c6c35329c4efbedd511ac008cf4c8502a84862757fe08ea3702f368ccb4976",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-harbor-siren",
+      "path": "design/player-book/art/interior/summon-harbor-siren.png",
+      "sha256": "823b8dbc1334c3d867b41ce06c7a200c02d7558c85e62f920fda0f576f0a8a9c",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-harpy",
+      "path": "design/bestiary/art/creatures/harpy.png",
+      "sha256": "72599f0263d9f2741be629e2ff40580c150cc11322dc1924215c4def0c960dea",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-hearth-brownie",
+      "path": "design/player-book/art/interior/summon-hearth-brownie.png",
+      "sha256": "5fe8e261fecac9d2fa9d2d0313ca866c0e7c43db27b8f55649d0ade460652627",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-hedge-sorcerer",
+      "path": "design/bestiary/art/creatures/hedge-sorcerer-v2.png",
+      "sha256": "59806801acd55420239d34893f3d4d07b68faebee9799c0936cda9f064e5c007",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-hedge-sprite",
+      "path": "design/player-book/art/interior/summon-hedge-sprite.png",
+      "sha256": "4a69d2737d3f386b274af9cdab19a934df7629c6a5e9fac96b533d60ea3ec434",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-hell-hound",
+      "path": "design/bestiary/art/creatures/hell-hound.png",
+      "sha256": "5030db0ed09e13254295e9e0e96938382f72deef54219512ea465246a30219a2",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-hill-giant",
+      "path": "design/bestiary/art/creatures/hill-giant.png",
+      "sha256": "c95764cdd1ab4866f0b1ed001d50c80cc0c46575dfafbc24b479c556a43d5cee",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-hill-ogre",
+      "path": "design/bestiary/art/creatures/hill-ogre.png",
+      "sha256": "0890183aa65768cca22994df4b987df1a914d837c1d7ec61c76ff27eb6c8a982",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-hobgoblin-longbow",
+      "path": "design/bestiary/art/creatures/hobgoblin-longbow.png",
+      "sha256": "ebf17880bdf7c0a5783f7f81e2810d70acad269d6ef2f628af896e7e8737bcb3",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-hobgoblin-marshal",
+      "path": "design/bestiary/art/creatures/hobgoblin-marshal.png",
+      "sha256": "69e0e26322fb5945a24cd92d314aefb3d5e660ef83ec97350d84177f4884dd6a",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-hobgoblin-shieldguard",
+      "path": "design/bestiary/art/creatures/hobgoblin-shieldguard.png",
+      "sha256": "8f2c2d2f60e9d6a78fa424126ad8f2c64392756912a143bc2c349425594392d7",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-hook-beak",
+      "path": "design/bestiary/art/creatures/hook-beak.png",
+      "sha256": "740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-horned-devil",
+      "path": "design/bestiary/art/creatures/horned-devil.png",
+      "sha256": "8e490da7e5c5faff1905e7d5f30df8e9dc1fdcd5585f79a362b9a13bf48e5ab7",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-hydra",
+      "path": "design/bestiary/art/creatures/hydra.png",
+      "sha256": "401810a8ade519588ec51a382288e7320a07fd20bd1ccc0d74168a7deea6ec82",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-icebound-warden",
+      "path": "design/player-book/art/interior/summon-icebound-warden.png",
+      "sha256": "b3076603d247550dc1e9b551bda1ffe7d6ffb5c4fa608d97f01a6e3ff70dade5",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-iron-gatekeeper",
+      "path": "design/player-book/art/interior/summon-iron-gatekeeper.png",
+      "sha256": "91c830289b636a4a682cdf84da986778e0d217b8f48a44211c1f9dfdba314fe5",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-kobold-emberkeeper",
+      "path": "design/bestiary/art/creatures/kobold-emberkeeper.png",
+      "sha256": "a16b1d79ca3050249acbde961f48f9ef8130280440065d2719ca58706554460a",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-kobold-trapkeeper",
+      "path": "design/bestiary/art/creatures/kobold-trapkeeper.png",
+      "sha256": "24105645bafd0a7624b9145cc35baea8f7754e1956300a9e279b2da48a6594d4",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-kobold-tunnel-scout",
+      "path": "design/bestiary/art/creatures/kobold-tunnel-scout.png",
+      "sha256": "d07f2bb3c790ab3cbd4ddc063d7c6ac0c7d43c0468f548fc84cee414b6f6fc86",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-lantern-angel",
+      "path": "design/bestiary/art/creatures/lantern-angel.png",
+      "sha256": "538633c813c53a0ea87769db4314f77c8f39169f128567226cf21d540b7e510f",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-lantern-spirit",
+      "path": "design/player-book/art/interior/summon-lantern-spirit.png",
+      "sha256": "a37171714198a20340890ff6f8c74bb8e5ade2dbd9b384ff00fa5aff3fe81a0b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-lizardfolk-reedguard",
+      "path": "design/bestiary/art/creatures/lizardfolk-reedguard.png",
+      "sha256": "3b108c8fa3cfcd95c34ddfdb30689b7526919d6770b279c5917ac7b772db2bf4",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-lizardfolk-starspeaker",
+      "path": "design/bestiary/art/creatures/lizardfolk-starspeaker.png",
+      "sha256": "33a88cdb6b901b3d1fc4218a42cdad55b775a70785d5f86d460cce4365b5438b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-manticore",
+      "path": "design/bestiary/art/creatures/manticore.png",
+      "sha256": "7fedba7ed64fbd6251d730ebc67dabcb2be78e87bb1fb63266e8df848964f56f",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-many-headed-marsh-wyrm",
+      "path": "design/bestiary/art/creatures/many-headed-marsh-wyrm.png",
+      "sha256": "05ff0674cd063e36647f8b8ff2a48aeef140c83212285e812c18064e31a9f029",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-marsh-crocodile",
+      "path": "design/player-book/art/interior/summon-marsh-crocodile.png",
+      "sha256": "0d26c658c862b53aa058ccbde1f1913175d59177f78701ab4c71d9288cb416c9",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-masked-duelist",
+      "path": "design/bestiary/art/creatures/masked-duelist.png",
+      "sha256": "db8b1ac1f8c05e402a5a420f23d5f35316514a2c013965861e56482b760753c1",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-medusa",
+      "path": "design/bestiary/art/creatures/medusa.png",
+      "sha256": "354252cd34ec63b56ab4195cda5b0829571a1e2cbb93ad70b4ffa6bfac0a9388",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-merfolk-tideguard",
+      "path": "design/bestiary/art/creatures/merfolk-tideguard.png",
+      "sha256": "0f0edf229c204a91fa5b4c7569458615c1d2f05a28fa9555abde2206b4b74ac8",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-mimic-chest",
+      "path": "design/bestiary/art/creatures/mimic-chest.png",
+      "sha256": "977811993f3c641c3263bf36b214e9f3c449b485c9929c7afdaad40343b505bf",
+      "width": 1283,
+      "height": 1226,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-minotaur",
+      "path": "design/bestiary/art/creatures/minotaur.png",
+      "sha256": "228cdde5c2b18b7e443f1722755acd0702d78f1d3a169f0446332088ec5de572",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-mire-ooze",
+      "path": "design/bestiary/art/creatures/mire-ooze.png",
+      "sha256": "3bc8611591becef0cbd751c48c4282dc1a158e3c02c79cb1d56207c13c57f3a9",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-moon-hart",
+      "path": "design/player-book/art/interior/summon-moon-hart.png",
+      "sha256": "a7d67b275f996a189bef898878b619ea68f1c91f142c60966d2ba69ed588c301",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-mourning-bell",
+      "path": "design/player-book/art/interior/summon-mourning-bell.png",
+      "sha256": "80d2b151837fccc233f1c56efe3120d369716549774caad039c9130c0365be66",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-mummy",
+      "path": "design/player-book/art/interior/summon-mummy.png",
+      "sha256": "ad43dc9e5fa11c60cac7685444cca33376648773c65564547096df57b2568481",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-mummy-king",
+      "path": "design/bestiary/art/creatures/mummy-king.png",
+      "sha256": "926a02d833c629ab7e0afae18ea53c841daf82c67439448daf2df8bac14d6787",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-night-hag",
+      "path": "design/bestiary/art/creatures/night-hag.png",
+      "sha256": "7847141c377b0136c2794a0a37b54f65b5aba2b364b40edfb700af31ea2547bb",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-nightmare",
+      "path": "design/bestiary/art/creatures/nightmare.png",
+      "sha256": "68fad3aa791217f026dacd8327d5c71cd1e759c365447148642670ad5e1ac3a0",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-oath-devourer",
+      "path": "design/bestiary/art/creatures/oath-devourer.png",
+      "sha256": "44bdcbcc721ee52ad14c95b68762f6c4533049700bd6b28bf0baa331813178db",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-oath-flame",
+      "path": "design/player-book/art/interior/summon-oath-flame.png",
+      "sha256": "597c02e305cbd6f58e1c8c8c78eeff31b2c058cc0783f74ec0e2caf0f26cc351",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-ochre-jelly",
+      "path": "design/bestiary/art/creatures/ochre-jelly.png",
+      "sha256": "936ae66c8dbe158576a0e7175ef535e817e87a3f53423d3e8b7abd656e44374b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-ogre-glutton",
+      "path": "design/bestiary/art/creatures/ogre-glutton.png",
+      "sha256": "7fc2e4353931bd9fbb24abe0d3752ad89d534790fde1ca3a63c82536f63431e6",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-ogre-hookhand",
+      "path": "design/bestiary/art/creatures/ogre-hookhand.png",
+      "sha256": "db7a92bafa3d1f21545947b6ef6227f642dddb9891d808211637701f5220f5a9",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-ogre-taskmaster",
+      "path": "design/bestiary/art/creatures/ogre-taskmaster.png",
+      "sha256": "244d74f5996f7a1f86ca5e1c4089990355230a1bb6686747390312eee5b4d026",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-old-root-guardian",
+      "path": "design/bestiary/art/creatures/old-root-guardian.png",
+      "sha256": "357ece2d1ad107d643e72b63b5734d4576a7b3bce86ce966e216369af6e737a7",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-orc-outrider",
+      "path": "design/bestiary/art/creatures/orc-outrider.png",
+      "sha256": "6ad8a9fd2ebb0a1b55d735ef5d5d2a996c1cfddff7e2eb5de870867c0e8fdbc5",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-orc-shieldbreaker",
+      "path": "design/bestiary/art/creatures/orc-shieldbreaker.png",
+      "sha256": "9fcc64569c657a11316aea52616fad217a7c44e7b21cc70a10cc7001027c3dfe",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-orc-warcaller",
+      "path": "design/bestiary/art/creatures/orc-warcaller.png",
+      "sha256": "b9f5b3f8b8d0334c0cd870850d29ee8d4a3454535f0d700d01630d84899e432b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-owlbear",
+      "path": "design/bestiary/art/creatures/owlbear.png",
+      "sha256": "1f44ec2eb77a92f6c0e179387be68a6a952e985d79f91dec6de0eca1d7703e51",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-pact-broker",
+      "path": "design/bestiary/art/creatures/pact-broker.png",
+      "sha256": "17507fc17113fef437381e960a714cc070fd65db145b8467f63dbd6c9a859611",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-pegasus",
+      "path": "design/bestiary/art/creatures/pegasus.png",
+      "sha256": "fa23d6a65845b7c96c7c2bcd894b5d7cc7215f77714c6f1faf9a64d08d8eb9c1",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-plague-zombie",
+      "path": "design/player-book/art/interior/summon-plague-zombie.png",
+      "sha256": "2ab5effb71b32ddfc29b9552defbe089aacd6cabd9e062d32f36d3fdc038a8c8",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-poltergeist",
+      "path": "design/player-book/art/interior/summon-poltergeist.png",
+      "sha256": "d498ae2269105e69504e60aae30b33fda366916ce652438cfbfc532730699c8a",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-raven",
+      "path": "design/player-book/art/interior/summon-raven.png",
+      "sha256": "64863f8b7dee08fca027f5a4672d9a13f27d21422fbc2c85fbba8d24ab4bead1",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-red-dragon",
+      "path": "design/bestiary/art/creatures/red-dragon.png",
+      "sha256": "916ba7ba46f0e18f607f253d5256b9d6ff1d3630f3910148f9ff884334cb92b3",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-redcap",
+      "path": "design/player-book/art/interior/summon-redcap.png",
+      "sha256": "acbbd6b3dbcd8b76d6f16b6e6c72a8de49a3aebb72a236ee7cf0e4f5368935d9",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-reed-piper",
+      "path": "design/player-book/art/interior/summon-reed-piper.png",
+      "sha256": "0b69bd79810eee7d8f8b5b15486e2f601e1edcd5aa80a089593a192b0d4c9b98",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-reef-hunter",
+      "path": "design/player-book/art/interior/summon-reef-hunter.png",
+      "sha256": "dd9b873dd55f1d6b6605a7710537330ee79aacae875c3abe3406b673ca01e084",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-restless-corpse",
+      "path": "design/player-book/art/interior/summon-restless-corpse.png",
+      "sha256": "36c1b7f992ed82d01bdc0471880619c7f4a3ae3632271cde0993c59539063665",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-rill-sprite",
+      "path": "design/player-book/art/interior/summon-rill-sprite.png",
+      "sha256": "ab4d008d2d538719061b8c58b6b502a6cc736cd427bee3dcb7499b7a88271ca4",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-rime-dragon",
+      "path": "design/bestiary/art/creatures/rime-dragon.png",
+      "sha256": "91ea293f8836965248fd97e629dad2ae3f71b0473c8c14ab2b7527b86279761d",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-river-serpent",
+      "path": "design/bestiary/art/creatures/river-serpent.png",
+      "sha256": "d48515bc45bd515b8775f6417bcc6637e274e19c10f0f8cf2224741052918507",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-road-bandit",
+      "path": "design/bestiary/art/creatures/road-bandit.png",
+      "sha256": "ccb92d3dea6926fa1e37a2f2df88e1923db8e3400d09f448bded0e4991312db8",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-roc",
+      "path": "design/bestiary/art/creatures/roc.png",
+      "sha256": "9a13c7312faba2f021b99b965060cbdaee2563fb9fd3c5917e95d328bf5cc643",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-rust-eater",
+      "path": "design/bestiary/art/creatures/rust-eater.png",
+      "sha256": "fc5914857bffe29307ed01a66f3c0c43006dd3d9bf32703a6a0620267c560d83",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-satyr",
+      "path": "design/player-book/art/interior/summon-satyr.png",
+      "sha256": "dcc3dfdd49a2425cf354d9cd7630f1836e8987d46d6f91f396b2423ac2de720e",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-sea-hag",
+      "path": "design/bestiary/art/creatures/sea-hag.png",
+      "sha256": "46231c69abc8e5cbfb5a2ad3216f5c95f8e9d7753abffafa26c91518241d7d13",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-shadow",
+      "path": "design/player-book/art/interior/summon-shadow.png",
+      "sha256": "4d36a43a5d58573f96d7411b305058723b02b96d1635b74a5eaa85786d703c23",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-shambling-mound",
+      "path": "design/bestiary/art/creatures/shambling-mound.png",
+      "sha256": "a3520212752d216f03148688630123807466af1a72badd772cc3a31bbdb9efd8",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-shield-soldier",
+      "path": "design/bestiary/art/creatures/shield-soldier.png",
+      "sha256": "be1d28456964a10913abb186bf693f3796ad8f58e524af40b63e91c1e5a738e7",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-skeleton-champion",
+      "path": "design/player-book/art/interior/summon-skeleton-champion.png",
+      "sha256": "876555ebd20b36624ea6bc0dd508c38639efede758a97a5211863f1ab490d8bd",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-skeleton-giant",
+      "path": "design/player-book/art/interior/summon-skeleton-giant.png",
+      "sha256": "ee090c68f467e861b35f0b43e4f9bc19b642507a3fb854bfa97a9abf0352fc84",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-skeleton-horse",
+      "path": "design/player-book/art/interior/summon-skeleton-horse.png",
+      "sha256": "e0c9593509bf3d4d2b184b2639840456b282c30d3e6e994865dd75a722d9f28e",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-sorrow-ghost",
+      "path": "design/player-book/art/interior/summon-sorrow-ghost.png",
+      "sha256": "b95c7765659ebb33149989be8125b78102b0a6a3db00ca7941c69f7a7ef5ace9",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-sphinx",
+      "path": "design/bestiary/art/creatures/sphinx.png",
+      "sha256": "da330221c5046cd40c929399641ae1d0307eb473e54daec0ec5954f543ae4ef5",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-spore-shepherd",
+      "path": "design/bestiary/art/creatures/spore-shepherd.png",
+      "sha256": "0c77f6b89dafac5f824c2e976bb2944d8f0173952b98d9fc929b4cd5646b2023",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-starless-oracle",
+      "path": "design/bestiary/art/creatures/starless-oracle.png",
+      "sha256": "83a5240ebfba1e94b26cf311ab731e5ff9731ea040f45243edec3e5435b5320f",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-stone-giant",
+      "path": "design/bestiary/art/creatures/stone-giant.png",
+      "sha256": "c4d693200024d5a6fcff62b8fb79829ffcd7a2c6796c981e9d293a33bc7c220f",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-stone-golem",
+      "path": "design/player-book/art/interior/summon-stone-golem.png",
+      "sha256": "badf2d35b7e6d402365337049ac37b16ec3137113867a0db7a91b4df919afd2c",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-stone-knuckle",
+      "path": "design/player-book/art/interior/summon-stone-knuckle.png",
+      "sha256": "b4a3841a3827eb44b4256baaa5b5608f2ef198917ee36f92a24f44d62f5de099",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-storm-column",
+      "path": "design/player-book/art/interior/summon-storm-column.png",
+      "sha256": "4f75e5dc16c930e2ce95e6dafa8e6ca357d40c7d31a24c871bbc2fb9486ded00",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-storm-giant",
+      "path": "design/bestiary/art/creatures/storm-giant.png",
+      "sha256": "7d91330fcea9d7dffc3ff61c8f8708b0ea788c280e0c004a05e415e5fa25a0dc",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-succubus",
+      "path": "design/bestiary/art/creatures/succubus.png",
+      "sha256": "163b729922fcefda3b2b1a6b53572fb6ea607080ea0b91117f6cfec4b63794f2",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-sword-angel",
+      "path": "design/bestiary/art/creatures/sword-angel.png",
+      "sha256": "f6fde6ebe1f60daabb1ab9bf7e543da7682e82e061cd75f0ed100709fd8f73d4",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-thorn-lurker",
+      "path": "design/bestiary/art/creatures/thorn-lurker.png",
+      "sha256": "8064bbaaac80aaa3fa3621772624fa78edf0d45524b021ae4262217ab20ad898",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-thorn-queen",
+      "path": "design/bestiary/art/creatures/thorn-queen.png",
+      "sha256": "11a33554225719aaacbcc757f25ada927bc8e494aa5125eaaeeafe5da585c9b1",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-thought-leech",
+      "path": "design/bestiary/art/creatures/thought-leech.png",
+      "sha256": "53cea73d41bf17eee1ca07bcb6e612310fe538cecb81a729a27ce2c6687f516b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-tomb-sage",
+      "path": "design/bestiary/art/creatures/tomb-sage.png",
+      "sha256": "cbf1f5ecf6a2c6b728d2c2394808675978e4cd242469879b144506f4a9c0bd56",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-trail-hound",
+      "path": "design/player-book/art/interior/summon-trail-hound.png",
+      "sha256": "8fb4c13f3446cf774cba5d9b012ccf8207e76183f3817d8b8058969a292bc686",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-unicorn",
+      "path": "design/player-book/art/interior/summon-unicorn.png",
+      "sha256": "c1e5b3a08b841444cb467e827e9332abbdce88b418e3d620d3990123d4caea96",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-vampire-spawn",
+      "path": "design/bestiary/art/creatures/vampire-spawn.png",
+      "sha256": "f277b7e9f8ef30816039eaf4cb8e751a684a42cdff199ace21a464da8dfb05dd",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-veteran-captain",
+      "path": "design/bestiary/art/creatures/veteran-captain.png",
+      "sha256": "e989d385c3dab43e5480ae7a75fea5515e94d7c86a44d19b8ca3e1b8006b4867",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-walking-furnace",
+      "path": "design/player-book/art/interior/summon-walking-furnace.png",
+      "sha256": "fc08a5c0127fdfec1ad890336394c772ea6f499868d8adbbeb9ad0671481a9cd",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-walking-thorn",
+      "path": "design/bestiary/art/creatures/walking-thorn.png",
+      "sha256": "cd178dd4b63a3007dfc3b2490c7f25e2b737a32828e6503d8329dd4964c04bd3",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-warhorse",
+      "path": "design/player-book/art/interior/summon-warhorse.png",
+      "sha256": "cd6b7b21e595699bcdbc66ccf860aa758397efe8d956f69f6e306fac7c72d459",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-water-elemental",
+      "path": "design/player-book/art/interior/summon-water-elemental.png",
+      "sha256": "832b745b76e7fc8af4d153bf26a4d542465507ee4290edfb096a4dc18147d78e",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-werebear",
+      "path": "design/bestiary/art/creatures/werebear.png",
+      "sha256": "848730fbf6d4c8f7c0d1e1aff96b12fca9698e22927dd6516ed5419decf2772f",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-wererat",
+      "path": "design/bestiary/art/creatures/wererat.png",
+      "sha256": "c4e354696e5460b0717d5012783e174c21eceb7d1486846553cb00285960a4c4",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-werewolf",
+      "path": "design/bestiary/art/creatures/werewolf.png",
+      "sha256": "18cca5bfc73db1c504680c80e2e3828104c77c1faef72850eb2a0add13cd7e3a",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-wight",
+      "path": "design/player-book/art/interior/summon-wight.png",
+      "sha256": "f59326b199c898666fd41881bc7f23e20b43a92fe66f7b21db260a6a1d06bd7b",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-wild-boar",
+      "path": "design/player-book/art/interior/summon-wild-boar.png",
+      "sha256": "04b2274aa51ecb4ad28ef1165f25a4221106622453847e6323c1e174a6a4d8c3",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-winter-wolf",
+      "path": "design/bestiary/art/creatures/winter-wolf.png",
+      "sha256": "d5e0c847649a15d0b712b52b2a76411dbe35fd5d85b07d6d1108b386ba480d89",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-wolf",
+      "path": "design/player-book/art/interior/summon-wolf.png",
+      "sha256": "77b60dac60e0257284185a65d04737877a03a13f0ffc08189b32a85b7cbec44f",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-wraith",
+      "path": "design/player-book/art/interior/summon-wraith.png",
+      "sha256": "fe0286dbb160cef1312c09dbfb317ba285a60a644eb2a0ebf6231d8e09da5615",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    },
+    {
+      "id": "creature-wyvern",
+      "path": "design/bestiary/art/creatures/wyvern.png",
+      "sha256": "54e6e212ce89be6318714745410a46a41bfd81f2e0e4478f5d8b08bd90932c6f",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-young-ember-drake",
+      "path": "design/bestiary/art/creatures/young-ember-drake.png",
+      "sha256": "0804b648298ee229565f752955e32751e2561e03808d42f6b0195f475aff8f74",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "built-in image_gen"
+    },
+    {
+      "id": "creature-zombie-brute",
+      "path": "design/player-book/art/interior/summon-zombie-brute.png",
+      "sha256": "f57d228a0557b51168ee4d7ef830c48f1786f4e1d5ff948d0f32446cee5611ff",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true,
+      "provenance": "approved Player Book creature illustration"
+    }
+  ]
+}

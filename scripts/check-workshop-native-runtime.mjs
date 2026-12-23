@@ -207,7 +207,7 @@ try{
  await app.getByRole('button',{name:'Save development',exact:true}).click();
  await app.getByRole('heading',{name:'Runtime Workshop Wizard',exact:true}).waitFor();checks.push('Development opens full learning surface, atlas renders and zooms, explicit Save development returns native sheet.');
  await app.getByRole('tab',{name:'Main',exact:true}).click();
- const cast=app.getByRole('button',{name:'Cast Mage Hand',exact:true});
+ const cast=app.getByRole('button',{name:'Cast Threads of Force',exact:true});
  if(await cast.count()) {
    const before=await page.evaluate(id=>{const sheet=game.actors.get(id).sheet,original=sheet.host.onChange;globalThis.__castSaves=[];sheet.host.onChange=async(saved,basis)=>{const trace={candidate:saved.character.draft.play.sp,base:basis.basePlay.sp,nativeBefore:sheet.actor.system.sp.value};__castSaves.push(trace);const result=await original(saved,basis);trace.nativeAfter=sheet.actor.system.sp.value;trace.saved=result.character.draft.play.sp;return result;};return game.actors.get(id).system.sp.value;},id);
    await cast.click();
@@ -216,7 +216,7 @@ try{
    await page.evaluate(async id=>{await game.actors.get(id).sheet.controller.settle();},id);
    const after=await page.evaluate(id=>game.actors.get(id).system.sp.value,id);
    console.info('CASTDIAG',await page.evaluate(id=>{const actor=game.actors.get(id),sheet=actor.sheet;return {traces:__castSaves,sourceSP:actor._source.system.sp.value,storedSP:actor.getFlag('heroes-of-legend','nativeWorkshop').portable.draft.play.sp,nativeSP:actor.system.sp.value,playSP:sheet.controller.getState().character.draft.play.sp,notice:sheet.controller.root.querySelector('#notice').textContent,pending:actor.getFlag('heroes-of-legend','nativeWorkshopPendingRoll'),prepared:sheet.preparedRollId,revision:sheet.revision,backend:actor.getFlag('heroes-of-legend','nativeWorkshop').revision};},id));
-   assert(after<before);checks.push(`Actual automatic Mage Hand cast saves native SP ${before}→${after} without an unnecessary roll.`);
+   assert(after<before);checks.push(`Actual automatic Threads of Force cast saves native SP ${before}→${after} without an unnecessary roll.`);
    await captureNative('native-casting.png',true);if(await app.locator('#reference').evaluate(dialog=>dialog.open))await page.keyboard.press('Escape');
  }
  await page.evaluate(async id=>{const actor=game.actors.get(id);await actor.update({'system.health.value':0,'flags.heroes-of-legend.forgeVitals':{...actor.getFlag('heroes-of-legend','forgeVitals'),dying:true,failedDeathRolls:0,successfulDeathRolls:0,immediateDeathRolls:['runtime-hit-one','runtime-hit-two']}});},id);

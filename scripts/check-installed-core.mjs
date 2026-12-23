@@ -128,7 +128,7 @@ try {
         catalogId: "item-ordinary-shield", quantity: 1, bulk: 1, hands: 1, held: true } }] : [basic, potion, reference, bottle, spareBottle,
         { name: "Held sword", type: "equipment", system: { catalogId: "item-ordinary-melee-weapon", quantity: 1, bulk: 1, hands: 1, held: true } }]);
     }
-    const dragon = await Actor.create({ ...await copy("creatures", "6822f0096090dbe5"), name: "Red Dragon · journey" });
+    const dragon = await Actor.create({ ...await copy("creatures", "6822f0096090dbe5"), name: "Crownfire Dragon · journey" });
     registry.actors.push(dragon.id); actors.push(dragon);
     const scene = await Scene.create({ name: "Installed core journey", active: false, width: 1600, height: 1000,
       grid: { type: 1, size: 100, distance: 1, units: "square" }, tokenVision: false, globalLight: true });

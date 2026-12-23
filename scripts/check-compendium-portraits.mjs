@@ -7,13 +7,13 @@ const url = process.env.HOL_TEST_URL;
 if (!url || !["localhost", "127.0.0.1"].includes(new URL(url).hostname) ||
     process.env.HOL_TEST_ALLOW_WRITES !== "1" || process.env.HOL_TEST_ISOLATED_WORLD !== "1")
   throw new Error("Use an explicitly authorized isolated local world.");
-const art = JSON.parse(await readFile(new URL("../static/assets/creatures/manifest.json", import.meta.url), "utf8"));
+const art = JSON.parse(await readFile(new URL("../dist/heroes-of-legend/assets/creatures/manifest.json", import.meta.url), "utf8"));
 const subjectDirectory = "assets/creature-token-subjects";
 const tokenArt = JSON.parse(await readFile(new URL(`../static/${subjectDirectory}/manifest.json`, import.meta.url), "utf8"));
 const nonSquare = art.portraits.find(p => p.width !== p.height);
 assert(nonSquare, "Expected a non-square portrait acceptance example");
 const examples = [
-  ...new Set(["creature-adder", "creature-goblin-boss", nonSquare.id, "creature-red-dragon", "creature-crystal-ooze"]),
+  ...new Set(["creature-adder", "creature-goblin-boss", "creature-owlbear", nonSquare.id, "creature-red-dragon", "creature-crystal-ooze"]),
 ].map(id => ({ id, pack: "creatures" }));
 const browser = await chromium.launch({ args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
 const errors = [];
@@ -36,7 +36,7 @@ try {
   const subjects = tokenArt.subjects.map(subject => ({
     ...subject, runtimePath: `${subjectDirectory}/${subject.id}.webp`,
   }));
-  for (const asset of [...art.assets, ...subjects]) {
+  for (const asset of [...art.assets, ...art.aliases, ...subjects]) {
     const response = await page.request.get(new URL(`systems/heroes-of-legend/${asset.runtimePath}`, url).href);
     assert.equal(response.status(), 200, asset.runtimePath);
     const bytes = await response.body();

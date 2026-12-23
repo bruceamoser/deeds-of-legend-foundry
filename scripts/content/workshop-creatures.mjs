@@ -41,11 +41,17 @@ export function workshopCreatureOverrides(base, sourceCommit, authored, files) {
     const { markdown, source } = authored(path);
     return parseMonsterAbility({ id, ...source }, markdown, sourceCommit);
   });
-  const creatures = base.creatures.map(({ id, source: previous, portrait }) => {
+  const creatures = base.creatures.map(({ id, source: previous }) => {
     const { markdown, source } = authored(previous.path);
     const currentPortrait = portraits.get(id);
-    assert.equal(currentPortrait?.illustration, portrait.path, `Workshop portrait path changed: ${id}`);
-    assert.equal(currentPortrait.sha256, portrait.sha256, `Workshop portrait changed: ${id}`);
+    assert(currentPortrait, `Missing current Workshop portrait: ${id}`);
+    assert.equal(currentPortrait.source, source.path, `Workshop portrait source differs: ${id}`);
+    const portrait = {
+      id, name: currentPortrait.name, path: currentPortrait.illustration,
+      sha256: currentPortrait.sha256, width: currentPortrait.width, height: currentPortrait.height,
+      alpha: currentPortrait.alpha, status: currentPortrait.status, promptId: currentPortrait.prompt_id,
+      provenance: currentPortrait.provenance, generatedSource: currentPortrait.generated_source,
+    };
     return parseCreature({ id, ...source }, markdown, {
       commit: sourceCommit,
       family: families.get(source.path),
@@ -67,7 +73,7 @@ export function workshopCreatureOverrides(base, sourceCommit, authored, files) {
 export function workshopCreatureCatalog(base, overrides, artwork, sourceCommit) {
   assert.equal(overrides.sourceCommit, sourceCommit, "Workshop creatures differ from the rulebook pin");
   assert.equal(overrides.baseCommit, base.source.commit, "Workshop creature overrides differ from the base catalog");
-  assert.equal(artwork.sourceCommit, base.source.commit, "Workshop portraits differ from the base catalog");
+  assert.equal(artwork.sourceCommit, sourceCommit, "Workshop portraits differ from the current catalog");
 
   const apply = (key) => {
     const replacement = new Map(overrides[key].map((record) => [record.id, record]));

@@ -5,13 +5,14 @@ import { createHash } from "node:crypto";
 const read = async (path) =>
   JSON.parse(await readFile(new URL(path, import.meta.url)));
 test("all sheet portraits use small, traceable previews of the pinned creature art", async () => {
-  const [art, source, creatures] = await Promise.all([
+  const [art, source, creatures, current] = await Promise.all([
     read("../web/data/sheet-art.json"),
     read("../static/assets/creatures/manifest.json"),
     read("../static/data/creatures.json"),
+    read("../static/data/forge-creatures.json"),
   ]);
   assert.equal(art.sourceCommit, source.source.commit);
-  assert.equal(art.sourceCommit, creatures.source.commit);
+  assert.equal(art.sourceCommit, current.sourceCommit);
   assert.equal(art.records.length, creatures.creatures.length);
   assert.equal(new Set(art.records.map((r) => r.id)).size, art.records.length);
   assert(art.records.reduce((n, r) => n + r.bytes, 0) < 20_000_000);

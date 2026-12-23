@@ -1,7 +1,7 @@
 {
   "_key": "!items!b32dde97cc1c0cd5",
   "_id": "b32dde97cc1c0cd5",
-  "name": "Magic Mouth — Warning",
+  "name": "The Sentry’s Cry",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/seals-voice.svg",
   "system": {
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:seals:5",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:seals:5",
-        "name": "Magic Mouth — Warning",
+        "name": "The Sentry’s Cry",
         "bookId": "seals",
         "page": "5",
         "section": "III",

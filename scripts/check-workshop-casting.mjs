@@ -41,6 +41,26 @@ try {
   const close=async()=>{await page.keyboard.press("Escape");};
 
   const sorcerer = await fixture("sorcerer");
+  // A saved Delayed Blast Fireball favorite and active Sustain retain the same
+  // identity and live resources while the installed catalog displays Banked Ember.
+  const oldSave = JSON.parse(writePortableCharacter(sorcerer, catalogs, {ready:true}));
+  oldSave.sourceCommit = "fae1743ed32535ebeaac6d4bac7e110bad21067d";
+  const renamedSpellId = "spell:flame:a2";
+  oldSave.draft.play = {hp:10, sp:4, gritSpent:1, workshopTurn:5,
+    favorites:{abilities:[renamedSpellId],items:[]},
+    sustain:{spellId:renamedSpellId,castTurn:4,maintainedTurn:5}};
+  await page.evaluate(character=>localStorage.setItem("hol.workshop.v1",JSON.stringify({character,mode:"sheet",tab:"Main"})),oldSave);
+  await page.reload();
+  const ember = page.locator(`[data-action-row="${renamedSpellId}"]`);
+  await expect(ember).toContainText("Banked Ember");
+  await expect(page.getByRole("region",{name:"Sustained Spell"})).toContainText("Banked Ember");
+  await page.reload();
+  await expect(ember).toContainText("Banked Ember");
+  await expect(page.getByRole("region",{name:"Sustained Spell"})).toContainText("Banked Ember");
+  assert.deepEqual((await state()).sustain,oldSave.draft.play.sustain);
+  assert.deepEqual((await state()).favorites,oldSave.draft.play.favorites);
+  assert.deepEqual([(await state()).hp,(await state()).sp,(await state()).gritSpent],[10,4,1]);
+
   await load(sorcerer);
   await page.getByRole("tab",{name:"Spellbooks",exact:true}).click();
   await page.getByLabel("Spell timing",{exact:true}).selectOption("Ritual");
@@ -125,8 +145,9 @@ try {
   ].map(id=>({id}));
   await load(nature);
   await page.getByRole("tab",{name:"Spellbooks",exact:true}).click();
-  for(const name of ["Goodberry","Plant Growth","Shapechange"]){
-    const spell=catalogs.forge.spells.find(spell=>spell.name===name);
+  for(const id of ["spell:growth:3","spell:growth:6","spell:transformation:a2"]){
+    const spell=catalogs.forge.spells.find(spell=>spell.id===id);
+    const name=spell.name;
     const row=page.locator(`[data-action-row="${spell.id}"]`);
     const book=row.locator("xpath=ancestor::details[1]");
     if(await book.getAttribute("open") === null) await book.locator(":scope > summary").click();
@@ -230,5 +251,5 @@ try {
   assert.deepEqual(incapacitatedCast,{posted:["spell:flame:2"],hp:0,sp:0,dialogOpen:false,insufficientSp:true});
 
   assert.deepEqual(errors,[]);
-  console.log("Workshop casting browser checks passed: signature costs, ritual timing, optional payments, persistence and rest.");
+  console.log("Workshop casting browser checks passed: renamed favorite and Sustain reload, signature costs, ritual timing, optional payments, persistence and rest.");
 } finally {await browser?.close();await new Promise(done=>server.close(done));}

@@ -1,6 +1,6 @@
 # Ilyra Cinderblood: sorcerer after the rewrite
 
-Pinned authored source `fae1743ed32535ebeaac6d4bac7e110bad21067d`. These HoL levels 1, 3 and 7 test the same trope over its development. The [original paired build](../sorcerer.md) supplies the researched D&D 2024 level-2 baseline (2025 Artificer). It is not a claim that these later HoL levels numerically match higher D&D levels. Original HoL files are historical evidence, not current legal builds.
+Pinned authored source `edae17546e8ec53e0a389882094598d456b937ac`. These HoL levels 1, 3 and 7 test the same trope over its development. The [original paired build](../sorcerer.md) supplies the researched D&D 2024 level-2 baseline (2025 Artificer). It is not a claim that these later HoL levels numerically match higher D&D levels. Original HoL files are historical evidence, not current legal builds.
 
 ## What the rewrite changes
 
@@ -70,7 +70,7 @@ Use this shaping once on your turn. It changes the origin of an existing spell a
 **Useful actions and improvements:**
 
 
-**Known book spells:** Fire Bolt (Main Action; SP 0); Boil Liquid (Ritual; SP 1); Burning Hands (Main Action; SP 1); Heat Metal (Main Action; SP 2); Elementalism — Air (Maneuver; SP 0); Feather Fall (Reaction; SP 1); Vicious Mockery (Main Action; SP 0); Heroism (Main Action; SP 1); Ray of Frost (Main Action; SP 0); Create or Destroy Water (Ritual; SP 1).
+**Known book spells:** Fire Bolt (Main Action; SP 0); Boil Liquid (Ritual; SP 1); Burning Hands (Main Action; SP 1); Heat Metal (Main Action; SP 2); Elementalism — Air (Maneuver; SP 0); Feather Fall (Reaction; SP 1); A Tongue of Thorns (Main Action; SP 0); Heroism (Main Action; SP 1); Ray of Frost (Main Action; SP 0); Create or Destroy Water (Ritual; SP 1).
 
 **Spell output:** Alternative uses of the same reserve, not simultaneous allocations. Assumes SP is spent before recovery; time, spell-specific limits, components and maintained actions still apply. Signature spells and conditional discounts are described separately. At costs 1/2/3/5 SP, the full reserve funds 10/5/3/2 casts respectively; with the learned once-per-rest recovery it funds 11/5/3/2. Zero-SP spells remain limited by actions and circumstances.
 
@@ -133,7 +133,7 @@ This is a spell costing 0 SP. The windows give the ally a route for its own move
 **Useful actions and improvements:**
 
 
-**Known book spells:** Fire Bolt (Main Action; SP 0); Boil Liquid (Ritual; SP 1); Burning Hands (Main Action; SP 1); Heat Metal (Main Action; SP 2); Elementalism — Air (Maneuver; SP 0); Feather Fall (Reaction; SP 1); Vicious Mockery (Main Action; SP 0); Heroism (Main Action; SP 1); Ray of Frost (Main Action; SP 0); Create or Destroy Water (Ritual; SP 1); Scorching Ray (Main Action; SP 2); Wall of Fire (Main Action; SP 3); Fireball (Main Action; SP 3); Fire Shield (Main Action; SP 4); Fog Cloud (Main Action; SP 1); Gust of Wind (Main Action; SP 2).
+**Known book spells:** Fire Bolt (Main Action; SP 0); Boil Liquid (Ritual; SP 1); Burning Hands (Main Action; SP 1); Heat Metal (Main Action; SP 2); Elementalism — Air (Maneuver; SP 0); Feather Fall (Reaction; SP 1); A Tongue of Thorns (Main Action; SP 0); Heroism (Main Action; SP 1); Ray of Frost (Main Action; SP 0); Create or Destroy Water (Ritual; SP 1); Scorching Ray (Main Action; SP 2); Wall of Fire (Main Action; SP 3); Fireball (Main Action; SP 3); Fire Shield (Main Action; SP 4); Fog Cloud (Main Action; SP 1); Gust of Wind (Main Action; SP 2).
 
 **Spell output:** Alternative uses of the same reserve, not simultaneous allocations. Assumes SP is spent before recovery; time, spell-specific limits, components and maintained actions still apply. Signature spells and conditional discounts are described separately. At costs 1/2/3/5 SP, the full reserve funds 20/10/6/4 casts respectively; with the learned once-per-rest recovery it funds 21/10/7/4. Zero-SP spells remain limited by actions and circumstances.
 
@@ -160,7 +160,7 @@ This is a spell costing 0 SP. The windows give the ally a route for its own move
 | Deep Reserves III (`spellcraft:soul-capacity:6`) | 4 | 7 |
 | Soul Wellspring (`spellcraft:soul-capacity:7`) | 5 | 7 |
 | Fire Storm (`flame:4`) | 4 | 7 |
-| Delayed Blast Fireball (`flame:5`) | 4 | 7 |
+| Banked Ember (`flame:5`) | 4 | 7 |
 | Meteor Swarm (`flame:6`) | 5 | 7 |
 | Air III (`air:2`) | 2 | 7 |
 | Voice of the Tempest (`air:3`) | 3 | 7 |
@@ -224,7 +224,7 @@ Once per scene, choose two distinct legal targets. Resolve the spell separately 
 **Useful actions and improvements:**
 
 
-**Known book spells:** Fire Bolt (Main Action; SP 0); Boil Liquid (Ritual; SP 1); Burning Hands (Main Action; SP 1); Heat Metal (Main Action; SP 2); Elementalism — Air (Maneuver; SP 0); Feather Fall (Reaction; SP 1); Vicious Mockery (Main Action; SP 0); Heroism (Main Action; SP 1); Ray of Frost (Main Action; SP 0); Create or Destroy Water (Ritual; SP 1); Scorching Ray (Main Action; SP 2); Wall of Fire (Main Action; SP 3); Fireball (Main Action; SP 3); Fire Shield (Main Action; SP 4); Fog Cloud (Main Action; SP 1); Gust of Wind (Main Action; SP 2); Fire Storm (Main Action; SP 5); Delayed Blast Fireball (Main Action; SP 5); Meteor Swarm (Main Action; SP 6); Levitate (Main Action; SP 2); Lightning Bolt (Main Action; SP 3); Fly (Main Action; SP 3); Wind Wall (Main Action; SP 4); Charm Person (Main Action; SP 1); Calm Emotions (Main Action; SP 2); Suggestion (Main Action; SP 2); Fear (Main Action; SP 3); Charm Monster (Main Action; SP 3); Confusion (Main Action; SP 4).
+**Known book spells:** Fire Bolt (Main Action; SP 0); Boil Liquid (Ritual; SP 1); Burning Hands (Main Action; SP 1); Heat Metal (Main Action; SP 2); Elementalism — Air (Maneuver; SP 0); Feather Fall (Reaction; SP 1); A Tongue of Thorns (Main Action; SP 0); Heroism (Main Action; SP 1); Ray of Frost (Main Action; SP 0); Create or Destroy Water (Ritual; SP 1); Scorching Ray (Main Action; SP 2); Wall of Fire (Main Action; SP 3); Fireball (Main Action; SP 3); Fire Shield (Main Action; SP 4); Fog Cloud (Main Action; SP 1); Gust of Wind (Main Action; SP 2); Fire Storm (Main Action; SP 5); Banked Ember (Main Action; SP 5); Meteor Swarm (Main Action; SP 6); Levitate (Main Action; SP 2); Lightning Bolt (Main Action; SP 3); Fly (Main Action; SP 3); Wind Wall (Main Action; SP 4); Charm Person (Main Action; SP 1); Calm Emotions (Main Action; SP 2); Suggestion (Main Action; SP 2); Fear (Main Action; SP 3); Charm Monster (Main Action; SP 3); Confusion (Main Action; SP 4).
 
 **Spell output:** Alternative uses of the same reserve, not simultaneous allocations. Assumes SP is spent before recovery; time, spell-specific limits, components and maintained actions still apply. Signature spells and conditional discounts are described separately. At costs 1/2/3/5 SP, the full reserve funds 38/19/12/7 casts respectively; with the learned once-per-rest recovery it funds 42/21/14/8. Zero-SP spells remain limited by actions and circumstances.
 

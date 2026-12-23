@@ -24,7 +24,7 @@ const books = {
   calling: "beast beast spirit beast wing beast spirit dragon wing spirit portal",
   binding: "spark voice knot rune portal knot rune knot beast wall lock",
   passage: "wing portal veil portal portal rune wall portal portal portal",
-  telekinesis: "bolt hand bolt ward wing fracture hand burst wall fracture spiral",
+  telekinesis: "bolt knot bolt ward wing fracture hand burst wall fracture spiral",
   shaping: "forge vessel figure lock forge forge forge fracture portal wall mask",
   animation: "spark spirit knot blade figure spark spark spark spark",
   imbuement: "spark blade blade rune voice spark rune blade rune ward",

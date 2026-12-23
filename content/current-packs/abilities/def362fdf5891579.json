@@ -1,7 +1,7 @@
 {
   "_key": "!items!def362fdf5891579",
   "_id": "def362fdf5891579",
-  "name": "High Intelligence",
+  "name": "A Mind of Its Own",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/animation-spark.svg",
   "system": {
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:animation:8",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:animation:8",
-        "name": "High Intelligence",
+        "name": "A Mind of Its Own",
         "bookId": "animation",
         "page": "8",
         "section": "IV",

@@ -9,7 +9,7 @@ import {
 } from "./creature-art.mjs";
 
 export async function validatePackage(root) {
-  const creatureArt = await validateCreatureArt(root);
+  const creatureArt = await validateCreatureArt(root, { distribution: true });
   await validateCreatureTokenArt(root);
   const manifest = JSON.parse(
     await readFile(new URL("system.json", root), "utf8"),

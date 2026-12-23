@@ -76,7 +76,7 @@ try {
   }
   // Render the exact current source effects and their timing in the atlas.
   for (const [discipline, nodeId, name, timing, effect] of [
-    ["life", "growth:1", "Goodberry", "Ritual", /1 HP/],
+    ["life", "growth:1", "Wayfarer’s Berries", "Ritual", /1 HP/],
     ["life", "growth:2", "Plant Growth", "Main Action", /difficult terrain/],
     ["life", "transformation:5", "Shapechange", "Main Action", /Main Action to bite or claw one adjacent creature/],
   ]) {

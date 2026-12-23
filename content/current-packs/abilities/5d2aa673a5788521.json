@@ -1,7 +1,7 @@
 {
   "_key": "!items!5d2aa673a5788521",
   "_id": "5d2aa673a5788521",
-  "name": "Tiny Hut",
+  "name": "Haven from the Storm",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/sanctuary-house.svg",
   "system": {
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:sanctuary:4",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:sanctuary:4",
-        "name": "Tiny Hut",
+        "name": "Haven from the Storm",
         "bookId": "sanctuary",
         "page": "4",
         "section": "II",

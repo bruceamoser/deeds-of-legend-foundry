@@ -4,6 +4,7 @@ import { chromium } from "playwright";
 import {
   CREATURE_AUTOMATION_LABEL,
 } from "./content/creature-packs.mjs";
+import { workshopCreatureCatalog } from "./content/workshop-creatures.mjs";
 import { selectTestUser } from "./helpers/login.mjs";
 
 const url = process.env.HOL_TEST_URL;
@@ -18,12 +19,11 @@ if (
     "Use a disposable local world with HOL_TEST_ALLOW_WRITES=1 and HOL_TEST_ISOLATED_WORLD=1.",
   );
 
-const catalog = JSON.parse(
-  await readFile(
-    new URL("../static/data/creatures.json", import.meta.url),
-    "utf8",
-  ),
-);
+const read = async path => JSON.parse(await readFile(new URL(`../${path}`, import.meta.url), "utf8"));
+const [base, overrides, art] = await Promise.all([
+  "static/data/creatures.json", "static/data/forge-creatures.json", "web/data/sheet-art.json",
+].map(read));
+const catalog = workshopCreatureCatalog(base, overrides, art, overrides.sourceCommit);
 assert.equal(catalog.creatures.length, 192);
 const portraitManifest = JSON.parse(await readFile(new URL("../static/assets/creatures/manifest.json", import.meta.url), "utf8"));
 const representativeIds = ["creature-adder", "creature-red-dragon"];
@@ -383,10 +383,30 @@ try {
         );
         const referenceText = reference?.textContent ?? "";
         const referenceHtml = reference?.innerHTML ?? "";
-        const sheetText = sheetRoot?.textContent ?? "";
         const sourceLinks = [
           ...(reference?.querySelectorAll("a[href]") ?? []),
         ];
+        const sourcePrefix = `https://github.com/bruceamoser/heroes-of-legend/blob/${sourceCommit}/`;
+        const authoredLinks = [...dragon.system.details.designNotesMarkdown.matchAll(/\]\((https:\/\/[^\s)]+)\)/g)]
+          .map(match => match[1]);
+        const expectedPaths = new Set(authoredLinks.map(link => link.slice(sourcePrefix.length)));
+        const journalIndex = await fetch(`systems/${ID}/data/journal-index.json`).then(response => response.json());
+        const journalPaths = new Map(journalIndex.records.map(record => [record.path, record]));
+        const renderedPaths = sourceLinks.map(link => {
+          const localPath = link.dataset.holRulePath;
+          if (localPath) {
+            return link.getAttribute("href") === "#" && link.dataset.holRuleBound === "true" &&
+              journalPaths.has(localPath) ? localPath : null;
+          }
+          return link.href.startsWith(sourcePrefix) ? link.href.slice(sourcePrefix.length) : null;
+        });
+        const referencePath = "design/monster-abilities/breath.md";
+        const localReference = sourceLinks.find(link => link.dataset.holRulePath === referencePath);
+        const referencePage = localReference && journalPaths.has(referencePath)
+          ? await fromUuid(journalPaths.get(referencePath).uuid) : null;
+        const resistance = [...(sheetRoot?.querySelectorAll(".hol-card-defenses > div") ?? [])]
+          .find(row => row.querySelector("dt")?.textContent.trim() === "Resistance")
+          ?.querySelector("dd")?.textContent.trim();
         rendered = {
           sheetRoots:
             sheet.element?.querySelectorAll(".hol-creature-sheet").length ===
@@ -427,16 +447,14 @@ try {
               (link) => link.protocol === "javascript:",
             ),
           safeSourceLinks:
-            sourceLinks.length > 0 &&
-            sourceLinks.every(
-              (link) =>
-                link.protocol === "https:" &&
-                link.hostname === "github.com" &&
-                link.pathname.startsWith(
-                  "/bruceamoser/heroes-of-legend/blob/",
-                ),
-            ),
-          hasNumericResistance: sheetText.includes("Physical (3)"),
+            authoredLinks.length > 0 &&
+            authoredLinks.every(link => link.startsWith(`${sourcePrefix}design/`)) &&
+            journalIndex.sourceCommit === sourceCommit &&
+            renderedPaths.every(path => expectedPaths.has(path)) &&
+            [...expectedPaths].every(path => renderedPaths.includes(path)) &&
+            sourceLinks.some(link => link.href === `${sourcePrefix}design/bestiary/encounters.md`) &&
+            Boolean(referencePage?.testUserPermission(game.user, "OBSERVER")),
+          hasNumericResistance: resistance === "Physical 3; Fire 3",
           readOnly:
             reference?.querySelectorAll("input, textarea, select").length === 0,
         };
@@ -518,7 +536,7 @@ try {
   });
   assert.deepEqual(errors, []);
   console.info(
-    "PASS: 192 native creature Actors import with stable IDs and exact pinned profiles; Adder, Red Dragon, signed CV, enriched read-only details, source provenance and immediate fixture cleanup verified.",
+    "PASS: 192 native creature Actors import with stable IDs and exact pinned profiles; Adder, Crownfire Dragon, signed CV, enriched read-only details, source provenance and immediate fixture cleanup verified.",
   );
 } finally {
   await context.close();

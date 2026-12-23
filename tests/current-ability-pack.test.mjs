@@ -68,10 +68,13 @@ test("spells with different effects and books have recognizable art subjects", (
  const wallOfFire = byId.get("spell:flame:6");
  const fireShield = byId.get("spell:flame:8");
  const rayOfFrost = byId.get("spell:water:1");
+ const threads = byId.get("spell:telekinesis:2");
  assert.match(fireBolt.img, /\/flame-bolt\.svg$/);
  assert.match(wallOfFire.img, /\/flame-wall\.svg$/);
  assert.match(fireShield.img, /\/flame-ward\.svg$/);
  assert.match(rayOfFrost.img, /\/water-bolt\.svg$/);
+ assert.equal(threads.name, "Threads of Force");
+ assert.match(threads.img, /\/telekinesis-knot\.svg$/);
  for (const item of documents.filter(item => item.flags["heroes-of-legend"].spell))
   assert.match(item.img, /^systems\/heroes-of-legend\/assets\/icons\/spells\/[a-z]+-[a-z]+\.svg$/, item.name);
 });

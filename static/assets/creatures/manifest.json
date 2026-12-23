@@ -232,6 +232,17 @@
       "width": 768
     },
     {
+      "bytes": 246630,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/1f44ec2eb77a92f6c0e179387be68a6a952e985d79f91dec6de0eca1d7703e51.webp",
+      "runtimePath": "assets/creatures/1f44ec2eb77a92f6c0e179387be68a6a952e985d79f91dec6de0eca1d7703e51.webp",
+      "sha256": "4a4b9a97d15b5d4bbb7fac0ed6acc5a17661ba9f4d2771ad8378baa5b0ed6c04",
+      "sourceBytes": 3249373,
+      "sourceSha256": "1f44ec2eb77a92f6c0e179387be68a6a952e985d79f91dec6de0eca1d7703e51",
+      "width": 768
+    },
+    {
       "bytes": 188372,
       "hasAlpha": true,
       "height": 768,
@@ -419,17 +430,6 @@
       "width": 768
     },
     {
-      "bytes": 207412,
-      "hasAlpha": true,
-      "height": 768,
-      "repositoryPath": "static/assets/creatures/37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6.webp",
-      "runtimePath": "assets/creatures/37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6.webp",
-      "sha256": "367c6396efaa575f94f3aa8768e493812557dce071087beed29a3a1b830635e8",
-      "sourceBytes": 2553770,
-      "sourceSha256": "37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6",
-      "width": 768
-    },
-    {
       "bytes": 139372,
       "hasAlpha": true,
       "height": 768,
@@ -504,6 +504,17 @@
       "sha256": "52e0dce3b9f1065b99479ceaf07c74014ba7203f578df1c9e086be5296ac304a",
       "sourceBytes": 2838086,
       "sourceSha256": "401810a8ade519588ec51a382288e7320a07fd20bd1ccc0d74168a7deea6ec82",
+      "width": 768
+    },
+    {
+      "bytes": 133530,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/437ab051220212b406f94b51748b7a896981716183f3c9cb5b780a336c3c05eb.webp",
+      "runtimePath": "assets/creatures/437ab051220212b406f94b51748b7a896981716183f3c9cb5b780a336c3c05eb.webp",
+      "sha256": "3ee410306444a04ed8db1b4d047922b37bebd3c86ba4394d5186e413de99a968",
+      "sourceBytes": 1631572,
+      "sourceSha256": "437ab051220212b406f94b51748b7a896981716183f3c9cb5b780a336c3c05eb",
       "width": 768
     },
     {
@@ -595,17 +606,6 @@
       "width": 768
     },
     {
-      "bytes": 198064,
-      "hasAlpha": true,
-      "height": 768,
-      "repositoryPath": "static/assets/creatures/4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e.webp",
-      "runtimePath": "assets/creatures/4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e.webp",
-      "sha256": "afcbf078840a0a4bc1c2e3ec18c933fa35c91663ab3096322adf17a3a1794300",
-      "sourceBytes": 2670642,
-      "sourceSha256": "4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e",
-      "width": 768
-    },
-    {
       "bytes": 272874,
       "hasAlpha": true,
       "height": 768,
@@ -694,17 +694,6 @@
       "width": 768
     },
     {
-      "bytes": 232786,
-      "hasAlpha": true,
-      "height": 768,
-      "repositoryPath": "static/assets/creatures/5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68.webp",
-      "runtimePath": "assets/creatures/5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68.webp",
-      "sha256": "9b9eef6e2e046187a99fe0418cf30cda7bb779fddcad1b9286f2553680ea012a",
-      "sourceBytes": 2181139,
-      "sourceSha256": "5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68",
-      "width": 768
-    },
-    {
       "bytes": 294846,
       "hasAlpha": true,
       "height": 768,
@@ -724,17 +713,6 @@
       "sha256": "6daf307cdb3892d2e96ba47f0566df4161c900bc6292dcd462953936a1afc47d",
       "sourceBytes": 2038017,
       "sourceSha256": "59806801acd55420239d34893f3d4d07b68faebee9799c0936cda9f064e5c007",
-      "width": 768
-    },
-    {
-      "bytes": 188378,
-      "hasAlpha": true,
-      "height": 768,
-      "repositoryPath": "static/assets/creatures/5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887.webp",
-      "runtimePath": "assets/creatures/5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887.webp",
-      "sha256": "4e60e55b5ee904b82ead8603d970e630f705e9fc2cf211d075754da80d2ea8ba",
-      "sourceBytes": 2453851,
-      "sourceSha256": "5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887",
       "width": 768
     },
     {
@@ -889,6 +867,28 @@
       "sha256": "321365dc4fe10d6f935ff6b9e4f027a3a73e80c6fbd84371eb65af88c8155e1c",
       "sourceBytes": 2933579,
       "sourceSha256": "736a58085e838b140638ef5b352430ab185d42c1275650450f9d6cb71173809c",
+      "width": 768
+    },
+    {
+      "bytes": 207062,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/7408fa9a7ba9ac125aec1e9c750d78b870203b803bbd3ad429c19007983d8bfa.webp",
+      "runtimePath": "assets/creatures/7408fa9a7ba9ac125aec1e9c750d78b870203b803bbd3ad429c19007983d8bfa.webp",
+      "sha256": "e828674bf49ee8447433a2c7158d1b0100d947c675fb69b6870369b6b684fa25",
+      "sourceBytes": 2734962,
+      "sourceSha256": "7408fa9a7ba9ac125aec1e9c750d78b870203b803bbd3ad429c19007983d8bfa",
+      "width": 768
+    },
+    {
+      "bytes": 167540,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2.webp",
+      "runtimePath": "assets/creatures/740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2.webp",
+      "sha256": "e333bf4eaad3686b950e00fbac170a43f7d4d848bf4a9c94005813f98765958c",
+      "sourceBytes": 1810651,
+      "sourceSha256": "740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2",
       "width": 768
     },
     {
@@ -1233,6 +1233,17 @@
       "width": 768
     },
     {
+      "bytes": 206228,
+      "hasAlpha": true,
+      "height": 734,
+      "repositoryPath": "static/assets/creatures/977811993f3c641c3263bf36b214e9f3c449b485c9929c7afdaad40343b505bf.webp",
+      "runtimePath": "assets/creatures/977811993f3c641c3263bf36b214e9f3c449b485c9929c7afdaad40343b505bf.webp",
+      "sha256": "6af63051716f3dd88c81328ce530accab70f14ef67718f981c2bf1b9eb977b8d",
+      "sourceBytes": 3062384,
+      "sourceSha256": "977811993f3c641c3263bf36b214e9f3c449b485c9929c7afdaad40343b505bf",
+      "width": 768
+    },
+    {
       "bytes": 273592,
       "hasAlpha": true,
       "height": 768,
@@ -1299,17 +1310,6 @@
       "width": 640
     },
     {
-      "bytes": 254344,
-      "hasAlpha": true,
-      "height": 768,
-      "repositoryPath": "static/assets/creatures/9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee.webp",
-      "runtimePath": "assets/creatures/9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee.webp",
-      "sha256": "cac55b31075c4866142371123127b966298be5389f91c1c35bec53a0cf47a89a",
-      "sourceBytes": 2267313,
-      "sourceSha256": "9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee",
-      "width": 768
-    },
-    {
       "bytes": 171948,
       "hasAlpha": true,
       "height": 768,
@@ -1362,17 +1362,6 @@
       "sha256": "ed8ed892fa1a68ab9f3be5fbfea44b04465f0e2d7e880d199f7e0dae380b7394",
       "sourceBytes": 1920459,
       "sourceSha256": "a37171714198a20340890ff6f8c74bb8e5ade2dbd9b384ff00fa5aff3fe81a0b",
-      "width": 768
-    },
-    {
-      "bytes": 191990,
-      "hasAlpha": true,
-      "height": 768,
-      "repositoryPath": "static/assets/creatures/a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae.webp",
-      "runtimePath": "assets/creatures/a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae.webp",
-      "sha256": "18d44c7bbcb0e498cfbc7ced4961a59e580ee1ce957f8f7b5a62fc0ea0207ca9",
-      "sourceBytes": 2556049,
-      "sourceSha256": "a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae",
       "width": 768
     },
     {
@@ -1538,17 +1527,6 @@
       "sha256": "4f75339b05f495e57726a0d51c844a47adb19669ae7117654ce77d3e20f50a86",
       "sourceBytes": 2884040,
       "sourceSha256": "b4a3841a3827eb44b4256baaa5b5608f2ef198917ee36f92a24f44d62f5de099",
-      "width": 768
-    },
-    {
-      "bytes": 186998,
-      "hasAlpha": true,
-      "height": 768,
-      "repositoryPath": "static/assets/creatures/b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57.webp",
-      "runtimePath": "assets/creatures/b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57.webp",
-      "sha256": "744a34f70de7c861708046d41f96368148644ca8d5496a7d03bf680356a81787",
-      "sourceBytes": 2333009,
-      "sourceSha256": "b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57",
       "width": 768
     },
     {
@@ -1769,6 +1747,17 @@
       "sha256": "30631ffad4c2572861e7bd697a306df55aa4df2ecddb781cf9dffd65f3b4c6f7",
       "sourceBytes": 3768667,
       "sourceSha256": "d498ae2269105e69504e60aae30b33fda366916ce652438cfbfc532730699c8a",
+      "width": 768
+    },
+    {
+      "bytes": 140932,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/d534b9bf0fa7ff80596643874e838fd9cadd4e3de3368293be955e641ee3e155.webp",
+      "runtimePath": "assets/creatures/d534b9bf0fa7ff80596643874e838fd9cadd4e3de3368293be955e641ee3e155.webp",
+      "sha256": "59f75877ce6d5933ad0b9b699e2965e9b7c9f4f1027694337c7434dd798fff10",
+      "sourceBytes": 1797645,
+      "sourceSha256": "d534b9bf0fa7ff80596643874e838fd9cadd4e3de3368293be955e641ee3e155",
       "width": 768
     },
     {
@@ -2102,6 +2091,17 @@
       "width": 768
     },
     {
+      "bytes": 146254,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/fc5914857bffe29307ed01a66f3c0c43006dd3d9bf32703a6a0620267c560d83.webp",
+      "runtimePath": "assets/creatures/fc5914857bffe29307ed01a66f3c0c43006dd3d9bf32703a6a0620267c560d83.webp",
+      "sha256": "0e9963683273c1adff6ff9ac908bd8e64c9a39b0eef16043bd87e25144d3fb90",
+      "sourceBytes": 1891674,
+      "sourceSha256": "fc5914857bffe29307ed01a66f3c0c43006dd3d9bf32703a6a0620267c560d83",
+      "width": 768
+    },
+    {
       "bytes": 271524,
       "hasAlpha": true,
       "height": 768,
@@ -2422,12 +2422,12 @@
     },
     {
       "alpha": true,
-      "asset": "assets/creatures/5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68.webp",
+      "asset": "assets/creatures/d534b9bf0fa7ff80596643874e838fd9cadd4e3de3368293be955e641ee3e155.webp",
       "height": 1254,
       "id": "creature-cavern-lurker",
       "provenance": "built-in image_gen",
       "sourcePath": "design/bestiary/art/creatures/cavern-lurker.png",
-      "sourceSha256": "5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68",
+      "sourceSha256": "d534b9bf0fa7ff80596643874e838fd9cadd4e3de3368293be955e641ee3e155",
       "width": 1254
     },
     {
@@ -2462,12 +2462,12 @@
     },
     {
       "alpha": true,
-      "asset": "assets/creatures/b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57.webp",
+      "asset": "assets/creatures/437ab051220212b406f94b51748b7a896981716183f3c9cb5b780a336c3c05eb.webp",
       "height": 1254,
       "id": "creature-chorus-maw",
       "provenance": "built-in image_gen",
       "sourcePath": "design/bestiary/art/creatures/chorus-maw.png",
-      "sourceSha256": "b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57",
+      "sourceSha256": "437ab051220212b406f94b51748b7a896981716183f3c9cb5b780a336c3c05eb",
       "width": 1254
     },
     {
@@ -2712,12 +2712,12 @@
     },
     {
       "alpha": true,
-      "asset": "assets/creatures/4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e.webp",
+      "asset": "assets/creatures/7408fa9a7ba9ac125aec1e9c750d78b870203b803bbd3ad429c19007983d8bfa.webp",
       "height": 1254,
       "id": "creature-gelatinous-cube",
       "provenance": "built-in image_gen",
       "sourcePath": "design/bestiary/art/creatures/gelatinous-cube.png",
-      "sourceSha256": "4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e",
+      "sourceSha256": "7408fa9a7ba9ac125aec1e9c750d78b870203b803bbd3ad429c19007983d8bfa",
       "width": 1254
     },
     {
@@ -3092,12 +3092,12 @@
     },
     {
       "alpha": true,
-      "asset": "assets/creatures/5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887.webp",
+      "asset": "assets/creatures/740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2.webp",
       "height": 1254,
       "id": "creature-hook-beak",
       "provenance": "built-in image_gen",
       "sourcePath": "design/bestiary/art/creatures/hook-beak.png",
-      "sourceSha256": "5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887",
+      "sourceSha256": "740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2",
       "width": 1254
     },
     {
@@ -3272,13 +3272,13 @@
     },
     {
       "alpha": true,
-      "asset": "assets/creatures/37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6.webp",
-      "height": 1254,
+      "asset": "assets/creatures/977811993f3c641c3263bf36b214e9f3c449b485c9929c7afdaad40343b505bf.webp",
+      "height": 1226,
       "id": "creature-mimic-chest",
       "provenance": "built-in image_gen",
       "sourcePath": "design/bestiary/art/creatures/mimic-chest.png",
-      "sourceSha256": "37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6",
-      "width": 1254
+      "sourceSha256": "977811993f3c641c3263bf36b214e9f3c449b485c9929c7afdaad40343b505bf",
+      "width": 1283
     },
     {
       "alpha": true,
@@ -3462,12 +3462,12 @@
     },
     {
       "alpha": true,
-      "asset": "assets/creatures/a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae.webp",
+      "asset": "assets/creatures/1f44ec2eb77a92f6c0e179387be68a6a952e985d79f91dec6de0eca1d7703e51.webp",
       "height": 1254,
       "id": "creature-owlbear",
       "provenance": "built-in image_gen",
       "sourcePath": "design/bestiary/art/creatures/owlbear.png",
-      "sourceSha256": "a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae",
+      "sourceSha256": "1f44ec2eb77a92f6c0e179387be68a6a952e985d79f91dec6de0eca1d7703e51",
       "width": 1254
     },
     {
@@ -3622,12 +3622,12 @@
     },
     {
       "alpha": true,
-      "asset": "assets/creatures/9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee.webp",
+      "asset": "assets/creatures/fc5914857bffe29307ed01a66f3c0c43006dd3d9bf32703a6a0620267c560d83.webp",
       "height": 1254,
       "id": "creature-rust-eater",
       "provenance": "built-in image_gen",
       "sourcePath": "design/bestiary/art/creatures/rust-eater.png",
-      "sourceSha256": "9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee",
+      "sourceSha256": "fc5914857bffe29307ed01a66f3c0c43006dd3d9bf32703a6a0620267c560d83",
       "width": 1254
     },
     {
@@ -4056,9 +4056,88 @@
       "approved Player Book creature illustration": 73,
       "built-in image_gen": 119
     },
-    "sourceBytes": 468337800,
-    "totalBytes": 41666026
+    "sourceBytes": 467500288,
+    "totalBytes": 41454230
   },
+  "retainedAssets": [
+    {
+      "bytes": 207412,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6.webp",
+      "runtimePath": "assets/creatures/37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6.webp",
+      "sha256": "367c6396efaa575f94f3aa8768e493812557dce071087beed29a3a1b830635e8",
+      "sourceBytes": 2553770,
+      "sourceSha256": "37aca50b3266e37781a340ffe9f514bb61f62748de8bd93806bdb446daf194e6",
+      "width": 768
+    },
+    {
+      "bytes": 198064,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e.webp",
+      "runtimePath": "assets/creatures/4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e.webp",
+      "sha256": "afcbf078840a0a4bc1c2e3ec18c933fa35c91663ab3096322adf17a3a1794300",
+      "sourceBytes": 2670642,
+      "sourceSha256": "4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e",
+      "width": 768
+    },
+    {
+      "bytes": 232786,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68.webp",
+      "runtimePath": "assets/creatures/5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68.webp",
+      "sha256": "9b9eef6e2e046187a99fe0418cf30cda7bb779fddcad1b9286f2553680ea012a",
+      "sourceBytes": 2181139,
+      "sourceSha256": "5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68",
+      "width": 768
+    },
+    {
+      "bytes": 188378,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887.webp",
+      "runtimePath": "assets/creatures/5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887.webp",
+      "sha256": "4e60e55b5ee904b82ead8603d970e630f705e9fc2cf211d075754da80d2ea8ba",
+      "sourceBytes": 2453851,
+      "sourceSha256": "5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887",
+      "width": 768
+    },
+    {
+      "bytes": 254344,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee.webp",
+      "runtimePath": "assets/creatures/9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee.webp",
+      "sha256": "cac55b31075c4866142371123127b966298be5389f91c1c35bec53a0cf47a89a",
+      "sourceBytes": 2267313,
+      "sourceSha256": "9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee",
+      "width": 768
+    },
+    {
+      "bytes": 191990,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae.webp",
+      "runtimePath": "assets/creatures/a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae.webp",
+      "sha256": "18d44c7bbcb0e498cfbc7ced4961a59e580ee1ce957f8f7b5a62fc0ea0207ca9",
+      "sourceBytes": 2556049,
+      "sourceSha256": "a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae",
+      "width": 768
+    },
+    {
+      "bytes": 186998,
+      "hasAlpha": true,
+      "height": 768,
+      "repositoryPath": "static/assets/creatures/b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57.webp",
+      "runtimePath": "assets/creatures/b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57.webp",
+      "sha256": "744a34f70de7c861708046d41f96368148644ca8d5496a7d03bf680356a81787",
+      "sourceBytes": 2333009,
+      "sourceSha256": "b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57",
+      "width": 768
+    }
+  ],
   "rights": {
     "distributionLicense": "undecided",
     "note": "No distribution-rights assumption is made by this manifest."
@@ -4066,9 +4145,9 @@
   "schemaVersion": 1,
   "source": {
     "access": "git-blob",
-    "commit": "24e545e6d860e8c1b03a21356fd22cae1c039785",
-    "lockPath": "content/source-lock.json",
-    "lockSha256": "c72c4796dcaec8ce4c4cd6913edb1a3a80fb2970cb0dbcb8d1abc7ea36d4eca7",
+    "commit": "edae17546e8ec53e0a389882094598d456b937ac",
+    "lockPath": "content/creature-art-source-lock.json",
+    "lockSha256": "aafaf846a0a030a6ac9b25ab84a4acda4a5e1719f6da444719b3df2a341d8d09",
     "repository": "https://github.com/bruceamoser/heroes-of-legend"
   },
   "summary": {
