@@ -17,6 +17,7 @@ import {
 import {
   formatCreatureArtReport,
   validateCreatureArt,
+  writeCreaturePortraitAliases,
 } from "./creature-art.mjs";
 
 const root = new URL("../", import.meta.url);
@@ -25,13 +26,16 @@ await validateNativeJournals(root);
 const abilityDocuments = await generateCurrentAbilityPack({root,check:true});
 await generateCurrentCreaturePack({root,check:true});
 await generateWoundTables(root, {check:true});
-const artifacts = buildContentPackArtifacts(
-  await readContentPackCatalogs(root),
-);
+const catalogs = await readContentPackCatalogs(root);
+const artifacts = buildContentPackArtifacts(catalogs);
 await verifyAuthoredContentPacks(root, artifacts);
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
-await cp(new URL("static/", root), output, { recursive: true });
+const sourceArt = JSON.parse(await readFile(new URL("static/assets/creatures/manifest.json", root)));
+const retiredPaths = new Set((sourceArt.retainedAssets ?? []).map(asset =>
+  fileURLToPath(new URL(`static/${asset.runtimePath}`, root))));
+await cp(new URL("static/", root), output, { recursive: true, filter: path => !retiredPaths.has(path) });
+await writeCreaturePortraitAliases(output, sourceArt, catalogs.lock);
 await writeSpellArt(output, abilityDocuments);
 // Creature and summon intake catalogs are build inputs; native play reads the
 // Actor packs. Shared Workshop imports retain their pinned normalization inputs.
@@ -42,7 +46,7 @@ await cp(new URL("src/", root), output, {recursive:true,filter:path=>!path.endsW
 // Only the current native applications' templates belong in the installed package.
 for(const filename of await (await import("node:fs/promises")).readdir(new URL("templates/",output)))
   if(filename.endsWith(".hbs")&&!runtimeGraph.templates.has(filename))await rm(new URL(`templates/${filename}`,output));
-const creatureArt = await validateCreatureArt(output);
+const creatureArt = await validateCreatureArt(output, { distribution: true });
 const crops = JSON.parse(await readFile(new URL("content/creature-token-crops.json", root), "utf8"));
 const tokenArt = await validateCreatureTokenArt(output, { crops });
 console.info(`Validated ${tokenArt.subjects} creature token subjects (${tokenArt.totalBytes} bytes).`);

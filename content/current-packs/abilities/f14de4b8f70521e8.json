@@ -1,12 +1,12 @@
 {
   "_key": "!items!f14de4b8f70521e8",
   "_id": "f14de4b8f70521e8",
-  "name": "Misty Step",
+  "name": "Fold the Distance",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/passage-portal.svg",
   "system": {
     "schemaVersion": 1,
-    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self; an unoccupied supported square you can see within 2 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Step through a curl of mist to the chosen square with your carried gear. This teleportation traverses the intervening space instantly.</p>",
+    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Maneuver</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>Self; an unoccupied supported square you can see within 2 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>The space ahead folds like a page. Step into the chosen square with your carried gear. This teleportation traverses the intervening space instantly.</p>",
     "activity": {
       "action": "maneuver",
       "rollMode": "none",
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:passage:2",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -35,7 +35,7 @@
         "duration": "Instant",
         "attribute": "None",
         "defenseAttribute": null,
-        "effect": "Step through a curl of mist to the chosen square with your carried gear. This teleportation traverses the intervening space instantly.",
+        "effect": "The space ahead folds like a page. Step into the chosen square with your carried gear. This teleportation traverses the intervening space instantly.",
         "improves": null,
         "requires": [
           "invocation"
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:passage:2",
-        "name": "Misty Step",
+        "name": "Fold the Distance",
         "bookId": "passage",
         "page": "2",
         "section": "I",
@@ -58,7 +58,7 @@
         "escapeAttribute": null,
         "target": "Self; an unoccupied supported square you can see within 2 squares",
         "duration": "Instant",
-        "effect": "Step through a curl of mist to the chosen square with your carried gear. This teleportation traverses the intervening space instantly."
+        "effect": "The space ahead folds like a page. Step into the chosen square with your carried gear. This teleportation traverses the intervening space instantly."
       }
     }
   },

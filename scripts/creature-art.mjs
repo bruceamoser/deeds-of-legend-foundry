@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { lstat, readFile, readdir } from "node:fs/promises";
+import { copyFile, lstat, readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -173,7 +173,36 @@ async function collectArtFiles(root) {
   return files.sort((a, b) => a.localeCompare(b, "en"));
 }
 
-export async function validateCreatureArt(root) {
+/** Copy approved portraits to superseded URLs in a release directory. */
+export async function writeCreaturePortraitAliases(root, sourceManifest, historicalLock) {
+  const { retainedAssets, ...manifest } = sourceManifest;
+  const previousIds = new Map(historicalLock.assets.map(asset => [asset.sha256, asset.id]));
+  const portraits = new Map(manifest.portraits.map(portrait => [portrait.id, portrait]));
+  const assets = new Map(manifest.assets.map(asset => [asset.runtimePath, asset]));
+  const aliases = (retainedAssets ?? []).map(previous => {
+    const id = previousIds.get(previous.sourceSha256);
+    const target = assets.get(portraits.get(id)?.asset);
+    if (!target || target.sha256 === previous.sha256 || target.runtimePath === previous.runtimePath)
+      throw new Error(`Missing distinct approved replacement: ${previous.runtimePath}`);
+    if (previous.runtimePath !== `${RUNTIME_PREFIX}/${previous.sourceSha256}.webp`)
+      throw new Error(`Invalid superseded creature portrait path: ${previous.runtimePath}`);
+    return {
+      id, runtimePath: previous.runtimePath, target: target.runtimePath,
+      supersededSha256: previous.sha256, sha256: target.sha256, bytes: target.bytes,
+    };
+  });
+  for (const alias of aliases) {
+    pathParts(alias.runtimePath);
+    pathParts(alias.target);
+    await copyFile(new URL(alias.target, root), new URL(alias.runtimePath, root));
+  }
+  manifest.aliases = aliases;
+  manifest.summary = { ...manifest.summary, assetAliases: aliases.length };
+  manifest.report = { ...manifest.report, aliasBytes: aliases.reduce((total, alias) => total + alias.bytes, 0) };
+  await writeFile(new URL(MANIFEST_PATH, root), JSON.stringify(manifest, null, 2) + "\n");
+}
+
+export async function validateCreatureArt(root, { distribution = false } = {}) {
   let manifest;
   try {
     manifest = JSON.parse(
@@ -195,7 +224,7 @@ export async function validateCreatureArt(root) {
     throw new Error("Creature art source-lock hash is invalid");
   if (
     manifest.source?.access !== "git-blob" ||
-    manifest.source?.lockPath !== "content/source-lock.json" ||
+    manifest.source?.lockPath !== "content/creature-art-source-lock.json" ||
     manifest.source?.repository !==
       "https://github.com/bruceamoser/heroes-of-legend"
   )
@@ -225,16 +254,24 @@ export async function validateCreatureArt(root) {
 
   const portraits = manifest.portraits;
   const assets = manifest.assets;
-  if (!Array.isArray(portraits) || !Array.isArray(assets))
+  const retained = manifest.retainedAssets ?? [];
+  const aliases = manifest.aliases ?? [];
+  if (distribution && (retained.length || !Array.isArray(manifest.aliases)))
+    throw new Error("Release creature portraits require approved aliases without superseded assets");
+  if (retained.length && aliases.length)
+    throw new Error("Creature art cannot mix historical derivatives with release aliases");
+  if (!Array.isArray(portraits) || !Array.isArray(assets) || !Array.isArray(aliases))
     throw new Error("Creature-art manifest is incomplete");
   assertSorted(portraits, "id", "Creature portrait mappings");
   assertSorted(assets, "runtimePath", "Creature art assets");
+  assertSorted(retained, "runtimePath", "Retained creature assets");
+  assertSorted(aliases, "runtimePath", "Creature portrait aliases");
 
   const portraitIds = new Set();
   const assetPaths = new Set();
   const actualFiles = await collectArtFiles(root);
   const expectedFiles = ["manifest.json"];
-  for (const asset of assets) {
+  for (const asset of [...assets, ...retained]) {
     pathParts(asset.runtimePath);
     if (asset.runtimePath !==
       `${RUNTIME_PREFIX}/${asset.sourceSha256}.webp`)
@@ -253,6 +290,26 @@ export async function validateCreatureArt(root) {
     assetPaths.add(asset.runtimePath);
     expectedFiles.push(asset.runtimePath.slice(`${RUNTIME_PREFIX}/`.length));
   }
+  const currentPortraits = new Map(portraits.map(portrait => [portrait.id, portrait.asset]));
+  const currentAssets = new Map(assets.map(asset => [asset.runtimePath, asset]));
+  let aliasBytes = 0;
+  for (const alias of aliases) {
+    pathParts(alias.runtimePath);
+    if (!new RegExp(`^${RUNTIME_PREFIX}/[a-f0-9]{64}\\.webp$`).test(alias.runtimePath) || assetPaths.has(alias.runtimePath))
+      throw new Error(`Invalid or duplicate creature portrait alias: ${alias.runtimePath}`);
+    const target = currentAssets.get(alias.target);
+    if (!target || currentPortraits.get(alias.id) !== alias.target || !HASH.test(alias.supersededSha256 ?? "") ||
+        alias.supersededSha256 === target.sha256 || alias.sha256 !== target.sha256 || alias.bytes !== target.bytes)
+      throw new Error(`Invalid current portrait alias target: ${alias.runtimePath}`);
+    const bytes = await readFile(new URL(alias.runtimePath, root));
+    if (bytes.length !== alias.bytes || sha256(bytes) !== alias.sha256)
+      throw new Error(`Approved portrait alias bytes differ: ${alias.runtimePath}`);
+    assetPaths.add(alias.runtimePath);
+    expectedFiles.push(alias.runtimePath.slice(`${RUNTIME_PREFIX}/`.length));
+    aliasBytes += bytes.length;
+  }
+  if (manifest.aliases && (manifest.summary?.assetAliases !== aliases.length || manifest.report?.aliasBytes !== aliasBytes))
+    throw new Error("Creature portrait alias report is stale");
   expectedFiles.sort((a, b) => a.localeCompare(b, "en"));
   const missing = expectedFiles.filter((path) => !actualFiles.includes(path));
   const extra = actualFiles.filter((path) => !expectedFiles.includes(path));
@@ -291,7 +348,7 @@ export async function validateCreatureArt(root) {
 
   let sourceBytes = 0;
   let totalBytes = 0;
-  for (const asset of assets) {
+  for (const asset of [...assets, ...retained]) {
     const file = new URL(`${asset.runtimePath}`, root);
     const info = await lstat(file);
     if (!info.isFile()) throw new Error(`Invalid creature asset: ${asset.runtimePath}`);
@@ -308,17 +365,21 @@ export async function validateCreatureArt(root) {
     )
       throw new Error(`Derived asset metadata mismatch: ${asset.runtimePath}`);
     const mapped = mappedAssets.get(asset.runtimePath);
-    if (!mapped?.length)
+    if (!mapped?.length && !retained.includes(asset))
       throw new Error(`Unreferenced creature-art asset: ${asset.runtimePath}`);
-    for (const portrait of mapped)
+    if (mapped?.length && retained.includes(asset))
+      throw new Error(`Retained portrait is a current asset: ${asset.runtimePath}`);
+    for (const portrait of mapped ?? [])
       if (
         creatureArtDimensions(portrait.width, portrait.height).width !== decoded.width ||
         creatureArtDimensions(portrait.width, portrait.height).height !== decoded.height ||
         portrait.alpha !== decoded.alpha
       )
         throw new Error(`Source/output resize policy differs: ${portrait.id}`);
-    sourceBytes += asset.sourceBytes;
-    totalBytes += bytes.length;
+    if (!retained.includes(asset)) {
+      sourceBytes += asset.sourceBytes;
+      totalBytes += bytes.length;
+    }
   }
 
   if (manifest.summary?.portraitMappings !== portraits.length)
@@ -347,9 +408,11 @@ export async function validateCreatureArt(root) {
     assets: assets.length,
     totalBytes,
     sourceBytes: manifest.report.sourceBytes,
+    ...(manifest.aliases ? { aliases: aliases.length, aliasBytes } : {}),
   };
 }
 
 export function formatCreatureArtReport(report) {
-  return `${report.mappings} portrait mappings -> ${report.assets} unique WebP assets; ${report.totalBytes} runtime bytes from ${report.sourceBytes} pinned unique source bytes.`;
+  const current = `${report.mappings} portrait mappings -> ${report.assets} unique WebP assets; ${report.totalBytes} runtime bytes from ${report.sourceBytes} pinned unique source bytes.`;
+  return report.aliases ? `${current} ${report.aliases} approved aliases (${report.aliasBytes} additional bytes).` : current;
 }

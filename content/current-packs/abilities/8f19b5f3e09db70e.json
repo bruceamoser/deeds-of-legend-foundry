@@ -1,12 +1,12 @@
 {
   "_key": "!items!8f19b5f3e09db70e",
   "_id": "8f19b5f3e09db70e",
-  "name": "Weapon I",
+  "name": "Anoint the Weapon",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-blade.svg",
   "system": {
     "schemaVersion": 1,
-    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One weapon beside you; 25 coins of enchanting oil consumed</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>The weapon&#39;s damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one Weapon I enchantment at a time.</p>",
+    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Ritual · 1 hour</dd></div><div><dt>SP</dt><dd>4</dd></div><div><dt>Attribute</dt><dd>Automatic</dd></div><div><dt>Range</dt><dd>One weapon beside you; 25 coins of enchanting oil consumed</dd></div><div><dt>Duration</dt><dd>24 hours</dd></div></dl><p>The weapon&#39;s damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one casting of Anoint the Weapon active at a time.</p>",
     "activity": {
       "action": "ritual",
       "rollMode": "none",
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:imbuement:8",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -35,7 +35,7 @@
         "duration": "24 hours",
         "attribute": "None",
         "defenseAttribute": null,
-        "effect": "The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one Weapon I enchantment at a time.",
+        "effect": "The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one casting of Anoint the Weapon active at a time.",
         "improves": null,
         "requires": [
           "imbuement:2"
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:imbuement:8",
-        "name": "Weapon I",
+        "name": "Anoint the Weapon",
         "bookId": "imbuement",
         "page": "8",
         "section": "IV",
@@ -59,7 +59,7 @@
         "escapeAttribute": null,
         "target": "One weapon beside you; 25 coins of enchanting oil consumed",
         "duration": "24 hours",
-        "effect": "The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one Weapon I enchantment at a time."
+        "effect": "The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one casting of Anoint the Weapon active at a time."
       }
     }
   },

@@ -1,19 +1,19 @@
 {
-  "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+  "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
   "rulesRevision": 299,
   "records": {
     "item-ammunition-bundle": {
-      "markdown": "# Ammunition Bundle\n\n*You loosen the binding and feel the familiar shapes waiting for your hand.*\n\n## Rules\n\n- **ID:** item-ammunition-bundle\n- **Bulk:** 1\n- **Requirements / supply:** Inventory d8\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nCheck after each attack that consumes ammunition; on 1 reduce a die step. Last use works. One bundle, not one Bulk per arrow.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 9 coins. Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Ammunition Bundle\n\n*You loosen the binding and feel the familiar shapes waiting for your hand.*\n\n## Rules\n\n- **ID:** item-ammunition-bundle\n- **Bulk:** 1\n- **Requirements / supply:** Inventory d8\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nCheck after each attack that consumes ammunition; on 1 reduce a die step. Last use works. The whole bundle is 1 Bulk. During downtime, gather suitable wood, feathers and binding to craft arrows. Each time you add a batch to an existing bundle, raise it one die size, up to d20. An empty bundle starts again at d4.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 9 coins. Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/ammunition-bundle.md",
-        "sha256": "c02935b51488491b7bd0f00ae0c1926e9cf0778e0895bb13b6489389c16020f6"
+        "sha256": "11c7d3a92522f86d1f8ab411e486b55640ebe87c73b332e5f60d1a40a5a56ced"
       }
     },
     "item-book-of-quiet-doors": {
-      "markdown": "# Book of Quiet Doors\n\n*You turn the thin pages, following diagrams whose locks seem almost to breathe.*\n\n## Rules\n\n**ID:** item-book-of-quiet-doors. **Status:** Proposal — special equipment. **Form:** Tome. **Bulk:** 1.\n\n**Requirements:** Scholarship 1; identification required. **Action:** Main Action; ten minutes of study.\n\nAfter studying for 10 minutes, gain 1 Boon to your next mundane lock attempt this scene. Further study before using it does not add another Boon from this item. Grants no lock-working permission.\n\nApply this item’s printed benefit only; it grants no ability or action beyond what it states. No DP purchase; found or bought when the DA makes it available. No special recipe is supplied by owning it.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 150 coins (special-order benchmark; availability is not guaranteed). Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Book of Quiet Doors\n\n*You turn the thin pages, following diagrams whose locks seem almost to breathe.*\n\n## Rules\n\n**ID:** item-book-of-quiet-doors. **Status:** Proposal — special equipment. **Form:** Tome. **Bulk:** 0.\n\n**Requirements:** Scholarship 1; identification required. **Action:** Main Action; ten minutes of study.\n\nAfter studying for 10 minutes, gain 1 Boon to your next mundane lock attempt this scene. Further study before using it does not add another Boon from this item. Grants no lock-working permission.\n\nApply this item’s printed benefit only; it grants no ability or action beyond what it states. No DP purchase; found or bought when the DA makes it available. No special recipe is supplied by owning it.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 150 coins (special-order benchmark; availability is not guaranteed). Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/book-of-quiet-doors.md",
-        "sha256": "2eb2fc988fa75c00f37395a9fe4a98112cc11a5fed90146602ba1f5fbd46aeab"
+        "sha256": "8b3fb3151df92d9ab39bd44937b5d1bd0f3fff9f18c92ce53424fb03f3148789"
       }
     },
     "item-chain-coil": {
@@ -24,17 +24,17 @@
       }
     },
     "item-cincture-of-might": {
-      "markdown": "# Cincture of Might\n\n*You tighten the belt and feel the next burden settle more easily against your body.*\n\n## Rules\n\n**ID:** item-cincture-of-might. **Status:** Proposal — special equipment. **Form:** Belt. **Bulk:** 1.\n\n**Requirements:** No discipline requirement; understanding not required. **Action:** Passive unless the effect says otherwise.\n\nWhile worn, this belt gives a +1 item bonus to Brawn. Apply the highest applicable Brawn item bonus.\n\nApply this item’s printed benefit only; it grants no ability or action beyond what it states. No DP purchase; found or bought when the DA makes it available. No special recipe is supplied by owning it.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 500 coins (special-order benchmark; availability is not guaranteed). Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Cincture of Might\n\n*You tighten the belt and feel the next burden settle more easily against your body.*\n\n## Rules\n\n**ID:** item-cincture-of-might. **Status:** Proposal — special equipment. **Form:** Belt. **Bulk:** 0.\n\n**Requirements:** No discipline requirement; understanding not required. **Action:** Passive unless the effect says otherwise.\n\nWhile worn, this belt gives a +1 item bonus to Brawn. Apply the highest applicable Brawn item bonus.\n\nApply this item’s printed benefit only; it grants no ability or action beyond what it states. No DP purchase; found or bought when the DA makes it available. No special recipe is supplied by owning it.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 500 coins (special-order benchmark; availability is not guaranteed). Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/cincture-of-might.md",
-        "sha256": "20aa5c5fbc4d12a843987f7a19d5c13fca06aead57eb1294a5f55246f823c9ab"
+        "sha256": "0a37d89c4e4a411145f352852d652e05033548d8c7ba941b9ac1a297b620a7b5"
       }
     },
     "item-clearing-tonic": {
-      "markdown": "# Clearing Tonic Supply\n\n*You lift the bottle to the light and watch its sharp green tint settle.*\n\n## Rules\n\n**ID:** item-clearing-tonic\n\n**Market price:** 30 coins. **Bulk:** 1.\n\nA d4 Clearing Tonic supply. With a free hand, spend a Maneuver to administer a dose to yourself or one adjacent willing or unconscious creature. Roll Knowledge: reduce either Poisoned by 2/3/4 or Dazed by 1/2/3 on Weak/Standard/Strong. Check the supply after use. It restores no HP. Owning it grants no recipe.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Clearing Tonic Supply\n\n*You lift the bottle to the light and watch its sharp green tint settle.*\n\n## Rules\n\n**ID:** item-clearing-tonic\n\n**Market price:** 30 coins. **Bulk:** 0.\n\nA d4 Clearing Tonic supply. With a free hand, spend a Maneuver to administer a dose to yourself or one adjacent willing or unconscious creature. Roll Knowledge: reduce either Poisoned by 2/3/4 or Dazed by 1/2/3 on Weak/Standard/Strong. Check the supply after use. It restores no HP. Owning it grants no recipe.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/clearing-tonic.md",
-        "sha256": "e23eb9d479a8547676146a535bf56d9b2c13dc83ab5b7b5597e3f81844499d8e"
+        "sha256": "2251d314780e1e4ec97f4e60ac02f05ccea02573d4a8bbdc303bed4df0429fb1"
       }
     },
     "item-climbing-fittings": {
@@ -45,10 +45,10 @@
       }
     },
     "item-craft-tools": {
-      "markdown": "# Craft Tools\n\n*You unroll the worn cloth and set each trusted tool within reach.*\n\n## Rules\n\n- **ID:** item-craft-tools\n- **Bulk:** 1\n- **Requirements / supply:** Reusable\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nRequired for recipes that list them; no inventory die.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 15 coins. Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Craft Tools\n\n*You unroll the worn cloth and set each trusted tool within reach.*\n\n## Rules\n\n- **ID:** item-craft-tools\n- **Bulk:** 0\n- **Requirements / supply:** Reusable\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nRequired for recipes that list them; no inventory die.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 15 coins. Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/craft-tools.md",
-        "sha256": "ffed6d1a46d316f0b9434c6575fd59e9766733c701d2c9c38567984853996edf"
+        "sha256": "e003a1881659e0a4bb058ba9a36f6f298d98616e49e70732b8e7782315942db4"
       }
     },
     "item-digging-tools": {
@@ -59,10 +59,10 @@
       }
     },
     "item-disguise-clothes": {
-      "markdown": "# Disguise Clothes\n\n*You exchange familiar colors for another trade’s working clothes and check the fit.*\n\n## Rules\n\n**ID:** item-disguise-clothes\n\n**Market price:** 10 coins. **Bulk:** 1.\n\nOne plausible outfit for a declared mundane role. No automatic identity, credential or Boon; a special disguise ability still follows its card.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Disguise Clothes\n\n*You exchange familiar colors for another trade’s working clothes and check the fit.*\n\n## Rules\n\n**ID:** item-disguise-clothes\n\n**Market price:** 10 coins. **Bulk:** 0.\n\nOne plausible outfit for a declared mundane role. No automatic identity, credential or Boon; a special disguise ability still follows its card.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/disguise-clothes.md",
-        "sha256": "eb79e3b0d58ba6d3e29af4c4d701a49c96e1ae342bceb0f95fb53d40d81b69d1"
+        "sha256": "822cdcf9ef069c3b2340be010242aad31540f3b9170ad166d0002cef5e2dbc84"
       }
     },
     "item-ember-edge": {
@@ -73,10 +73,10 @@
       }
     },
     "item-first-aid-supplies": {
-      "markdown": "# First-Aid Supplies\n\n*Clean cloth, salves and dressings packed against damp and dirt.*\n\n## Rules\n\n**ID:** item-first-aid-supplies\n\n**Market price:** 5 coins for d6. **Bulk:** 1.\n\nRequired for First Aid and any treatment that names these supplies. After each\nattempt, roll the inventory die; on 1 it steps down normally. An interrupted\nattempt also uses supplies. Mark the recipient’s one treatment attempt between\nsafe overnight rests when you begin.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# First-Aid Supplies\n\n*Clean cloth, salves and dressings packed against damp and dirt.*\n\n## Rules\n\n**ID:** item-first-aid-supplies\n\n**Market price:** 5 coins for d6. **Bulk:** 0.\n\nRequired for First Aid and any treatment that names these supplies. After each\nattempt, roll the inventory die; on 1 it steps down normally. An interrupted\nattempt also uses supplies. Mark the recipient’s one treatment attempt between\nsafe overnight rests when you begin.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/first-aid-supplies.md",
-        "sha256": "ba8f81a44116b6fe207fbd52bdad5181bf13be99512725ddd69b90c601878c4a"
+        "sha256": "e62c48a477611af183fec4461b658045ccaf66f6b92557d83bf227dbc0430906"
       }
     },
     "item-food-bundle": {
@@ -87,31 +87,31 @@
       }
     },
     "item-glass-of-fine-detail": {
-      "markdown": "# Glass of Fine Detail\n\n*You bring the glass close, and the tiny imperfections become a landscape.*\n\n## Rules\n\n**ID:** item-glass-of-fine-detail. **Status:** Proposal — special equipment. **Form:** Eyeglass. **Bulk:** 1.\n\n**Requirements:** No discipline requirement; understanding not required. **Action:** Passive unless the effect says otherwise.\n\nGain 1 Boon to inspecting an accessible small object while holding the glass; not distant detection.\n\nApply this item’s printed benefit only; it grants no ability or action beyond what it states. No DP purchase; found or bought when the DA makes it available. No special recipe is supplied by owning it.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 100 coins (special-order benchmark; availability is not guaranteed). Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Glass of Fine Detail\n\n*You bring the glass close, and the tiny imperfections become a landscape.*\n\n## Rules\n\n**ID:** item-glass-of-fine-detail. **Status:** Proposal — special equipment. **Form:** Eyeglass. **Bulk:** 0.\n\n**Requirements:** No discipline requirement; understanding not required. **Action:** Passive unless the effect says otherwise.\n\nGain 1 Boon to inspecting an accessible small object while holding the glass; not distant detection.\n\nApply this item’s printed benefit only; it grants no ability or action beyond what it states. No DP purchase; found or bought when the DA makes it available. No special recipe is supplied by owning it.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 100 coins (special-order benchmark; availability is not guaranteed). Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/glass-of-fine-detail.md",
-        "sha256": "3ace7427d54c7b622f9314eb4672490bb6d87ffe841d8fa5e942a5baf72bf82d"
+        "sha256": "169c566912a50246947b233b8c1678c2ffe56a48d168c94d26326a5234c75c83"
       }
     },
     "item-gravebound-brooch": {
-      "markdown": "# Gravebound Brooch\n\n*You fasten the cold brooch and feel its chill linger against your skin.*\n\n## Rules\n\n**ID:** item-gravebound-brooch. **Status:** Proposal — special equipment. **Form:** Brooch. **Bulk:** 1.\n\n**Requirements:** No discipline requirement; understanding not required. **Action:** Passive unless the effect says otherwise.\n\nLife resistance 1 while worn. Reduces both Life damage and Life healing; minimum 1 still applies.\n\nApply this item’s printed benefit only; it grants no ability or action beyond what it states. No DP purchase; found or bought when the DA makes it available. No special recipe is supplied by owning it.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 180 coins (special-order benchmark; availability is not guaranteed). Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Gravebound Brooch\n\n*You fasten the cold brooch and feel its chill linger against your skin.*\n\n## Rules\n\n**ID:** item-gravebound-brooch. **Status:** Proposal — special equipment. **Form:** Brooch. **Bulk:** 0.\n\n**Requirements:** No discipline requirement; understanding not required. **Action:** Passive unless the effect says otherwise.\n\nLife resistance 1 while worn. Reduces both Life damage and Life healing; minimum 1 still applies.\n\nApply this item’s printed benefit only; it grants no ability or action beyond what it states. No DP purchase; found or bought when the DA makes it available. No special recipe is supplied by owning it.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 180 coins (special-order benchmark; availability is not guaranteed). Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/gravebound-brooch.md",
-        "sha256": "261ba1de92ca5ce990992ad8e7975c9620454d30038ac8e1a78b53efb29fcf8e"
+        "sha256": "d8ad988433aa7ae84472a193b69680b1e211fd0349e16d4dfe47d9a1af55cfe8"
       }
     },
     "item-greater-healing-bottle": {
-      "markdown": "# Greater Healing Bottle\n\n*You swallow the strong draught and feel warmth spread deep into the hurt.*\n\n## Rules\n\n- **ID:** item-greater-healing-bottle\n- **Bulk:** 1\n- **Requirements / supply:** Inventory d4\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nUse [Use a Healing Potion](../cards/use-a-healing-potion.md): restore 10 HP before Life resistance, capped by missing HP. Use the action’s requirements for a free hand, a willing recipient, and any Reaction. Check the bottle’s inventory die after use; the final use still works.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 50 coins. Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Greater Healing Bottle\n\n*You swallow the strong draught and feel warmth spread deep into the hurt.*\n\n## Rules\n\n- **ID:** item-greater-healing-bottle\n- **Bulk:** 0\n- **Requirements / supply:** Inventory d4\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nUse [Use a Healing Potion](../cards/use-a-healing-potion.md): restore 10 HP before Life resistance, capped by missing HP. Use the action’s requirements for a free hand, a willing recipient, and any Reaction. Check the bottle’s inventory die after use; the final use still works.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 50 coins. Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/greater-healing-bottle.md",
-        "sha256": "4bf2db73f94f05fedae447810ef59bea829b96f6fd655356c33b324d9b2b85a0"
+        "sha256": "03558a62cfd9c5b19794aefe79f36ce9b243f76119850d59f13da8515ff08118"
       }
     },
     "item-lesser-healing-bottle": {
-      "markdown": "# Lesser Healing Bottle\n\n*You take a bitter mouthful and wait for the familiar warmth to follow.*\n\n## Rules\n\n- **ID:** item-lesser-healing-bottle\n- **Bulk:** 1\n- **Requirements / supply:** Inventory d4\n- **Acquisition:** Included among your paid starting provisions. Also available with coins, through a printed ability grant, or as treasure.\n\nUse [Use a Healing Potion](../cards/use-a-healing-potion.md): restore 6 HP before Life resistance, capped by missing HP. Use the action’s requirements for a free hand, a willing recipient, and any Reaction. Check the bottle’s inventory die after use; the final use still works.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 20 coins. Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Lesser Healing Bottle\n\n*You take a bitter mouthful and wait for the familiar warmth to follow.*\n\n## Rules\n\n- **ID:** item-lesser-healing-bottle\n- **Bulk:** 0\n- **Requirements / supply:** Inventory d4\n- **Acquisition:** Included among your paid starting provisions. Also available with coins, through a printed ability grant, or as treasure.\n\nUse [Use a Healing Potion](../cards/use-a-healing-potion.md): restore 6 HP before Life resistance, capped by missing HP. Use the action’s requirements for a free hand, a willing recipient, and any Reaction. Check the bottle’s inventory die after use; the final use still works.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 20 coins. Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/lesser-healing-bottle.md",
-        "sha256": "353fbba306dbd03dd560d1b66d18278cfc9f72e68ae662d15f537dcd19d8c178"
+        "sha256": "37f7fc7c0b73cea6ee12fb80327ec272c00b8d6e119218407e5656bbec5cc62f"
       }
     },
     "item-lever-and-wedges": {
@@ -129,17 +129,17 @@
       }
     },
     "item-local-map": {
-      "markdown": "# Local Map\n\n*You trace the road with a fingertip and compare the inked ridge to the skyline.*\n\n## Rules\n\n**ID:** item-local-map\n\n**Market price:** 5 coins. **Bulk:** 1.\n\nA map and protective case. Contains the publicly known routes the seller actually knows; no secret discoveries or guaranteed accuracy.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Local Map\n\n*You trace the road with a fingertip and compare the inked ridge to the skyline.*\n\n## Rules\n\n**ID:** item-local-map\n\n**Market price:** 5 coins. **Bulk:** 0.\n\nA map and protective case. Contains the publicly known routes the seller actually knows; no secret discoveries or guaranteed accuracy.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/local-map.md",
-        "sha256": "013ccd4aca49de93fa83f9cc3f5d9d6807efda78041f7406be83b543aa283b20"
+        "sha256": "577dec746d1c41e339e439f234db6673ef119b5fd2b7097c86ed4a0836f1eae9"
       }
     },
     "item-lock-tools": {
-      "markdown": "# Lock Tools\n\n*You choose the slender piece that feels right for the work beneath your fingers.*\n\n## Rules\n\n- **ID:** item-lock-tools\n- **Bulk:** 1\n- **Requirements / supply:** Reusable\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nRequired for fine mundane lock work; no inventory die.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 20 coins. Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Lock Tools\n\n*You choose the slender piece that feels right for the work beneath your fingers.*\n\n## Rules\n\n- **ID:** item-lock-tools\n- **Bulk:** 0\n- **Requirements / supply:** Reusable\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nRequired for fine mundane lock work; no inventory die.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 20 coins. Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/lock-tools.md",
-        "sha256": "f026f86b2e7da159dc03563d775858ad7ba22947170cc216dcb2c41a8a84bf41"
+        "sha256": "88b01a5091ea07ad9d7b5058d6181727f19e50654f4993c99800670acb3dbd4d"
       }
     },
     "item-material-bundle": {
@@ -206,10 +206,10 @@
       }
     },
     "item-padlock": {
-      "markdown": "# Padlock\n\n*The shackle closes with a solid click as you turn the small key.*\n\n## Rules\n\n**ID:** item-padlock\n\n**Market price:** 5 coins. **Bulk:** 1.\n\nA mundane lock and key for a suitable closure. The DA sets any forced-entry or lock task from the situation; the price grants no universal difficulty.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Padlock\n\n*The shackle closes with a solid click as you turn the small key.*\n\n## Rules\n\n**ID:** item-padlock\n\n**Market price:** 5 coins. **Bulk:** 0.\n\nA mundane lock and key for a suitable closure. The DA sets any forced-entry or lock task from the situation; the price grants no universal difficulty.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/padlock.md",
-        "sha256": "2486954008ddd2e6cef47efc32456f759f326c06bec006cc5b6e92b0576cb2b6"
+        "sha256": "89ed3b7b932a5293eaefa7e4421cadc34200450af648b5b568c1cb3a5c1553e0"
       }
     },
     "item-restraints": {
@@ -227,10 +227,10 @@
       }
     },
     "item-signal-kit": {
-      "markdown": "# Signal Kit\n\n*You lift the whistle and angle the polished mirror toward the sun.*\n\n## Rules\n\n**ID:** item-signal-kit\n\n**Market price:** 4 coins. **Bulk:** 1.\n\nWhistle, small bell and ordinary signaling mirror. Works only where sound or reflected light can reach; no magical communication, special detection or bonus.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Signal Kit\n\n*You lift the whistle and angle the polished mirror toward the sun.*\n\n## Rules\n\n**ID:** item-signal-kit\n\n**Market price:** 4 coins. **Bulk:** 0.\n\nWhistle, small bell and ordinary signaling mirror. Works only where sound or reflected light can reach; no magical communication, special detection or bonus.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/signal-kit.md",
-        "sha256": "c48685f7a976efb358a4990488cbc565a2714885806ce13cdc959783ecbef8e0"
+        "sha256": "e16b79a4967e966fb42d5c9064b4a821849a2d3eca36c29530176c0c8ca179ae"
       }
     },
     "item-sleeping-roll": {
@@ -241,10 +241,10 @@
       }
     },
     "item-small-necessities": {
-      "markdown": "# Small Necessities\n\n*You unfold a cloth of useful odds and ends: thread, chalk, soap and a flint worn smooth by use.*\n\n## Rules\n\n**ID:** item-small-necessities\n\n**Market price:** 2 coins. **Bulk:** 1.\n\nBundle of ordinary firestarting, cleaning, sewing and marking supplies. Inventory d6; check after a scene of substantial consumption, not after every strike of the flint. Supplies no lock tools, medicine, ammo, food or crafting recipe ingredients.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Small Necessities\n\n*You unfold a cloth of useful odds and ends: thread, chalk, soap and a flint worn smooth by use.*\n\n## Rules\n\n**ID:** item-small-necessities\n\n**Market price:** 2 coins. **Bulk:** 0.\n\nBundle of ordinary firestarting, cleaning, sewing and marking supplies. Inventory d6; check after a scene of substantial consumption, not after every strike of the flint. Supplies no lock tools, medicine, ammo, food or crafting recipe ingredients.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/small-necessities.md",
-        "sha256": "3e246478e7a9231240b81111def96bd089dbede5f08ad1687761da026a9437c7"
+        "sha256": "905de2c83e01b8ba8470e1f23fd4f7db8ef5fedbc7cce127ab4819d557fcdf6a"
       }
     },
     "item-small-tent": {
@@ -255,17 +255,17 @@
       }
     },
     "item-smoke-supply": {
-      "markdown": "# Smoke Supply\n\n*You turn the stoppered flask carefully, watching the murky liquid cling to its sides.*\n\n## Rules\n\n**ID:** item-smoke-supply\n\n**Market price:** 15 coins. **Bulk:** 1.\n\nOne single-use Smoke Flask, consumed when thrown. Requires [Smoke in a Bottle I](../disciplines/craft.md); use the range and duration of your learned improvements. Buying it grants no recipe or ability.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Smoke Supply\n\n*You turn the stoppered flask carefully, watching the murky liquid cling to its sides.*\n\n## Rules\n\n**ID:** item-smoke-supply\n\n**Market price:** 15 coins. **Bulk:** 0.\n\nOne single-use Smoke Flask, consumed when thrown. Requires [Smoke in a Bottle I](../disciplines/craft.md); use the range and duration of your learned improvements. Buying it grants no recipe or ability.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/smoke-supply.md",
-        "sha256": "cb5f850f7f7463966264bddea0a180f040681f74b875ec6e55a018d64b3e5677"
+        "sha256": "94aba8ca6afd8b5608d5f00cb1dd246b44e5c9a581bb53656080b2dd4af4813c"
       }
     },
     "item-superior-healing-bottle": {
-      "markdown": "# Superior Healing Bottle\n\n*You break the seal and drink, feeling the powerful draught answer the deepest ache.*\n\n## Rules\n\n- **ID:** item-superior-healing-bottle\n- **Bulk:** 1\n- **Requirements / supply:** Inventory d4\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nUse [Use a Healing Potion](../cards/use-a-healing-potion.md): restore 16 HP before Life resistance, capped by missing HP. Use the action’s requirements for a free hand, a willing recipient, and any Reaction. Check the bottle’s inventory die after use; the final use still works.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 120 coins. Proposal; see [market rules](../market.md).\n",
+      "markdown": "# Superior Healing Bottle\n\n*You break the seal and drink, feeling the powerful draught answer the deepest ache.*\n\n## Rules\n\n- **ID:** item-superior-healing-bottle\n- **Bulk:** 0\n- **Requirements / supply:** Inventory d4\n- **Acquisition:** Explicit ability grant, coins, or DA treasure; no automatic extra starting kit.\n\nUse [Use a Healing Potion](../cards/use-a-healing-potion.md): restore 16 HP before Life resistance, capped by missing HP. Use the action’s requirements for a free hand, a willing recipient, and any Reaction. Check the bottle’s inventory die after use; the final use still works.\n\nNo DP price. Purchase does not grant training or an ability.\n\n[Equipment index](../equipment.md)\n\n**Market price:** 120 coins. Proposal; see [market rules](../market.md).\n",
       "source": {
         "path": "design/equipment/superior-healing-bottle.md",
-        "sha256": "f689e243706b257f2d5ab085563250a9c7322bf8a6438db6f60e4c055528a676"
+        "sha256": "696fc4e4174ea09dccff54cb340341a885b508ed24682982a98b5b6eb2cdbb3c"
       }
     },
     "item-trade-sack": {
@@ -276,10 +276,10 @@
       }
     },
     "item-travel-clothes": {
-      "markdown": "# Travel Clothes\n\n*You pull on well-mended clothes whose seams have learned your stride.*\n\n## Rules\n\n**ID:** item-travel-clothes\n\n**Market price:** 4 coins. **Bulk:** 1.\n\nA durable outfit with boots and cloak. One ordinary worn outfit is descriptive and contributes 0 Bulk; a carried spare is Bulk 1. Your hero begins with one plain outfit. Leaving it behind gives no extra coins.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Travel Clothes\n\n*You pull on well-mended clothes whose seams have learned your stride.*\n\n## Rules\n\n**ID:** item-travel-clothes\n\n**Market price:** 4 coins. **Bulk:** 0.\n\nA durable outfit with boots and cloak. Travel Clothes have 0 Bulk whether worn or packed. Your hero begins with one plain outfit. Leaving it behind gives no extra coins.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/travel-clothes.md",
-        "sha256": "08719e82259f870ccac4e5295f139d4694449c0233acf20478ecc00f596dd3ba"
+        "sha256": "10ac6044a4367d2f0e09e9a61133c8aa9bcc79ec0c741ab7a49893c632e664f5"
       }
     },
     "item-travel-pack": {
@@ -290,10 +290,10 @@
       }
     },
     "item-water-flask": {
-      "markdown": "# Water Flask\n\n*You test the stopper, listening to the water shift inside.*\n\n## Rules\n\n**ID:** item-water-flask\n\n**Market price:** 3 coins. **Bulk:** 1.\n\n**Supply die:** d8.\n\nA full flask starts at d8. Check its supply die each time you drink. On a 1, step the die down. The drink that empties the flask still works. Refill it to d8 from an accessible safe water source. An empty flask still has Bulk 1.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Water Flask\n\n*You test the stopper, listening to the water shift inside.*\n\n## Rules\n\n**ID:** item-water-flask\n\n**Market price:** 3 coins. **Bulk:** 1.\n\n**Supply die:** d6.\n\nA full flask holds d6 water. At the end of a travel day, roll once for each person who drank from it. A 1 steps d6 down to d4 or empties a d4 flask. The last of the water still covers that day. An accessible source of safe water refills the flask to d6. An empty flask still has Bulk 1.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/water-flask.md",
-        "sha256": "c665db0f0ff6b67c74bbe78a6c4b6574b12047339dd3c593dfb46ad049c92988"
+        "sha256": "93aa4b994223539483fd4defd39b2bb297312054a928fac943395a2275c3f931"
       }
     },
     "item-weather-clothes": {
@@ -311,10 +311,10 @@
       }
     },
     "item-writing-kit": {
-      "markdown": "# Writing Kit\n\n*You open the wrap and smooth a clean page beside the ink.*\n\n## Rules\n\n**ID:** item-writing-kit\n\n**Market price:** 6 coins. **Bulk:** 1.\n\nInk, paper and pen as a d6 supply. Check once per substantial writing or mapping session, not each sentence. No automatic map accuracy or scholarly knowledge.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
+      "markdown": "# Writing Kit\n\n*You open the wrap and smooth a clean page beside the ink.*\n\n## Rules\n\n**ID:** item-writing-kit\n\n**Market price:** 6 coins. **Bulk:** 0.\n\nInk, paper and pen as a d6 supply. Check once per substantial writing or mapping session, not each sentence. No automatic map accuracy or scholarly knowledge.\n\nBuying equipment grants no DP advancement, training or ability. Use normal item-handling actions unless an applicable card says otherwise.\n\n[Market rules](../market.md) · [Equipment index](../equipment.md)\n",
       "source": {
         "path": "design/equipment/writing-kit.md",
-        "sha256": "21dc1c071c004e87f0f2044faaa27f65b80af14822d09347b0109ea37949d9a6"
+        "sha256": "dbd34d54e0a6bccddd844fc03b092267f74005517301a91970892cc8a6700489"
       }
     },
     "recipe-bound-torches": {
@@ -332,24 +332,24 @@
       }
     },
     "recipe-clearing-tonic": {
-      "markdown": "# Clearing Tonic\n\n*You crush the sharp-smelling leaves and strain the mixture until it runs clear.*\n\n## Rules\n\n**Permission:** Learn this formula from a teacher or discover it in play.\n**Tools:** Mixing kit. **Time:** One hour per attempt.\n**Materials:** Bitter starleaf, clean water and a filtering cloth; one compatible material-bundle use per attempt if carried.\n\nRoll Knowledge. Weak/Standard/Strong raises one bundle by 1/2/3 inventory steps, from out to d4 first, maximum d4. Check material supply after the attempt. No group crafting. Ingredients must actually be acquired.\n\nProduces [Clearing Tonic](../equipment/clearing-tonic.md); use its printed administration rules. It restores no HP.\n\nEach finished bundle/bottle is Bulk 1. Recipe knowledge creates no free stock. This is a ordinary recipe; the plants and salts are fictional ingredients, not real preparation instructions.\n\n**ID:** recipe-clearing-tonic\n",
+      "markdown": "# Clearing Tonic\n\n*You crush the sharp-smelling leaves and strain the mixture until it runs clear.*\n\n## Rules\n\n**Permission:** Learn this formula from a teacher or discover it in play.\n**Tools:** Mixing kit. **Time:** One hour per attempt.\n**Materials:** Bitter starleaf, clean water and a filtering cloth; one compatible material-bundle use per attempt if carried.\n\nRoll Knowledge. Weak/Standard/Strong raises one bundle by 1/2/3 inventory steps, from out to d4 first, maximum d4. Check material supply after the attempt. No group crafting. Ingredients must actually be acquired.\n\nProduces [Clearing Tonic](../equipment/clearing-tonic.md); use its printed administration rules. It restores no HP.\n\nEach finished bottle has 0 Bulk. Recipe knowledge creates no free stock. This is a ordinary recipe; the plants and salts are fictional ingredients, not real preparation instructions.\n\n**ID:** recipe-clearing-tonic\n",
       "source": {
         "path": "design/recipes/clearing-tonic.md",
-        "sha256": "cc7553697490156d16bc04f88c553ec7af0bb62b06d903d06be603204b105f83"
+        "sha256": "7cee6bffeffa97f90a14d63b8866c7db56a7cff8583d36881c5bb79e0a3438fb"
       }
     },
     "recipe-fletched-ammunition": {
-      "markdown": "# Fletched Ammunition\n\n*You smooth each feather into place and sight down the finished shaft.*\n\n## Rules\n\n- **ID:** recipe-fletched-ammunition\n- **Permission:** Know this recipe through Trail Workshop I or II, a teacher or discovery.\n- **Tools:** Craft tools\n- **Materials per attempt:** Suitable wood, feathers and binding, obtained in the scene or one compatible carried bundle use\n- **Time per attempt:** One hour\n- **Result:** Inventory supply, maximum d8\n\nRoll the crafting card’s attribute. Weak raises one matching supply by 1 inventory step; Standard by 2; Strong by 3, up to the printed cap. The first step from out creates d4; later steps are d6, d8, d10, d12, d20. Check carried material supply after the attempt. No group crafting.\n\n[Product](../equipment/ammunition-bundle.md). Trail Workshop I teaches two recipes from its named list; II teaches two more. Gather fresh ingredients for each attempt. Keep the recipe for later use.\n",
+      "markdown": "# Fletched Ammunition\n\n*You smooth each feather into place and sight down the finished shaft.*\n\n## Rules\n\n- **ID:** recipe-fletched-ammunition\n- **Permission:** Know this recipe through Trail Workshop I or II, a teacher or discovery.\n- **Tools:** Craft tools\n- **Materials per attempt:** Suitable wood, feathers and binding, obtained in the scene or one compatible carried bundle use\n- **Time per attempt:** One hour\n- **Result:** New supply up to d8, or one step for an existing bundle up to d20\n\nRoll the crafting card’s attribute. If you make a new bundle, its supply die is d4 on Weak, d6 on Standard or d8 on Strong. If you add arrows to a bundle you already own, raise its die exactly one step, up to d20. An empty bundle rises to d4. Check carried material supply after the attempt. No group crafting.\n\n[Product](../equipment/ammunition-bundle.md). Trail Workshop I teaches two recipes from its named list; II teaches two more. Gather fresh ingredients for each attempt. Keep the recipe for later use.\n",
       "source": {
         "path": "design/recipes/fletched-ammunition.md",
-        "sha256": "fed19e2059c1a5f3fa747762cd81563f76d1bcb6a0ac419895a639d9d62f96e9"
+        "sha256": "534d16846d729354fb7043780ebd729b63d19568e99ba4158b3a6b9b9b41a7bf"
       }
     },
     "recipe-lesser-healing-bottle": {
-      "markdown": "# Lesser Healing Bottle\n\n*You keep the mixture at a patient simmer, watching for the color your teacher showed you.*\n\n## Rules\n\nThe useful bottle is the one you prepared before you needed it.\n\n**Permission:** Learn this formula from a teacher or discover it in play.\n**Tools:** Mixing kit. **Time:** One hour per attempt.\n**Materials:** Fresh moonmint, clean water and one measure of prepared life salts; one compatible material-bundle use per attempt if carried.\n\nRoll Knowledge. Weak/Standard/Strong raises one bundle by 1/2/3 inventory steps, from out to d4 first, maximum d4. Check material supply after the attempt. No group crafting. Ingredients must actually be acquired.\n\nA Lesser Healing Bottle restores 6 HP before Life resistance. Use the universal potion action.\n\nEach finished bundle/bottle is Bulk 1.\n\n**ID:** recipe-lesser-healing-bottle\n",
+      "markdown": "# Lesser Healing Bottle\n\n*You keep the mixture at a patient simmer, watching for the color your teacher showed you.*\n\n## Rules\n\nThe useful bottle is the one you prepared before you needed it.\n\n**Permission:** Learn this formula from a teacher or discover it in play.\n**Tools:** Mixing kit. **Time:** One hour per attempt.\n**Materials:** Fresh moonmint, clean water and one measure of prepared life salts; one compatible material-bundle use per attempt if carried.\n\nRoll Knowledge. Weak/Standard/Strong raises one bundle by 1/2/3 inventory steps, from out to d4 first, maximum d4. Check material supply after the attempt. No group crafting. Ingredients must actually be acquired.\n\nA Lesser Healing Bottle restores 6 HP before Life resistance. Use the universal potion action.\n\nEach finished bottle has 0 Bulk.\n\n**ID:** recipe-lesser-healing-bottle\n",
       "source": {
         "path": "design/recipes/lesser-healing-bottle.md",
-        "sha256": "407e078b0c6f6bab870b28b12096328e96be4d4e2a261216e2312278bad3cb72"
+        "sha256": "9d23ea35c21ed1942b6ca6418402cea07ca353e0231de360629a405ee774acba"
       }
     },
     "recipe-simple-replacement-leg": {
@@ -360,10 +360,10 @@
       }
     },
     "recipe-smoke-flask": {
-      "markdown": "# Smoke Flask\n\n*You seal the cloudy mixture quickly, before the first acrid curl reaches your eyes.*\n\n## Rules\n\nThe useful bottle is the one you prepared before you needed it.\n\n**Permission:** [Smoke in a Bottle I](../disciplines/craft.md).\n**Tools:** Mixing kit. **Time:** One hour per attempt.\n**Materials:** Dry puffleaf, prepared mineral dust and a stoppered bottle; one compatible material-bundle use per attempt if carried.\n\nRoll Knowledge for 1/2/3 progress toward target 3. Each completed project creates one single-use flask, Bulk 1, not an inventory-die bundle. Consume one batch of ingredients per finished flask; no free stock is created. Use the range, duration and smoke effects of your learned Smoke in a Bottle improvements.\n\n**ID:** recipe-smoke-flask\n",
+      "markdown": "# Smoke Flask\n\n*You seal the cloudy mixture quickly, before the first acrid curl reaches your eyes.*\n\n## Rules\n\nThe useful bottle is the one you prepared before you needed it.\n\n**Permission:** [Smoke in a Bottle I](../disciplines/craft.md).\n**Tools:** Mixing kit. **Time:** One hour per attempt.\n**Materials:** Dry puffleaf, prepared mineral dust and a stoppered bottle; one compatible material-bundle use per attempt if carried.\n\nRoll Knowledge for 1/2/3 progress toward target 3. Each completed project creates one single-use flask, Bulk 0, not an inventory-die bundle. Consume one batch of ingredients per finished flask; no free stock is created. Use the range, duration and smoke effects of your learned Smoke in a Bottle improvements.\n\n**ID:** recipe-smoke-flask\n",
       "source": {
         "path": "design/recipes/smoke-flask.md",
-        "sha256": "b5c5d17df13622ce2f5838813ede647186d4556037f44268cb7697e455b069af"
+        "sha256": "17307c90b259f42def0e0d5921cda6d567fc93cc713b34f429f0b9765c1714b5"
       }
     },
     "recipe-travel-food": {
@@ -1627,10 +1627,10 @@
       }
     },
     "market": {
-      "markdown": "# Coins and the ordinary market\n\n All prices are whole **coins**, with no\nmetal denominations. Prices establish a usable town market, not a historical\ncurrency conversion. Use the prices and supply rules below.\n\n## What a coin buys\n\nA simple meal costs 1 coin. A plain bed costs 2 coins per night, meals separate.\nOrdinary local labor pays about 3 coins per day; skilled work about 6. These are\nguides for an ordinary town. Dangerous adventuring can earn more because the\ncompany takes greater risks.\n\nRecord any gear your character choices provide, then buy what you still need.\nChoose armor you have trained to wear. Use the damage of your chosen attack\nregardless of the weapon’s appearance.\nPrices for functionally equivalent ordinary melee weapons are equal; a jeweled\nhilt may be valuable decoration but does not hit harder.\n\n## Price list\n\nThe linked item is the source for its price, use and Bulk. Most entries are Bulk 1.\nA worn plain outfit is the explicit exception; an extra outfit is Bulk 1.\nContainers add their own Bulk and never reduce their contents’ Bulk.\n\n### Weapons, armor and tools\n\n| Item | Coins | Supply / purchasing note |\n|---|---:|---|\n| [Ordinary Melee Weapon](equipment/ordinary-melee-weapon.md) | 12 | Reusable |\n| [Ordinary Ranged Weapon](equipment/ordinary-ranged-weapon.md) | 18 | Reusable |\n| [Ordinary Shield](equipment/ordinary-shield.md) | 10 | Reusable |\n| [Ordinary Light Armor](equipment/ordinary-light-armor.md) | 10 | Reusable |\n| [Ordinary Medium Armor](equipment/ordinary-medium-armor.md) | 40 | Reusable |\n| [Ordinary Heavy Armor](equipment/ordinary-heavy-armor.md) | 90 | Reusable |\n| [Craft Tools](equipment/craft-tools.md) | 15 | Reusable |\n| [Lock Tools](equipment/lock-tools.md) | 20 | Reusable |\n| [Mixing Kit](equipment/mixing-kit.md) | 20 | Reusable |\n| [Rope Coil](equipment/rope-coil.md) | 5 | Reusable |\n| [Climbing Fittings](equipment/climbing-fittings.md) | 8 | Reusable |\n| [Lever and Wedges](equipment/lever-and-wedges.md) | 5 | Reusable |\n| [Digging Tools](equipment/digging-tools.md) | 6 | Reusable |\n| [Chain Coil](equipment/chain-coil.md) | 12 | Reusable |\n| [Restraints](equipment/restraints.md) | 8 | Reusable |\n| [Padlock](equipment/padlock.md) | 5 | Reusable |\n\n### Travel and practical gear\n\n| Item | Coins | Supply / purchasing note |\n|---|---:|---|\n| [Travel Pack](equipment/travel-pack.md) | 3 | Reusable |\n| [Sleeping Roll](equipment/sleeping-roll.md) | 4 | Reusable |\n| [Water Flask](equipment/water-flask.md) | 3 | d8 drinking water in a reusable flask |\n| [Travel Clothes](equipment/travel-clothes.md) | 4 | one plain worn outfit free at creation |\n| [Weather Clothes](equipment/weather-clothes.md) | 10 | Reusable |\n| [Small Tent](equipment/small-tent.md) | 12 | Reusable |\n| [Writing Kit](equipment/writing-kit.md) | 6 | d6 |\n| [Small Necessities](equipment/small-necessities.md) | 2 | d6 |\n| [Signal Kit](equipment/signal-kit.md) | 4 | Reusable |\n| [Musical Instrument](equipment/musical-instrument.md) | 12 | Reusable |\n| [Disguise Clothes](equipment/disguise-clothes.md) | 10 | Reusable |\n| [Local Map](equipment/local-map.md) | 5 | Reusable |\n| [Trade Sack](equipment/trade-sack.md) | 1 | Reusable |\n\n### Supplies\n\n| Item | Coins | Supply / purchasing note |\n|---|---:|---|\n| [Ammunition Bundle](equipment/ammunition-bundle.md) | 9 | d8; ammunition holder included |\n| [Food Bundle](equipment/food-bundle.md) | 9 | d8; check per person-day |\n| [Lighting Bundle](equipment/lighting-bundle.md) | 5 | d6; check per hour |\n| [Material Bundle](equipment/material-bundle.md) | 12 | d6 ordinary material; prepared healing materials 80 instead |\n| [Lesser Healing Bottle](equipment/lesser-healing-bottle.md) | 20 | d4; 6 HP per use |\n| [Greater Healing Bottle](equipment/greater-healing-bottle.md) | 50 | d4; 10 HP per use |\n| [Superior Healing Bottle](equipment/superior-healing-bottle.md) | 120 | d4; 16 HP per use |\n| [Smoke Supply](equipment/smoke-supply.md) | 15 | d4; requires its use ability |\n| [Clearing Tonic Supply](equipment/clearing-tonic.md) | 30 | d4; requires its use ability |\n\n### Special equipment benchmarks\n\n| Item | Coins | Supply / purchasing note |\n|---|---:|---|\n| [Glass of Fine Detail](equipment/glass-of-fine-detail.md) | 100 | Specialist availability; not guaranteed stock |\n| [Book of Quiet Doors](equipment/book-of-quiet-doors.md) | 150 | Specialist availability; not guaranteed stock |\n| [Gravebound Brooch](equipment/gravebound-brooch.md) | 180 | Specialist availability; not guaranteed stock |\n| [Winter Lining](equipment/winter-lining.md) | 180 | Specialist availability; not guaranteed stock |\n| [Ember Edge](equipment/ember-edge.md) | 400 | Specialist availability; not guaranteed stock |\n| [Cincture of Might](equipment/cincture-of-might.md) | 500 | Specialist availability; not guaranteed stock |\n\n## Supplies and restocking\n\nThe printed price buys one full supply at its listed die, including an ordinary\nholder. Each healing bottle has a d4 supply. Choose Lesser, Greater or Superior\nfor the amount of HP restored per use. After using a supply, roll its inventory\ndie. On 1 it steps down. The use that empties it still works.\n\nA d4 averages 4 uses before empty; d6 averages 10 total uses through its d4 stage;\nd8 averages 18. These are expectations, not guaranteed charges. The inventory die\ncannot be converted into an exact number of arrows or spoonfuls.\n\n**Shop refills:** a shop can refill a supply to its printed starting die\nfor its full listed supply price. Or buy a separate full supply at that price,\nwhich costs another Bulk. No discounted partial refill, die combining, decanting\ninto fresh full-die bottles or cash credit for unknown leftovers. Crafting can\nincrease a supply by the steps stated in its recipe.\nRefill a flask to d8 from a safe water source for free. A town may charge 1 coin for a refill.\n\n## Services and transport\n\n| Service | Coins | Basis |\n|---|---:|---|\n| Simple meal | 1 | One person |\n| Plain bed | 2 | One person/night; no food |\n| Private room | 6 | Up to two/night; no food |\n| Comfortable room and meals | 10 | One person/day |\n| Bath and laundry | 2 | One visit |\n| Local ferry or cart passenger | 2 | One short local crossing/trip |\n| Ordinary road or river passage | 6 | One passenger/travel day; food separate |\n| Stable space and ordinary feed | 2 | One ordinary animal/day |\n| Ordinary porter or laborer | 3 | One safe workday; load agreed in advance |\n| Skilled local worker | 6 | One safe workday; tools/materials extra if needed |\n| Local wilderness guide | 8 | One travel day on an agreed route; no combat obligation |\n| First-aid appointment | 10 | One supplied treatment; uses the recipient’s daily allowance |\n| Ordinary magical identification | 8 | One attempt with an appropriate card; outcome as printed |\n| Minor mundane repair | 3 | One small job; replacement parts extra |\n\nA service fee buys the provider’s time, not an automatic Strong outcome. Daily\ntreatment limits still apply across all healers. Inn lodging does not refill\nGrit or erase scars. Transport quotes grant no mount statistics or summon eligibility.\nHired people have agency; wages do not buy disposable combatants or unlimited\nability access. Extended hazardous work needs a specific agreement with the DA.\n\n## Availability, selling and crafting\n\nThese prices assume a supplied town. Ordinary travel goods are common. Specialist\ntools, potions and unusual supplies need an appropriate seller. Special equipment\nprices are valuation benchmarks: the DA decides whether an item is actually on\nsale. No automatic stock refresh after a rest or new scene.\n\nFor an unusual shortage or remote seller, the DA may quote double ordinary prices;\notherwise use the printed value rather than maintaining regional multipliers.\nRecord a concrete offer before buying. Exact scarcity and merchant stock remain\nadventure decisions, not a universal cap on player purchases.\n\n**Selling and trading:** intact, useful gear sells for half list price,\nrounded down, or trades for its full listed value with a willing trader. A 12-coin weapon sells for 6 coins or trades for 12 coins of goods. Pay any shortfall in coins; unused trade value is not cash change. A trade cannot be redeemed for coins, vouchers or other cash equivalents at full value. Card-granted items use the same rule, and selling\nnever renews their grant. Consumables and materials with uncertain remaining supply\nhave no standard resale offer. Goods freshly crafted or acquired at full supply\nmay attract half-price offers, but the buyer must actually need that quantity.\nSpecial items still require an available willing trader; apply the same half-sale/full-trade rule to the agreed item valuation. Treasure such as gems has its stated\ntrade value, without a second automatic half-price reduction.\n\nAll material bundles must name their actual contents. Ordinary d6 ingredients\ncost 12 coins; a d6 prepared healing-ingredient bundle costs 80. Other rare inputs\nneed a quote. Materials must meet the recipe: a common bundle cannot become life\nsalts by relabeling it. Recipes are still found, derived or granted through cards,\nnot automatically available for coin purchase.\n\nGathering ingredients and crafting your own supplies can save coins. Before\nproducing goods for sale, find a willing buyer and agree on the quantity and price\nwith the DA. Allow time to gather materials and complete each recipe. The buyer’s\nneeds determine how much they will purchase.\n\n## Shopping bundles and starting range\n\nBundles are convenience lists at the exact sum of their parts, with no discount or\nBulk exemption. Each person still chooses what to carry.\n\n- **Road essentials: 24 coins, 5 Bulk.** Pack 3 + sleeping roll 4 + filled water\n  flask 3 + d8 food 9 + d6 lighting 5. One plain worn outfit is free.\n- **Self-contained explorer: 31 coins, 7 Bulk.** Road essentials + rope 5 and small\n  necessities 2. At Brawn −1, this alone fills capacity 7.\n- **Road essentials plus lesser healing: 44 coins, 6 Bulk.** Add a 20-coin d4 bottle.\n- **Explorer plus lesser healing: 51 coins, 8 Bulk.** Useful, but too much for a\n  Brawn −1 character without sharing a load or accepting a Speed penalty.\n\nA spell light can replace a purchased lighting supply if the group accepts its\nlimitations. Sharing rope, light and camp tools is a choice, not a free group\ninventory. Card-granted items remain part of carried Bulk even though they cost\nno coins at creation.\n\n**Agreed starting target: 50–70 coins after card grants.** At 50, a\ncharacter can buy road essentials, a lesser potion and retain 6 coins; at 70 that\nsame choice leaves 26 for specialist purchases or reserves. The fully equipped\nexplorer with a potion costs 51, so the low end requires a small tradeoff. This\nis a purchasing target; calculate the actual purse from the starting allocation below.\n\nThe [starting allocation](starting-coins.md) supplies base + ancestry + culture + background + class values, all within that target.\n\n## First-aid supplies\n\nA d6 supply costs 5 coins and weighs 1 Bulk. Use it for First Aid and learned treatment; check inventory after each attempt. One recipient can receive one treatment attempt between safe overnight rests.\n",
+      "markdown": "# Coins and the ordinary market\n\n All prices are whole **coins**, with no\nmetal denominations. Prices establish a usable town market, not a historical\ncurrency conversion. Use the prices and supply rules below.\n\n## What a coin buys\n\nA simple meal costs 1 coin. A plain bed costs 2 coins per night, meals separate.\nOrdinary local labor pays about 3 coins per day; skilled work about 6. These are\nguides for an ordinary town. Dangerous adventuring can earn more because the\ncompany takes greater risks.\n\nRecord any gear your character choices provide, then buy what you still need.\nChoose armor you have trained to wear. Use the damage of your chosen attack\nregardless of the weapon’s appearance.\nPrices for functionally equivalent ordinary melee weapons are equal; a jeweled\nhilt may be valuable decoration but does not hit harder.\n\n## Price list\n\nThe linked item is the source for its price, use and Bulk. Count gear that takes up space or adds appreciable weight. Ordinary Travel Clothes and pocket-sized gear such as Lock Tools have 0 Bulk.\nContainers add their own Bulk and never reduce their contents’ Bulk.\n\n### Weapons, armor and tools\n\n| Item | Coins | Supply / purchasing note |\n|---|---:|---|\n| [Ordinary Melee Weapon](equipment/ordinary-melee-weapon.md) | 12 | Reusable |\n| [Ordinary Ranged Weapon](equipment/ordinary-ranged-weapon.md) | 18 | Reusable |\n| [Ordinary Shield](equipment/ordinary-shield.md) | 10 | Reusable |\n| [Ordinary Light Armor](equipment/ordinary-light-armor.md) | 10 | Reusable |\n| [Ordinary Medium Armor](equipment/ordinary-medium-armor.md) | 40 | Reusable |\n| [Ordinary Heavy Armor](equipment/ordinary-heavy-armor.md) | 90 | Reusable |\n| [Craft Tools](equipment/craft-tools.md) | 15 | Reusable |\n| [Lock Tools](equipment/lock-tools.md) | 20 | Reusable |\n| [Mixing Kit](equipment/mixing-kit.md) | 20 | Reusable |\n| [Rope Coil](equipment/rope-coil.md) | 5 | Reusable |\n| [Climbing Fittings](equipment/climbing-fittings.md) | 8 | Reusable |\n| [Lever and Wedges](equipment/lever-and-wedges.md) | 5 | Reusable |\n| [Digging Tools](equipment/digging-tools.md) | 6 | Reusable |\n| [Chain Coil](equipment/chain-coil.md) | 12 | Reusable |\n| [Restraints](equipment/restraints.md) | 8 | Reusable |\n| [Padlock](equipment/padlock.md) | 5 | Reusable |\n\n### Travel and practical gear\n\n| Item | Coins | Supply / purchasing note |\n|---|---:|---|\n| [Travel Pack](equipment/travel-pack.md) | 3 | Reusable |\n| [Sleeping Roll](equipment/sleeping-roll.md) | 4 | Reusable |\n| [Water Flask](equipment/water-flask.md) | 3 | d6 drinking water in a reusable flask |\n| [Travel Clothes](equipment/travel-clothes.md) | 4 | one plain worn outfit free at creation |\n| [Weather Clothes](equipment/weather-clothes.md) | 10 | Reusable |\n| [Small Tent](equipment/small-tent.md) | 12 | Reusable |\n| [Writing Kit](equipment/writing-kit.md) | 6 | d6 |\n| [Small Necessities](equipment/small-necessities.md) | 2 | d6 |\n| [Signal Kit](equipment/signal-kit.md) | 4 | Reusable |\n| [Musical Instrument](equipment/musical-instrument.md) | 12 | Reusable |\n| [Disguise Clothes](equipment/disguise-clothes.md) | 10 | Reusable |\n| [Local Map](equipment/local-map.md) | 5 | Reusable |\n| [Trade Sack](equipment/trade-sack.md) | 1 | Reusable |\n\n### Supplies\n\n| Item | Coins | Supply / purchasing note |\n|---|---:|---|\n| [Ammunition Bundle](equipment/ammunition-bundle.md) | 9 | d8; ammunition holder included |\n| [Food Bundle](equipment/food-bundle.md) | 9 | d8; check per person-day |\n| [Lighting Bundle](equipment/lighting-bundle.md) | 5 | d6; check per hour |\n| [Material Bundle](equipment/material-bundle.md) | 12 | d6 ordinary material; prepared healing materials 80 instead |\n| [Lesser Healing Bottle](equipment/lesser-healing-bottle.md) | 20 | d4; 6 HP per use |\n| [Greater Healing Bottle](equipment/greater-healing-bottle.md) | 50 | d4; 10 HP per use |\n| [Superior Healing Bottle](equipment/superior-healing-bottle.md) | 120 | d4; 16 HP per use |\n| [Smoke Supply](equipment/smoke-supply.md) | 15 | d4; requires its use ability |\n| [Clearing Tonic Supply](equipment/clearing-tonic.md) | 30 | d4; requires its use ability |\n\n### Special equipment benchmarks\n\n| Item | Coins | Supply / purchasing note |\n|---|---:|---|\n| [Glass of Fine Detail](equipment/glass-of-fine-detail.md) | 100 | Specialist availability; not guaranteed stock |\n| [Book of Quiet Doors](equipment/book-of-quiet-doors.md) | 150 | Specialist availability; not guaranteed stock |\n| [Gravebound Brooch](equipment/gravebound-brooch.md) | 180 | Specialist availability; not guaranteed stock |\n| [Winter Lining](equipment/winter-lining.md) | 180 | Specialist availability; not guaranteed stock |\n| [Ember Edge](equipment/ember-edge.md) | 400 | Specialist availability; not guaranteed stock |\n| [Cincture of Might](equipment/cincture-of-might.md) | 500 | Specialist availability; not guaranteed stock |\n\n## Supplies and restocking\n\nThe printed price buys one full supply at its listed die, including an ordinary\nholder. Each healing bottle has a d4 supply. Choose Lesser, Greater or Superior\nfor the amount of HP restored per use. After using a supply, roll its inventory\ndie. On 1 it steps down. The use that empties it still works.\n\nA d4 averages 4 uses before empty; d6 averages 10 total uses through its d4 stage;\nd8 averages 18. These are expectations, not guaranteed charges. The inventory die\ncannot be converted into an exact number of arrows or spoonfuls.\n\n**Shop refills:** a shop can refill a supply to its printed starting die\nfor its full listed supply price. Or buy a separate full supply at that price,\nwhich adds the listed Bulk for that supply. No discounted partial refill, die combining, decanting\ninto fresh full-die bottles or cash credit for unknown leftovers. Crafting can\nincrease a supply by the steps stated in its recipe.\nRefill a flask to d6 from a safe water source for free. A town may charge 1 coin for a refill.\n\n## Services and transport\n\n| Service | Coins | Basis |\n|---|---:|---|\n| Simple meal | 1 | One person |\n| Plain bed | 2 | One person/night; no food |\n| Private room | 6 | Up to two/night; no food |\n| Comfortable room and meals | 10 | One person/day |\n| Bath and laundry | 2 | One visit |\n| Local ferry or cart passenger | 2 | One short local crossing/trip |\n| Ordinary road or river passage | 6 | One passenger/travel day; food separate |\n| Stable space and ordinary feed | 2 | One ordinary animal/day |\n| Ordinary porter or laborer | 3 | One safe workday; load agreed in advance |\n| Skilled local worker | 6 | One safe workday; tools/materials extra if needed |\n| Local wilderness guide | 8 | One travel day on an agreed route; no combat obligation |\n| First-aid appointment | 10 | One supplied treatment; uses the recipient’s daily allowance |\n| Ordinary magical identification | 8 | One attempt with an appropriate card; outcome as printed |\n| Minor mundane repair | 3 | One small job; replacement parts extra |\n\nA service fee buys the provider’s time, not an automatic Strong outcome. Daily\ntreatment limits still apply across all healers. Inn lodging does not refill\nGrit or erase scars. Transport quotes grant no mount statistics or summon eligibility.\nHired people have agency; wages do not buy disposable combatants or unlimited\nability access. Extended hazardous work needs a specific agreement with the DA.\n\n## Availability, selling and crafting\n\nThese prices assume a supplied town. Ordinary travel goods are common. Specialist\ntools, potions and unusual supplies need an appropriate seller. Special equipment\nprices are valuation benchmarks: the DA decides whether an item is actually on\nsale. No automatic stock refresh after a rest or new scene.\n\nFor an unusual shortage or remote seller, the DA may quote double ordinary prices;\notherwise use the printed value rather than maintaining regional multipliers.\nRecord a concrete offer before buying. Exact scarcity and merchant stock remain\nadventure decisions, not a universal cap on player purchases.\n\n**Selling and trading:** intact, useful gear sells for half list price,\nrounded down, or trades for its full listed value with a willing trader. A 12-coin weapon sells for 6 coins or trades for 12 coins of goods. Pay any shortfall in coins; unused trade value is not cash change. A trade cannot be redeemed for coins, vouchers or other cash equivalents at full value. Card-granted items use the same rule, and selling\nnever renews their grant. Consumables and materials with uncertain remaining supply\nhave no standard resale offer. Goods freshly crafted or acquired at full supply\nmay attract half-price offers, but the buyer must actually need that quantity.\nSpecial items still require an available willing trader; apply the same half-sale/full-trade rule to the agreed item valuation. Treasure such as gems has its stated\ntrade value, without a second automatic half-price reduction.\n\nAll material bundles must name their actual contents. Ordinary d6 ingredients\ncost 12 coins; a d6 prepared healing-ingredient bundle costs 80. Other rare inputs\nneed a quote. Materials must meet the recipe: a common bundle cannot become life\nsalts by relabeling it. Recipes are still found, derived or granted through cards,\nnot automatically available for coin purchase.\n\nGathering ingredients and crafting your own supplies can save coins. Before\nproducing goods for sale, find a willing buyer and agree on the quantity and price\nwith the DA. Allow time to gather materials and complete each recipe. The buyer’s\nneeds determine how much they will purchase.\n\n## Shopping bundles and starting range\n\nBundles are convenience lists at the exact sum of their parts, with no discount or\nBulk exemption. Each person still chooses what to carry.\n\n- **Road essentials: 24 coins, 5 Bulk.** Pack 3 + sleeping roll 4 + filled water\n  flask 3 + d8 food 9 + d6 lighting 5. One plain worn outfit is free.\n- **Self-contained explorer: 31 coins, 6 Bulk.** Road essentials + rope 5 and small\n  necessities 2. A hero with Brawn −1 has room for 1 more Bulk.\n- **Road essentials plus lesser healing: 44 coins, 5 Bulk.** Add a 20-coin d4 bottle.\n- **Explorer plus lesser healing: 51 coins, 6 Bulk.** The healing bottle fits in a pocket.\n\nA spell light can replace a purchased lighting supply if the group accepts its\nlimitations. Sharing rope, light and camp tools is a choice, not a free group\ninventory. Card-granted items remain part of carried Bulk even though they cost\nno coins at creation.\n\n**Agreed starting target: 50–70 coins after card grants.** At 50, a\ncharacter can buy road essentials, a lesser potion and retain 6 coins; at 70 that\nsame choice leaves 26 for specialist purchases or reserves. The fully equipped\nexplorer with a potion costs 51, so the low end requires a small tradeoff. This\nis a purchasing target; calculate the actual purse from the starting allocation below.\n\nThe [starting allocation](starting-coins.md) supplies base + ancestry + culture + background + class values, all within that target.\n\n## First-aid supplies\n\nA d6 supply costs 5 coins and weighs 1 Bulk. Use it for First Aid and learned treatment; check inventory after each attempt. One recipient can receive one treatment attempt between safe overnight rests.\n",
       "source": {
         "path": "design/market.md",
-        "sha256": "b62ee3c922f5ca563804e3d701e554329849e31f36768b80bc31c8ce4d3ab53d"
+        "sha256": "b7bf418194595e02e0b2d0c8939d3f241f2ed793aebeed0f14cbf73fa361e2c8"
       }
     }
   },
@@ -1640,7 +1640,7 @@
       "name": "Ammunition Bundle",
       "source": {
         "path": "design/equipment/ammunition-bundle.md",
-        "sha256": "c02935b51488491b7bd0f00ae0c1926e9cf0778e0895bb13b6489389c16020f6"
+        "sha256": "11c7d3a92522f86d1f8ab411e486b55640ebe87c73b332e5f60d1a40a5a56ced"
       },
       "bulk": 1,
       "price": 9,
@@ -1654,7 +1654,7 @@
       "name": "Book of Quiet Doors",
       "source": {
         "path": "design/equipment/book-of-quiet-doors.md",
-        "sha256": "2eb2fc988fa75c00f37395a9fe4a98112cc11a5fed90146602ba1f5fbd46aeab"
+        "sha256": "8b3fb3151df92d9ab39bd44937b5d1bd0f3fff9f18c92ce53424fb03f3148789"
       },
       "bulk": 0,
       "price": 150,
@@ -1682,7 +1682,7 @@
       "name": "Cincture of Might",
       "source": {
         "path": "design/equipment/cincture-of-might.md",
-        "sha256": "20aa5c5fbc4d12a843987f7a19d5c13fca06aead57eb1294a5f55246f823c9ab"
+        "sha256": "0a37d89c4e4a411145f352852d652e05033548d8c7ba941b9ac1a297b620a7b5"
       },
       "bulk": 0,
       "price": 500,
@@ -1696,7 +1696,7 @@
       "name": "Clearing Tonic Supply",
       "source": {
         "path": "design/equipment/clearing-tonic.md",
-        "sha256": "e23eb9d479a8547676146a535bf56d9b2c13dc83ab5b7b5597e3f81844499d8e"
+        "sha256": "2251d314780e1e4ec97f4e60ac02f05ccea02573d4a8bbdc303bed4df0429fb1"
       },
       "bulk": 0,
       "price": 30,
@@ -1724,7 +1724,7 @@
       "name": "Craft Tools",
       "source": {
         "path": "design/equipment/craft-tools.md",
-        "sha256": "ffed6d1a46d316f0b9434c6575fd59e9766733c701d2c9c38567984853996edf"
+        "sha256": "e003a1881659e0a4bb058ba9a36f6f298d98616e49e70732b8e7782315942db4"
       },
       "bulk": 0,
       "price": 15,
@@ -1752,7 +1752,7 @@
       "name": "Disguise Clothes",
       "source": {
         "path": "design/equipment/disguise-clothes.md",
-        "sha256": "eb79e3b0d58ba6d3e29af4c4d701a49c96e1ae342bceb0f95fb53d40d81b69d1"
+        "sha256": "822cdcf9ef069c3b2340be010242aad31540f3b9170ad166d0002cef5e2dbc84"
       },
       "bulk": 0,
       "price": 10,
@@ -1782,7 +1782,7 @@
       "bulk": 0,
       "source": {
         "path": "design/equipment/first-aid-supplies.md",
-        "sha256": "ba8f81a44116b6fe207fbd52bdad5181bf13be99512725ddd69b90c601878c4a"
+        "sha256": "e62c48a477611af183fec4461b658045ccaf66f6b92557d83bf227dbc0430906"
       },
       "specialOrder": false,
       "handChoices": [],
@@ -1807,7 +1807,7 @@
       "name": "Glass of Fine Detail",
       "source": {
         "path": "design/equipment/glass-of-fine-detail.md",
-        "sha256": "3ace7427d54c7b622f9314eb4672490bb6d87ffe841d8fa5e942a5baf72bf82d"
+        "sha256": "169c566912a50246947b233b8c1678c2ffe56a48d168c94d26326a5234c75c83"
       },
       "bulk": 0,
       "price": 100,
@@ -1821,7 +1821,7 @@
       "name": "Gravebound Brooch",
       "source": {
         "path": "design/equipment/gravebound-brooch.md",
-        "sha256": "261ba1de92ca5ce990992ad8e7975c9620454d30038ac8e1a78b53efb29fcf8e"
+        "sha256": "d8ad988433aa7ae84472a193b69680b1e211fd0349e16d4dfe47d9a1af55cfe8"
       },
       "bulk": 0,
       "price": 180,
@@ -1835,7 +1835,7 @@
       "name": "Greater Healing Bottle",
       "source": {
         "path": "design/equipment/greater-healing-bottle.md",
-        "sha256": "4bf2db73f94f05fedae447810ef59bea829b96f6fd655356c33b324d9b2b85a0"
+        "sha256": "03558a62cfd9c5b19794aefe79f36ce9b243f76119850d59f13da8515ff08118"
       },
       "bulk": 0,
       "price": 50,
@@ -1850,7 +1850,7 @@
       "name": "Lesser Healing Bottle",
       "source": {
         "path": "design/equipment/lesser-healing-bottle.md",
-        "sha256": "353fbba306dbd03dd560d1b66d18278cfc9f72e68ae662d15f537dcd19d8c178"
+        "sha256": "37f7fc7c0b73cea6ee12fb80327ec272c00b8d6e119218407e5656bbec5cc62f"
       },
       "bulk": 0,
       "price": 20,
@@ -1893,7 +1893,7 @@
       "name": "Local Map",
       "source": {
         "path": "design/equipment/local-map.md",
-        "sha256": "013ccd4aca49de93fa83f9cc3f5d9d6807efda78041f7406be83b543aa283b20"
+        "sha256": "577dec746d1c41e339e439f234db6673ef119b5fd2b7097c86ed4a0836f1eae9"
       },
       "bulk": 0,
       "price": 5,
@@ -1907,7 +1907,7 @@
       "name": "Lock Tools",
       "source": {
         "path": "design/equipment/lock-tools.md",
-        "sha256": "f026f86b2e7da159dc03563d775858ad7ba22947170cc216dcb2c41a8a84bf41"
+        "sha256": "88b01a5091ea07ad9d7b5058d6181727f19e50654f4993c99800670acb3dbd4d"
       },
       "bulk": 0,
       "price": 20,
@@ -2057,7 +2057,7 @@
       "name": "Padlock",
       "source": {
         "path": "design/equipment/padlock.md",
-        "sha256": "2486954008ddd2e6cef47efc32456f759f326c06bec006cc5b6e92b0576cb2b6"
+        "sha256": "89ed3b7b932a5293eaefa7e4421cadc34200450af648b5b568c1cb3a5c1553e0"
       },
       "bulk": 0,
       "price": 5,
@@ -2099,7 +2099,7 @@
       "name": "Signal Kit",
       "source": {
         "path": "design/equipment/signal-kit.md",
-        "sha256": "c48685f7a976efb358a4990488cbc565a2714885806ce13cdc959783ecbef8e0"
+        "sha256": "e16b79a4967e966fb42d5c9064b4a821849a2d3eca36c29530176c0c8ca179ae"
       },
       "bulk": 0,
       "price": 4,
@@ -2127,7 +2127,7 @@
       "name": "Small Necessities",
       "source": {
         "path": "design/equipment/small-necessities.md",
-        "sha256": "3e246478e7a9231240b81111def96bd089dbede5f08ad1687761da026a9437c7"
+        "sha256": "905de2c83e01b8ba8470e1f23fd4f7db8ef5fedbc7cce127ab4819d557fcdf6a"
       },
       "bulk": 0,
       "price": 2,
@@ -2155,7 +2155,7 @@
       "name": "Smoke Supply",
       "source": {
         "path": "design/equipment/smoke-supply.md",
-        "sha256": "cb5f850f7f7463966264bddea0a180f040681f74b875ec6e55a018d64b3e5677"
+        "sha256": "94aba8ca6afd8b5608d5f00cb1dd246b44e5c9a581bb53656080b2dd4af4813c"
       },
       "bulk": 0,
       "price": 15,
@@ -2169,7 +2169,7 @@
       "name": "Superior Healing Bottle",
       "source": {
         "path": "design/equipment/superior-healing-bottle.md",
-        "sha256": "f689e243706b257f2d5ab085563250a9c7322bf8a6438db6f60e4c055528a676"
+        "sha256": "696fc4e4174ea09dccff54cb340341a885b508ed24682982a98b5b6eb2cdbb3c"
       },
       "bulk": 0,
       "price": 120,
@@ -2198,7 +2198,7 @@
       "name": "Travel Clothes",
       "source": {
         "path": "design/equipment/travel-clothes.md",
-        "sha256": "08719e82259f870ccac4e5295f139d4694449c0233acf20478ecc00f596dd3ba"
+        "sha256": "10ac6044a4367d2f0e09e9a61133c8aa9bcc79ec0c741ab7a49893c632e664f5"
       },
       "bulk": 0,
       "price": 4,
@@ -2226,7 +2226,7 @@
       "name": "Water Flask",
       "source": {
         "path": "design/equipment/water-flask.md",
-        "sha256": "c665db0f0ff6b67c74bbe78a6c4b6574b12047339dd3c593dfb46ad049c92988"
+        "sha256": "93aa4b994223539483fd4defd39b2bb297312054a928fac943395a2275c3f931"
       },
       "bulk": 1,
       "price": 3,
@@ -2268,7 +2268,7 @@
       "name": "Writing Kit",
       "source": {
         "path": "design/equipment/writing-kit.md",
-        "sha256": "21dc1c071c004e87f0f2044faaa27f65b80af14822d09347b0109ea37949d9a6"
+        "sha256": "dbd34d54e0a6bccddd844fc03b092267f74005517301a91970892cc8a6700489"
       },
       "bulk": 0,
       "price": 6,
@@ -2320,7 +2320,7 @@
       "name": "Clearing Tonic",
       "source": {
         "path": "design/recipes/clearing-tonic.md",
-        "sha256": "cc7553697490156d16bc04f88c553ec7af0bb62b06d903d06be603204b105f83"
+        "sha256": "7cee6bffeffa97f90a14d63b8866c7db56a7cff8583d36881c5bb79e0a3438fb"
       },
       "product": "item-clearing-tonic",
       "permissions": [
@@ -2337,7 +2337,7 @@
       "name": "Fletched Ammunition",
       "source": {
         "path": "design/recipes/fletched-ammunition.md",
-        "sha256": "fed19e2059c1a5f3fa747762cd81563f76d1bcb6a0ac419895a639d9d62f96e9"
+        "sha256": "534d16846d729354fb7043780ebd729b63d19568e99ba4158b3a6b9b9b41a7bf"
       },
       "product": "item-ammunition-bundle",
       "permissions": [
@@ -2356,7 +2356,7 @@
       "name": "Lesser Healing Bottle",
       "source": {
         "path": "design/recipes/lesser-healing-bottle.md",
-        "sha256": "407e078b0c6f6bab870b28b12096328e96be4d4e2a261216e2312278bad3cb72"
+        "sha256": "9d23ea35c21ed1942b6ca6418402cea07ca353e0231de360629a405ee774acba"
       },
       "product": "item-lesser-healing-bottle",
       "permissions": [
@@ -2392,7 +2392,7 @@
       "name": "Smoke Flask",
       "source": {
         "path": "design/recipes/smoke-flask.md",
-        "sha256": "b5c5d17df13622ce2f5838813ede647186d4556037f44268cb7697e455b069af"
+        "sha256": "17307c90b259f42def0e0d5921cda6d567fc93cc713b34f429f0b9765c1714b5"
       },
       "product": "item-smoke-supply",
       "permissions": [

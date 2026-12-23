@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+  "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
   "baseCommit": "24e545e6d860e8c1b03a21356fd22cae1c039785",
   "creatures": [
     {
@@ -15,7 +15,7 @@
         "cv": 5
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/adder.md",
         "sha256": "6ce8466d13f9125aae5ff557d1e0e0c66424ba18aa52baf7d88b432daf55788a"
       },
@@ -335,7 +335,7 @@
         "cv": 22
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/air-elemental.md",
         "sha256": "eb8e6799ce335ab5a903f13b037a9369c827e902598e94000cb54b4b1ab40302"
       },
@@ -654,7 +654,7 @@
         "cv": 18
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/ancestor-guardian.md",
         "sha256": "b3d7fe4c10fb3208ddab0849e4d7f93e0e9a4de9baacd702f472a1b4fbc4350b"
       },
@@ -1010,7 +1010,7 @@
         "cv": 18
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/animated-armor.md",
         "sha256": "696a272c1a7c5187ed0fcd33e8753b40268a91296c82deacbd70f41518547503"
       },
@@ -1351,7 +1351,7 @@
         "cv": 22
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/animated-statue.md",
         "sha256": "3e28ee18ed7900fa095c428fe8c3cd17a2bf6b96b4a40ea9dcca1221b8fec38b"
       },
@@ -1707,7 +1707,7 @@
         "cv": 33
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/ash-demon.md",
         "sha256": "fa3a5dbdb48815edc2d26e35a3b262c3b8691b450fa10fc1efcb92187f54fb87"
       },
@@ -2047,7 +2047,7 @@
         "cv": 61
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/banshee.md",
         "sha256": "67919ba12774b23ea4beedf7e8905925e16d98ad59dda56989cda161e5e7625d"
       },
@@ -2408,7 +2408,7 @@
         "cv": 25
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/barrow-guard.md",
         "sha256": "f07f27e0e3d009b5034be565de4b6870be6fcacecad1aa505942f00a5d6448b6"
       },
@@ -2784,7 +2784,7 @@
         "cv": 20
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/basilisk.md",
         "sha256": "db81a3ce152aca1cc49afca860d7875daf8bc8840ec9d7a63fe5e78729b84f50"
       },
@@ -3181,7 +3181,7 @@
         "cv": 13
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/battle-chaplain.md",
         "sha256": "5e02b1937c3669cfb643f4d84d3fcc30b78106bd402add11ee8ae109d7554e8d"
       },
@@ -3515,7 +3515,7 @@
       "id": "creature-black-dragon",
       "foundryId": "35045f5b85a7b34b",
       "kind": "creature",
-      "name": "Black Dragon",
+      "name": "Mire Dragon",
       "cv": 104,
       "family": "Dragons, drakes and hydras",
       "classification": {
@@ -3524,13 +3524,13 @@
         "cv": 104
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/black-dragon.md",
-        "sha256": "0489842c4b85062cc4ab2ee6bdbb4c8c91596cde711ddd92150b386f653af67d"
+        "sha256": "f18056969141a21372cae31188eb27b99f895e31ef634577486f123a39a09986"
       },
       "portrait": {
         "id": "creature-black-dragon",
-        "name": "Black Dragon",
+        "name": "Mire Dragon",
         "path": "design/bestiary/art/creatures/black-dragon.png",
         "sha256": "f9d773b0ba726bb32a3de58821f4e3c78e6fd55bd4246c22e2cb0176c7cc17dc",
         "width": 1254,
@@ -3932,7 +3932,7 @@
       "id": "creature-black-pudding",
       "foundryId": "cc02aa75f524fdd4",
       "kind": "creature",
-      "name": "Black Pudding",
+      "name": "Mortar Slime",
       "cv": 25,
       "family": "Oozes",
       "classification": {
@@ -3941,13 +3941,13 @@
         "cv": 25
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/black-pudding.md",
-        "sha256": "b3cd0246f82881792e93255717039f8acc38be399ff626f3317753139f1a494a"
+        "sha256": "db13a1242bb27e6722d9a56a744b064d03afc4adf841d74230f564f16d4cae0b"
       },
       "portrait": {
         "id": "creature-black-pudding",
-        "name": "Black Pudding",
+        "name": "Mortar Slime",
         "path": "design/bestiary/art/creatures/black-pudding.png",
         "sha256": "45fa942554e9d6543430e620b96f2f6ac160881df1a9b3f4c098666c8e4e8a53",
         "width": 1254,
@@ -4289,7 +4289,7 @@
         "cv": 18
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/blood-bat-swarm.md",
         "sha256": "42e3bac51f7b39afcb50d4d07cbb9337fdef6c92e6fe0e0551e676e1122973c0"
       },
@@ -4628,7 +4628,7 @@
         "cv": 47
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/blood-courtier.md",
         "sha256": "ea5ce4db9c0c765af2254639e8167507dc01ec7dde5770ec00f231962d88a750"
       },
@@ -5003,7 +5003,7 @@
       "id": "creature-blue-dragon",
       "foundryId": "318a29ca20a04359",
       "kind": "creature",
-      "name": "Blue Dragon",
+      "name": "Stormcrest Dragon",
       "cv": 116,
       "family": "Dragons, drakes and hydras",
       "classification": {
@@ -5012,13 +5012,13 @@
         "cv": 116
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/blue-dragon.md",
-        "sha256": "402b5515d00c55d2e232f1d7251a998154c724c056161a5ce4c55b040cfcfc7d"
+        "sha256": "568ae11d10c45425a2cb91497ef354a6d56fbec18c9382bc9d8f3cf2fc7efa99"
       },
       "portrait": {
         "id": "creature-blue-dragon",
-        "name": "Blue Dragon",
+        "name": "Stormcrest Dragon",
         "path": "design/bestiary/art/creatures/blue-dragon.png",
         "sha256": "271d9c66c6d39a3cddd5ac04bacae2e671650117103144ede6d34cbf80568411",
         "width": 1254,
@@ -5429,7 +5429,7 @@
         "cv": 48
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/bone-colossus.md",
         "sha256": "0d1b48e6e142b8612560d69d9239ba614d13801ed30e1b18de6cc9209271a165"
       },
@@ -5783,7 +5783,7 @@
       "id": "creature-bronze-dragon",
       "foundryId": "7bf86964e32ed368",
       "kind": "creature",
-      "name": "Bronze Dragon",
+      "name": "Stormtide Dragon",
       "cv": 111,
       "family": "Dragons, drakes and hydras",
       "classification": {
@@ -5792,13 +5792,13 @@
         "cv": 111
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/bronze-dragon.md",
-        "sha256": "c16a81506031457876cccbf5ddcf9dab478d01fa44f7d66c06eb7a44ff4cfe0c"
+        "sha256": "aade8f514e46bb2d1439e712271c2a73373584171802e2e82d3b4c37bb373f1c"
       },
       "portrait": {
         "id": "creature-bronze-dragon",
-        "name": "Bronze Dragon",
+        "name": "Stormtide Dragon",
         "path": "design/bestiary/art/creatures/bronze-dragon.png",
         "sha256": "aa00259075dc9a87a5e75428025665b93079e8d5ac6855cd04cdf295bf25c98b",
         "width": 1254,
@@ -6040,7 +6040,7 @@
         }
       },
       "reference": {
-        "flavorMarkdown": "*Salt has darkened the ridges of a bronze dragon whose curiosity draws it toward ships, arguments and unfinished songs.*",
+        "flavorMarkdown": "*Salt has darkened the bronze ridges of a stormtide dragon whose curiosity draws it toward ships, arguments and unfinished songs.*",
         "specialtyDetails": [
           {
             "title": "Thunderous breath",
@@ -6197,10 +6197,320 @@
       "automation": "pending"
     },
     {
+      "id": "creature-bugbear-ambusher",
+      "foundryId": "90eefbb67126cf8e",
+      "kind": "creature",
+      "name": "Ragmantle",
+      "cv": 26,
+      "family": "Mortal communities",
+      "classification": {
+        "category": "Mortal",
+        "role": "Disabler",
+        "cv": 26
+      },
+      "source": {
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
+        "path": "design/bestiary/creatures/bugbear-ambusher.md",
+        "sha256": "2abe7386efbc0e0dad1e7ece5ef6b96659f082eee67a240d528105e4e7b7c583"
+      },
+      "portrait": {
+        "id": "creature-bugbear-ambusher",
+        "name": "Ragmantle",
+        "path": "design/bestiary/art/creatures/bugbear-ambusher.png",
+        "sha256": "d866ab9ca5f6c087982f9f7d2e8d79ddcca05f2a1f027348019711ad852d3af7",
+        "width": 1254,
+        "height": 1254,
+        "alpha": true,
+        "status": "generated",
+        "promptId": "creature-bugbear-ambusher",
+        "provenance": "built-in image_gen",
+        "generatedSource": "exec-74dfbef2-244d-4e54-b032-9894bb382e15.png"
+      },
+      "attributes": {
+        "brawn": 0,
+        "fortitude": 0,
+        "agility": 2,
+        "guile": 1,
+        "knowledge": 0,
+        "reason": 1
+      },
+      "attributesSource": "Brawn +0; Fortitude +0; Agility +2; Guile +1; Knowledge +0; Reason +1",
+      "hp": {
+        "max": 22,
+        "sourceText": "22"
+      },
+      "speed": {
+        "ordinary": 6,
+        "alternates": [],
+        "sourceText": "6"
+      },
+      "size": {
+        "value": 1,
+        "label": "medium",
+        "footprint": null,
+        "sourceText": "1 (medium)"
+      },
+      "armor": {
+        "dr": 1,
+        "marker": null,
+        "sourceText": "1"
+      },
+      "defenses": {
+        "evasion": {
+          "boons": 0,
+          "banes": 1,
+          "sourceText": "1 Bane"
+        },
+        "threat": {
+          "boons": 0,
+          "banes": 1,
+          "sourceText": "1 Bane"
+        },
+        "stability": 0
+      },
+      "weaknesses": {
+        "numeric": [],
+        "special": [],
+        "sourceText": "None"
+      },
+      "resistances": {
+        "numeric": [
+          {
+            "type": "Physical",
+            "value": 1
+          }
+        ],
+        "special": [],
+        "sourceText": "Physical (1)"
+      },
+      "immunities": [],
+      "summoning": {
+        "eligible": false,
+        "summonId": null,
+        "path": null,
+        "eligibility": null,
+        "sourceText": "Ineligible."
+      },
+      "abilitySources": [
+        {
+          "label": "Measured Step",
+          "id": "monster-measured-step",
+          "path": "design/monster-abilities/measured-step.md",
+          "sha256": "02faeec50546791db623c2b9ce9fe47f1fcf0cfe584121afb89dd152a7868ab4"
+        },
+        {
+          "label": "stunning strike",
+          "id": "monster-stunning-strike",
+          "path": "design/monster-abilities/stunning-strike.md",
+          "sha256": "356a3a0e45c836d19381bc6edc261ce8a54c9720079189bd6226744e0099fc7e"
+        }
+      ],
+      "actions": {
+        "orientation": "player-defense",
+        "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates a complete outcome. All attacks use printed Threat unless stated otherwise.",
+        "main": {
+          "header": "| Main Actions | Defense | Damage |",
+          "rows": [
+            [
+              "Basic Melee",
+              "Agility",
+              "5/3/2"
+            ],
+            [
+              "Weighted cudgel",
+              "Fortitude",
+              "8 + Dazed 2 / 5 + Dazed 1 / 3"
+            ]
+          ],
+          "markdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Weighted cudgel | Fortitude | 8 + Dazed 2 / 5 + Dazed 1 / 3 |",
+          "actions": [
+            {
+              "name": "Basic Melee",
+              "defense": {
+                "attribute": "agility",
+                "harmfulOnly": false,
+                "sourceText": "Agility"
+              },
+              "damageSource": "5/3/2",
+              "outcomes": {
+                "weak": "5",
+                "standard": "3",
+                "strong": "2"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            },
+            {
+              "name": "Weighted cudgel",
+              "defense": {
+                "attribute": "fortitude",
+                "harmfulOnly": false,
+                "sourceText": "Fortitude"
+              },
+              "damageSource": "8 + Dazed 2 / 5 + Dazed 1 / 3",
+              "outcomes": {
+                "weak": "8 + Dazed 2",
+                "standard": "5 + Dazed 1",
+                "strong": "3"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            }
+          ]
+        },
+        "maneuvers": {
+          "header": "| Maneuvers | Effect |",
+          "rows": [
+            [
+              "Measured Step",
+              "Move 2; no opportunity from one chosen visible enemy."
+            ],
+            [
+              "Defend",
+              "+1 Bane"
+            ]
+          ],
+          "markdown": "| Maneuvers | Effect |\n|---|---|\n| Measured Step | Move 2; no opportunity from one chosen visible enemy. |\n| Defend | +1 Bane |",
+          "actions": [
+            {
+              "name": "Measured Step",
+              "effect": "Move 2; no opportunity from one chosen visible enemy.",
+              "automation": "pending"
+            },
+            {
+              "name": "Defend",
+              "effect": "+1 Bane",
+              "automation": "pending"
+            }
+          ]
+        },
+        "reactions": {
+          "header": "| Reactions | Effect |",
+          "rows": [
+            [
+              "Opportunity Attack",
+              "Basic Melee"
+            ]
+          ],
+          "markdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |",
+          "actions": [
+            {
+              "name": "Opportunity Attack",
+              "effect": "Basic Melee",
+              "automation": "pending"
+            }
+          ]
+        }
+      },
+      "reference": {
+        "flavorMarkdown": "*Long arms, padded boots and a cloak stitched from old blankets make this broad hunter strangely quiet.*",
+        "specialtyDetails": [
+          {
+            "title": "Weighted cudgel",
+            "markdown": "### Weighted cudgel\n\n**Target:** One adjacent creature. **Player defense:** Fortitude. **Damage type:** physical.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.",
+            "fields": [
+              {
+                "label": "Target",
+                "qualifier": null,
+                "text": "One adjacent creature."
+              },
+              {
+                "label": "Player defense",
+                "qualifier": null,
+                "text": "Fortitude."
+              },
+              {
+                "label": "Damage type",
+                "qualifier": null,
+                "text": "physical."
+              },
+              {
+                "label": "Weak defense",
+                "qualifier": null,
+                "text": "Dazed 2."
+              },
+              {
+                "label": "Standard defense",
+                "qualifier": null,
+                "text": "Dazed 1."
+              }
+            ],
+            "coverage": "prose-preserved; native automation pending"
+          },
+          {
+            "title": "Measured Step",
+            "markdown": "### Measured Step\n\n*It chooses its footing, shifting just far enough to clear the worst angle.*\n\nMove up to 2 squares without provoking from one visible enemy chosen before moving. Pay normal terrain costs and provoke normally from other enemies. Does not grant Hidden.",
+            "fields": [],
+            "coverage": "prose-preserved; native automation pending"
+          }
+        ],
+        "generalDetailsMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Tactics and retreat:** Pick an isolated target and strike where the cudgel can daze. Reposition rather than remain surrounded after the first surprise is gone.\n\n**Encounter and conversation:** The ambusher was hired to recover a particular object and loses interest once it is surrendered.\n\n**Habitat:** Settlement; frontier; contested road · **Communication:** Common and its community’s language\n\n**Loot:** Ordinary carried gear and 8 coins; special rewards belong to the adventure.\n\n**Summoning:** Ineligible.",
+        "generalFields": [
+          {
+            "label": "Basic Melee",
+            "qualifier": null,
+            "text": "One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders."
+          },
+          {
+            "label": "Defend",
+            "qualifier": null,
+            "text": "Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack."
+          },
+          {
+            "label": "Opportunity Attack",
+            "qualifier": null,
+            "text": "Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable."
+          },
+          {
+            "label": "Healing",
+            "qualifier": null,
+            "text": "Living: ordinary HP healing applies."
+          },
+          {
+            "label": "Senses",
+            "qualifier": null,
+            "text": "Ordinary sight and hearing."
+          },
+          {
+            "label": "Tactics and retreat",
+            "qualifier": null,
+            "text": "Pick an isolated target and strike where the cudgel can daze. Reposition rather than remain surrounded after the first surprise is gone."
+          },
+          {
+            "label": "Encounter and conversation",
+            "qualifier": null,
+            "text": "The ambusher was hired to recover a particular object and loses interest once it is surrendered."
+          },
+          {
+            "label": "Habitat",
+            "qualifier": null,
+            "text": "Settlement; frontier; contested road"
+          },
+          {
+            "label": "Communication",
+            "qualifier": null,
+            "text": "Common and its community’s language"
+          },
+          {
+            "label": "Loot",
+            "qualifier": null,
+            "text": "Ordinary carried gear and 8 coins; special rewards belong to the adventure."
+          },
+          {
+            "label": "Summoning",
+            "qualifier": null,
+            "text": "Ineligible."
+          }
+        ],
+        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-bugbear-ambusher\n\n\n**Category:** Mortal · **Role:** Disabler · **CV:** 26\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Weighted cudgel | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. Dazed 1. | 8 physical damage. Dazed 2. |\n\nUse the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.\n\n### CV worksheet\n\n**Reference damage:** 3/5/8\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.5\n\n**Action review (#1279):** U 1.45 → 1.5: Maneuver allowance +0.05, Reaction allowance +0. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=3.404, O=4.951. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.\n\n**Ability sources:** [Measured Step](../../monster-abilities/measured-step.md), [stunning strike](../../monster-abilities/stunning-strike.md).\n\n**Coverage reference:** [Pathfinder family survey](../family-survey.md); original HOL prose and mechanics.\n\n[Roster](../roster.md) · [Stability](../../rules/stability.md)"
+      },
+      "automation": "pending"
+    },
+    {
       "id": "creature-cavern-lurker",
       "foundryId": "a913bb58206ef075",
       "kind": "creature",
-      "name": "Cavern Lurker",
+      "name": "Vault Angler",
       "cv": 29,
       "family": "Mind and cavern horrors",
       "classification": {
@@ -6209,22 +6519,22 @@
         "cv": 29
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/cavern-lurker.md",
-        "sha256": "9cc674692b6729e0cc8391b69a5d9efc48779b337f1ada7b44401ae1c7e77747"
+        "sha256": "27421a2209ac6e5370377604f47dc6f311c1755f96e4a65b0b6f3cb5ec6d8326"
       },
       "portrait": {
         "id": "creature-cavern-lurker",
-        "name": "Cavern Lurker",
+        "name": "Vault Angler",
         "path": "design/bestiary/art/creatures/cavern-lurker.png",
-        "sha256": "5747fdb00ca6fc77e6cbf66699a09ec773320632f5af6f9a7586ea01b0661e68",
+        "sha256": "d534b9bf0fa7ff80596643874e838fd9cadd4e3de3368293be955e641ee3e155",
         "width": 1254,
         "height": 1254,
         "alpha": true,
         "status": "generated",
         "promptId": "creature-cavern-lurker",
         "provenance": "built-in image_gen",
-        "generatedSource": "exec-fa8cf25e-0c80-4d7e-93f3-6f8dec4efae5.png"
+        "generatedSource": "exec-0f736be6-a264-44c6-b620-bbb35a5de556.png"
       },
       "attributes": {
         "brawn": 2,
@@ -6423,7 +6733,7 @@
         }
       },
       "reference": {
-        "flavorMarkdown": "*A tapered cave predator hangs among stalactites, its flexible feeding limbs disguised as roots and mineral curtains.*",
+        "flavorMarkdown": "*The vault angler clings to a cavern roof like an open fan. A long feeding cord hangs from its center, curled at the tip like the end of a fiddle string.*",
         "specialtyDetails": [
           {
             "title": "Hanging tendril",
@@ -6555,7 +6865,7 @@
         "cv": 69
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/chimera.md",
         "sha256": "83a71bd287379309e976c439b91739dc0aeb96c70a6708e149072a9771329ab1"
       },
@@ -6954,7 +7264,7 @@
       "id": "creature-chorus-maw",
       "foundryId": "e17bcf8cde841ec6",
       "kind": "creature",
-      "name": "Chorus Maw",
+      "name": "The Hollow Choir",
       "cv": 41,
       "family": "Mind and cavern horrors",
       "classification": {
@@ -6963,22 +7273,22 @@
         "cv": 41
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/chorus-maw.md",
-        "sha256": "351e4dfd8a69bcd7c27f92ebba3b76fdd3f423d51332096fa14930bf2948a548"
+        "sha256": "56f6cf542e820d99eb22033a6a2896d516e54eab128c0343e93430facc344f52"
       },
       "portrait": {
         "id": "creature-chorus-maw",
-        "name": "Chorus Maw",
+        "name": "The Hollow Choir",
         "path": "design/bestiary/art/creatures/chorus-maw.png",
-        "sha256": "b902e688bdb66d894ee4e23105d7a8e2757b2d8c49410276dfd7f508ddaa3e57",
+        "sha256": "437ab051220212b406f94b51748b7a896981716183f3c9cb5b780a336c3c05eb",
         "width": 1254,
         "height": 1254,
         "alpha": true,
         "status": "generated",
         "promptId": "creature-chorus-maw",
         "provenance": "built-in image_gen",
-        "generatedSource": "exec-0cb76012-1af2-4f28-9c83-373a0bce168b.png"
+        "generatedSource": "exec-48ea4484-abee-4755-884c-23f0719bb794.png"
       },
       "attributes": {
         "brawn": 0,
@@ -7066,12 +7376,12 @@
               "5/3/2"
             ],
             [
-              "Many-mouthed chorus",
+              "Broken Refrain",
               "Reason",
               "9 + Dazed 2 / 6 + Dazed 1 / 3"
             ]
           ],
-          "markdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Many-mouthed chorus | Reason | 9 + Dazed 2 / 6 + Dazed 1 / 3 |",
+          "markdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Broken Refrain | Reason | 9 + Dazed 2 / 6 + Dazed 1 / 3 |",
           "actions": [
             {
               "name": "Basic Melee",
@@ -7090,7 +7400,7 @@
               "automation": "pending"
             },
             {
-              "name": "Many-mouthed chorus",
+              "name": "Broken Refrain",
               "defense": {
                 "attribute": "reason",
                 "harmfulOnly": false,
@@ -7152,11 +7462,11 @@
         }
       },
       "reference": {
-        "flavorMarkdown": "*A low mound of mouths and mismatched eyes repeats fragments of conversations that no living witness remembers.*",
+        "flavorMarkdown": "*A rack of hollow ivory pipes grows along the spine of a hunched, long-legged creature. One pipe whispers a child’s name. The others answer in the voices of everyone who went looking.*",
         "specialtyDetails": [
           {
-            "title": "Many-mouthed chorus",
-            "markdown": "### Many-mouthed chorus\n\n**Target:** Only creatures that can hear this attack. All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Limit:** Cannot use this attack on consecutive turns, regardless of result.",
+            "title": "Broken Refrain",
+            "markdown": "### Broken Refrain\n\n**Target:** Only creatures that can hear this attack. All creatures in a cone of 3 rows, 1/3/5 squares wide; no exclusions. Each player rolls defense separately. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Dazed 2. **Standard defense:** Dazed 1.\n\n**Limit:** Cannot use this attack on consecutive turns, regardless of result.",
             "fields": [
               {
                 "label": "Target",
@@ -7261,7 +7571,7 @@
             "text": "Ineligible."
           }
         ],
-        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-chorus-maw\n\n\n**Category:** Aberration · **Role:** Disabler · **CV:** 41\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Many-mouthed chorus | Reason | 1 Boon | 3 mental damage. | 6 mental damage. Dazed 1. | 9 mental damage. Dazed 2. |\n\nUse the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.\n\n### CV worksheet\n\n**Reference damage:** 3/6/9\n\n**Reference type:** mental\n\n**Expected targets:** 2\n\n**Utility factor:** 1.6\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=13.787. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.\n\n**Ability sources:** [echo step](../../monster-abilities/echo-step.md), [stunning strike](../../monster-abilities/stunning-strike.md).\n\n**Coverage reference:** [Pathfinder family survey](../family-survey.md); original HOL prose and mechanics.\n\n[Roster](../roster.md) · [Stability](../../rules/stability.md)"
+        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-chorus-maw\n\n\n**Category:** Aberration · **Role:** Disabler · **CV:** 41\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Broken Refrain | Reason | 1 Boon | 3 mental damage. | 6 mental damage. Dazed 1. | 9 mental damage. Dazed 2. |\n\nUse the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.\n\n### CV worksheet\n\n**Reference damage:** 3/6/9\n\n**Reference type:** mental\n\n**Expected targets:** 2\n\n**Utility factor:** 1.6\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=13.787. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.\n\n**Ability sources:** [echo step](../../monster-abilities/echo-step.md), [stunning strike](../../monster-abilities/stunning-strike.md).\n\n**Coverage reference:** [Pathfinder family survey](../family-survey.md); original HOL prose and mechanics.\n\n[Roster](../roster.md) · [Stability](../../rules/stability.md)"
       },
       "automation": "pending"
     },
@@ -7278,7 +7588,7 @@
         "cv": 7
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/cinder-imp.md",
         "sha256": "22c3e5e0cb576231dc5e213acde74d96e2e18bc890664b07541fa13ea722dd26"
       },
@@ -7603,7 +7913,7 @@
         "cv": 18
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/cinder-strider.md",
         "sha256": "a971ef5b1b71303a8a5c0d510dcc43b828eda9dc92b7a0b42b5be76487f856e6"
       },
@@ -7927,7 +8237,7 @@
         "cv": 36
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/clay-golem.md",
         "sha256": "9d331c28b021afcdf98afe3c2ef635adfc5c65f57b1abe5b4317edd7f1bfe1a5"
       },
@@ -8286,7 +8596,7 @@
         "cv": 5
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/clay-helper.md",
         "sha256": "afa65a568176599d854e08dac7f5f2c94178c6e4110048a566ffb847c95d26eb"
       },
@@ -8579,7 +8889,7 @@
         "cv": 39
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/cloud-giant.md",
         "sha256": "0537d3f19b69a1ddefb3082964406cd0cae7a0568648194eebbb13ee2b03bf47"
       },
@@ -8955,7 +9265,7 @@
         "cv": 13
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/cockatrice.md",
         "sha256": "c51bbee90d3e0041ec5fd364bda7277915b8c660b3dd2c29b0704b8e94ad632e"
       },
@@ -9265,7 +9575,7 @@
         "cv": 18
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/crypt-ghoul.md",
         "sha256": "52b129b7e466b6f66814d58d2b965b3c73a0dbf49c9ca29f0b6a61b6cabd1733"
       },
@@ -9679,7 +9989,7 @@
         "cv": 34
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/cyclops.md",
         "sha256": "2ef6068cfb7054f29c362e91ea6f5fd4a621b6c238203f49ab869398cb3e52ee"
       },
@@ -10061,7 +10371,7 @@
         "cv": 34
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/dawn-emissary.md",
         "sha256": "71ffde9af9c0dbacf3a82a6169f06361a5b3bdcc84e839036f144842f33d0e29"
       },
@@ -10435,7 +10745,7 @@
         "cv": 65
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/death-knight.md",
         "sha256": "1592ef3116842ef3c382b4dee1bd8858d97afd633ca350b9db0f3881ae2585f7"
       },
@@ -10779,6 +11089,342 @@
       "automation": "pending"
     },
     {
+      "id": "creature-deep-elf-webweaver",
+      "foundryId": "7624fc9b92cba8ac",
+      "kind": "creature",
+      "name": "Silkway Keeper",
+      "cv": 14,
+      "family": "Mortal communities",
+      "classification": {
+        "category": "Mortal",
+        "role": "Debuffer",
+        "cv": 14
+      },
+      "source": {
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
+        "path": "design/bestiary/creatures/deep-elf-webweaver.md",
+        "sha256": "ba9aa32992490754b6a4b860ddec2a8c5a299219eabb7dad34e46da9f95c4571"
+      },
+      "portrait": {
+        "id": "creature-deep-elf-webweaver",
+        "name": "Silkway Keeper",
+        "path": "design/bestiary/art/creatures/deep-elf-webweaver.png",
+        "sha256": "8199e291b8e362fa953c5614a3f8cfa969d2bea423967f05a404fdd7ae53f028",
+        "width": 1254,
+        "height": 1254,
+        "alpha": true,
+        "status": "generated",
+        "promptId": "creature-deep-elf-webweaver",
+        "provenance": "built-in image_gen",
+        "generatedSource": "exec-e7c76577-4973-49a9-a0c9-a346ac85b86c.png"
+      },
+      "attributes": {
+        "brawn": 0,
+        "fortitude": 0,
+        "agility": 2,
+        "guile": 1,
+        "knowledge": 0,
+        "reason": 1
+      },
+      "attributesSource": "Brawn +0; Fortitude +0; Agility +2; Guile +1; Knowledge +0; Reason +1",
+      "hp": {
+        "max": 18,
+        "sourceText": "18"
+      },
+      "speed": {
+        "ordinary": 6,
+        "alternates": [
+          {
+            "mode": "climb",
+            "value": 6
+          }
+        ],
+        "sourceText": "6; climb 6"
+      },
+      "size": {
+        "value": 1,
+        "label": "medium",
+        "footprint": null,
+        "sourceText": "1 (medium)"
+      },
+      "armor": {
+        "dr": 0,
+        "marker": null,
+        "sourceText": "0"
+      },
+      "defenses": {
+        "evasion": {
+          "boons": 0,
+          "banes": 1,
+          "sourceText": "1 Bane"
+        },
+        "threat": {
+          "boons": 0,
+          "banes": 1,
+          "sourceText": "1 Bane"
+        },
+        "stability": 0
+      },
+      "weaknesses": {
+        "numeric": [],
+        "special": [],
+        "sourceText": "None"
+      },
+      "resistances": {
+        "numeric": [],
+        "special": [],
+        "sourceText": "None"
+      },
+      "immunities": [],
+      "summoning": {
+        "eligible": false,
+        "summonId": null,
+        "path": null,
+        "eligibility": null,
+        "sourceText": "Ineligible."
+      },
+      "abilitySources": [
+        {
+          "label": "Silken Scuttle",
+          "id": "monster-silken-scuttle",
+          "path": "design/monster-abilities/silken-scuttle.md",
+          "sha256": "8b93468c42d1e96675eb40264914df0e3f400bac124ded6c65067127dc7a6809"
+        },
+        {
+          "label": "venom",
+          "id": "monster-venom",
+          "path": "design/monster-abilities/venom.md",
+          "sha256": "7f9de07c3efecfa084b884f9b9032c9f6cc9d113e4f2c5428a32070b0f5e38fe"
+        },
+        {
+          "label": "web bridge",
+          "id": "monster-web-bridge",
+          "path": "design/monster-abilities/web-bridge.md",
+          "sha256": "c0e29c654a5914669a696b6c37de5091f494127d720c0f7a155c14e0ba00fc59"
+        }
+      ],
+      "actions": {
+        "orientation": "player-defense",
+        "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates a complete outcome. All attacks use printed Threat unless stated otherwise.",
+        "main": {
+          "header": "| Main Actions | Defense | Damage |",
+          "rows": [
+            [
+              "Basic Melee",
+              "Agility",
+              "5/3/2"
+            ],
+            [
+              "Silken needle",
+              "Fortitude",
+              "5 + Poisoned 2 / 3 + Poisoned 1 / 2"
+            ]
+          ],
+          "markdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Silken needle | Fortitude | 5 + Poisoned 2 / 3 + Poisoned 1 / 2 |",
+          "actions": [
+            {
+              "name": "Basic Melee",
+              "defense": {
+                "attribute": "agility",
+                "harmfulOnly": false,
+                "sourceText": "Agility"
+              },
+              "damageSource": "5/3/2",
+              "outcomes": {
+                "weak": "5",
+                "standard": "3",
+                "strong": "2"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            },
+            {
+              "name": "Silken needle",
+              "defense": {
+                "attribute": "fortitude",
+                "harmfulOnly": false,
+                "sourceText": "Fortitude"
+              },
+              "damageSource": "5 + Poisoned 2 / 3 + Poisoned 1 / 2",
+              "outcomes": {
+                "weak": "5 + Poisoned 2",
+                "standard": "3 + Poisoned 1",
+                "strong": "2"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            }
+          ]
+        },
+        "maneuvers": {
+          "header": "| Maneuvers | Effect |",
+          "rows": [
+            [
+              "Silken Scuttle",
+              "Move 3 on supported web; no opportunity from one chosen visible enemy."
+            ],
+            [
+              "Lay a Silken Path",
+              "Up to 2 difficult squares within 3 become normal until next turn."
+            ],
+            [
+              "Defend",
+              "+1 Bane"
+            ]
+          ],
+          "markdown": "| Maneuvers | Effect |\n|---|---|\n| Silken Scuttle | Move 3 on supported web; no opportunity from one chosen visible enemy. |\n| Lay a Silken Path | Up to 2 difficult squares within 3 become normal until next turn. |\n| Defend | +1 Bane |",
+          "actions": [
+            {
+              "name": "Silken Scuttle",
+              "effect": "Move 3 on supported web; no opportunity from one chosen visible enemy.",
+              "automation": "pending"
+            },
+            {
+              "name": "Lay a Silken Path",
+              "effect": "Up to 2 difficult squares within 3 become normal until next turn.",
+              "automation": "pending"
+            },
+            {
+              "name": "Defend",
+              "effect": "+1 Bane",
+              "automation": "pending"
+            }
+          ]
+        },
+        "reactions": {
+          "header": "| Reactions | Effect |",
+          "rows": [
+            [
+              "Opportunity Attack",
+              "Basic Melee"
+            ]
+          ],
+          "markdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |",
+          "actions": [
+            {
+              "name": "Opportunity Attack",
+              "effect": "Basic Melee",
+              "automation": "pending"
+            }
+          ]
+        }
+      },
+      "reference": {
+        "flavorMarkdown": "*Fine silk covers this underground artisan's sleeves, while pale fingers test every strand like a musician tuning strings.*",
+        "specialtyDetails": [
+          {
+            "title": "Silken needle",
+            "markdown": "### Silken needle\n\n**Target:** One visible creature within 5 squares. **Player defense:** Fortitude. **Damage type:** physical.\n\n**Weak defense:** Poisoned 2. **Standard defense:** Poisoned 1.\n\n**Limit:** Ammunition inventory d6. After each use, roll it; on 1 reduce d6 to d4, or d4 to empty. Cannot use this attack while empty.",
+            "fields": [
+              {
+                "label": "Target",
+                "qualifier": null,
+                "text": "One visible creature within 5 squares."
+              },
+              {
+                "label": "Player defense",
+                "qualifier": null,
+                "text": "Fortitude."
+              },
+              {
+                "label": "Damage type",
+                "qualifier": null,
+                "text": "physical."
+              },
+              {
+                "label": "Weak defense",
+                "qualifier": null,
+                "text": "Poisoned 2."
+              },
+              {
+                "label": "Standard defense",
+                "qualifier": null,
+                "text": "Poisoned 1."
+              },
+              {
+                "label": "Limit",
+                "qualifier": null,
+                "text": "Ammunition inventory d6. After each use, roll it; on 1 reduce d6 to d4, or d4 to empty. Cannot use this attack while empty."
+              }
+            ],
+            "coverage": "prose-preserved; native automation pending"
+          },
+          {
+            "title": "Lay a Silken Path",
+            "markdown": "### Lay a Silken Path\n\n*A strong thread snaps between two handholds and draws tight.*\n\nChoose up to 2 connected difficult-terrain squares within 3 squares on a surface it can see. They count as normal terrain until its next turn. Cannot bridge empty space, remove a wall or change occupied-square rules.",
+            "fields": [],
+            "coverage": "prose-preserved; native automation pending"
+          },
+          {
+            "title": "Silken Scuttle",
+            "markdown": "### Silken Scuttle\n\n*Its feet drum across its own silk, drawing the whole web tight as it changes its hunting angle.*\n\nMove up to 3 squares along existing web on a supporting surface, using its printed movement modes, without provoking from one visible enemy chosen before moving. Treat those web-covered squares as normal terrain for this movement only. Other opportunities apply. It cannot create a bridge, cross an occupied square or carry a grappled creature through this movement.",
+            "fields": [],
+            "coverage": "prose-preserved; native automation pending"
+          }
+        ],
+        "generalDetailsMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Tactics and retreat:** Lay a safe path through rubble for companions, then pressure anyone cutting the route. Silk does not make an empty chasm walkable.\n\n**Encounter and conversation:** The web road is public infrastructure; burning it could strand an entire refuge.\n\n**Habitat:** Settlement; frontier; contested road · **Communication:** Common and its community’s language\n\n**Loot:** Ordinary carried gear and 8 coins; special rewards belong to the adventure.\n\n**Summoning:** Ineligible.",
+        "generalFields": [
+          {
+            "label": "Basic Melee",
+            "qualifier": null,
+            "text": "One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders."
+          },
+          {
+            "label": "Defend",
+            "qualifier": null,
+            "text": "Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack."
+          },
+          {
+            "label": "Opportunity Attack",
+            "qualifier": null,
+            "text": "Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable."
+          },
+          {
+            "label": "Healing",
+            "qualifier": null,
+            "text": "Living: ordinary HP healing applies."
+          },
+          {
+            "label": "Senses",
+            "qualifier": null,
+            "text": "Ordinary sight and hearing."
+          },
+          {
+            "label": "Tactics and retreat",
+            "qualifier": null,
+            "text": "Lay a safe path through rubble for companions, then pressure anyone cutting the route. Silk does not make an empty chasm walkable."
+          },
+          {
+            "label": "Encounter and conversation",
+            "qualifier": null,
+            "text": "The web road is public infrastructure; burning it could strand an entire refuge."
+          },
+          {
+            "label": "Habitat",
+            "qualifier": null,
+            "text": "Settlement; frontier; contested road"
+          },
+          {
+            "label": "Communication",
+            "qualifier": null,
+            "text": "Common and its community’s language"
+          },
+          {
+            "label": "Loot",
+            "qualifier": null,
+            "text": "Ordinary carried gear and 8 coins; special rewards belong to the adventure."
+          },
+          {
+            "label": "Summoning",
+            "qualifier": null,
+            "text": "Ineligible."
+          }
+        ],
+        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-deep-elf-webweaver\n\n\n**Category:** Mortal · **Role:** Debuffer · **CV:** 14\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Silken needle | Agility | 1 Boon | 2 physical damage. | 3 physical damage. Poisoned 1. | 5 physical damage. Poisoned 2. |\n\nUse the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.\n\n### CV worksheet\n\n**Reference damage:** 2/3/5\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.35\n\n**Action review (#1279):** U 1.3 → 1.35: Maneuver allowance +0.05, Reaction allowance +0. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=4.404, O=2.653. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.\n\n**Ability sources:** [Silken Scuttle](../../monster-abilities/silken-scuttle.md), [venom](../../monster-abilities/venom.md), [web bridge](../../monster-abilities/web-bridge.md).\n\n**Coverage reference:** [Pathfinder family survey](../family-survey.md); original HOL prose and mechanics.\n\n[Roster](../roster.md) · [Stability](../../rules/stability.md)"
+      },
+      "automation": "pending"
+    },
+    {
       "id": "creature-dire-wolf",
       "foundryId": "c3bef8ee782e5307",
       "kind": "creature",
@@ -10791,7 +11437,7 @@
         "cv": 20
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/dire-wolf.md",
         "sha256": "f6f87ccb727f0526da79980ebde0badf99d2c38f879d0db207b4fdff27664d48"
       },
@@ -11112,7 +11758,7 @@
         "cv": 17
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/dryad.md",
         "sha256": "89556c5b16394ee8bfd5eb6f5e0eacd9837e983fe1f0c67ee07c28f2633d9a7f"
       },
@@ -11422,7 +12068,7 @@
         "cv": 37
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/earth-elemental.md",
         "sha256": "13f72447cc937fc690c720424d4e6c9b3d43675f3b76bef9f298358d88d8038a"
       },
@@ -11770,7 +12416,7 @@
         "cv": 61
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/ettin.md",
         "sha256": "027d6cd9e6c1eea6d283025f8911f86cdea00dc53490543688b8fa5dcc26ce5d"
       },
@@ -12162,7 +12808,7 @@
         "cv": 22
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/faceless-envoy.md",
         "sha256": "f36f1792cf262a08cab4cdec52b37f0a33e9f012ff8f0c128c80e2f589f8fb25"
       },
@@ -12467,7 +13113,7 @@
         "cv": 59
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/fire-giant.md",
         "sha256": "e034296f133c8c73f64023cac74e67a27468f682ae97586e7e4fdeed2da7390a"
       },
@@ -12858,7 +13504,7 @@
         "cv": 30
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/flesh-golem.md",
         "sha256": "684f414ab64aa659499a66f461f3032917b3ce6fa67af5149207e5a64cd5af60"
       },
@@ -13212,7 +13858,7 @@
         "cv": 47
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/frost-giant.md",
         "sha256": "a1b3477fd3972f9125bf68c3f3812ace28b3d3503ef457172517b2e6746acb32"
       },
@@ -13603,7 +14249,7 @@
         "cv": 27
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/gargoyle.md",
         "sha256": "35166b947513f9f027837751b706635d4556ed272dffa9468709f450ef1d7cf0"
       },
@@ -13987,7 +14633,7 @@
         "cv": 51
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/gate-archon.md",
         "sha256": "f5afffeffe476b4c758074030070ba27c3f3aabbb42ca5c724254ea95a97ba5d"
       },
@@ -14323,7 +14969,7 @@
       "id": "creature-gelatinous-cube",
       "foundryId": "81b1fdde001e2ebd",
       "kind": "creature",
-      "name": "Gelatinous Cube",
+      "name": "Glass Tide",
       "cv": 21,
       "family": "Oozes",
       "classification": {
@@ -14332,22 +14978,22 @@
         "cv": 21
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/gelatinous-cube.md",
-        "sha256": "d27dfe598e946b5a47a60ca257f881e5f0bc4c43a093f47c8361b923dbf9562d"
+        "sha256": "a75ecfc6603bbdbae3c85ddf852fd5638a7dc4e5a282754dadf9e9edfc8775a6"
       },
       "portrait": {
         "id": "creature-gelatinous-cube",
-        "name": "Gelatinous Cube",
+        "name": "Glass Tide",
         "path": "design/bestiary/art/creatures/gelatinous-cube.png",
-        "sha256": "4dd9b895be2c74cd91a291084dddf4c0e68bfdcd5c94027c56aa5bbf4347d33e",
+        "sha256": "7408fa9a7ba9ac125aec1e9c750d78b870203b803bbd3ad429c19007983d8bfa",
         "width": 1254,
         "height": 1254,
         "alpha": true,
         "status": "generated",
         "promptId": "creature-gelatinous-cube",
         "provenance": "built-in image_gen",
-        "generatedSource": "exec-e82708b6-a3c7-410c-a3ca-474dfd7c6e84.png"
+        "generatedSource": "exec-184eb385-cb12-43bd-a64b-afd9577f51a1.png"
       },
       "attributes": {
         "brawn": 2,
@@ -14543,7 +15189,7 @@
         }
       },
       "reference": {
-        "flavorMarkdown": "*A transparent block of living gel advances with coins, bones and broken lanterns suspended inside it.*",
+        "flavorMarkdown": "*A wall of clear jelly rolls forward in thick, curling folds. A brass buckle rides the crest, sinks through the middle and comes round again.*",
         "specialtyDetails": [
           {
             "title": "Enveloping gel",
@@ -14675,7 +15321,7 @@
         "cv": 25
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/ghast.md",
         "sha256": "f2d72f529677ce043636a5544c5a591e5c6a49f134abe8e15babd52edec1e9f4"
       },
@@ -14999,7 +15645,7 @@
         "cv": 23
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/giant-boar.md",
         "sha256": "05493bd68c2a250383520769c5a5fbaedded82be9f4939d47f55f4549bf869b2"
       },
@@ -15343,7 +15989,7 @@
         "cv": 26
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/giant-constrictor.md",
         "sha256": "d993d439b52faea104c9b506cb1457b4fa0b508fe2bab0116b8c9e4174ed2894"
       },
@@ -15692,7 +16338,7 @@
         "cv": 18
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/giant-eagle.md",
         "sha256": "8fdbe3afbac0adfbcbec42b2ada7c63980932369d39fe550cb49cebaf0ea5f85"
       },
@@ -16028,7 +16674,7 @@
         "cv": 23
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/giant-flytrap.md",
         "sha256": "aa400c3f9277e27936796976b8f381bfa1b6cef88abb52de9843bde75b29dcf9"
       },
@@ -16367,7 +17013,7 @@
         "cv": 22
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/giant-octopus.md",
         "sha256": "feec5871d49a655c4c932254615fb82e648f1ba6eac10067bc8851fd83afc423"
       },
@@ -16690,7 +17336,7 @@
         "cv": 5
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/giant-rat.md",
         "sha256": "e7f5b0ade59883062c71a6f2fd50df7a2c5c0b5dd59998fb9d7a99aa77a023c8"
       },
@@ -17000,7 +17646,7 @@
         "cv": 22
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/giant-scorpion.md",
         "sha256": "3799984ca4cfaf9ec1ac550b91ea5d16e13d40d449b1cbc5a857a2a17d1af8a1"
       },
@@ -17379,7 +18025,7 @@
         "cv": 15
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/giant-spider.md",
         "sha256": "d0b1384564ea1f492f0fb8f946100342eb6a0661ce7faa8e265c81b722735570"
       },
@@ -17756,10 +18402,336 @@
       "automation": "pending"
     },
     {
+      "id": "creature-gnoll-bonecaller",
+      "foundryId": "5c2d16ae4dde2bee",
+      "kind": "creature",
+      "name": "Kharuun Bonecaller",
+      "cv": 18,
+      "family": "Mortal communities",
+      "classification": {
+        "category": "Mortal",
+        "role": "Fear controller",
+        "cv": 18
+      },
+      "source": {
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
+        "path": "design/bestiary/creatures/gnoll-bonecaller.md",
+        "sha256": "1182bedf0cba26464a54bba18845823280288712441e69797d2e643f5293661e"
+      },
+      "portrait": {
+        "id": "creature-gnoll-bonecaller",
+        "name": "Kharuun Bonecaller",
+        "path": "design/bestiary/art/creatures/gnoll-bonecaller.png",
+        "sha256": "3ee7aab66279e2ae832512d5059fe44c179127eda287a7bf9c2db3a8edcd9786",
+        "width": 1254,
+        "height": 1254,
+        "alpha": true,
+        "status": "generated",
+        "promptId": "creature-gnoll-bonecaller",
+        "provenance": "built-in image_gen",
+        "generatedSource": "exec-107b0ff6-fb41-4c8d-993e-0d5070e6100a.png"
+      },
+      "attributes": {
+        "brawn": 0,
+        "fortitude": 1,
+        "agility": 1,
+        "guile": 1,
+        "knowledge": 2,
+        "reason": 2
+      },
+      "attributesSource": "Brawn +0; Fortitude +1; Agility +1; Guile +1; Knowledge +2; Reason +2",
+      "hp": {
+        "max": 18,
+        "sourceText": "18"
+      },
+      "speed": {
+        "ordinary": 6,
+        "alternates": [],
+        "sourceText": "6"
+      },
+      "size": {
+        "value": 1,
+        "label": "medium",
+        "footprint": null,
+        "sourceText": "1 (medium)"
+      },
+      "armor": {
+        "dr": 0,
+        "marker": null,
+        "sourceText": "0"
+      },
+      "defenses": {
+        "evasion": {
+          "boons": 0,
+          "banes": 0,
+          "sourceText": "None"
+        },
+        "threat": {
+          "boons": 0,
+          "banes": 1,
+          "sourceText": "1 Bane"
+        },
+        "stability": 0
+      },
+      "weaknesses": {
+        "numeric": [],
+        "special": [],
+        "sourceText": "None"
+      },
+      "resistances": {
+        "numeric": [],
+        "special": [],
+        "sourceText": "None"
+      },
+      "immunities": [],
+      "summoning": {
+        "eligible": false,
+        "summonId": null,
+        "path": null,
+        "eligibility": null,
+        "sourceText": "Ineligible."
+      },
+      "abilitySources": [
+        {
+          "label": "dread cry",
+          "id": "monster-dread-cry",
+          "path": "design/monster-abilities/dread-cry.md",
+          "sha256": "d35c9d9fb02cdf716d44665b41a99421c1089cddcf9bc2e736a192e27d27efe0"
+        },
+        {
+          "label": "Rally at the Blow",
+          "id": "monster-rally-at-the-blow",
+          "path": "design/monster-abilities/rally-at-the-blow.md",
+          "sha256": "51c98f971cd6e353a9e5aff1820ba50a34ebefc4775ad79366efa1b46758a63a"
+        },
+        {
+          "label": "rousing beat",
+          "id": "monster-rousing-beat",
+          "path": "design/monster-abilities/rousing-beat.md",
+          "sha256": "f15880b6bb43d0d172abefe92864eeddb5ca0bfc5365f8826d2420fa0e3ec037"
+        }
+      ],
+      "actions": {
+        "orientation": "player-defense",
+        "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates a complete outcome. All attacks use printed Threat unless stated otherwise.",
+        "main": {
+          "header": "| Main Actions | Defense | Damage |",
+          "rows": [
+            [
+              "Basic Melee",
+              "Agility",
+              "5/3/2"
+            ],
+            [
+              "Ancestor's warning",
+              "Reason",
+              "6 + Frightened 2 of this creature / 4 + Frightened 1 of this creature / 2"
+            ]
+          ],
+          "markdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Ancestor's warning | Reason | 6 + Frightened 2 of this creature / 4 + Frightened 1 of this creature / 2 |",
+          "actions": [
+            {
+              "name": "Basic Melee",
+              "defense": {
+                "attribute": "agility",
+                "harmfulOnly": false,
+                "sourceText": "Agility"
+              },
+              "damageSource": "5/3/2",
+              "outcomes": {
+                "weak": "5",
+                "standard": "3",
+                "strong": "2"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            },
+            {
+              "name": "Ancestor's warning",
+              "defense": {
+                "attribute": "reason",
+                "harmfulOnly": false,
+                "sourceText": "Reason"
+              },
+              "damageSource": "6 + Frightened 2 of this creature / 4 + Frightened 1 of this creature / 2",
+              "outcomes": {
+                "weak": "6 + Frightened 2 of this creature",
+                "standard": "4 + Frightened 1 of this creature",
+                "strong": "2"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            }
+          ]
+        },
+        "maneuvers": {
+          "header": "| Maneuvers | Effect |",
+          "rows": [
+            [
+              "Keep the Rhythm",
+              "One hearing ally within 3: reduce Frightened or Dazed by 1."
+            ],
+            [
+              "Defend",
+              "+1 Bane"
+            ]
+          ],
+          "markdown": "| Maneuvers | Effect |\n|---|---|\n| Keep the Rhythm | One hearing ally within 3: reduce Frightened or Dazed by 1. |\n| Defend | +1 Bane |",
+          "actions": [
+            {
+              "name": "Keep the Rhythm",
+              "effect": "One hearing ally within 3: reduce Frightened or Dazed by 1.",
+              "automation": "pending"
+            },
+            {
+              "name": "Defend",
+              "effect": "+1 Bane",
+              "automation": "pending"
+            }
+          ]
+        },
+        "reactions": {
+          "header": "| Reactions | Effect |",
+          "rows": [
+            [
+              "Rally at the Blow",
+              "After an ally within 3 takes HP damage: reduce Frightened 1; ward its next defense."
+            ],
+            [
+              "Opportunity Attack",
+              "Basic Melee"
+            ]
+          ],
+          "markdown": "| Reactions | Effect |\n|---|---|\n| Rally at the Blow | After an ally within 3 takes HP damage: reduce Frightened 1; ward its next defense. |\n| Opportunity Attack | Basic Melee |",
+          "actions": [
+            {
+              "name": "Rally at the Blow",
+              "effect": "After an ally within 3 takes HP damage: reduce Frightened 1; ward its next defense.",
+              "automation": "pending"
+            },
+            {
+              "name": "Opportunity Attack",
+              "effect": "Basic Melee",
+              "automation": "pending"
+            }
+          ]
+        }
+      },
+      "reference": {
+        "flavorMarkdown": "*Polished ancestor tokens hang from a speaker's staff, clicking softly whenever the wind changes.*",
+        "specialtyDetails": [
+          {
+            "title": "Ancestor's warning",
+            "markdown": "### Ancestor's warning\n\n**Target:** One visible creature within 5 squares. **Player defense:** Reason. **Damage type:** mental.\n\n**Weak defense:** Frightened 2 of this creature. **Standard defense:** Frightened 1 of this creature.",
+            "fields": [
+              {
+                "label": "Target",
+                "qualifier": null,
+                "text": "One visible creature within 5 squares."
+              },
+              {
+                "label": "Player defense",
+                "qualifier": null,
+                "text": "Reason."
+              },
+              {
+                "label": "Damage type",
+                "qualifier": null,
+                "text": "mental."
+              },
+              {
+                "label": "Weak defense",
+                "qualifier": null,
+                "text": "Frightened 2 of this creature."
+              },
+              {
+                "label": "Standard defense",
+                "qualifier": null,
+                "text": "Frightened 1 of this creature."
+              }
+            ],
+            "coverage": "prose-preserved; native automation pending"
+          },
+          {
+            "title": "Keep the Rhythm",
+            "markdown": "### Keep the Rhythm\n\n*A familiar rhythm cuts through panic and brings one companion back to the moment.*\n\nOne willing ally within 3 squares that can hear it reduces either Frightened or Dazed by 1. Once per turn. This does not recalculate action categories already selected at turn start.",
+            "fields": [],
+            "coverage": "prose-preserved; native automation pending"
+          },
+          {
+            "title": "Rally at the Blow",
+            "markdown": "### Rally at the Blow\n\n*A sharp call catches the wounded companion's attention before pain can turn into panic.*\n\nAfter a visible willing ally within 3 squares takes HP damage from an attack, reduce that ally's Frightened by 1 if it can hear this creature. Then give it 1 Boon on its next defense before the start of this creature's next turn; for an NPC ally impose 1 Bane on the corresponding player attack. The defense benefit is consumed on that roll even if canceled and does not stack with itself. No healing or action is granted.",
+            "fields": [],
+            "coverage": "prose-preserved; native automation pending"
+          }
+        ],
+        "generalDetailsMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Tactics and retreat:** Warn from behind the hunters and steady one companion each turn. Stop fighting if the disputed boundary can be credibly restored.\n\n**Encounter and conversation:** The bonecaller remembers a boundary agreement that both neighboring settlements would rather forget.\n\n**Habitat:** Settlement; frontier; contested road · **Communication:** Common and its community’s language\n\n**Loot:** Ordinary carried gear and 8 coins; special rewards belong to the adventure.\n\n**Summoning:** Ineligible.",
+        "generalFields": [
+          {
+            "label": "Basic Melee",
+            "qualifier": null,
+            "text": "One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders."
+          },
+          {
+            "label": "Defend",
+            "qualifier": null,
+            "text": "Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack."
+          },
+          {
+            "label": "Opportunity Attack",
+            "qualifier": null,
+            "text": "Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable."
+          },
+          {
+            "label": "Healing",
+            "qualifier": null,
+            "text": "Living: ordinary HP healing applies."
+          },
+          {
+            "label": "Senses",
+            "qualifier": null,
+            "text": "Ordinary sight and hearing."
+          },
+          {
+            "label": "Tactics and retreat",
+            "qualifier": null,
+            "text": "Warn from behind the hunters and steady one companion each turn. Stop fighting if the disputed boundary can be credibly restored."
+          },
+          {
+            "label": "Encounter and conversation",
+            "qualifier": null,
+            "text": "The bonecaller remembers a boundary agreement that both neighboring settlements would rather forget."
+          },
+          {
+            "label": "Habitat",
+            "qualifier": null,
+            "text": "Settlement; frontier; contested road"
+          },
+          {
+            "label": "Communication",
+            "qualifier": null,
+            "text": "Common and its community’s language"
+          },
+          {
+            "label": "Loot",
+            "qualifier": null,
+            "text": "Ordinary carried gear and 8 coins; special rewards belong to the adventure."
+          },
+          {
+            "label": "Summoning",
+            "qualifier": null,
+            "text": "Ineligible."
+          }
+        ],
+        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-gnoll-bonecaller\n\n\n**Category:** Mortal · **Role:** Fear controller · **CV:** 18\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Ancestor's warning | Reason | 1 Boon | 2 mental damage. | 4 mental damage. Frightened 1 of this creature. | 6 mental damage. Frightened 2 of this creature. |\n\nUse the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.\n\n### CV worksheet\n\n**Reference damage:** 2/4/6\n\n**Reference type:** mental\n\n**Expected targets:** 1\n\n**Utility factor:** 1.4\n\n**Action review (#1279):** U 1.3 → 1.4: Maneuver allowance +0, Reaction allowance +0.1. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=4.596. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.\n\n**Ability sources:** [dread cry](../../monster-abilities/dread-cry.md), [Rally at the Blow](../../monster-abilities/rally-at-the-blow.md), [rousing beat](../../monster-abilities/rousing-beat.md).\n\n**Coverage reference:** [Pathfinder family survey](../family-survey.md); original HOL prose and mechanics.\n\n[Roster](../roster.md) · [Stability](../../rules/stability.md)"
+      },
+      "automation": "pending"
+    },
+    {
       "id": "creature-gnoll-tracker",
       "foundryId": "1ee2a3209b29c647",
       "kind": "creature",
-      "name": "Gnoll Tracker",
+      "name": "Kharuun Tracker",
       "cv": 14,
       "family": "Mortal communities",
       "classification": {
@@ -17768,13 +18740,13 @@
         "cv": 14
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/gnoll-tracker.md",
-        "sha256": "cc9635aacd8809982f47eb5af34e58edfbdd02a9b5726efa4c681eb813b7147e"
+        "sha256": "798163e1a907109627da7c6d47ececa641eb776adef561fb4a22207bf77019b0"
       },
       "portrait": {
         "id": "creature-gnoll-tracker",
-        "name": "Gnoll Tracker",
+        "name": "Kharuun Tracker",
         "path": "design/bestiary/art/creatures/gnoll-tracker.png",
         "sha256": "52e437d913ac182d9d4b3e9e6f6a6214a7ecf7ddde2f4b1b4d4484db01d16cbe",
         "width": 1254,
@@ -18085,7 +19057,7 @@
       "id": "creature-gold-dragon",
       "foundryId": "fbf976ff264bee33",
       "kind": "creature",
-      "name": "Gold Dragon",
+      "name": "Dawnfire Dragon",
       "cv": 136,
       "family": "Dragons, drakes and hydras",
       "classification": {
@@ -18094,13 +19066,13 @@
         "cv": 136
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/gold-dragon.md",
-        "sha256": "11f296fc7aed1554c1f944de3898fc989f40b5d2f359afcc802c11be4b335f61"
+        "sha256": "0116f84b7ad7bbb1ae8a50e012180c0a149a4c9a734ca7c80b76f96aca35b41f"
       },
       "portrait": {
         "id": "creature-gold-dragon",
-        "name": "Gold Dragon",
+        "name": "Dawnfire Dragon",
         "path": "design/bestiary/art/creatures/gold-dragon.png",
         "sha256": "7322c023ded24d6fa1a7af3e574e43cb21a4235a03f3bed35fd1c18bdb995bf6",
         "width": 1254,
@@ -18511,7 +19483,7 @@
         "cv": 9
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/grave-cultist.md",
         "sha256": "8268686724b7761169a8686504fe5d76a5f65eed8890520db94ec64cfebc7de3"
       },
@@ -18820,7 +19792,7 @@
       "id": "creature-green-dragon",
       "foundryId": "44b5fd4efe65c23c",
       "kind": "creature",
-      "name": "Green Dragon",
+      "name": "Bittermist Dragon",
       "cv": 108,
       "family": "Dragons, drakes and hydras",
       "classification": {
@@ -18829,13 +19801,13 @@
         "cv": 108
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/green-dragon.md",
-        "sha256": "de6cd5912891e480e3aa5332991aa579bbf77775e9be008a37157466d8d98377"
+        "sha256": "314ae49c5e1feff9b985957e834ecff2621053060118b9d2de2cc4646a8caeef"
       },
       "portrait": {
         "id": "creature-green-dragon",
-        "name": "Green Dragon",
+        "name": "Bittermist Dragon",
         "path": "design/bestiary/art/creatures/green-dragon.png",
         "sha256": "b913b4aaedfdc76837766d06ba1f84c704fe7d488187fcac53f036e375bb50ac",
         "width": 1254,
@@ -19242,7 +20214,7 @@
         "cv": 22
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/green-hag.md",
         "sha256": "5d305ad66c3f3c6357a451e7c90479c02b4e8c12718e626e639e097e9cef8f0b"
       },
@@ -19568,7 +20540,7 @@
         "cv": 17
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/harbor-siren.md",
         "sha256": "0deb360998203505be7a701684545c0eed39d75a17a7a90ad17f59c401eafd6a"
       },
@@ -19933,7 +20905,7 @@
         "cv": 21
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/harpy.md",
         "sha256": "df824b15816bd29966e7e1f98d1b202a6433ea98e83012f6b55035b8f9885928"
       },
@@ -20269,7 +21241,7 @@
         "cv": 16
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/hedge-sorcerer.md",
         "sha256": "6abfbd836b76e8fc1ed01888b4b1c93e3bded7c38a135a9b4308682845afbb12"
       },
@@ -20603,7 +21575,7 @@
         "cv": 24
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/hell-hound.md",
         "sha256": "c85f18646c235aa54cd1b63a9bd05c189e10634ed97841e0f7edc408a2ec3140"
       },
@@ -20938,7 +21910,7 @@
         "cv": 31
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/hill-giant.md",
         "sha256": "f36a6e82a25da0ff908dcdf3cbc69682c4d4fb681172724678109bdf6447db5d"
       },
@@ -21330,7 +22302,7 @@
         "cv": 22
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/hobgoblin-shieldguard.md",
         "sha256": "ce82de48e148be576d7b86b0be0cb9945a7802c0bbb684362a5b95c965873820"
       },
@@ -21654,6 +22626,334 @@
       "automation": "pending"
     },
     {
+      "id": "creature-hook-beak",
+      "foundryId": "d5c5014627644feb",
+      "kind": "creature",
+      "name": "Canopy Reaver",
+      "cv": 18,
+      "family": "Fantastic hunters and guardians",
+      "classification": {
+        "category": "Beast",
+        "role": "Territorial hunter",
+        "cv": 18
+      },
+      "source": {
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
+        "path": "design/bestiary/creatures/hook-beak.md",
+        "sha256": "25636a72f7bb14692e18e43ffcaac6a904e239a18abfc6765ed6fa731f93b6ce"
+      },
+      "portrait": {
+        "id": "creature-hook-beak",
+        "name": "Canopy Reaver",
+        "path": "design/bestiary/art/creatures/hook-beak.png",
+        "sha256": "740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2",
+        "width": 1254,
+        "height": 1254,
+        "alpha": true,
+        "status": "generated",
+        "promptId": "creature-hook-beak",
+        "provenance": "built-in image_gen",
+        "generatedSource": "exec-1b450d24-3ea8-47f3-b2c0-ff65ab3ecd54.png"
+      },
+      "attributes": {
+        "brawn": 2,
+        "fortitude": 2,
+        "agility": 1,
+        "guile": 0,
+        "knowledge": -2,
+        "reason": 1
+      },
+      "attributesSource": "Brawn +2; Fortitude +2; Agility +1; Guile +0; Knowledge -2; Reason +1",
+      "hp": {
+        "max": 23,
+        "sourceText": "23"
+      },
+      "speed": {
+        "ordinary": 7,
+        "alternates": [
+          {
+            "mode": "climb",
+            "value": 4
+          }
+        ],
+        "sourceText": "7; climb 4"
+      },
+      "size": {
+        "value": 2,
+        "label": "2x2 squares",
+        "footprint": {
+          "width": 2,
+          "height": 2
+        },
+        "sourceText": "2 (2x2 squares)"
+      },
+      "armor": {
+        "dr": 0,
+        "marker": null,
+        "sourceText": "0"
+      },
+      "defenses": {
+        "evasion": {
+          "boons": 0,
+          "banes": 0,
+          "sourceText": "None"
+        },
+        "threat": {
+          "boons": 0,
+          "banes": 1,
+          "sourceText": "1 Bane"
+        },
+        "stability": 1
+      },
+      "weaknesses": {
+        "numeric": [],
+        "special": [],
+        "sourceText": "None"
+      },
+      "resistances": {
+        "numeric": [],
+        "special": [],
+        "sourceText": "None"
+      },
+      "immunities": [],
+      "summoning": {
+        "eligible": false,
+        "summonId": null,
+        "path": null,
+        "eligibility": null,
+        "sourceText": "Ineligible."
+      },
+      "abilitySources": [
+        {
+          "label": "pounce",
+          "id": "monster-pounce",
+          "path": "design/monster-abilities/pounce.md",
+          "sha256": "cca3f2a4e205132c94511ac28420a070bad93e1d6e8d52a500137bd4c9a707a7"
+        },
+        {
+          "label": "Stalking Step",
+          "id": "monster-stalking-step",
+          "path": "design/monster-abilities/stalking-step.md",
+          "sha256": "6796ed679f378e16688ea33179f69b864c6788ebe4b2d3ea605c9b9ce29fad97"
+        }
+      ],
+      "actions": {
+        "orientation": "player-defense",
+        "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+        "main": {
+          "header": "| Main Actions | Defense | Damage |",
+          "rows": [
+            [
+              "Basic Melee",
+              "Agility",
+              "5/3/2"
+            ],
+            [
+              "Hooked rush",
+              "Agility",
+              "7 + After moving 2 toward target, Prone / 5 + After moving 2 toward target, Prone / 3"
+            ]
+          ],
+          "markdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Hooked rush | Agility | 7 + After moving 2 toward target, Prone / 5 + After moving 2 toward target, Prone / 3 |",
+          "actions": [
+            {
+              "name": "Basic Melee",
+              "defense": {
+                "attribute": "agility",
+                "harmfulOnly": false,
+                "sourceText": "Agility"
+              },
+              "damageSource": "5/3/2",
+              "outcomes": {
+                "weak": "5",
+                "standard": "3",
+                "strong": "2"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            },
+            {
+              "name": "Hooked rush",
+              "defense": {
+                "attribute": "agility",
+                "harmfulOnly": false,
+                "sourceText": "Agility"
+              },
+              "damageSource": "7 + After moving 2 toward target, Prone / 5 + After moving 2 toward target, Prone / 3",
+              "outcomes": {
+                "weak": "7 + After moving 2 toward target, Prone",
+                "standard": "5 + After moving 2 toward target, Prone",
+                "strong": "3"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            }
+          ]
+        },
+        "maneuvers": {
+          "header": "| Maneuvers | Effect |",
+          "rows": [
+            [
+              "Stalking Step",
+              "Move 2 to cover or concealment; no opportunity from one chosen enemy."
+            ],
+            [
+              "Defend",
+              "+1 Bane"
+            ]
+          ],
+          "markdown": "| Maneuvers | Effect |\n|---|---|\n| Stalking Step | Move 2 to cover or concealment; no opportunity from one chosen enemy. |\n| Defend | +1 Bane |",
+          "actions": [
+            {
+              "name": "Stalking Step",
+              "effect": "Move 2 to cover or concealment; no opportunity from one chosen enemy.",
+              "automation": "pending"
+            },
+            {
+              "name": "Defend",
+              "effect": "+1 Bane",
+              "automation": "pending"
+            }
+          ]
+        },
+        "reactions": {
+          "header": "| Reactions | Effect |",
+          "rows": [
+            [
+              "Opportunity Attack",
+              "Basic Melee"
+            ]
+          ],
+          "markdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |",
+          "actions": [
+            {
+              "name": "Opportunity Attack",
+              "effect": "Basic Melee",
+              "automation": "pending"
+            }
+          ]
+        }
+      },
+      "reference": {
+        "flavorMarkdown": "*A canopy reaver hangs headfirst from a limb by its hooked hind claws. A fan of barred tail feathers steadies its long body. Below, a nest lies tucked under fallen timber.*",
+        "specialtyDetails": [
+          {
+            "title": "Hooked rush",
+            "markdown": "### Hooked rush\n\n*It gathers itself, then arrives in a rush of claws and weight.*\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** After moving 2 toward target, Prone. **Standard defense:** After moving 2 toward target, Prone.",
+            "fields": [
+              {
+                "label": "Target",
+                "qualifier": null,
+                "text": "One adjacent creature."
+              },
+              {
+                "label": "Player defense",
+                "qualifier": null,
+                "text": "Agility."
+              },
+              {
+                "label": "Damage type",
+                "qualifier": null,
+                "text": "physical."
+              },
+              {
+                "label": "Weak defense",
+                "qualifier": null,
+                "text": "After moving 2 toward target, Prone."
+              },
+              {
+                "label": "Standard defense",
+                "qualifier": null,
+                "text": "After moving 2 toward target, Prone."
+              }
+            ],
+            "coverage": "prose-preserved; native automation pending"
+          },
+          {
+            "title": "Stalking Step",
+            "markdown": "### Stalking Step\n\n*It folds into the broken light, leaving only a leaf moving where it stood.*\n\nMove up to 2 squares without provoking from one visible enemy chosen before moving, ending in a square with cover or concealment from that enemy. Pay normal terrain costs and provoke normally from other enemies. Does not grant Hidden; a separate Hide action still needs concealment and a roll when uncertain.",
+            "fields": [],
+            "coverage": "prose-preserved; native automation pending"
+          }
+        ],
+        "generalDetailsMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Heavy Frame — Passive:** Stability 1; an explicit creature trait, not a bonus from size.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Signs:** Trees carry both claw marks and ragged tufts of feathers.\n\n**Purpose:** Keep intruders from a nest hidden under fallen timber.\n\n**Tactics and retreat:** Pounce from the side of the trail and stand over a downed threat.\n\n**Counterplay and conversation:** Avoid the nest and make a wide, visible retreat.\n\n**Habitat:** Deep forest · **Communication:** None\n\n**Loot:** An old traveler’s charm caught in the nest.\n\n**Summoning:** Ineligible.",
+        "generalFields": [
+          {
+            "label": "Basic Melee",
+            "qualifier": null,
+            "text": "One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders."
+          },
+          {
+            "label": "Defend",
+            "qualifier": null,
+            "text": "Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack."
+          },
+          {
+            "label": "Opportunity Attack",
+            "qualifier": null,
+            "text": "Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable."
+          },
+          {
+            "label": "Heavy Frame",
+            "qualifier": "Passive",
+            "text": "Stability 1; an explicit creature trait, not a bonus from size."
+          },
+          {
+            "label": "Healing",
+            "qualifier": null,
+            "text": "Living: ordinary HP healing applies."
+          },
+          {
+            "label": "Senses",
+            "qualifier": null,
+            "text": "Ordinary sight and hearing."
+          },
+          {
+            "label": "Signs",
+            "qualifier": null,
+            "text": "Trees carry both claw marks and ragged tufts of feathers."
+          },
+          {
+            "label": "Purpose",
+            "qualifier": null,
+            "text": "Keep intruders from a nest hidden under fallen timber."
+          },
+          {
+            "label": "Tactics and retreat",
+            "qualifier": null,
+            "text": "Pounce from the side of the trail and stand over a downed threat."
+          },
+          {
+            "label": "Counterplay and conversation",
+            "qualifier": null,
+            "text": "Avoid the nest and make a wide, visible retreat."
+          },
+          {
+            "label": "Habitat",
+            "qualifier": null,
+            "text": "Deep forest"
+          },
+          {
+            "label": "Communication",
+            "qualifier": null,
+            "text": "None"
+          },
+          {
+            "label": "Loot",
+            "qualifier": null,
+            "text": "An old traveler’s charm caught in the nest."
+          },
+          {
+            "label": "Summoning",
+            "qualifier": null,
+            "text": "Ineligible."
+          }
+        ],
+        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-hook-beak\n\n\n**Category:** Beast · **Role:** Territorial hunter · **CV:** 18\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Hooked rush | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. After moving 2 toward target, Prone. | 7 physical damage. After moving 2 toward target, Prone. |\n\nThe incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.\n\n\n### CV worksheet\n\n**Difficulty rationale:** No innate attack modifier; armor, cover and chosen actions provide its defenses. Its dangerous attack imposes defense Banes.\n\n**Reference damage:** 3/5/7\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.25\n\n**Action review (#1279):** U 1.2 → 1.25: Maneuver allowance +0.05, Reaction allowance +0. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=4.596. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.\n\n**Ability sources:** [pounce](../../monster-abilities/pounce.md), [Stalking Step](../../monster-abilities/stalking-step.md).\n\n[Roster](../roster.md) · [Agreed Stability](../../rules/stability.md)"
+      },
+      "automation": "pending"
+    },
+    {
       "id": "creature-horned-devil",
       "foundryId": "0b25b535e38b48b4",
       "kind": "creature",
@@ -21666,7 +22966,7 @@
         "cv": 53
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/horned-devil.md",
         "sha256": "628b5675764a331af25fb25c5403697e4c5f76c260035e1f0f72fc07ae1db124"
       },
@@ -22012,7 +23312,7 @@
         "cv": 68
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/hydra.md",
         "sha256": "8507cfc817f4a01015cf590e06a080852bb47a6a4e13fb8d749dd43ff803d101"
       },
@@ -22425,7 +23725,7 @@
         "cv": 13
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/kobold-emberkeeper.md",
         "sha256": "8cb862ba81ce873890dcd8d4fcff086882f0eb1dbcf26911f1d39fe9af47eaf2"
       },
@@ -22749,7 +24049,7 @@
         "cv": 16
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/lantern-angel.md",
         "sha256": "fa569e6f2d4bf37a4751fdaf984fa35df22788e21e5708fc7e3e4acdd64e8792"
       },
@@ -23106,7 +24406,7 @@
         "cv": 17
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/lizardfolk-starspeaker.md",
         "sha256": "8c3373b13b8b800c873cfa1756ee4c5850178ef3ac71464aea409cb8c1c4a805"
       },
@@ -23456,7 +24756,7 @@
         "cv": 30
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/manticore.md",
         "sha256": "656a8b6986c70d964cc0a4d4097e1cf849c285c5f7f46a381536b200fcaa86e1"
       },
@@ -23861,7 +25161,7 @@
         "cv": 71
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/many-headed-marsh-wyrm.md",
         "sha256": "707fde5a259a566ec4d2121873c9dd9061e2af03fec2bb89d7c666f70fba3d18"
       },
@@ -24251,6 +25551,342 @@
       "automation": "pending"
     },
     {
+      "id": "creature-mimic-chest",
+      "foundryId": "686c0028d7923d25",
+      "kind": "creature",
+      "name": "Sackjaw",
+      "cv": 18,
+      "family": "Fantastic hunters and guardians",
+      "classification": {
+        "category": "Beast",
+        "role": "Ambusher",
+        "cv": 18
+      },
+      "source": {
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
+        "path": "design/bestiary/creatures/mimic-chest.md",
+        "sha256": "abb046e6205f26eb6c035455a15540251823fcdf005ee632574dc5e63a760cdf"
+      },
+      "portrait": {
+        "id": "creature-mimic-chest",
+        "name": "Sackjaw",
+        "path": "design/bestiary/art/creatures/mimic-chest.png",
+        "sha256": "977811993f3c641c3263bf36b214e9f3c449b485c9929c7afdaad40343b505bf",
+        "width": 1283,
+        "height": 1226,
+        "alpha": true,
+        "status": "generated",
+        "promptId": "creature-mimic-chest",
+        "provenance": "built-in image_gen",
+        "generatedSource": "exec-7b7c17f0-5e59-4b26-95f2-af6d3af125d2.png"
+      },
+      "attributes": {
+        "brawn": 2,
+        "fortitude": 1,
+        "agility": -1,
+        "guile": 1,
+        "knowledge": -2,
+        "reason": 0
+      },
+      "attributesSource": "Brawn +2; Fortitude +1; Agility -1; Guile +1; Knowledge -2; Reason +0",
+      "hp": {
+        "max": 20,
+        "sourceText": "20"
+      },
+      "speed": {
+        "ordinary": 3,
+        "alternates": [],
+        "sourceText": "3"
+      },
+      "size": {
+        "value": 1,
+        "label": "medium",
+        "footprint": null,
+        "sourceText": "1 (medium)"
+      },
+      "armor": {
+        "dr": 1,
+        "marker": null,
+        "sourceText": "1"
+      },
+      "defenses": {
+        "evasion": {
+          "boons": 0,
+          "banes": 0,
+          "sourceText": "None"
+        },
+        "threat": {
+          "boons": 0,
+          "banes": 0,
+          "sourceText": "None"
+        },
+        "stability": 0
+      },
+      "weaknesses": {
+        "numeric": [],
+        "special": [],
+        "sourceText": "None"
+      },
+      "resistances": {
+        "numeric": [
+          {
+            "type": "Physical",
+            "value": 1
+          }
+        ],
+        "special": [],
+        "sourceText": "Physical (1)"
+      },
+      "immunities": [],
+      "summoning": {
+        "eligible": false,
+        "summonId": null,
+        "path": null,
+        "eligibility": null,
+        "sourceText": "Ineligible."
+      },
+      "abilitySources": [
+        {
+          "label": "Clinging Recoil",
+          "id": "monster-clinging-recoil",
+          "path": "design/monster-abilities/clinging-recoil.md",
+          "sha256": "57afa37d2ce3e0d92be90bc698dde273499d9e7474fd303e627b9ec7405edf1f"
+        },
+        {
+          "label": "mimic shell",
+          "id": "monster-mimic-shell",
+          "path": "design/monster-abilities/mimic-shell.md",
+          "sha256": "ce95fa747dda51cee3285340c4bd3221fa0e5ab924e50939f3f47aed4781bba0"
+        },
+        {
+          "label": "seizing limbs",
+          "id": "monster-seizing-limbs",
+          "path": "design/monster-abilities/seizing-limbs.md",
+          "sha256": "66f2767bac03446133659d16daf8320854f42e75c80b88490fda96d517417737"
+        }
+      ],
+      "actions": {
+        "orientation": "player-defense",
+        "introductionMarkdown": "Damage and effects are **Weak / Standard / Strong player defense**. Each slash separates one complete outcome. All attacks use the printed Threat unless stated otherwise.",
+        "main": {
+          "header": "| Main Actions | Defense | Damage |",
+          "rows": [
+            [
+              "Basic Melee",
+              "Agility",
+              "5/3/2"
+            ],
+            [
+              "Sticky jaws",
+              "Agility",
+              "6 + Grappled 2 / 4 + Grappled 1 / 3"
+            ]
+          ],
+          "markdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Sticky jaws | Agility | 6 + Grappled 2 / 4 + Grappled 1 / 3 |",
+          "actions": [
+            {
+              "name": "Basic Melee",
+              "defense": {
+                "attribute": "agility",
+                "harmfulOnly": false,
+                "sourceText": "Agility"
+              },
+              "damageSource": "5/3/2",
+              "outcomes": {
+                "weak": "5",
+                "standard": "3",
+                "strong": "2"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            },
+            {
+              "name": "Sticky jaws",
+              "defense": {
+                "attribute": "agility",
+                "harmfulOnly": false,
+                "sourceText": "Agility"
+              },
+              "damageSource": "6 + Grappled 2 / 4 + Grappled 1 / 3",
+              "outcomes": {
+                "weak": "6 + Grappled 2",
+                "standard": "4 + Grappled 1",
+                "strong": "3"
+              },
+              "coverage": "structured-player-defense",
+              "automation": "pending"
+            }
+          ]
+        },
+        "maneuvers": {
+          "header": "| Maneuvers | Effect |",
+          "rows": [
+            [
+              "Defend",
+              "+1 Bane"
+            ]
+          ],
+          "markdown": "| Maneuvers | Effect |\n|---|---|\n| Defend | +1 Bane |",
+          "actions": [
+            {
+              "name": "Defend",
+              "effect": "+1 Bane",
+              "automation": "pending"
+            }
+          ]
+        },
+        "reactions": {
+          "header": "| Reactions | Effect |",
+          "rows": [
+            [
+              "Clinging Recoil",
+              "After adjacent attack deals HP damage: attacker gains Slowed 2."
+            ],
+            [
+              "Opportunity Attack",
+              "Basic Melee"
+            ]
+          ],
+          "markdown": "| Reactions | Effect |\n|---|---|\n| Clinging Recoil | After adjacent attack deals HP damage: attacker gains Slowed 2. |\n| Opportunity Attack | Basic Melee |",
+          "actions": [
+            {
+              "name": "Clinging Recoil",
+              "effect": "After adjacent attack deals HP damage: attacker gains Slowed 2.",
+              "automation": "pending"
+            },
+            {
+              "name": "Opportunity Attack",
+              "effect": "Basic Melee",
+              "automation": "pending"
+            }
+          ]
+        }
+      },
+      "reference": {
+        "flavorMarkdown": "*A flour sack slumps against the wall, its mouth puckered around a fraying cord. The cord is a pair of sticky lips. Beneath the folds, two plates of teeth fit neatly together.*",
+        "specialtyDetails": [
+          {
+            "title": "Sticky jaws",
+            "markdown": "### Sticky jaws\n\n*A coil or grasping limb closes around the target and braces against its struggling weight.*\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Grappled 2. **Standard defense:** Grappled 1.\n\n**Limit:** The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold.",
+            "fields": [
+              {
+                "label": "Target",
+                "qualifier": null,
+                "text": "One adjacent creature."
+              },
+              {
+                "label": "Player defense",
+                "qualifier": null,
+                "text": "Agility."
+              },
+              {
+                "label": "Damage type",
+                "qualifier": null,
+                "text": "physical."
+              },
+              {
+                "label": "Weak defense",
+                "qualifier": null,
+                "text": "Grappled 2."
+              },
+              {
+                "label": "Standard defense",
+                "qualifier": null,
+                "text": "Grappled 1."
+              },
+              {
+                "label": "Limit",
+                "qualifier": null,
+                "text": "The holder suffers its own Grappled contribution. A new result replaces its lower contribution, not adds to it. Release freely; separation beyond reach, unconsciousness or death ends the hold."
+              }
+            ],
+            "coverage": "prose-preserved; native automation pending"
+          },
+          {
+            "title": "Clinging Recoil",
+            "markdown": "### Clinging Recoil\n\n*The striking hand comes away trailing a thick strand that resists every hurried step.*\n\nAfter an adjacent attacker’s attack resolves and deals HP damage to this creature, apply Slowed 2 to that attacker. This creature must survive and remain capable. No trigger from a free attack or another retaliatory effect. This grants no grapple, extra damage or equipment destruction.",
+            "fields": [],
+            "coverage": "prose-preserved; native automation pending"
+          }
+        ],
+        "generalDetailsMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**False Sack:** While still, resembles an ordinary object. Reason examination can expose it. Touching or opening it reveals the creature but grants no free attack; concealment is required to hide again.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Signs:** The sacks in the cellar have all gone grey with mildew except one. Its drawstring glistens.\n\n**Purpose:** Have food come close without a chase.\n\n**Tactics and retreat:** Reveal itself when handled, then seize on its own turn; no free opening attack.\n\n**Counterplay and conversation:** Test the object from a distance and keep a clear retreat.\n\n**Habitat:** Dungeon; abandoned storehouse · **Communication:** None\n\n**Loot:** 18 swallowed coins and one recoverable small object.\n\n**Summoning:** Ineligible.",
+        "generalFields": [
+          {
+            "label": "Basic Melee",
+            "qualifier": null,
+            "text": "One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders."
+          },
+          {
+            "label": "Defend",
+            "qualifier": null,
+            "text": "Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack."
+          },
+          {
+            "label": "Opportunity Attack",
+            "qualifier": null,
+            "text": "Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable."
+          },
+          {
+            "label": "False Sack",
+            "qualifier": null,
+            "text": "While still, resembles an ordinary object. Reason examination can expose it. Touching or opening it reveals the creature but grants no free attack; concealment is required to hide again."
+          },
+          {
+            "label": "Healing",
+            "qualifier": null,
+            "text": "Living: ordinary HP healing applies."
+          },
+          {
+            "label": "Senses",
+            "qualifier": null,
+            "text": "Ordinary sight and hearing."
+          },
+          {
+            "label": "Signs",
+            "qualifier": null,
+            "text": "The sacks in the cellar have all gone grey with mildew except one. Its drawstring glistens."
+          },
+          {
+            "label": "Purpose",
+            "qualifier": null,
+            "text": "Have food come close without a chase."
+          },
+          {
+            "label": "Tactics and retreat",
+            "qualifier": null,
+            "text": "Reveal itself when handled, then seize on its own turn; no free opening attack."
+          },
+          {
+            "label": "Counterplay and conversation",
+            "qualifier": null,
+            "text": "Test the object from a distance and keep a clear retreat."
+          },
+          {
+            "label": "Habitat",
+            "qualifier": null,
+            "text": "Dungeon; abandoned storehouse"
+          },
+          {
+            "label": "Communication",
+            "qualifier": null,
+            "text": "None"
+          },
+          {
+            "label": "Loot",
+            "qualifier": null,
+            "text": "18 swallowed coins and one recoverable small object."
+          },
+          {
+            "label": "Summoning",
+            "qualifier": null,
+            "text": "Ineligible."
+          }
+        ],
+        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-mimic-chest\n\n\n**Category:** Beast · **Role:** Ambusher · **CV:** 18\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Sticky jaws | Brawn | None | 3 physical damage. | 4 physical damage. Grappled 1. | 6 physical damage. Grappled 2. |\n\nThe incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.\n\n\n### CV worksheet\n\n**Difficulty rationale:** No innate attack modifier; armor, cover and chosen actions provide its defenses. Ordinary attack difficulty; riders and positioning carry the threat.\n\n**Reference damage:** 3/4/6\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.45\n\n**Action review (#1279):** U 1.35 → 1.45: Maneuver allowance +0, Reaction allowance +0.1. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=4.000, O=3.162. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.\n\n**Ability sources:** [Clinging Recoil](../../monster-abilities/clinging-recoil.md), [mimic shell](../../monster-abilities/mimic-shell.md), [seizing limbs](../../monster-abilities/seizing-limbs.md).\n\n[Roster](../roster.md) · [Agreed Stability](../../rules/stability.md)"
+      },
+      "automation": "pending"
+    },
+    {
       "id": "creature-minotaur",
       "foundryId": "a1cb9d1313d9ed7b",
       "kind": "creature",
@@ -24263,7 +25899,7 @@
         "cv": 27
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/minotaur.md",
         "sha256": "29c7e3d5ba5888e04db8e98945b268727aafa997182fb1081ada16478b5d6ea0"
       },
@@ -24604,7 +26240,7 @@
         "cv": 28
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/moon-hart.md",
         "sha256": "3569e70a2b66c034291d79f5b24ebca38e25ba77cd8257488be3856cf17d607f"
       },
@@ -24992,7 +26628,7 @@
         "cv": 55
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/mourning-bell.md",
         "sha256": "e3e4c4c8813f895062ec8ebfdb8dbaad76538a2472ff35c29fdceacc70d02eb6"
       },
@@ -25356,7 +26992,7 @@
         "cv": 31
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/mummy.md",
         "sha256": "238c2e9256a14e63af48e6dced897e4de17721529e99e3fd3cb58ccd30495623"
       },
@@ -25781,7 +27417,7 @@
         "cv": 48
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/mummy-king.md",
         "sha256": "2e104ef60af8e9fe5996e79291269c76a370e41c3e9777e3f110c0b3f620b1db"
       },
@@ -26158,7 +27794,7 @@
         "cv": 34
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/night-hag.md",
         "sha256": "3d00dc075f842a70f9943d412bed805abd01889eeecbb88df040d9bdc8f55aed"
       },
@@ -26489,7 +28125,7 @@
         "cv": 31
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/nightmare.md",
         "sha256": "eae1faab3190284a36f4ed57388225881eaa57d26bea45b3197b3305697db05f"
       },
@@ -26813,7 +28449,7 @@
         "cv": 39
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/oath-devourer.md",
         "sha256": "9c5a272f8f62a567046015dc652afc74abbdc176c94890f3fe30971754722a3a"
       },
@@ -27168,7 +28804,7 @@
       "id": "creature-ochre-jelly",
       "foundryId": "cbf29d79a9597e87",
       "kind": "creature",
-      "name": "Ochre Jelly",
+      "name": "Amber Slough",
       "cv": 16,
       "family": "Oozes",
       "classification": {
@@ -27177,13 +28813,13 @@
         "cv": 16
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/ochre-jelly.md",
-        "sha256": "322e2d12739c328278d0a638c1725704dbc24bf1d486014eb4ea383e05d00629"
+        "sha256": "c9f2337cd014fd04229f5db36f7e4cb346f507776ad891a6e8b9c72f420ba584"
       },
       "portrait": {
         "id": "creature-ochre-jelly",
-        "name": "Ochre Jelly",
+        "name": "Amber Slough",
         "path": "design/bestiary/art/creatures/ochre-jelly.png",
         "sha256": "936ae66c8dbe158576a0e7175ef535e817e87a3f53423d3e8b7abd656e44374b",
         "width": 1254,
@@ -27517,7 +29153,7 @@
         "cv": 27
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/ogre-glutton.md",
         "sha256": "e5c41b6c70c3f92c7fbc8731cdde38e0edb89d6e5b22ed307aabebc09e117e69"
       },
@@ -27883,7 +29519,7 @@
         "cv": 27
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/ogre-hookhand.md",
         "sha256": "f12595bc57009f62f5d44d8557ea18b54aea24731f24f644a26b1c9db13d698f"
       },
@@ -28275,7 +29911,7 @@
         "cv": 42
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/ogre-taskmaster.md",
         "sha256": "2f6a5fc0a3c3e1a3c2f1270d57f35c8c468bb98e47b0f4b34d15c40e3767140b"
       },
@@ -28657,7 +30293,7 @@
         "cv": 60
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/old-root-guardian.md",
         "sha256": "25a1e9ab22fdd5571989a8dfc3a137d765542baf56b06677bc37250d8965bf76"
       },
@@ -29072,7 +30708,7 @@
       "id": "creature-owlbear",
       "foundryId": "e02275ca202ace23",
       "kind": "creature",
-      "name": "Owlbear",
+      "name": "Mantleback",
       "cv": 27,
       "family": "Fantastic hunters and guardians",
       "classification": {
@@ -29081,22 +30717,22 @@
         "cv": 27
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/owlbear.md",
-        "sha256": "0a9e9e08a7fe313e6b025f83338415fbc1c6ae8de725d77de2c2dcaf00d66af9"
+        "sha256": "1861c17fe5122a6a224914e76773e039775cca672bd1c325ec4bf81d87a8b568"
       },
       "portrait": {
         "id": "creature-owlbear",
-        "name": "Owlbear",
+        "name": "Mantleback",
         "path": "design/bestiary/art/creatures/owlbear.png",
-        "sha256": "a415f3caeb092204a040b87dcc9033e04348b0d7a416487330e23783b08dffae",
+        "sha256": "1f44ec2eb77a92f6c0e179387be68a6a952e985d79f91dec6de0eca1d7703e51",
         "width": 1254,
         "height": 1254,
         "alpha": true,
         "status": "generated",
         "promptId": "creature-owlbear",
         "provenance": "built-in image_gen",
-        "generatedSource": "exec-0d0fa6c3-2b60-45d4-8b52-c697f29156bc.png"
+        "generatedSource": "exec-235f34b9-8b4f-499e-bd6b-3359e81b8c2f.png"
       },
       "attributes": {
         "brawn": 2,
@@ -29320,7 +30956,7 @@
         }
       },
       "reference": {
-        "flavorMarkdown": "*A heavy feathered predator combines a hooked beak, broad shoulders and a surprisingly delicate nest-building instinct.*",
+        "flavorMarkdown": "*A mantleback combs the wool from stolen cloaks with its long foreclaws. When the young stir, it spreads the stiff fringe along its shoulders until it fills the mouth of the nest.*",
         "specialtyDetails": [
           {
             "title": "Raking embrace",
@@ -29404,7 +31040,7 @@
             "coverage": "prose-preserved; native automation pending"
           }
         ],
-        "generalDetailsMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable.\n\n**Heavy Frame — Passive:** Stability 1; an explicit trait, not a bonus calculated from Size.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Tactics and retreat:** Rake an intruder near the nest, then shove it away. Once the boundary is respected, the owlbear has better things to do than pursue.\n\n**Encounter and conversation:** Its nest contains a stolen cloak whose scent makes the owner seem like a returning intruder.\n\n**Habitat:** Wild frontier; ancient ruin · **Communication:** None\n\n**Loot:** Choose possessions or a clue in its lair that fits the adventure. If a body part is useful or valuable, state its use and value before awarding it.\n\n**Summoning:** Ineligible.",
+        "generalDetailsMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until its next turn. Combines with Evasion through normal Boon/Bane rules; repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature; spend its Reaction before the provoking action resolves. That action continues if capable.\n\n**Heavy Frame — Passive:** Stability 1; an explicit trait, not a bonus calculated from Size.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Tactics and retreat:** Rake an intruder near the nest, then shove it away. Once the boundary is respected, the mantleback has better things to do than pursue.\n\n**Encounter and conversation:** Its nest contains a stolen cloak whose scent makes the owner seem like a returning intruder.\n\n**Habitat:** Wild frontier; ancient ruin · **Communication:** None\n\n**Loot:** Choose possessions or a clue in its lair that fits the adventure. If a body part is useful or valuable, state its use and value before awarding it.\n\n**Summoning:** Ineligible.",
         "generalFields": [
           {
             "label": "Basic Melee",
@@ -29439,7 +31075,7 @@
           {
             "label": "Tactics and retreat",
             "qualifier": null,
-            "text": "Rake an intruder near the nest, then shove it away. Once the boundary is respected, the owlbear has better things to do than pursue."
+            "text": "Rake an intruder near the nest, then shove it away. Once the boundary is respected, the mantleback has better things to do than pursue."
           },
           {
             "label": "Encounter and conversation",
@@ -29484,7 +31120,7 @@
         "cv": 34
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/pact-broker.md",
         "sha256": "692e7b54da22a9de2077caa4e9d8b47bdeade43529fba20c7a70d27487491305"
       },
@@ -29815,7 +31451,7 @@
         "cv": 23
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/pegasus.md",
         "sha256": "885ec4269be241ba0442834ef3090c81c2b8d593e950ffd3deda102dc1939946"
       },
@@ -30159,7 +31795,7 @@
         "cv": 12
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/plague-zombie.md",
         "sha256": "6f7b22e341f5de834a13072bd472ce9a201adcf0ec5ef2e316ba0beba1c10747"
       },
@@ -30505,7 +32141,7 @@
         "cv": 18
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/poltergeist.md",
         "sha256": "e3f44158df5ff5b94d4b92aec09478ad5956766ecccd3e4513d51b8c687c39fb"
       },
@@ -30836,7 +32472,7 @@
       "id": "creature-red-dragon",
       "foundryId": "6822f0096090dbe5",
       "kind": "creature",
-      "name": "Red Dragon",
+      "name": "Crownfire Dragon",
       "cv": 132,
       "family": "Dragons, drakes and hydras",
       "classification": {
@@ -30845,13 +32481,13 @@
         "cv": 132
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/red-dragon.md",
-        "sha256": "73aec2d082d2ce288157dec1a40549cb4bd7ac9ee98b8a1c591fd426f1e4e48d"
+        "sha256": "d973721b5ad2a55b83f4fb4c680590659faf6d3e442e0d656850089b1fe71388"
       },
       "portrait": {
         "id": "creature-red-dragon",
-        "name": "Red Dragon",
+        "name": "Crownfire Dragon",
         "path": "design/bestiary/art/creatures/red-dragon.png",
         "sha256": "916ba7ba46f0e18f607f253d5256b9d6ff1d3630f3910148f9ff884334cb92b3",
         "width": 1254,
@@ -30953,7 +32589,7 @@
           "sha256": "af8befd0a08c187250f8183e6a99afecd387e1a798a4164f499a0185f863bdc8"
         },
         {
-          "label": "red dragon dig in",
+          "label": "Dig In",
           "id": "monster-red-dragon-dig-in",
           "path": "design/monster-abilities/red-dragon-dig-in.md",
           "sha256": "8995d050042971d3980e26ec8c3057e86ae97065ae2a5d7c6dccd77b5329047d"
@@ -31327,7 +32963,7 @@
             "text": "Ineligible."
           }
         ],
-        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-red-dragon\n\n\n**Category:** Dragon · **Role:** Territorial sovereign · **CV:** 132\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Claw sweep | Brawn | 2 Boons | 5 physical damage. | 7 physical damage. Push each 2. | 10 physical damage. Push each 4. |\n| Furnace breath | Brawn | 2 Boons | 6 fire damage. | 10 fire damage. Burning 1. | 14 fire damage. Burning 2. |\n| Crushing bite | Brawn | 2 Boons | 6 physical damage. | 8 physical damage; Bleeding 1. | 12 physical damage; Bleeding 2. |\n\nThe incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.\n\n\n### CV worksheet\n\n**Difficulty rationale:** No innate attack modifier; armor, cover and chosen actions provide its defenses. Its dangerous attack imposes defense Banes.\n\n**Reference damage:** 6/10/14\n\n**Reference type:** fire\n\n**Expected targets:** 2\n\n**Utility factor:** 1.75\n\n**Action review (#1279):** U 1.6 → 1.75: Maneuver allowance +0, Reaction allowance +0.15. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=2.162, O=24.048. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.\n\n**Ability sources:** [breaking roar](../../monster-abilities/breaking-roar.md), [breath](../../monster-abilities/breath.md), [red dragon dig in](../../monster-abilities/red-dragon-dig-in.md), [sweeping attack](../../monster-abilities/sweeping-attack.md), [Tail Retort](../../monster-abilities/tail-retort.md), [wing beat](../../monster-abilities/wing-beat.md).\n\n[Roster](../roster.md) · [Agreed Stability](../../rules/stability.md)"
+        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-red-dragon\n\n\n**Category:** Dragon · **Role:** Territorial sovereign · **CV:** 132\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Claw sweep | Brawn | 2 Boons | 5 physical damage. | 7 physical damage. Push each 2. | 10 physical damage. Push each 4. |\n| Furnace breath | Brawn | 2 Boons | 6 fire damage. | 10 fire damage. Burning 1. | 14 fire damage. Burning 2. |\n| Crushing bite | Brawn | 2 Boons | 6 physical damage. | 8 physical damage; Bleeding 1. | 12 physical damage; Bleeding 2. |\n\nThe incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.\n\n\n### CV worksheet\n\n**Difficulty rationale:** No innate attack modifier; armor, cover and chosen actions provide its defenses. Its dangerous attack imposes defense Banes.\n\n**Reference damage:** 6/10/14\n\n**Reference type:** fire\n\n**Expected targets:** 2\n\n**Utility factor:** 1.75\n\n**Action review (#1279):** U 1.6 → 1.75: Maneuver allowance +0, Reaction allowance +0.15. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=2.162, O=24.048. CV uses the [seed worksheet](../encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.\n\n**Ability sources:** [breaking roar](../../monster-abilities/breaking-roar.md), [breath](../../monster-abilities/breath.md), [Dig In](../../monster-abilities/red-dragon-dig-in.md), [sweeping attack](../../monster-abilities/sweeping-attack.md), [Tail Retort](../../monster-abilities/tail-retort.md), [wing beat](../../monster-abilities/wing-beat.md).\n\n[Roster](../roster.md) · [Agreed Stability](../../rules/stability.md)"
       },
       "automation": "pending"
     },
@@ -31344,7 +32980,7 @@
         "cv": 22
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/redcap.md",
         "sha256": "1712e1b09bd77e84952c933c584f9b885ea9bcdd75ce691c9a15b3601c6c8ce4"
       },
@@ -31675,7 +33311,7 @@
         "cv": 15
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/reed-piper.md",
         "sha256": "32d83c23402acc7bcf75860d4f80bbbe193cfb09ff23614acec1420cf555cecc"
       },
@@ -32019,7 +33655,7 @@
         "cv": 17
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/reef-hunter.md",
         "sha256": "c55226ab1fb570cf8e1a0b6abdac9d655cd7d9b3c8da029ffc83e494123618a5"
       },
@@ -32347,7 +33983,7 @@
         "cv": 9
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/restless-corpse.md",
         "sha256": "e7f5d99f0682bd9d4f232b1f14b6349c0aa5f14fa3156c27adf7c3a6b3b7605a"
       },
@@ -32708,7 +34344,7 @@
         "cv": 68
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/rime-dragon.md",
         "sha256": "08b3cea585fc7020a9c45b094f68dbcc5fa02d630f2e4c7f5a24102494a48cd5"
       },
@@ -33196,7 +34832,7 @@
         "cv": 53
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/roc.md",
         "sha256": "a69c7151e4ce5b85f91d35e4880eab01ae117fb5527b3ea2eb0b0071351b2e72"
       },
@@ -33536,7 +35172,7 @@
       "id": "creature-rust-eater",
       "foundryId": "fc466a8dfe0d1c94",
       "kind": "creature",
-      "name": "Rust Eater",
+      "name": "Ironrasp",
       "cv": 16,
       "family": "Mind and cavern horrors",
       "classification": {
@@ -33545,22 +35181,22 @@
         "cv": 16
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/rust-eater.md",
-        "sha256": "dd95037cadb1795b6d5aade4baaefcccd67032a70520e5c3e2eb30da9eac694d"
+        "sha256": "6a9d07fb17b15fe0022a653e0341643b17cc49105363d34c0c1c5ba7adb08190"
       },
       "portrait": {
         "id": "creature-rust-eater",
-        "name": "Rust Eater",
+        "name": "Ironrasp",
         "path": "design/bestiary/art/creatures/rust-eater.png",
-        "sha256": "9e2900a60ad5270601add6bdf3bf164a40b4ebe45ef0a4762003306f2fe80cee",
+        "sha256": "fc5914857bffe29307ed01a66f3c0c43006dd3d9bf32703a6a0620267c560d83",
         "width": 1254,
         "height": 1254,
         "alpha": true,
         "status": "generated",
         "promptId": "creature-rust-eater",
         "provenance": "built-in image_gen",
-        "generatedSource": "exec-c09849a6-f35e-4331-9cd9-5df3062551e7.png"
+        "generatedSource": "exec-8a79168c-9834-4db7-a760-9d61df3bcbb5.png"
       },
       "attributes": {
         "brawn": 2,
@@ -33659,12 +35295,12 @@
               "5/3/2"
             ],
             [
-              "Oxide feelers",
+              "Rasping tongue",
               "Agility",
               "6 + Slowed 2 / 4 + Slowed 1 / 2"
             ]
           ],
-          "markdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Oxide feelers | Agility | 6 + Slowed 2 / 4 + Slowed 1 / 2 |",
+          "markdown": "| Main Actions | Defense | Damage |\n|---|---|---|\n| Basic Melee | Agility | 5/3/2 |\n| Rasping tongue | Agility | 6 + Slowed 2 / 4 + Slowed 1 / 2 |",
           "actions": [
             {
               "name": "Basic Melee",
@@ -33683,7 +35319,7 @@
               "automation": "pending"
             },
             {
-              "name": "Oxide feelers",
+              "name": "Rasping tongue",
               "defense": {
                 "attribute": "agility",
                 "harmfulOnly": false,
@@ -33754,11 +35390,11 @@
         }
       },
       "reference": {
-        "flavorMarkdown": "*A low armored scavenger sweeps feathery antennae over metal, leaving orange dust where it feeds.*",
+        "flavorMarkdown": "*The ironrasp braces its short legs against a seam of ore and works its tongue across the rock. Ridges of red paste dry on the tiled plates beneath its chin.*",
         "specialtyDetails": [
           {
-            "title": "Oxide feelers",
-            "markdown": "### Oxide feelers\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Slowed 2. **Standard defense:** Slowed 1.",
+            "title": "Rasping tongue",
+            "markdown": "### Rasping tongue\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** Slowed 2. **Standard defense:** Slowed 1.",
             "fields": [
               {
                 "label": "Target",
@@ -33859,7 +35495,7 @@
             "text": "Ineligible."
           }
         ],
-        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-rust-eater\n\n\n**Category:** Aberration · **Role:** Pursuit controller · **CV:** 16\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Oxide feelers | Brawn | None | 2 physical damage. | 4 physical damage. Slowed 1. | 6 physical damage. Slowed 2. |\n\nUse the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.\n\n### CV worksheet\n\n**Reference damage:** 2/4/6\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.4\n\n**Action review (#1279):** U 1.3 → 1.4: Maneuver allowance +0, Reaction allowance +0.1. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=4.000, O=3.000. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.\n\n**Ability sources:** [corrosive smear](../../monster-abilities/corrosive-smear.md), [Clinging Recoil](../../monster-abilities/clinging-recoil.md), [hampering strike](../../monster-abilities/hampering-strike.md).\n\n**Coverage reference:** [Pathfinder family survey](../family-survey.md); original HOL prose and mechanics.\n\n[Roster](../roster.md) · [Stability](../../rules/stability.md)"
+        "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-rust-eater\n\n\n**Category:** Aberration · **Role:** Pursuit controller · **CV:** 16\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Rasping tongue | Brawn | None | 2 physical damage. | 4 physical damage. Slowed 1. | 6 physical damage. Slowed 2. |\n\nUse the attributes above for defenses named by incoming attacks. Same targeting, limits and costs apply; no opposed second roll.\n\n### CV worksheet\n\n**Reference damage:** 2/4/6\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.4\n\n**Action review (#1279):** U 1.3 → 1.4: Maneuver allowance +0, Reaction allowance +0.1. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=4.000, O=3.000. Uses the [seed worksheet](../encounters.md). Utility is provisional and does not simulate control, positioning or summon choices.\n\n**Ability sources:** [corrosive smear](../../monster-abilities/corrosive-smear.md), [Clinging Recoil](../../monster-abilities/clinging-recoil.md), [hampering strike](../../monster-abilities/hampering-strike.md).\n\n**Coverage reference:** [Pathfinder family survey](../family-survey.md); original HOL prose and mechanics.\n\n[Roster](../roster.md) · [Stability](../../rules/stability.md)"
       },
       "automation": "pending"
     },
@@ -33876,7 +35512,7 @@
         "cv": 16
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/satyr.md",
         "sha256": "fa066e30cd13af829814a02b8733b5689c4d2edd979b84c6cd70ee441f0f32e4"
       },
@@ -34181,7 +35817,7 @@
         "cv": 23
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/sea-hag.md",
         "sha256": "bcfb2ec7b73b39b7b055d9e2da454620db652a25f29ec5e2d167de6fc6d415b7"
       },
@@ -34512,7 +36148,7 @@
         "cv": 19
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/shadow.md",
         "sha256": "a3a3d948810a532ada3f99d6eb070815c3ce2de575bc7be4be68b23729342183"
       },
@@ -34868,7 +36504,7 @@
       "id": "creature-shambling-mound",
       "foundryId": "2e5a298544b44dea",
       "kind": "creature",
-      "name": "Shambling Mound",
+      "name": "Reed Warden",
       "cv": 41,
       "family": "Plants and fungi",
       "classification": {
@@ -34877,13 +36513,13 @@
         "cv": 41
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/shambling-mound.md",
-        "sha256": "2d7b6e0dd61a4c549beafc2c62e2b8f0c82ff2f4ba20fc4b62a455ba8dadfc62"
+        "sha256": "021c1c196e6ca15583f66184c49f0ea965f1fef9e6e2791bcf092f426cb45e05"
       },
       "portrait": {
         "id": "creature-shambling-mound",
-        "name": "Shambling Mound",
+        "name": "Reed Warden",
         "path": "design/bestiary/art/creatures/shambling-mound.png",
         "sha256": "a3520212752d216f03148688630123807466af1a72badd772cc3a31bbdb9efd8",
         "width": 1254,
@@ -35226,7 +36862,7 @@
         "cv": 17
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/shield-soldier.md",
         "sha256": "ab446672f00fd064d8dd8c2ad7ae113734a0ea6ffa824b6c5c03d331e2aafd2e"
       },
@@ -35551,7 +37187,7 @@
         "cv": 25
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/skeleton-champion.md",
         "sha256": "bfd90f3ad59ef0169630a8776da81693c5299a14e4dc61b0f0b572df810c13e5"
       },
@@ -35945,7 +37581,7 @@
         "cv": 30
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/skeleton-giant.md",
         "sha256": "3a0f1e6432973b016727ea361b123a016cb9cda90a221380c9a7997e699653d9"
       },
@@ -36309,7 +37945,7 @@
         "cv": 16
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/skeleton-horse.md",
         "sha256": "f535fbc3cbbdc32deeeb9b8155c13278fb718d6e088cfef9040c910f9d3e421b"
       },
@@ -36673,7 +38309,7 @@
         "cv": 25
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/sorrow-ghost.md",
         "sha256": "1a7699baefb2747ba9ad21a2681567c28fd45d5e6fba9c5d9e380a93a2e67b33"
       },
@@ -37053,7 +38689,7 @@
         "cv": 44
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/sphinx.md",
         "sha256": "39ff4833582b8cb081463ef6dc2ec7d191bf58244ae93d1c4f2f40fdf2538ab3"
       },
@@ -37397,7 +39033,7 @@
         "cv": 13
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/spore-shepherd.md",
         "sha256": "ac7a4a1bce57ad93c1e97eb2ad12ec5f11b65a97e1e810e52b577403f37f4416"
       },
@@ -37716,7 +39352,7 @@
         "cv": 29
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/starless-oracle.md",
         "sha256": "f6af4e7bd26b8fe35bc254b327d1497fbc7ec8f00b00bf1c2288707465392a47"
       },
@@ -38076,7 +39712,7 @@
         "cv": 41
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/stone-giant.md",
         "sha256": "64af119ea73f95e2064d9a4f8436b5b98f71907322ad639834643dc2cf41bd47"
       },
@@ -38532,7 +40168,7 @@
         "cv": 45
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/stone-golem.md",
         "sha256": "f8101ba89fcd2e3611058bad751b764d90325dda9fdff1021b82947b32776e42"
       },
@@ -38870,7 +40506,7 @@
         "cv": 66
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/storm-giant.md",
         "sha256": "c40ee36cee5aca39d4cc23aeda71b7781839cbb86bb9fedd4c55a14afaa0283c"
       },
@@ -39266,7 +40902,7 @@
         "cv": 26
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/succubus.md",
         "sha256": "c1b6b0e719dcdb87b5624ab2f7a36a26d22b6e07efa7c071a4299dad08c17314"
       },
@@ -39576,7 +41212,7 @@
         "cv": 53
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/sword-angel.md",
         "sha256": "c1b8c76246548e5495139f516088431ae4db62f603de2e1c4daa8cbc280d0f9c"
       },
@@ -39926,7 +41562,7 @@
         "cv": 40
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/thorn-queen.md",
         "sha256": "78f1e89ad7876ceae665b4390f20c7810435246a64c1a6ddc624409a54b71da6"
       },
@@ -40339,7 +41975,7 @@
         "cv": 20
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/thought-leech.md",
         "sha256": "0a25887721463019f05812409dececaf1d476638d398d40d95af35b5484a97dc"
       },
@@ -40649,7 +42285,7 @@
         "cv": 57
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/tomb-sage.md",
         "sha256": "24542f14a4cbf25a70924dacb0cdd4d45cd4c22c4f8357377bfae9d83bf6758c"
       },
@@ -41054,7 +42690,7 @@
         "cv": 25
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/unicorn.md",
         "sha256": "e729edba3f0a4f765ecc8b6572c2632d9adf9379d0b190b57de015c3c7ec5161"
       },
@@ -41390,7 +43026,7 @@
         "cv": 24
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/vampire-spawn.md",
         "sha256": "be15ba9274ca3f14716ac2ef70500c62cb2b6ce2b4f03157e683a47f0ee34fdf"
       },
@@ -41755,7 +43391,7 @@
         "cv": 29
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/veteran-captain.md",
         "sha256": "6a004907963ad9daf8357e8ea889d425b0c23dc18e0cf46436c80ed5e5f161e4"
       },
@@ -42089,7 +43725,7 @@
         "cv": 41
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/walking-furnace.md",
         "sha256": "558fdceb56c72bf3bfa5987a0b1bcdd2ac63d0760f891965d98e8277ee647ddc"
       },
@@ -42505,7 +44141,7 @@
         "cv": 19
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/walking-thorn.md",
         "sha256": "4e349aa9c4bf8cff98e8016de77d800dd7ba3f09411d82336534679e173cb929"
       },
@@ -42836,7 +44472,7 @@
         "cv": 14
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/warhorse.md",
         "sha256": "73f2d5153b03a3a543004e3b79cdccafccd241ca64a653b2120e3f9df4befdcd"
       },
@@ -43154,7 +44790,7 @@
         "cv": 22
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/water-elemental.md",
         "sha256": "9b1f7643f94da9bd6b830a9b726ac85459ff282df10935180eeb5bc54d1ab458"
       },
@@ -43481,7 +45117,7 @@
         "cv": 26
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/werewolf.md",
         "sha256": "8e20812728392159454d92485b8bf8c3d643312ae3fe3cfa6b2c4207db2259ce"
       },
@@ -43812,7 +45448,7 @@
         "cv": 29
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/wight.md",
         "sha256": "cfba7627bb138e30982ae6381dd1fee7a16f494064cea481f26d67e68d8035d4"
       },
@@ -44154,7 +45790,7 @@
       "id": "creature-winter-wolf",
       "foundryId": "705415798042491d",
       "kind": "creature",
-      "name": "Winter Wolf",
+      "name": "Snowtoll Wolf",
       "cv": 53,
       "family": "Fantastic hunters and guardians",
       "classification": {
@@ -44163,13 +45799,13 @@
         "cv": 53
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/winter-wolf.md",
-        "sha256": "442adb19eb67f410610429f05ccef8d85e5b8ab09847f067701a99a0cfa5bf03"
+        "sha256": "31c84d86dac217cf397b0985dce4c91e95f566775a5f57cfff1734c6cdd4b359"
       },
       "portrait": {
         "id": "creature-winter-wolf",
-        "name": "Winter Wolf",
+        "name": "Snowtoll Wolf",
         "path": "design/bestiary/art/creatures/winter-wolf.png",
         "sha256": "d5e0c847649a15d0b712b52b2a76411dbe35fd5d85b07d6d1108b386ba480d89",
         "width": 1254,
@@ -44520,7 +46156,7 @@
         "cv": 39
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/wraith.md",
         "sha256": "817479fc87264b0d19d626c79fc4b683ba1ea3ff295ee7db6400994bea58842d"
       },
@@ -44890,7 +46526,7 @@
         "cv": 31
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/wyvern.md",
         "sha256": "2a4cd2ed5ac78dfe98adfd5d1ef047d9a726fd314cee8487931cbfb0179ea6ef"
       },
@@ -45298,7 +46934,7 @@
         "cv": 24
       },
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/bestiary/creatures/zombie-brute.md",
         "sha256": "ba195dfee72382ce8096b95f528a4b276e2d8db652e0409182ff1f3210e5d791"
       },
@@ -45651,7 +47287,7 @@
       "rulesMarkdown": "Choose one visible adjacent living ally and keep a free hand. Resolve opportunity attacks for casting, then pay the creature’s printed SP cost from its reserve. A summoned healer uses its controller’s reserve. Roll the creature’s healing attribute and apply its printed HP outcomes and the recipient’s Life resistance. For an NPC healer, the DA chooses the target and a player makes the roll. You can instead direct the spell at a creature whose profile says healing harms it. Keep the range, free hand and SP cost, and use the healing values as Life damage. A player defending against this attack rolls Fortitude and reads the creature’s defense outcomes.\n\n**Limits:** Only creatures whose entries list this ability possess it. Printed\nentry values and restrictions apply; no ability grants unlisted actions.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)",
       "referenceMarkdown": "# Battle Mending\n\n*Light travels from the healer’s shaking hands into another body, leaving the healer visibly diminished.*\n\n## Rules\n\n**ID:** monster-battle-mending\n\n\n**Action:** Main Action; spell\n\nChoose one visible adjacent living ally and keep a free hand. Resolve opportunity attacks for casting, then pay the creature’s printed SP cost from its reserve. A summoned healer uses its controller’s reserve. Roll the creature’s healing attribute and apply its printed HP outcomes and the recipient’s Life resistance. For an NPC healer, the DA chooses the target and a player makes the roll. You can instead direct the spell at a creature whose profile says healing harms it. Keep the range, free hand and SP cost, and use the healing values as Life damage. A player defending against this attack rolls Fortitude and reads the creature’s defense outcomes.\n\n**Limits:** Only creatures whose entries list this ability possess it. Printed\nentry values and restrictions apply; no ability grants unlisted actions.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)\n",
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/monster-abilities/battle-mending.md",
         "sha256": "a5d1342884e7ee071555af086d867c6eeef0aa16e9cf22502b7e6ede66b68612"
       },
@@ -45667,7 +47303,7 @@
       "rulesMarkdown": "One creature within 3 squares that can hear it gains Frightened 1, with this creature as the source. Once per turn. No roll and no damage; ordinary decay and immunity apply. Choose the target when you roar.\n\n**Limits:** Only creatures whose entries list this ability possess it. Printed\nentry values and restrictions apply; no ability grants unlisted actions.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)",
       "referenceMarkdown": "# Breaking Roar\n\n*The roar shakes the rafters; even the confident hesitate for half a breath.*\n\n## Rules\n\n**ID:** monster-breaking-roar\n\n\n**Action:** Maneuver\n\nOne creature within 3 squares that can hear it gains Frightened 1, with this creature as the source. Once per turn. No roll and no damage; ordinary decay and immunity apply. Choose the target when you roar.\n\n**Limits:** Only creatures whose entries list this ability possess it. Printed\nentry values and restrictions apply; no ability grants unlisted actions.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)\n",
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/monster-abilities/breaking-roar.md",
         "sha256": "b3ff11934b495d354b375961be37df2c89949c55cc9c5a4859ad8216ef88a6be"
       },
@@ -45683,7 +47319,7 @@
       "rulesMarkdown": "Before a visible enemy attacks a willing ally adjacent to this creature, hinder the attack if this creature can see the attacker. Apply 1 Bane if the attacker rolls or grant the ally 1 Boon if the ally rolls defense. This creature must also be adjacent to the attacker, or hold a shield the DA judges can obstruct the attack. No movement, target substitution or damage transfer. For a single player area attack, use the normal worst-target modifiers; do not roll again.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)",
       "referenceMarkdown": "# Cover a Companion\n\n*The guardian steps into the line of danger, making the attacker work around its raised guard.*\n\n## Rules\n\n**ID:** monster-cover-a-companion\n\n**Action:** Reaction\n\nBefore a visible enemy attacks a willing ally adjacent to this creature, hinder the attack if this creature can see the attacker. Apply 1 Bane if the attacker rolls or grant the ally 1 Boon if the ally rolls defense. This creature must also be adjacent to the attacker, or hold a shield the DA judges can obstruct the attack. No movement, target substitution or damage transfer. For a single player area attack, use the normal worst-target modifiers; do not roll again.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)\n",
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/monster-abilities/cover-a-companion.md",
         "sha256": "e17ed34ebb5bbdbe57f0c5a7b3bac27ca380f5e9ddcffbaee978ffc24bea77d2"
       },
@@ -45699,7 +47335,7 @@
       "rulesMarkdown": "At the printed outcomes, restore at most 1 or 2 HP to the attacker, never more than the HP actually lost by a living target to this attack after resistance. Life resistance on the recipient reduces this recovery, minimum 1 only if a positive amount is transferred. No recovery from a target that loses 0 HP or is not living. This transfer grants no treatment.\n\nActual damage, targeting and defense attribute are printed on the creature card.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)",
       "referenceMarkdown": "# Life-taking Bite\n\n*Stolen warmth returns color to the predator’s face.*\n\n## Rules\n\n**ID:** monster-life-taking-bite\n\n\n**Action:** Main Action\n\nAt the printed outcomes, restore at most 1 or 2 HP to the attacker, never more than the HP actually lost by a living target to this attack after resistance. Life resistance on the recipient reduces this recovery, minimum 1 only if a positive amount is transferred. No recovery from a target that loses 0 HP or is not living. This transfer grants no treatment.\n\nActual damage, targeting and defense attribute are printed on the creature card.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)\n",
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/monster-abilities/life-taking-bite.md",
         "sha256": "e957053a1be781230ff88828290a5a6c7fb0f05fcefa84c977c1485612f9bf62"
       },
@@ -45715,7 +47351,7 @@
       "rulesMarkdown": "Place a veil in up to 3 connected visible squares within 3 squares until its next turn. It provides partial cover when an attack crosses the veil. Use the usual cover rules. It does not grant Hidden, block movement or cause damage.\n\nOnly creatures whose entries list this ability possess it. Printed limits apply.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)",
       "referenceMarkdown": "# Draw a Veil\n\n*Mist gathers in a thin curtain that blurs the line of approach.*\n\n## Rules\n\n**ID:** monster-mist-veil\n\n\n**Action:** Maneuver\n\nPlace a veil in up to 3 connected visible squares within 3 squares until its next turn. It provides partial cover when an attack crosses the veil. Use the usual cover rules. It does not grant Hidden, block movement or cause damage.\n\nOnly creatures whose entries list this ability possess it. Printed limits apply.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)\n",
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/monster-abilities/mist-veil.md",
         "sha256": "3500389cd2fae4ce3319c4fc29529e5a5048a8a4bc374648a30f82eb7e12cf73"
       },
@@ -45731,7 +47367,7 @@
       "rulesMarkdown": "Use the printed attack. Standard also applies Bleeding 1; Strong applies Bleeding 2. Bleeding resolves and decays at the target’s turn end. At 0 HP follow the ordinary Dying and immediate death-roll rules.\n\n**Limits:** Only creatures whose entries list this ability possess it. Printed\nentry values and restrictions apply; no ability grants unlisted actions.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)",
       "referenceMarkdown": "# Rending Blow\n\n*The claws snag and drag; blood follows the withdrawing talons.*\n\n## Rules\n\n**ID:** monster-rending-blow\n\n\n**Action:** Main Action\n\nUse the printed attack. Standard also applies Bleeding 1; Strong applies Bleeding 2. Bleeding resolves and decays at the target’s turn end. At 0 HP follow the ordinary Dying and immediate death-roll rules.\n\n**Limits:** Only creatures whose entries list this ability possess it. Printed\nentry values and restrictions apply; no ability grants unlisted actions.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)\n",
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/monster-abilities/rending-blow.md",
         "sha256": "5686040087bb64c4d0a85c4faadb2d7a5ce8bd958937f732f62fd292a096f192"
       },
@@ -45747,7 +47383,7 @@
       "rulesMarkdown": "Fill up to 3 connected empty squares within 3 squares with spores until the start of this creature's next turn. The spores provide partial cover when an attack crosses them. Use the usual cover rules. The spores do not grant Hidden or cause a condition or damage. Reusing this ability replaces its previous cloud.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)",
       "referenceMarkdown": "# Spore Curtain\n\n*A slow shake of its crown releases a drifting veil of pale spores that hangs between the trunks.*\n\n## Rules\n\n**ID:** monster-spore-curtain\n\n**Action:** Maneuver\n\nFill up to 3 connected empty squares within 3 squares with spores until the start of this creature's next turn. The spores provide partial cover when an attack crosses them. Use the usual cover rules. The spores do not grant Hidden or cause a condition or damage. Reusing this ability replaces its previous cloud.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)\n",
       "source": {
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac",
         "path": "design/monster-abilities/spore-curtain.md",
         "sha256": "093fc8db9fbf9c7aff6a9c9277464edd613be209ef9d42cd1732229051430495"
       },
@@ -45766,7 +47402,7 @@
       "source": {
         "path": "design/bestiary/summons/bone-colossus.md",
         "sha256": "fab5a56c6bd5ec493e7866f5e5c973ad237ebab09e507c31b4a79522e0536d61",
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d"
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac"
       }
     },
     {
@@ -45780,7 +47416,7 @@
       "source": {
         "path": "design/bestiary/summons/moon-hart.md",
         "sha256": "769cc3dfbcb4dc2f92b84e4c00fc672f682940d388d95d759d9e5d7725c866d9",
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d"
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac"
       }
     },
     {
@@ -45794,7 +47430,7 @@
       "source": {
         "path": "design/bestiary/summons/mourning-bell.md",
         "sha256": "065f1f78519e5ecaa62d0c5144b2b6237c0e2fb2c8ea14acac504821788cb620",
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d"
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac"
       }
     },
     {
@@ -45808,7 +47444,7 @@
       "source": {
         "path": "design/bestiary/summons/walking-furnace.md",
         "sha256": "f30a7361dcf619d7777a52f365ae7037359b79945dab98226d55c6c5710406ae",
-        "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d"
+        "commit": "edae17546e8ec53e0a389882094598d456b937ac"
       }
     }
   ]

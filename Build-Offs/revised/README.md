@@ -1,6 +1,6 @@
 # Revised trope Build-Offs
 
-Pinned authored source `fae1743ed32535ebeaac6d4bac7e110bad21067d`. Thirteen continuing characters are validated at HoL levels 1, 3 and 7: **39 ready portable characters**. The earlier [Build-Offs](../README.md) remain unchanged historical comparison material.
+Pinned authored source `edae17546e8ec53e0a389882094598d456b937ac`. Thirteen continuing characters are validated at HoL levels 1, 3 and 7: **39 ready portable characters**. The earlier [Build-Offs](../README.md) remain unchanged historical comparison material.
 
 - [barbarian: Harka Stormshoulder](barbarian.md)
 - [bard: Lysa Silverstring](bard.md)

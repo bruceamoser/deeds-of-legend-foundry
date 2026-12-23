@@ -1,7 +1,7 @@
 {
   "_key": "!items!7ff0f15b99a3d6c1",
   "_id": "7ff0f15b99a3d6c1",
-  "name": "Magic Mouth",
+  "name": "Lend a Voice",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-voice.svg",
   "system": {
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:imbuement:5",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:imbuement:5",
-        "name": "Magic Mouth",
+        "name": "Lend a Voice",
         "bookId": "imbuement",
         "page": "5",
         "section": "III",

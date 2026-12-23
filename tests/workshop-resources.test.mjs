@@ -49,6 +49,31 @@ test('current Favorites map learned and universal actions and keep native invent
  assert.ok(favorites.some(row=>row.sourceItems.some(item=>item.instanceId===weapon.instanceId)));
 });
 
+test('a pre-rename spell favorite and active Sustain resolve by stable ID without resetting resources', async () => {
+ const portable = JSON.parse(await readFile(new URL('../Build-Offs/revised/builds/sorcerer-level-7.hol.json', import.meta.url)));
+ portable.sourceCommit = 'fae1743ed32535ebeaac6d4bac7e110bad21067d';
+ const spellId = 'spell:flame:a2';
+ portable.draft.play = {
+   hp: 11, sp: 4, gritSpent: 1, workshopTurn: 5,
+   favorites: {abilities: [spellId], items: []},
+   sustain: {spellId, castTurn: 4, maintainedTurn: 5},
+ };
+ const original = structuredClone(portable);
+ const {draft, preview} = readPortableCharacter(portable, catalogs, catalogs.languages);
+ assert(preview.valid, JSON.stringify(preview.errors));
+ assert.equal(preview.state.learning.spells.find(spell => spell.id === spellId).name, 'Banked Ember');
+ assert.equal(preview.state.learning.spells.find(spell => draft.play.favorites.abilities.includes(spell.id)).name, 'Banked Ember');
+ assert.deepEqual(draft.play.sustain, original.draft.play.sustain);
+ assert.deepEqual(draft.play.favorites, original.draft.play.favorites);
+ assert.deepEqual(draft.progression, original.draft.progression);
+ assert.deepEqual(draft.purchases, original.draft.purchases);
+ assert.deepEqual([draft.play.hp, draft.play.sp, draft.play.gritSpent], [11, 4, 1]);
+ assert.deepEqual(portable, original);
+ const reopened = readPortableCharacter(writePortableCharacter(draft, catalogs, {ready: true}), catalogs);
+ assert.deepEqual(reopened.draft.play.sustain, draft.play.sustain);
+ assert.deepEqual(reopened.draft.play.favorites, draft.play.favorites);
+});
+
 test('portable ammunition starts at d8 and preserves a crafted d20 across export and import', async()=>{
  const portable=JSON.parse(await readFile(new URL('../Build-Offs/revised/builds/ranger-level-1.hol.json',import.meta.url)));
  const {draft,preview}=readPortableCharacter(portable,catalogs,catalogs.languages);

@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "arms:dueling:3",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "improvement",

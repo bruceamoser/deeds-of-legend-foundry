@@ -1,7 +1,7 @@
 {
   "_key": "!items!3b9b60f88fff1cb0",
   "_id": "3b9b60f88fff1cb0",
-  "name": "Very High Intelligence",
+  "name": "The Waking Witness",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/animation-spark.svg",
   "system": {
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:animation:a1",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:animation:a1",
-        "name": "Very High Intelligence",
+        "name": "The Waking Witness",
         "bookId": "animation",
         "page": "A1",
         "section": "V",

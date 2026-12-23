@@ -1,12 +1,12 @@
 {
   "_key": "!items!8a658fa83cf01186",
   "_id": "8a658fa83cf01186",
-  "name": "Magic Missile",
+  "name": "Splintered Force",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/telekinesis-bolt.svg",
   "system": {
     "schemaVersion": 1,
-    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Up to three creatures within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event.</p>",
+    "description": "<dl class=\"hol-reference-details\"><div><dt>Action</dt><dd>Main Action</dd></div><div><dt>SP</dt><dd>1</dd></div><div><dt>Attribute</dt><dd>Class casting attribute</dd></div><div><dt>Defense</dt><dd>Agility</dd></div><div><dt>Range</dt><dd>Up to three creatures within 12 squares</dd></div><div><dt>Duration</dt><dd>Instant</dd></div></dl><p>A stroke of light forks as needed, following a clear path to each target. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event.</p>",
     "activity": {
       "action": "main",
       "rollMode": "delegated",
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:telekinesis:3",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -35,7 +35,7 @@
         "duration": "Instant",
         "attribute": "Class",
         "defenseAttribute": "Agility",
-        "effect": "Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event.",
+        "effect": "A stroke of light forks as needed, following a clear path to each target. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event.",
         "improves": null,
         "requires": [
           "telekinesis:0"
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:telekinesis:3",
-        "name": "Magic Missile",
+        "name": "Splintered Force",
         "bookId": "telekinesis",
         "page": "3",
         "section": "II",
@@ -58,7 +58,7 @@
         "escapeAttribute": null,
         "target": "Up to three creatures within 12 squares",
         "duration": "Instant",
-        "effect": "Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
+        "effect": "A stroke of light forks as needed, following a clear path to each target. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
       }
     }
   },

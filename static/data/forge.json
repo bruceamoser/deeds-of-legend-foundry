@@ -5075,7 +5075,7 @@
       }
     }
   },
-  "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+  "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
   "disciplines": [
     {
       "id": "arms",
@@ -11987,7 +11987,7 @@
     },
     {
       "id": "flame:5",
-      "name": "Delayed Blast Fireball",
+      "name": "Banked Ember",
       "kind": "section",
       "disciplineId": "elements",
       "pathId": "elements:flame",
@@ -13686,7 +13686,7 @@
     },
     {
       "id": "farseeing:4",
-      "name": "Watch True",
+      "name": "The Watchful Circle",
       "kind": "section",
       "disciplineId": "divination",
       "pathId": "divination:farseeing",
@@ -13704,7 +13704,7 @@
     },
     {
       "id": "farseeing:5",
-      "name": "Long Sense",
+      "name": "The Distant Perch",
       "kind": "section",
       "disciplineId": "divination",
       "pathId": "divination:farseeing",
@@ -13722,7 +13722,7 @@
     },
     {
       "id": "farseeing:6",
-      "name": "Long Sense True",
+      "name": "Borrowed Senses",
       "kind": "section",
       "disciplineId": "divination",
       "pathId": "divination:farseeing",
@@ -13852,7 +13852,7 @@
     },
     {
       "id": "echoes:6",
-      "name": "Vision Behind — Ages",
+      "name": "Echoes of Antiquity",
       "kind": "section",
       "disciplineId": "divination",
       "pathId": "divination:echoes",
@@ -13964,7 +13964,7 @@
     },
     {
       "id": "portents:5",
-      "name": "Anticipations True",
+      "name": "The Road Untaken",
       "kind": "section",
       "disciplineId": "divination",
       "pathId": "divination:portents",
@@ -14874,7 +14874,7 @@
     },
     {
       "id": "animation:4",
-      "name": "Very High Intelligence",
+      "name": "The Waking Witness",
       "kind": "section",
       "disciplineId": "force",
       "pathId": "force:animation",
@@ -15022,7 +15022,7 @@
     },
     {
       "id": "imbuement:5",
-      "name": "Armor IV",
+      "name": "Anoint the Armor",
       "kind": "section",
       "disciplineId": "force",
       "pathId": "force:imbuement",
@@ -15040,7 +15040,7 @@
     },
     {
       "id": "imbuement:6",
-      "name": "Imbue Spell",
+      "name": "The Spellbound Vessel",
       "kind": "section",
       "disciplineId": "force",
       "pathId": "force:imbuement",
@@ -15291,7 +15291,7 @@
     },
     {
       "id": "unraveling:5",
-      "name": "Cancel True",
+      "name": "Break the Casting",
       "kind": "section",
       "disciplineId": "wards",
       "pathId": "wards:unraveling",
@@ -15309,7 +15309,7 @@
     },
     {
       "id": "unraveling:6",
-      "name": "Unessence",
+      "name": "The Final Unbinding",
       "kind": "section",
       "disciplineId": "wards",
       "pathId": "wards:unraveling",
@@ -15421,7 +15421,7 @@
     },
     {
       "id": "sanctuary:5",
-      "name": "Magnificent Mansion",
+      "name": "The House Beyond the Door",
       "kind": "section",
       "disciplineId": "wards",
       "pathId": "wards:sanctuary",
@@ -15439,7 +15439,7 @@
     },
     {
       "id": "sanctuary:6",
-      "name": "Mighty Fortress",
+      "name": "Raise the Living Keep",
       "kind": "section",
       "disciplineId": "wards",
       "pathId": "wards:sanctuary",
@@ -16006,7 +16006,7 @@
     },
     {
       "id": "channeling:4",
-      "name": "Lord Channels",
+      "name": "Cast in Concert",
       "kind": "section",
       "disciplineId": "spellcraft",
       "pathId": "spellcraft:channeling",
@@ -16024,7 +16024,7 @@
     },
     {
       "id": "channeling:5",
-      "name": "Rechanneling",
+      "name": "Turn the Current",
       "kind": "section",
       "disciplineId": "spellcraft",
       "pathId": "spellcraft:channeling",
@@ -16836,7 +16836,7 @@
     },
     {
       "id": "spell:flame:a2",
-      "name": "Delayed Blast Fireball",
+      "name": "Banked Ember",
       "bookId": "flame",
       "page": "A2",
       "section": "VI",
@@ -16850,7 +16850,7 @@
       "escapeAttribute": null,
       "target": "One visible point within 12 squares; 2-square-radius burst",
       "duration": "Sustained, up to 3 rounds",
-      "effect": "Place a glowing bead at the point. On casting, or after a later upkeep, you may detonate it. Roll on detonation for 4/6/9 fire damage, adding 1 damage per completed upkeep, maximum +2. Ending sustain or touching the bead detonates it immediately. Every creature in the burst is affected once."
+      "effect": "A glowing ember hangs at the chosen point. On casting, or after a later upkeep, you may detonate it. Roll on detonation for 4/6/9 fire damage, adding 1 damage per completed upkeep, maximum +2. Ending sustain or touching the ember detonates it immediately. Every creature in the burst is affected once."
     },
     {
       "id": "spell-mastery:meteor-swarm",
@@ -17127,7 +17127,7 @@
     },
     {
       "id": "spell:earth:4",
-      "name": "Cracks Call",
+      "name": "Split the Seam",
       "bookId": "earth",
       "page": "4",
       "section": "II",
@@ -17873,7 +17873,7 @@
     },
     {
       "id": "spell:growth:1",
-      "name": "Druidcraft",
+      "name": "Green Fingers",
       "bookId": "growth",
       "page": "1",
       "section": "I",
@@ -17909,7 +17909,7 @@
     },
     {
       "id": "spell:growth:3",
-      "name": "Goodberry",
+      "name": "Wayfarer’s Berries",
       "bookId": "growth",
       "page": "3",
       "section": "II",
@@ -18345,7 +18345,7 @@
     },
     {
       "id": "spell:thought:5",
-      "name": "Sending",
+      "name": "The Far Whisper",
       "bookId": "thought",
       "page": "5",
       "section": "III",
@@ -18475,7 +18475,7 @@
     },
     {
       "id": "spell:emotion:1",
-      "name": "Vicious Mockery",
+      "name": "A Tongue of Thorns",
       "bookId": "emotion",
       "page": "1",
       "section": "I",
@@ -18728,7 +18728,7 @@
     },
     {
       "id": "spell:perception:4",
-      "name": "Mirror Image",
+      "name": "Three False Selves",
       "bookId": "perception",
       "page": "4",
       "section": "II",
@@ -19411,7 +19411,7 @@
     },
     {
       "id": "spell:farseeing:8",
-      "name": "Watch II",
+      "name": "Twin Lookouts",
       "bookId": "farseeing",
       "page": "8",
       "section": "IV",
@@ -19430,7 +19430,7 @@
     },
     {
       "id": "spell:farseeing:a1",
-      "name": "Watch True",
+      "name": "The Watchful Circle",
       "bookId": "farseeing",
       "page": "A1",
       "section": "V",
@@ -19449,7 +19449,7 @@
     },
     {
       "id": "spell:farseeing:a2",
-      "name": "Long Sense",
+      "name": "The Distant Perch",
       "bookId": "farseeing",
       "page": "A2",
       "section": "VI",
@@ -19468,7 +19468,7 @@
     },
     {
       "id": "spell:farseeing:a3",
-      "name": "Long Sense True",
+      "name": "Borrowed Senses",
       "bookId": "farseeing",
       "page": "A3",
       "section": "VII",
@@ -19483,7 +19483,7 @@
       "escapeAttribute": null,
       "target": "Self and up to three willing creatures you personally know on the same plane",
       "duration": "8 hours",
-      "effect": "Establish a remote sensory link with each recipient. A linked creature may spend a Main Action to see and hear from one consenting member until its next turn begins, while that member continues using its own senses. During that interval the observer’s own sight and hearing rest at the remote point; touch can still alert it to nearby contact. A member can leave the link at any time. Magical concealment operates at each viewpoint. Keep one Long Sense True link active; casting another ends the first."
+      "effect": "Establish a remote sensory link with each recipient. A linked creature may spend a Main Action to see and hear from one consenting member until its next turn begins, while that member continues using its own senses. During that interval the observer’s own sight and hearing rest at the remote point; touch can still alert it to nearby contact. A member can leave the link at any time. Magical concealment operates at each viewpoint. Keep one Borrowed Senses link active; casting another ends the first."
     },
     {
       "id": "spell:echoes:1",
@@ -19619,7 +19619,7 @@
     },
     {
       "id": "spell:echoes:8",
-      "name": "Past Store",
+      "name": "Witness Stone",
       "bookId": "echoes",
       "page": "8",
       "section": "IV",
@@ -19676,7 +19676,7 @@
     },
     {
       "id": "spell:echoes:a3",
-      "name": "Vision Behind — Ages",
+      "name": "Echoes of Antiquity",
       "bookId": "echoes",
       "page": "A3",
       "section": "VII",
@@ -19769,7 +19769,7 @@
     },
     {
       "id": "spell:portents:5",
-      "name": "Anticipations I",
+      "name": "Glimpse of Peril",
       "bookId": "portents",
       "page": "5",
       "section": "III",
@@ -19787,7 +19787,7 @@
     },
     {
       "id": "spell:portents:6",
-      "name": "Spell Anticipations",
+      "name": "Read the Casting",
       "bookId": "portents",
       "page": "6",
       "section": "III",
@@ -19862,7 +19862,7 @@
     },
     {
       "id": "spell:portents:a2",
-      "name": "Anticipations True",
+      "name": "The Road Untaken",
       "bookId": "portents",
       "page": "A2",
       "section": "VI",
@@ -19877,7 +19877,7 @@
       "escapeAttribute": null,
       "target": "Self",
       "duration": "The triggering defense",
-      "effect": "Follow an alternate future. Reroll the whole defense and keep either result. Use at most one Anticipations True casting on a given defense."
+      "effect": "Follow an alternate future. Reroll the whole defense and keep either result. Use at most one casting of The Road Untaken on a given defense."
     },
     {
       "id": "spell-mastery:foresight-shared-vigil",
@@ -19900,7 +19900,7 @@
     },
     {
       "id": "spell:spirits:1",
-      "name": "Chill Touch",
+      "name": "Barrow Chill",
       "bookId": "spirits",
       "page": "1",
       "section": "I",
@@ -19914,7 +19914,7 @@
       "escapeAttribute": null,
       "target": "One creature within 6 squares",
       "duration": "Instant",
-      "effect": "A spectral hand closes around the target. Deal 2/3/5 life damage."
+      "effect": "The cold of the grave settles over the target. Deal 2/3/5 life damage."
     },
     {
       "id": "spell:spirits:2",
@@ -20527,7 +20527,7 @@
     },
     {
       "id": "spell:passage:2",
-      "name": "Misty Step",
+      "name": "Fold the Distance",
       "bookId": "passage",
       "page": "2",
       "section": "I",
@@ -20541,7 +20541,7 @@
       "escapeAttribute": null,
       "target": "Self; an unoccupied supported square you can see within 2 squares",
       "duration": "Instant",
-      "effect": "Step through a curl of mist to the chosen square with your carried gear. This teleportation traverses the intervening space instantly."
+      "effect": "The space ahead folds like a page. Step into the chosen square with your carried gear. This teleportation traverses the intervening space instantly."
     },
     {
       "id": "spell:passage:3",
@@ -20732,7 +20732,7 @@
     },
     {
       "id": "spell:telekinesis:2",
-      "name": "Mage Hand",
+      "name": "Threads of Force",
       "bookId": "telekinesis",
       "page": "2",
       "section": "I",
@@ -20746,11 +20746,11 @@
       "escapeAttribute": null,
       "target": "One unattended object of Bulk 1 or less within 6 squares",
       "duration": "Until your next turn ends",
-      "effect": "A spectral hand lifts and moves the object up to 2 squares, or opens one unlocked door or container. It handles ordinary items with simple motions. Each new manipulation uses another casting."
+      "effect": "Pale threads curl around the object. They lift and move it up to 2 squares, or open one unlocked door or container. They handle ordinary items with simple motions. Each new manipulation uses another casting."
     },
     {
       "id": "spell:telekinesis:3",
-      "name": "Magic Missile",
+      "name": "Splintered Force",
       "bookId": "telekinesis",
       "page": "3",
       "section": "II",
@@ -20764,7 +20764,7 @@
       "escapeAttribute": null,
       "target": "Up to three creatures within 12 squares",
       "duration": "Instant",
-      "effect": "Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
+      "effect": "A stroke of light forks as needed, following a clear path to each target. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
     },
     {
       "id": "spell:telekinesis:4",
@@ -21210,7 +21210,7 @@
     },
     {
       "id": "spell:animation:6",
-      "name": "Low Intelligence",
+      "name": "The First Thought",
       "bookId": "animation",
       "page": "6",
       "section": "III",
@@ -21229,7 +21229,7 @@
     },
     {
       "id": "spell:animation:7",
-      "name": "Medium Intelligence",
+      "name": "The Listening Mind",
       "bookId": "animation",
       "page": "7",
       "section": "IV",
@@ -21248,7 +21248,7 @@
     },
     {
       "id": "spell:animation:8",
-      "name": "High Intelligence",
+      "name": "A Mind of Its Own",
       "bookId": "animation",
       "page": "8",
       "section": "IV",
@@ -21267,7 +21267,7 @@
     },
     {
       "id": "spell:animation:a1",
-      "name": "Very High Intelligence",
+      "name": "The Waking Witness",
       "bookId": "animation",
       "page": "A1",
       "section": "V",
@@ -21396,7 +21396,7 @@
     },
     {
       "id": "spell:imbuement:5",
-      "name": "Magic Mouth",
+      "name": "Lend a Voice",
       "bookId": "imbuement",
       "page": "5",
       "section": "III",
@@ -21453,7 +21453,7 @@
     },
     {
       "id": "spell:imbuement:8",
-      "name": "Weapon I",
+      "name": "Anoint the Weapon",
       "bookId": "imbuement",
       "page": "8",
       "section": "IV",
@@ -21468,7 +21468,7 @@
       "escapeAttribute": null,
       "target": "One weapon beside you; 25 coins of enchanting oil consumed",
       "duration": "24 hours",
-      "effect": "The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one Weapon I enchantment at a time."
+      "effect": "The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one casting of Anoint the Weapon active at a time."
     },
     {
       "id": "spell:imbuement:a1",
@@ -21491,7 +21491,7 @@
     },
     {
       "id": "spell:imbuement:a2",
-      "name": "Armor IV",
+      "name": "Anoint the Armor",
       "bookId": "imbuement",
       "page": "A2",
       "section": "VI",
@@ -21506,11 +21506,11 @@
       "escapeAttribute": null,
       "target": "One suit of armor beside you; 100 coins of enchanting oil consumed",
       "duration": "7 days",
-      "effect": "Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one Armor IV enchantment at a time."
+      "effect": "Choose fire, cold, lightning, poison, life, radiant, mental or force. While worn with its normal training, the suit grants resistance 2 to that damage type. Use the highest matching resistance. You may keep one casting of Anoint the Armor active at a time."
     },
     {
       "id": "spell:imbuement:imbue-spell",
-      "name": "Imbue Spell",
+      "name": "The Spellbound Vessel",
       "bookId": "imbuement",
       "page": "A3",
       "section": "VII",
@@ -21804,7 +21804,7 @@
     },
     {
       "id": "spell:unraveling:5",
-      "name": "Cancel Essence",
+      "name": "Unravel Form",
       "bookId": "unraveling",
       "page": "5",
       "section": "III",
@@ -21822,7 +21822,7 @@
     },
     {
       "id": "spell:unraveling:6",
-      "name": "Cancel Mentalism",
+      "name": "Unravel Thought",
       "bookId": "unraveling",
       "page": "6",
       "section": "III",
@@ -21840,7 +21840,7 @@
     },
     {
       "id": "spell:unraveling:7",
-      "name": "Cancel Channeling",
+      "name": "Unravel Bonds",
       "bookId": "unraveling",
       "page": "7",
       "section": "IV",
@@ -21858,7 +21858,7 @@
     },
     {
       "id": "spell:unraveling:8",
-      "name": "Dispel True",
+      "name": "Sever the Threads",
       "bookId": "unraveling",
       "page": "8",
       "section": "IV",
@@ -21894,7 +21894,7 @@
     },
     {
       "id": "spell:unraveling:a2",
-      "name": "Cancel True",
+      "name": "Break the Casting",
       "bookId": "unraveling",
       "page": "A2",
       "section": "VI",
@@ -21913,7 +21913,7 @@
     },
     {
       "id": "spell:unraveling:a3",
-      "name": "Unessence",
+      "name": "The Final Unbinding",
       "bookId": "unraveling",
       "page": "A3",
       "section": "VII",
@@ -21986,7 +21986,7 @@
     },
     {
       "id": "spell:sanctuary:4",
-      "name": "Tiny Hut",
+      "name": "Haven from the Storm",
       "bookId": "sanctuary",
       "page": "4",
       "section": "II",
@@ -22099,7 +22099,7 @@
     },
     {
       "id": "spell:sanctuary:a2",
-      "name": "Magnificent Mansion",
+      "name": "The House Beyond the Door",
       "bookId": "sanctuary",
       "page": "A2",
       "section": "VI",
@@ -22118,7 +22118,7 @@
     },
     {
       "id": "spell-mastery:guards-and-wards-living-citadel",
-      "name": "Mighty Fortress",
+      "name": "Raise the Living Keep",
       "bookId": "sanctuary",
       "page": "A3",
       "section": "VII",
@@ -22211,7 +22211,7 @@
     },
     {
       "id": "spell:seals:5",
-      "name": "Magic Mouth — Warning",
+      "name": "The Sentry’s Cry",
       "bookId": "seals",
       "page": "5",
       "section": "III",
@@ -22488,7 +22488,7 @@
     },
     {
       "id": "spell:channeling:a1",
-      "name": "Lord Channels",
+      "name": "Cast in Concert",
       "bookId": "channeling",
       "page": "A1",
       "section": "V",
@@ -22506,7 +22506,7 @@
     },
     {
       "id": "spell:channeling:a2",
-      "name": "Rechanneling",
+      "name": "Turn the Current",
       "bookId": "channeling",
       "page": "A2",
       "section": "VI",

@@ -1,14 +1,14 @@
 {
   "_key": "!actors!d5c5014627644feb",
   "_id": "d5c5014627644feb",
-  "name": "Hook-beak",
+  "name": "Canopy Reaver",
   "type": "creature",
-  "img": "systems/heroes-of-legend/assets/creatures/5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887.webp",
+  "img": "systems/heroes-of-legend/assets/creatures/740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2.webp",
   "prototypeToken": {
     "width": 2,
     "height": 2,
     "texture": {
-      "src": "systems/heroes-of-legend/assets/creatures/5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887.webp"
+      "src": "systems/heroes-of-legend/assets/creatures/740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2.webp"
     },
     "ring": {
       "enabled": true,
@@ -189,10 +189,10 @@
       "reactionMarkdown": "| Reactions | Effect |\n|---|---|\n| Opportunity Attack | Basic Melee |"
     },
     "details": {
-      "flavorMarkdown": "*A bear-sized forest predator with dense feathers, hooked claws and a heavy curved beak. Its powerful shoulders and keen eyes make it an effective defender of a concealed nest.*",
+      "flavorMarkdown": "*A canopy reaver hangs headfirst from a limb by its hooked hind claws. A fan of barred tail feathers steadies its long body. Below, a nest lies tucked under fallen timber.*",
       "specialtyMarkdown": "### Hooked rush\n\n*It gathers itself, then arrives in a rush of claws and weight.*\n\n**Target:** One adjacent creature. **Player defense:** Agility. **Damage type:** physical.\n\n**Weak defense:** After moving 2 toward target, Prone. **Standard defense:** After moving 2 toward target, Prone.\n\n### Stalking Step\n\n*It folds into the broken light, leaving only a leaf moving where it stood.*\n\nMove up to 2 squares without provoking from one visible enemy chosen before moving, ending in a square with cover or concealment from that enemy. Pay normal terrain costs and provoke normally from other enemies. Does not grant Hidden; a separate Hide action still needs concealment and a roll when uncertain.",
       "generalMarkdown": "### General details\n\n**Basic Melee:** One adjacent creature; physical damage; Agility defense. Uses the printed Threat. No specialty riders.\n\n**Defend:** Player attacks suffer 1 additional Bane until the start of its next turn. Combines with Evasion through normal Boon/Bane rules. Repeated Defend does not stack.\n\n**Opportunity Attack:** Basic Melee against the provoking creature. Spends its Reaction before the provoking action resolves. That action continues if the creature remains capable.\n\n**Heavy Frame — Passive:** Stability 1; an explicit creature trait, not a bonus from size.\n\n**Healing:** Living: ordinary HP healing applies.\n\n**Senses:** Ordinary sight and hearing.\n\n**Signs:** Trees carry both claw marks and ragged tufts of feathers.\n\n**Purpose:** Keep intruders from a nest hidden under fallen timber.\n\n**Tactics and retreat:** Pounce from the side of the trail and stand over a downed threat.\n\n**Counterplay and conversation:** Avoid the nest and make a wide, visible retreat.\n\n**Habitat:** Deep forest · **Communication:** None\n\n**Loot:** An old traveler’s charm caught in the nest.\n\n**Summoning:** Ineligible.",
-      "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-hook-beak\n\n\n**Category:** Beast · **Role:** Territorial hunter · **CV:** 18\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Hooked rush | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. After moving 2 toward target, Prone. | 7 physical damage. After moving 2 toward target, Prone. |\n\nThe incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.\n\n\n### CV worksheet\n\n**Difficulty rationale:** No innate attack modifier; armor, cover and chosen actions provide its defenses. Its dangerous attack imposes defense Banes.\n\n**Reference damage:** 3/5/7\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.25\n\n**Action review (#1279):** U 1.2 → 1.25: Maneuver allowance +0.05, Reaction allowance +0. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=4.596. CV uses the [seed worksheet](https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/bestiary/encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.\n\n**Ability sources:** [pounce](https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/monster-abilities/pounce.md), [Stalking Step](https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/monster-abilities/stalking-step.md).\n\n[Roster](https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/bestiary/roster.md) · [Agreed Stability](https://github.com/bruceamoser/heroes-of-legend/blob/fae1743ed32535ebeaac6d4bac7e110bad21067d/design/rules/stability.md)"
+      "designNotesMarkdown": "## Design notes — not needed during play\n\n**ID:** creature-hook-beak\n\n\n**Category:** Beast · **Role:** Territorial hunter · **CV:** 18\n\n### Creature-roll reference\n\n| Attack | Attribute | Attack modifier | Weak attack | Standard attack | Strong attack |\n|---|---|---|---|---|---|\n| Hooked rush | Brawn | 1 Boon | 3 physical damage. | 5 physical damage. After moving 2 toward target, Prone. | 7 physical damage. After moving 2 toward target, Prone. |\n\nThe incoming attack names the defense attribute; use the six values above. Same targeting, costs and limits apply in either perspective. No opposed second roll.\n\n\n### CV worksheet\n\n**Difficulty rationale:** No innate attack modifier; armor, cover and chosen actions provide its defenses. Its dangerous attack imposes defense Banes.\n\n**Reference damage:** 3/5/7\n\n**Reference type:** physical\n\n**Expected targets:** 1\n\n**Utility factor:** 1.25\n\n**Action review (#1279):** U 1.2 → 1.25: Maneuver allowance +0.05, Reaction allowance +0. These are provisional judgments for the changed capabilities, counting the largest increment in each category rather than adding every alternative. Reactions compete for one budget; no measured balance claim.\n\n**Regeneration per turn:** 0\n\nReference I=5.000, O=4.596. CV uses the [seed worksheet](https://github.com/bruceamoser/heroes-of-legend/blob/edae17546e8ec53e0a389882094598d456b937ac/design/bestiary/encounters.md); action choices, Stability and control are not simulated. Recalibration remains required.\n\n**Ability sources:** [pounce](https://github.com/bruceamoser/heroes-of-legend/blob/edae17546e8ec53e0a389882094598d456b937ac/design/monster-abilities/pounce.md), [Stalking Step](https://github.com/bruceamoser/heroes-of-legend/blob/edae17546e8ec53e0a389882094598d456b937ac/design/monster-abilities/stalking-step.md).\n\n[Roster](https://github.com/bruceamoser/heroes-of-legend/blob/edae17546e8ec53e0a389882094598d456b937ac/design/bestiary/roster.md) · [Agreed Stability](https://github.com/bruceamoser/heroes-of-legend/blob/edae17546e8ec53e0a389882094598d456b937ac/design/rules/stability.md)"
     },
     "biography": ""
   },
@@ -207,9 +207,9 @@
     "heroes-of-legend": {
       "portrait": {
         "creatureId": "creature-hook-beak",
-        "asset": "assets/creatures/5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887.webp",
-        "sha256": "4e60e55b5ee904b82ead8603d970e630f705e9fc2cf211d075754da80d2ea8ba",
-        "sourceSha256": "5a526515e3d7020381b346904ac46ee9952c69e0a7fb5442f36002c9ec681887",
+        "asset": "assets/creatures/740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2.webp",
+        "sha256": "e333bf4eaad3686b950e00fbac170a43f7d4d848bf4a9c94005813f98765958c",
+        "sourceSha256": "740d05545d2787a73f20413a004de5b85a2cde6fadf661f209a407a1946375c2",
         "width": 768,
         "height": 768,
         "sourceWidth": 1254,
@@ -220,9 +220,9 @@
       "catalogId": "creature-hook-beak",
       "source": {
         "path": "design/bestiary/creatures/hook-beak.md",
-        "sha256": "d860cc19933e007e72f79cfbaef4812c9e029c781a0cb6a40d2c08ae64f7bd2f"
+        "sha256": "25636a72f7bb14692e18e43ffcaac6a904e239a18abfc6765ed6fa731f93b6ce"
       },
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "catalogAutomation": "pending",
       "automation": "pending",
       "automationLabel": "Printed profile · specialty automation pending",
@@ -258,7 +258,7 @@
           "rulesMarkdown": "Use the printed attack. If the creature moved at least 2 squares toward this target immediately before the attack this turn, Standard or Strong also makes the target Prone. Movement is paid normally, not supplied by Pounce.\n\n**Limits:** Only creatures whose entries list this ability possess it. Printed\nentry values and restrictions apply; no ability grants unlisted actions.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)",
           "referenceMarkdown": "# Pounce\n\n*It gathers itself, then arrives in a rush of claws and weight.*\n\n## Rules\n\n**ID:** monster-pounce\n\n\n**Action:** Main Action\n\nUse the printed attack. If the creature moved at least 2 squares toward this target immediately before the attack this turn, Standard or Strong also makes the target Prone. Movement is paid normally, not supplied by Pounce.\n\n**Limits:** Only creatures whose entries list this ability possess it. Printed\nentry values and restrictions apply; no ability grants unlisted actions.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)\n",
           "source": {
-            "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+            "commit": "edae17546e8ec53e0a389882094598d456b937ac",
             "path": "design/monster-abilities/pounce.md",
             "sha256": "cca3f2a4e205132c94511ac28420a070bad93e1d6e8d52a500137bd4c9a707a7"
           },
@@ -274,7 +274,7 @@
           "rulesMarkdown": "Move up to 2 squares without provoking from one visible enemy chosen before moving, ending in a square with cover or concealment from that enemy. Pay normal terrain costs and provoke normally from other enemies. Does not grant Hidden; a separate Hide action still needs concealment and a roll when uncertain.\n\nOnly creatures whose entries list this ability possess it. Printed limits apply.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)",
           "referenceMarkdown": "# Stalking Step\n\n*It folds into the broken light, leaving only a leaf moving where it stood.*\n\n## Rules\n\n**ID:** monster-stalking-step\n\n\n**Action:** Maneuver\n\nMove up to 2 squares without provoking from one visible enemy chosen before moving, ending in a square with cover or concealment from that enemy. Pay normal terrain costs and provoke normally from other enemies. Does not grant Hidden; a separate Hide action still needs concealment and a roll when uncertain.\n\nOnly creatures whose entries list this ability possess it. Printed limits apply.\n\n[Creature procedure](../bestiary/procedure.md) · [Monster ability index](README.md)\n",
           "source": {
-            "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+            "commit": "edae17546e8ec53e0a389882094598d456b937ac",
             "path": "design/monster-abilities/stalking-step.md",
             "sha256": "6796ed679f378e16688ea33179f69b864c6788ebe4b2d3ea605c9b9ce29fad97"
           },

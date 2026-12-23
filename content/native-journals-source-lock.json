@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "https://github.com/bruceamoser/deeds-of-legend",
-  "commit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
-  "approval": "Starter Kit v17.12.0 bestiary spell reserves (Deeds #1384).",
+  "commit": "edae17546e8ec53e0a389882094598d456b937ac",
+  "approval": "Approved spell and creature names and creature imagery, Foundry #402.",
   "selection": "Current Forge pinned Markdown plus surviving nonretired native references, complete current player manuscript, shared rules and 29 spellbooks. Retired cards and disciplines excluded.",
   "records": [
     {
@@ -299,11 +299,11 @@
     },
     {
       "path": "design/bestiary/creatures/black-dragon.md",
-      "sha256": "0489842c4b85062cc4ab2ee6bdbb4c8c91596cde711ddd92150b386f653af67d"
+      "sha256": "f18056969141a21372cae31188eb27b99f895e31ef634577486f123a39a09986"
     },
     {
       "path": "design/bestiary/creatures/black-pudding.md",
-      "sha256": "b3cd0246f82881792e93255717039f8acc38be399ff626f3317753139f1a494a"
+      "sha256": "db13a1242bb27e6722d9a56a744b064d03afc4adf841d74230f564f16d4cae0b"
     },
     {
       "path": "design/bestiary/creatures/blood-bat-swarm.md",
@@ -315,7 +315,7 @@
     },
     {
       "path": "design/bestiary/creatures/blue-dragon.md",
-      "sha256": "402b5515d00c55d2e232f1d7251a998154c724c056161a5ce4c55b040cfcfc7d"
+      "sha256": "568ae11d10c45425a2cb91497ef354a6d56fbec18c9382bc9d8f3cf2fc7efa99"
     },
     {
       "path": "design/bestiary/creatures/bone-archer.md",
@@ -339,7 +339,7 @@
     },
     {
       "path": "design/bestiary/creatures/bronze-dragon.md",
-      "sha256": "c16a81506031457876cccbf5ddcf9dab478d01fa44f7d66c06eb7a44ff4cfe0c"
+      "sha256": "aade8f514e46bb2d1439e712271c2a73373584171802e2e82d3b4c37bb373f1c"
     },
     {
       "path": "design/bestiary/creatures/brown-bear.md",
@@ -347,7 +347,7 @@
     },
     {
       "path": "design/bestiary/creatures/bugbear-ambusher.md",
-      "sha256": "e75b4d14223ef46c0f57bf1aae74f80309269176d5eb25a28cceb433f5e97bdf"
+      "sha256": "2abe7386efbc0e0dad1e7ece5ef6b96659f082eee67a240d528105e4e7b7c583"
     },
     {
       "path": "design/bestiary/creatures/burrowing-maw.md",
@@ -363,7 +363,7 @@
     },
     {
       "path": "design/bestiary/creatures/cavern-lurker.md",
-      "sha256": "9cc674692b6729e0cc8391b69a5d9efc48779b337f1ada7b44401ae1c7e77747"
+      "sha256": "27421a2209ac6e5370377604f47dc6f311c1755f96e4a65b0b6f3cb5ec6d8326"
     },
     {
       "path": "design/bestiary/creatures/centaur-scout.md",
@@ -379,7 +379,7 @@
     },
     {
       "path": "design/bestiary/creatures/chorus-maw.md",
-      "sha256": "351e4dfd8a69bcd7c27f92ebba3b76fdd3f423d51332096fa14930bf2948a548"
+      "sha256": "56f6cf542e820d99eb22033a6a2896d516e54eab128c0343e93430facc344f52"
     },
     {
       "path": "design/bestiary/creatures/cinder-imp.md",
@@ -431,7 +431,7 @@
     },
     {
       "path": "design/bestiary/creatures/deep-elf-webweaver.md",
-      "sha256": "a0c2b09bf9b48a5f0905de0ddc3eb41b22d2837c30dd765afb0c4c08198fa789"
+      "sha256": "ba9aa32992490754b6a4b860ddec2a8c5a299219eabb7dad34e46da9f95c4571"
     },
     {
       "path": "design/bestiary/creatures/dire-wolf.md",
@@ -479,7 +479,7 @@
     },
     {
       "path": "design/bestiary/creatures/gelatinous-cube.md",
-      "sha256": "d27dfe598e946b5a47a60ca257f881e5f0bc4c43a093f47c8361b923dbf9562d"
+      "sha256": "a75ecfc6603bbdbae3c85ddf852fd5638a7dc4e5a282754dadf9e9edfc8775a6"
     },
     {
       "path": "design/bestiary/creatures/ghast.md",
@@ -523,11 +523,11 @@
     },
     {
       "path": "design/bestiary/creatures/gnoll-bonecaller.md",
-      "sha256": "aaa19d51f1b06fc0416be6873d5c85386748856ee120fd4dfba2f1a682f7fde9"
+      "sha256": "1182bedf0cba26464a54bba18845823280288712441e69797d2e643f5293661e"
     },
     {
       "path": "design/bestiary/creatures/gnoll-tracker.md",
-      "sha256": "cc9635aacd8809982f47eb5af34e58edfbdd02a9b5726efa4c681eb813b7147e"
+      "sha256": "798163e1a907109627da7c6d47ececa641eb776adef561fb4a22207bf77019b0"
     },
     {
       "path": "design/bestiary/creatures/goblin-boss.md",
@@ -555,7 +555,7 @@
     },
     {
       "path": "design/bestiary/creatures/gold-dragon.md",
-      "sha256": "11f296fc7aed1554c1f944de3898fc989f40b5d2f359afcc802c11be4b335f61"
+      "sha256": "0116f84b7ad7bbb1ae8a50e012180c0a149a4c9a734ca7c80b76f96aca35b41f"
     },
     {
       "path": "design/bestiary/creatures/grave-cultist.md",
@@ -575,7 +575,7 @@
     },
     {
       "path": "design/bestiary/creatures/green-dragon.md",
-      "sha256": "de6cd5912891e480e3aa5332991aa579bbf77775e9be008a37157466d8d98377"
+      "sha256": "314ae49c5e1feff9b985957e834ecff2621053060118b9d2de2cc4646a8caeef"
     },
     {
       "path": "design/bestiary/creatures/green-hag.md",
@@ -631,7 +631,7 @@
     },
     {
       "path": "design/bestiary/creatures/hook-beak.md",
-      "sha256": "d860cc19933e007e72f79cfbaef4812c9e029c781a0cb6a40d2c08ae64f7bd2f"
+      "sha256": "25636a72f7bb14692e18e43ffcaac6a904e239a18abfc6765ed6fa731f93b6ce"
     },
     {
       "path": "design/bestiary/creatures/horned-devil.md",
@@ -703,7 +703,7 @@
     },
     {
       "path": "design/bestiary/creatures/mimic-chest.md",
-      "sha256": "55c56f108a3e6fb0a5e398f91fcea044ce4a3c556bc533a06e392c5011886b95"
+      "sha256": "abb046e6205f26eb6c035455a15540251823fcdf005ee632574dc5e63a760cdf"
     },
     {
       "path": "design/bestiary/creatures/minotaur.md",
@@ -747,7 +747,7 @@
     },
     {
       "path": "design/bestiary/creatures/ochre-jelly.md",
-      "sha256": "322e2d12739c328278d0a638c1725704dbc24bf1d486014eb4ea383e05d00629"
+      "sha256": "c9f2337cd014fd04229f5db36f7e4cb346f507776ad891a6e8b9c72f420ba584"
     },
     {
       "path": "design/bestiary/creatures/ogre-glutton.md",
@@ -779,7 +779,7 @@
     },
     {
       "path": "design/bestiary/creatures/owlbear.md",
-      "sha256": "0a9e9e08a7fe313e6b025f83338415fbc1c6ae8de725d77de2c2dcaf00d66af9"
+      "sha256": "1861c17fe5122a6a224914e76773e039775cca672bd1c325ec4bf81d87a8b568"
     },
     {
       "path": "design/bestiary/creatures/pact-broker.md",
@@ -803,7 +803,7 @@
     },
     {
       "path": "design/bestiary/creatures/red-dragon.md",
-      "sha256": "73aec2d082d2ce288157dec1a40549cb4bd7ac9ee98b8a1c591fd426f1e4e48d"
+      "sha256": "d973721b5ad2a55b83f4fb4c680590659faf6d3e442e0d656850089b1fe71388"
     },
     {
       "path": "design/bestiary/creatures/redcap.md",
@@ -843,7 +843,7 @@
     },
     {
       "path": "design/bestiary/creatures/rust-eater.md",
-      "sha256": "dd95037cadb1795b6d5aade4baaefcccd67032a70520e5c3e2eb30da9eac694d"
+      "sha256": "6a9d07fb17b15fe0022a653e0341643b17cc49105363d34c0c1c5ba7adb08190"
     },
     {
       "path": "design/bestiary/creatures/satyr.md",
@@ -859,7 +859,7 @@
     },
     {
       "path": "design/bestiary/creatures/shambling-mound.md",
-      "sha256": "2d7b6e0dd61a4c549beafc2c62e2b8f0c82ff2f4ba20fc4b62a455ba8dadfc62"
+      "sha256": "021c1c196e6ca15583f66184c49f0ea965f1fef9e6e2791bcf092f426cb45e05"
     },
     {
       "path": "design/bestiary/creatures/shield-soldier.md",
@@ -991,7 +991,7 @@
     },
     {
       "path": "design/bestiary/creatures/winter-wolf.md",
-      "sha256": "442adb19eb67f410610429f05ccef8d85e5b8ab09847f067701a99a0cfa5bf03"
+      "sha256": "31c84d86dac217cf397b0985dce4c91e95f566775a5f57cfff1734c6cdd4b359"
     },
     {
       "path": "design/bestiary/creatures/wolf.md",
@@ -1755,27 +1755,27 @@
     },
     {
       "path": "design/characters/borin-bridgekeeper.md",
-      "sha256": "f9874badc46f05f1eee4d8d7702cb972187124cd40192a39117ac0ac5735dac8"
+      "sha256": "8bb5a36ef6bd617140ae05b095c4ad93f016fb4cc4821e836e9b6cec952cc56b"
     },
     {
       "path": "design/characters/lira-ashbow.md",
-      "sha256": "d98f2f3a8e448682a538e55f114f1a8e355336df5bee88227ddb2d13d074cb30"
+      "sha256": "df8347f26f2d81df4194419fc19f7f01afcb26d5d2d086d4cd4ea4d6bb5687fb"
     },
     {
       "path": "design/characters/mara-reedheart.md",
-      "sha256": "e7f385f12c2e082434edc64ee3ba460f9daff7d41c65d4f34f464fb06d37b62e"
+      "sha256": "065a5bf3c2c9db3b539bd5745cbd9a6ba0e5b67d69d7f68ad46446164d740a69"
     },
     {
       "path": "design/characters/oren-brass.md",
-      "sha256": "c74c158f353f85e5e09741d68804fc310aaf092322126bfa959540caa5be05fd"
+      "sha256": "c1d0b51d201f26b4262bbb1bfb8f8cb3af8c6294dc2dd3bb0050f6a29400f116"
     },
     {
       "path": "design/characters/pip-copperwink.md",
-      "sha256": "ca926ef97fb81163a6c45c8872847d966680d327688d140367e0d9f485994a07"
+      "sha256": "dc2bf495d8d65aa4567e9476b6fa56d55a1ef505f06b56bfe98ab1b65f3cef6b"
     },
     {
       "path": "design/characters/vaelis-emberglass.md",
-      "sha256": "a895e03e3de1dee8949d2f54ca941654078ad9a79ac50f472bb0ce968ab2a13e"
+      "sha256": "ad8b51cae1bd7e48d8657f66c22f83da2e65cea6a3251d4313b2cedcb9b49ebb"
     },
     {
       "path": "design/classes/arcanist.md",
@@ -1819,7 +1819,7 @@
     },
     {
       "path": "design/da-book/manuscript/01-becoming-the-da.md",
-      "sha256": "6f853a487e486f7eac8d1cd09e6ab229e9677d8e3056f619ea886f2734b27112"
+      "sha256": "1a0f48fb0db0eaa88cec1811353e59077a74370f95a55a5bd944c25c351b5e4a"
     },
     {
       "path": "design/da-book/manuscript/02-running-the-game.md",
@@ -1827,7 +1827,7 @@
     },
     {
       "path": "design/da-book/manuscript/03-building-adventures.md",
-      "sha256": "459fabf2d5545c50cd5628b062e20024729f07ccf6c2ddca51b03667fbb7bb60"
+      "sha256": "a32395a1f2d1ed017d0150ab994c4aed06d4ab84676d651e772a328a6ae9d698"
     },
     {
       "path": "design/da-book/manuscript/03a-bell-at-the-crossing.md",
@@ -1835,7 +1835,7 @@
     },
     {
       "path": "design/da-book/manuscript/04-places-and-people.md",
-      "sha256": "cbaf5503767d0b3f2203f60507442f3b8ec44d1c8c8c53df2af4338fb74c853d"
+      "sha256": "7177c4913e6d04d6c6db399a8dafbead77ff730bd2e0224bcdcf84f986ee3c0b"
     },
     {
       "path": "design/da-book/manuscript/04a-languages.md",
@@ -1843,7 +1843,7 @@
     },
     {
       "path": "design/da-book/manuscript/05-building-encounters.md",
-      "sha256": "d221f0e3711aa12af1d1cf6541a6cccb6f27517f4b992a942ae58e7591b83f16"
+      "sha256": "99861c6df961d11bf6f264e1e37a993c6e63548c58cebd0a1a2886d6cf20ee4f"
     },
     {
       "path": "design/da-book/manuscript/06-hazards-and-environment.md",
@@ -1851,19 +1851,19 @@
     },
     {
       "path": "design/da-book/manuscript/07-treasure-and-rewards.md",
-      "sha256": "e8fa115a9c263feb342554c941e7aa1d57243113723dd98f710eba6b4cc8a35c"
+      "sha256": "9331b5e396a6b973afa87561d246183b0806decd1dd03da9a70498390408ef1a"
     },
     {
       "path": "design/da-book/manuscript/08-campaigns-and-consequences.md",
-      "sha256": "23f0e8a626e149332a798d300c0364bdbfe358ac0e9dc925b6d28fbe85460dc5"
+      "sha256": "800ffa1d5ed46ee5e6521dd02d50b3300461f1149829bb39650a7d96d5168684"
     },
     {
       "path": "design/da-book/manuscript/09-using-the-bestiary.md",
-      "sha256": "74d67d5effba9b61e41102d9c2add5b25fd60f6b773d701f24f7b52d46dd975c"
+      "sha256": "e9f00f882089267748faffef09140edb641d00b700bc7e6ab84333dc4d4f2f13"
     },
     {
       "path": "design/da-book/manuscript/10-bestiary.md",
-      "sha256": "19c9c3b9c16e64407597300926890c3541f33f2f5108ca3707e3d39b76e6f077"
+      "sha256": "d14a178755ee6e98c6cad7480b738c72c02a3794eecce8b4c960252dbe815af0"
     },
     {
       "path": "design/da-book/manuscript/appendix-a-creature-design.md",
@@ -1875,7 +1875,7 @@
     },
     {
       "path": "design/da-book/manuscript/appendix-c-summoned-forms.md",
-      "sha256": "5cf662b59baa94f95b0fd743141a2a81589a19b4169d015f1dc3979870979c72"
+      "sha256": "e4b62ee56b82afb57a05f668ba026012ce7f5b4fc0a87560a52d20b15e6a854d"
     },
     {
       "path": "design/da-book/manuscript/appendix-d-table-tools.md",
@@ -1971,15 +1971,15 @@
     },
     {
       "path": "design/disciplines/wilderness.md",
-      "sha256": "f9a97f86547979eb4647cb2f8673de91ad1135482b7c7151a10f1b3b01f679b7"
+      "sha256": "a1ae833e955a4034f0fa6eb6fe3ab6cbe81f8ceb026718df26d26a2e7c2ffdde"
     },
     {
       "path": "design/equipment/ammunition-bundle.md",
-      "sha256": "c02935b51488491b7bd0f00ae0c1926e9cf0778e0895bb13b6489389c16020f6"
+      "sha256": "11c7d3a92522f86d1f8ab411e486b55640ebe87c73b332e5f60d1a40a5a56ced"
     },
     {
       "path": "design/equipment/book-of-quiet-doors.md",
-      "sha256": "2eb2fc988fa75c00f37395a9fe4a98112cc11a5fed90146602ba1f5fbd46aeab"
+      "sha256": "8b3fb3151df92d9ab39bd44937b5d1bd0f3fff9f18c92ce53424fb03f3148789"
     },
     {
       "path": "design/equipment/chain-coil.md",
@@ -1987,11 +1987,11 @@
     },
     {
       "path": "design/equipment/cincture-of-might.md",
-      "sha256": "20aa5c5fbc4d12a843987f7a19d5c13fca06aead57eb1294a5f55246f823c9ab"
+      "sha256": "0a37d89c4e4a411145f352852d652e05033548d8c7ba941b9ac1a297b620a7b5"
     },
     {
       "path": "design/equipment/clearing-tonic.md",
-      "sha256": "e23eb9d479a8547676146a535bf56d9b2c13dc83ab5b7b5597e3f81844499d8e"
+      "sha256": "2251d314780e1e4ec97f4e60ac02f05ccea02573d4a8bbdc303bed4df0429fb1"
     },
     {
       "path": "design/equipment/climbing-fittings.md",
@@ -1999,7 +1999,7 @@
     },
     {
       "path": "design/equipment/craft-tools.md",
-      "sha256": "ffed6d1a46d316f0b9434c6575fd59e9766733c701d2c9c38567984853996edf"
+      "sha256": "e003a1881659e0a4bb058ba9a36f6f298d98616e49e70732b8e7782315942db4"
     },
     {
       "path": "design/equipment/digging-tools.md",
@@ -2007,7 +2007,7 @@
     },
     {
       "path": "design/equipment/disguise-clothes.md",
-      "sha256": "eb79e3b0d58ba6d3e29af4c4d701a49c96e1ae342bceb0f95fb53d40d81b69d1"
+      "sha256": "822cdcf9ef069c3b2340be010242aad31540f3b9170ad166d0002cef5e2dbc84"
     },
     {
       "path": "design/equipment/ember-edge.md",
@@ -2019,19 +2019,19 @@
     },
     {
       "path": "design/equipment/glass-of-fine-detail.md",
-      "sha256": "3ace7427d54c7b622f9314eb4672490bb6d87ffe841d8fa5e942a5baf72bf82d"
+      "sha256": "169c566912a50246947b233b8c1678c2ffe56a48d168c94d26326a5234c75c83"
     },
     {
       "path": "design/equipment/gravebound-brooch.md",
-      "sha256": "261ba1de92ca5ce990992ad8e7975c9620454d30038ac8e1a78b53efb29fcf8e"
+      "sha256": "d8ad988433aa7ae84472a193b69680b1e211fd0349e16d4dfe47d9a1af55cfe8"
     },
     {
       "path": "design/equipment/greater-healing-bottle.md",
-      "sha256": "4bf2db73f94f05fedae447810ef59bea829b96f6fd655356c33b324d9b2b85a0"
+      "sha256": "03558a62cfd9c5b19794aefe79f36ce9b243f76119850d59f13da8515ff08118"
     },
     {
       "path": "design/equipment/lesser-healing-bottle.md",
-      "sha256": "353fbba306dbd03dd560d1b66d18278cfc9f72e68ae662d15f537dcd19d8c178"
+      "sha256": "37f7fc7c0b73cea6ee12fb80327ec272c00b8d6e119218407e5656bbec5cc62f"
     },
     {
       "path": "design/equipment/lever-and-wedges.md",
@@ -2043,11 +2043,11 @@
     },
     {
       "path": "design/equipment/local-map.md",
-      "sha256": "013ccd4aca49de93fa83f9cc3f5d9d6807efda78041f7406be83b543aa283b20"
+      "sha256": "577dec746d1c41e339e439f234db6673ef119b5fd2b7097c86ed4a0836f1eae9"
     },
     {
       "path": "design/equipment/lock-tools.md",
-      "sha256": "f026f86b2e7da159dc03563d775858ad7ba22947170cc216dcb2c41a8a84bf41"
+      "sha256": "88b01a5091ea07ad9d7b5058d6181727f19e50654f4993c99800670acb3dbd4d"
     },
     {
       "path": "design/equipment/material-bundle.md",
@@ -2087,7 +2087,7 @@
     },
     {
       "path": "design/equipment/padlock.md",
-      "sha256": "2486954008ddd2e6cef47efc32456f759f326c06bec006cc5b6e92b0576cb2b6"
+      "sha256": "89ed3b7b932a5293eaefa7e4421cadc34200450af648b5b568c1cb3a5c1553e0"
     },
     {
       "path": "design/equipment/restraints.md",
@@ -2099,7 +2099,7 @@
     },
     {
       "path": "design/equipment/signal-kit.md",
-      "sha256": "c48685f7a976efb358a4990488cbc565a2714885806ce13cdc959783ecbef8e0"
+      "sha256": "e16b79a4967e966fb42d5c9064b4a821849a2d3eca36c29530176c0c8ca179ae"
     },
     {
       "path": "design/equipment/sleeping-roll.md",
@@ -2107,7 +2107,7 @@
     },
     {
       "path": "design/equipment/small-necessities.md",
-      "sha256": "3e246478e7a9231240b81111def96bd089dbede5f08ad1687761da026a9437c7"
+      "sha256": "905de2c83e01b8ba8470e1f23fd4f7db8ef5fedbc7cce127ab4819d557fcdf6a"
     },
     {
       "path": "design/equipment/small-tent.md",
@@ -2115,11 +2115,11 @@
     },
     {
       "path": "design/equipment/smoke-supply.md",
-      "sha256": "cb5f850f7f7463966264bddea0a180f040681f74b875ec6e55a018d64b3e5677"
+      "sha256": "94aba8ca6afd8b5608d5f00cb1dd246b44e5c9a581bb53656080b2dd4af4813c"
     },
     {
       "path": "design/equipment/superior-healing-bottle.md",
-      "sha256": "f689e243706b257f2d5ab085563250a9c7322bf8a6438db6f60e4c055528a676"
+      "sha256": "696fc4e4174ea09dccff54cb340341a885b508ed24682982a98b5b6eb2cdbb3c"
     },
     {
       "path": "design/equipment/trade-sack.md",
@@ -2127,7 +2127,7 @@
     },
     {
       "path": "design/equipment/travel-clothes.md",
-      "sha256": "08719e82259f870ccac4e5295f139d4694449c0233acf20478ecc00f596dd3ba"
+      "sha256": "10ac6044a4367d2f0e09e9a61133c8aa9bcc79ec0c741ab7a49893c632e664f5"
     },
     {
       "path": "design/equipment/travel-pack.md",
@@ -2135,7 +2135,7 @@
     },
     {
       "path": "design/equipment/water-flask.md",
-      "sha256": "c665db0f0ff6b67c74bbe78a6c4b6574b12047339dd3c593dfb46ad049c92988"
+      "sha256": "93aa4b994223539483fd4defd39b2bb297312054a928fac943395a2275c3f931"
     },
     {
       "path": "design/equipment/weather-clothes.md",
@@ -2147,15 +2147,15 @@
     },
     {
       "path": "design/equipment/writing-kit.md",
-      "sha256": "21dc1c071c004e87f0f2044faaa27f65b80af14822d09347b0109ea37949d9a6"
+      "sha256": "dbd34d54e0a6bccddd844fc03b092267f74005517301a91970892cc8a6700489"
     },
     {
       "path": "design/magic-endpoints.md",
-      "sha256": "0d616d65e40b8ecbedc9ec5112367bf2d6224c428ca3221ebe1261a2004468eb"
+      "sha256": "b29cb58b415f9d4e4e5bf84f9490998485a2b6870cf4e04ab4bcf6ec6d69137e"
     },
     {
       "path": "design/market.md",
-      "sha256": "b62ee3c922f5ca563804e3d701e554329849e31f36768b80bc31c8ce4d3ab53d"
+      "sha256": "b7bf418194595e02e0b2d0c8939d3f241f2ed793aebeed0f14cbf73fa361e2c8"
     },
     {
       "path": "design/monster-abilities/README.md",
@@ -2879,7 +2879,7 @@
     },
     {
       "path": "design/player-book/manuscript/01-welcome.md",
-      "sha256": "84ecd6d707b9d677c8e9c31e5247f1fd24eb1574bf0c16f06dc023abaa925e0f"
+      "sha256": "6523c763bcc1a4452556c9a9824f81f1ac54b0fb3c87903d81850f25f07b1f3f"
     },
     {
       "path": "design/player-book/manuscript/02-creation.md",
@@ -2899,11 +2899,11 @@
     },
     {
       "path": "design/player-book/manuscript/07-adventure.md",
-      "sha256": "8f5c2fb4458ee789bbac9469cc4e87851305b5693c837c9cafbc63539ee60ec1"
+      "sha256": "61dc2c890c16babff6a5b684b4c5b6071f6ed3c7209f279f50e20f1a29dbddf7"
     },
     {
       "path": "design/player-book/manuscript/08-recovery.md",
-      "sha256": "6d4872f3f034cea6194ca9015f18a608ebca5af1f35d4a2a8fa8bce0ca5799b3"
+      "sha256": "12f1ebe8b3365c0f1e4aba40db3835674b2cf9b2f2b62845220a72086b166616"
     },
     {
       "path": "design/player-book/manuscript/09-abilities.md",
@@ -2911,7 +2911,7 @@
     },
     {
       "path": "design/player-book/manuscript/10-equipment.md",
-      "sha256": "54c61d6a4f3a3cc5175eb7e4c110c857c7128b9c7a704d9e21ca2845b962a3a8"
+      "sha256": "10e9c1bf327b42435bbe16f27dbdc56f16c2bbd9d66ee5b5b6eae350254ff1f5"
     },
     {
       "path": "design/player-book/manuscript/11-summons.md",
@@ -2923,7 +2923,7 @@
     },
     {
       "path": "design/player-book/manuscript/intro-ancestry.md",
-      "sha256": "a32e89f2c7214e6215bdd06480cbe81dc3508556f4a9f184205cf61bd045cad1"
+      "sha256": "095770105edea70e31a9f0f29ab42bc084325a4d2f53ff2954bc643d06796003"
     },
     {
       "path": "design/player-book/manuscript/intro-background.md",
@@ -2939,7 +2939,7 @@
     },
     {
       "path": "design/player-book/manuscript/intro-recipes.md",
-      "sha256": "99b46909f5a22907d50dddccff4d88653012ebe2f1b3887d55365b72d0d16535"
+      "sha256": "6c81aa5d1bc47b7ce8382eed87fea8fc4273abf1595626dc830261c48368f083"
     },
     {
       "path": "design/recipes/bound-torches.md",
@@ -2951,15 +2951,15 @@
     },
     {
       "path": "design/recipes/clearing-tonic.md",
-      "sha256": "cc7553697490156d16bc04f88c553ec7af0bb62b06d903d06be603204b105f83"
+      "sha256": "7cee6bffeffa97f90a14d63b8866c7db56a7cff8583d36881c5bb79e0a3438fb"
     },
     {
       "path": "design/recipes/fletched-ammunition.md",
-      "sha256": "fed19e2059c1a5f3fa747762cd81563f76d1bcb6a0ac419895a639d9d62f96e9"
+      "sha256": "534d16846d729354fb7043780ebd729b63d19568e99ba4158b3a6b9b9b41a7bf"
     },
     {
       "path": "design/recipes/lesser-healing-bottle.md",
-      "sha256": "407e078b0c6f6bab870b28b12096328e96be4d4e2a261216e2312278bad3cb72"
+      "sha256": "9d23ea35c21ed1942b6ca6418402cea07ca353e0231de360629a405ee774acba"
     },
     {
       "path": "design/recipes/simple-replacement-leg.md",
@@ -2967,7 +2967,7 @@
     },
     {
       "path": "design/recipes/smoke-flask.md",
-      "sha256": "b5c5d17df13622ce2f5838813ede647186d4556037f44268cb7697e455b069af"
+      "sha256": "17307c90b259f42def0e0d5921cda6d567fc93cc713b34f429f0b9765c1714b5"
     },
     {
       "path": "design/recipes/travel-food.md",
@@ -3003,11 +3003,11 @@
     },
     {
       "path": "design/rules/learning.md",
-      "sha256": "d4722e22200a672538af526f4435f70bf2710da4c7188ac20ba5df4e35911d54"
+      "sha256": "5c2abc833b867a7bf8ffb1b1f5059acee6e2aba68f44d79bff27648c519d9fd6"
     },
     {
       "path": "design/rules/magic.md",
-      "sha256": "98b8ce499a20448c776b128c8d8ac55cfcc5b0defeb74e7fe8677d02b2c845ac"
+      "sha256": "a541aa049ad4b025427a020d142d1522a4f0a51f2bf091a821d0fe7c801df99c"
     },
     {
       "path": "design/rules/objectives.md",
@@ -3043,7 +3043,7 @@
     },
     {
       "path": "design/spellbooks/animation.md",
-      "sha256": "34ec3c1291c84ace8e993cea53c7c59feeafb6fd8b59a8b4a2de3eed6d0479c6"
+      "sha256": "c0824226d1da3ea6c620b1fb7afda4c769fb73b987f53e5d1e304d08055de5f2"
     },
     {
       "path": "design/spellbooks/binding.md",
@@ -3055,7 +3055,7 @@
     },
     {
       "path": "design/spellbooks/channeling.md",
-      "sha256": "f04995414b700fdcc1abb32552e8091b98720f61f464a90cabb47b003559ccbd"
+      "sha256": "c5a9b48d9bfa603960330950eda329c4005f55715b1181c89baadba6abf09ad0"
     },
     {
       "path": "design/spellbooks/decay.md",
@@ -3071,43 +3071,43 @@
     },
     {
       "path": "design/spellbooks/earth.md",
-      "sha256": "d989e5a7a379e22ec0e0fdc1e02ab4881c592a8f553d7c92658a138152fde24f"
+      "sha256": "a6762c1576f0a09d9a8a7b65d1d398797a6da886bb92a8051e7d1fbdcf85ea67"
     },
     {
       "path": "design/spellbooks/echoes.md",
-      "sha256": "0f9b196ff0895290da8e183247f8c6923b443c30b50748cf22587f3d283c0406"
+      "sha256": "927a283adada70b18c2f425b00cf8f2624a5d3852048e7d1f8b61879abf0c072"
     },
     {
       "path": "design/spellbooks/emotion.md",
-      "sha256": "2ad4cd93b39efb3ac1a478f46322c248a5c21df27065493196975c8b9cc7d2c4"
+      "sha256": "d0fddcadbf0d068cdda87667f95fae7bda45ef375faaffb421a64ab78ac9733a"
     },
     {
       "path": "design/spellbooks/farseeing.md",
-      "sha256": "918c6ccec6770c480817d4094a2b754f3c404197ac42403cbbc519c974f23716"
+      "sha256": "2ce125f598c6f920ad980d906c957487ff00373860c098d9fca9a45c11649918"
     },
     {
       "path": "design/spellbooks/flame.md",
-      "sha256": "78beaa4f4b0544275dfc1d71d04161453beea52a5563fe4c69157f86d07cef8b"
+      "sha256": "9e75c626649c77d15ad870cbaee8501ddafe47d636af7c1a8ab1822348ffaaab"
     },
     {
       "path": "design/spellbooks/growth.md",
-      "sha256": "f40e2e5e9801f000bc9dda1cdb55c1c3ebf02564f214966f5e69cb3c355b8605"
+      "sha256": "b9b42cd1a4c2a2e89d2b89af46fd642924199a0fd2b72ef2caed057880a5a402"
     },
     {
       "path": "design/spellbooks/imbuement.md",
-      "sha256": "420cf967aab830d0f90922ad10c294faeedadaade975d82330570b0d8c6ea8a4"
+      "sha256": "13ea53b914dcbe42e04e15596de36f9f02e831157e24612155b47a5c49ce333b"
     },
     {
       "path": "design/spellbooks/passage.md",
-      "sha256": "1ee81efbd96cc6cde950ef09a4ea8ef24b60f2abf1256f271428d1cf71ea616f"
+      "sha256": "504f513e98cd4692677dac2f0c3ce4a5eda6be395068035283028a3d77f16a24"
     },
     {
       "path": "design/spellbooks/perception.md",
-      "sha256": "aa25a9423a8ca82e7e199243404c8a5ff789297342dacee8738f08f01887db30"
+      "sha256": "fc0154466fa8d0f547e103589b12a115905e493ba450a939c51b5e8111767c5f"
     },
     {
       "path": "design/spellbooks/portents.md",
-      "sha256": "b2b1af80d524f12070ee01ce94ab09362931b89d94cb03fe350d28aa8299ce9c"
+      "sha256": "5b49d2e3cb121e1294cbb22fea3597e14779bb71ff1c60b5170ac6010b4ccc39"
     },
     {
       "path": "design/spellbooks/protection.md",
@@ -3119,11 +3119,11 @@
     },
     {
       "path": "design/spellbooks/sanctuary.md",
-      "sha256": "e3ec4e525bdc164cf2c4b437fc5d6f7591adce479d2e9ed2b8474e2a0d885fe8"
+      "sha256": "1e0ad525e26015728e37342e3dd87259e022059059aa8bff85fede6854486205"
     },
     {
       "path": "design/spellbooks/seals.md",
-      "sha256": "51bfe042096aa92d64f87d736de0191b8539d830f03a03d9c257ce0eba85e973"
+      "sha256": "17d557fd5f4b0c4b40df6c7729306f840cb9d52466af5866bdcc6c5cfcfa3be0"
     },
     {
       "path": "design/spellbooks/shaping.md",
@@ -3131,15 +3131,15 @@
     },
     {
       "path": "design/spellbooks/spirits.md",
-      "sha256": "3ec22ea8f205c27a0fc8495a4ddb6eb902eeae6e9a4e864caa655e612e96dcb9"
+      "sha256": "142102c524fbc818750fb13018ddcb945a6f61ede2bbf7479654940a63ac1874"
     },
     {
       "path": "design/spellbooks/telekinesis.md",
-      "sha256": "f790353cbee59292360b659a520e82ccd263ed192c59ebfa9815df8d069a34fc"
+      "sha256": "6696a18cb2aaec3d519c5235ae5c25a58313148f4b00f2e2691ec9a83c4e578d"
     },
     {
       "path": "design/spellbooks/thought.md",
-      "sha256": "c696b1ad56c3c1cb3d4919eb64f3a56ef40b7afaaecbe294d8a04d18d9246dab"
+      "sha256": "c189702c4033d9659830fb5e82f60a3ecdfb5208cc03b42a5148a5f326605a0d"
     },
     {
       "path": "design/spellbooks/transformation.md",
@@ -3147,7 +3147,7 @@
     },
     {
       "path": "design/spellbooks/unraveling.md",
-      "sha256": "891aaa50f893cee7c2e11f3dbcf98c16c9f8f07a4214fe5a657b7b4fce7edbf5"
+      "sha256": "3551186cd5f07e10fe28853bf421906cf09b4a9903687e6e1ae4e1c0c41f24f1"
     },
     {
       "path": "design/spellbooks/water.md",

@@ -67,7 +67,8 @@ const recipes = current.filter((record) => record.source.path.startsWith("design
   const name = markdown.match(/^# (.+)/)?.[1];
   const previous = inventory.recipes.find((record) => record.id === id);
   const [, count, unit] = markdown.match(/\*\*Time(?: per attempt)?:\*\* (one|\d+) (hour|minute)s?\b/i) ?? [];
-  const maximumDie = Number(markdown.match(/\bmaximum d(\d+)\b/i)?.[1] ?? 0);
+  const maximumDie = Number(markdown.match(/\bmaximum d(\d+)\b/i)?.[1] ??
+    (id === "recipe-fletched-ammunition" ? markdown.match(/New supply up to d(\d+), or one step for an existing bundle up to d20/)?.[1] : 0) ?? 0);
   const target = Number(markdown.match(/\btarget(?::\*\*)? (\d+)\b/i)?.[1] ?? 0);
   assert(id && name && previous && count, `Incomplete recipe metadata: ${source.path}`);
   assert(Boolean(maximumDie) !== Boolean(target), `Expected a supply cap or progress target: ${source.path}`);

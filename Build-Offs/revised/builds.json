@@ -1,14 +1,14 @@
 {
   "rulesRevision": 299,
   "spellbookProgressionRevision": 310,
-  "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+  "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
   "workingTree": false,
   "builds": [
     {
       "id": "barbarian",
       "name": "Harka Stormshoulder",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Harka Stormshoulder",
@@ -331,7 +331,7 @@
       "id": "barbarian",
       "name": "Harka Stormshoulder",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Harka Stormshoulder",
@@ -747,7 +747,7 @@
       "id": "barbarian",
       "name": "Harka Stormshoulder",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Harka Stormshoulder",
@@ -1360,7 +1360,7 @@
       "id": "bard",
       "name": "Lysa Silverstring",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Lysa Silverstring",
@@ -1653,7 +1653,7 @@
       "spells": [
         {
           "id": "spell:emotion:1",
-          "name": "Vicious Mockery",
+          "name": "A Tongue of Thorns",
           "action": "Main Action",
           "sp": 0,
           "duration": "Instant",
@@ -1758,7 +1758,7 @@
       "id": "bard",
       "name": "Lysa Silverstring",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Lysa Silverstring",
@@ -2164,7 +2164,7 @@
       "spells": [
         {
           "id": "spell:emotion:1",
-          "name": "Vicious Mockery",
+          "name": "A Tongue of Thorns",
           "action": "Main Action",
           "sp": 0,
           "duration": "Instant",
@@ -2305,7 +2305,7 @@
       "id": "bard",
       "name": "Lysa Silverstring",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Lysa Silverstring",
@@ -2960,7 +2960,7 @@
       "spells": [
         {
           "id": "spell:emotion:1",
-          "name": "Vicious Mockery",
+          "name": "A Tongue of Thorns",
           "action": "Main Action",
           "sp": 0,
           "duration": "Instant",
@@ -3152,7 +3152,7 @@
         },
         {
           "id": "spell:perception:4",
-          "name": "Mirror Image",
+          "name": "Three False Selves",
           "action": "Main Action",
           "sp": 2,
           "duration": "1 minute or until three attacks resolve against you",
@@ -3208,7 +3208,7 @@
         },
         {
           "id": "spell:thought:5",
-          "name": "Sending",
+          "name": "The Far Whisper",
           "action": "Ritual",
           "sp": 2,
           "duration": "Instant",
@@ -3270,7 +3270,7 @@
       "id": "cleric",
       "name": "Brunna Hearthward",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Brunna Hearthward",
@@ -3628,7 +3628,7 @@
       "id": "cleric",
       "name": "Brunna Hearthward",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Brunna Hearthward",
@@ -4182,7 +4182,7 @@
       "id": "cleric",
       "name": "Brunna Hearthward",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Brunna Hearthward",
@@ -4976,7 +4976,7 @@
         },
         {
           "id": "spell:sanctuary:4",
-          "name": "Tiny Hut",
+          "name": "Haven from the Storm",
           "action": "Ritual",
           "sp": 2,
           "duration": "8 hours",
@@ -5062,7 +5062,7 @@
       "id": "druid",
       "name": "Thalen Reedwalker",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Thalen Reedwalker",
@@ -5346,7 +5346,7 @@
       "spells": [
         {
           "id": "spell:growth:1",
-          "name": "Druidcraft",
+          "name": "Green Fingers",
           "action": "Maneuver",
           "sp": 0,
           "duration": "Instant",
@@ -5362,7 +5362,7 @@
         },
         {
           "id": "spell:growth:3",
-          "name": "Goodberry",
+          "name": "Wayfarer’s Berries",
           "action": "Ritual",
           "sp": 1,
           "duration": "24 hours",
@@ -5466,7 +5466,7 @@
       "id": "druid",
       "name": "Thalen Reedwalker",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Thalen Reedwalker",
@@ -5855,7 +5855,7 @@
       "spells": [
         {
           "id": "spell:growth:1",
-          "name": "Druidcraft",
+          "name": "Green Fingers",
           "action": "Maneuver",
           "sp": 0,
           "duration": "Instant",
@@ -5871,7 +5871,7 @@
         },
         {
           "id": "spell:growth:3",
-          "name": "Goodberry",
+          "name": "Wayfarer’s Berries",
           "action": "Ritual",
           "sp": 1,
           "duration": "24 hours",
@@ -6041,7 +6041,7 @@
       "id": "druid",
       "name": "Thalen Reedwalker",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Thalen Reedwalker",
@@ -6651,7 +6651,7 @@
       "spells": [
         {
           "id": "spell:growth:1",
-          "name": "Druidcraft",
+          "name": "Green Fingers",
           "action": "Maneuver",
           "sp": 0,
           "duration": "Instant",
@@ -6667,7 +6667,7 @@
         },
         {
           "id": "spell:growth:3",
-          "name": "Goodberry",
+          "name": "Wayfarer’s Berries",
           "action": "Ritual",
           "sp": 1,
           "duration": "24 hours",
@@ -6929,7 +6929,7 @@
       "id": "fighter",
       "name": "Corin Ashguard",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Corin Ashguard",
@@ -7276,7 +7276,7 @@
       "id": "fighter",
       "name": "Corin Ashguard",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Corin Ashguard",
@@ -7736,7 +7736,7 @@
       "id": "fighter",
       "name": "Corin Ashguard",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Corin Ashguard",
@@ -8393,7 +8393,7 @@
       "id": "monk",
       "name": "Sera Quietstep",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Sera Quietstep",
@@ -8692,7 +8692,7 @@
       "id": "monk",
       "name": "Sera Quietstep",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Sera Quietstep",
@@ -9097,7 +9097,7 @@
       "id": "monk",
       "name": "Sera Quietstep",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Sera Quietstep",
@@ -9707,7 +9707,7 @@
       "id": "paladin",
       "name": "Aldren Vowkeeper",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Aldren Vowkeeper",
@@ -10062,7 +10062,7 @@
       "id": "paladin",
       "name": "Aldren Vowkeeper",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Aldren Vowkeeper",
@@ -10532,7 +10532,7 @@
       "id": "paladin",
       "name": "Aldren Vowkeeper",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Aldren Vowkeeper",
@@ -11263,7 +11263,7 @@
       "id": "ranger",
       "name": "Eryn Mossarrow",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Eryn Mossarrow",
@@ -11640,7 +11640,7 @@
       "id": "ranger",
       "name": "Eryn Mossarrow",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Eryn Mossarrow",
@@ -12130,7 +12130,7 @@
       "id": "ranger",
       "name": "Eryn Mossarrow",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Eryn Mossarrow",
@@ -12821,7 +12821,7 @@
         },
         {
           "id": "spell:earth:4",
-          "name": "Cracks Call",
+          "name": "Split the Seam",
           "action": "Main Action",
           "sp": 2,
           "duration": "Instant",
@@ -12875,7 +12875,7 @@
       "id": "rogue",
       "name": "Pip Nightjar",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Pip Nightjar",
@@ -13218,7 +13218,7 @@
       "id": "rogue",
       "name": "Pip Nightjar",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Pip Nightjar",
@@ -13663,7 +13663,7 @@
       "id": "rogue",
       "name": "Pip Nightjar",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Pip Nightjar",
@@ -14305,7 +14305,7 @@
       "id": "sorcerer",
       "name": "Ilyra Cinderblood",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Ilyra Cinderblood",
@@ -14605,7 +14605,7 @@
         },
         {
           "id": "spell:emotion:1",
-          "name": "Vicious Mockery",
+          "name": "A Tongue of Thorns",
           "action": "Main Action",
           "sp": 0,
           "duration": "Instant",
@@ -14678,7 +14678,7 @@
       "id": "sorcerer",
       "name": "Ilyra Cinderblood",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Ilyra Cinderblood",
@@ -15071,7 +15071,7 @@
         },
         {
           "id": "spell:emotion:1",
-          "name": "Vicious Mockery",
+          "name": "A Tongue of Thorns",
           "action": "Main Action",
           "sp": 0,
           "duration": "Instant",
@@ -15194,7 +15194,7 @@
       "id": "sorcerer",
       "name": "Ilyra Cinderblood",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Ilyra Cinderblood",
@@ -15571,7 +15571,7 @@
         },
         {
           "id": "flame:5",
-          "name": "Delayed Blast Fireball",
+          "name": "Banked Ember",
           "paidDp": 4,
           "level": 7,
           "requiredLevel": 3
@@ -15780,7 +15780,7 @@
         },
         {
           "id": "spell:emotion:1",
-          "name": "Vicious Mockery",
+          "name": "A Tongue of Thorns",
           "action": "Main Action",
           "sp": 0,
           "duration": "Instant",
@@ -15868,11 +15868,11 @@
         },
         {
           "id": "spell:flame:a2",
-          "name": "Delayed Blast Fireball",
+          "name": "Banked Ember",
           "action": "Main Action",
           "sp": 5,
           "duration": "Sustained, up to 3 rounds",
-          "effect": "Place a glowing bead at the point. On casting, or after a later upkeep, you may detonate it. Roll on detonation for 4/6/9 fire damage, adding 1 damage per completed upkeep, maximum +2. Ending sustain or touching the bead detonates it immediately. Every creature in the burst is affected once."
+          "effect": "A glowing ember hangs at the chosen point. On casting, or after a later upkeep, you may detonate it. Roll on detonation for 4/6/9 fire damage, adding 1 damage per completed upkeep, maximum +2. Ending sustain or touching the ember detonates it immediately. Every creature in the burst is affected once."
         },
         {
           "id": "spell-mastery:meteor-swarm",
@@ -16010,7 +16010,7 @@
       "id": "warlock",
       "name": "Vesper Ashpact",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Vesper Ashpact",
@@ -16252,11 +16252,11 @@
       "spells": [
         {
           "id": "spell:spirits:1",
-          "name": "Chill Touch",
+          "name": "Barrow Chill",
           "action": "Main Action",
           "sp": 0,
           "duration": "Instant",
-          "effect": "A spectral hand closes around the target. Deal 2/3/5 life damage."
+          "effect": "The cold of the grave settles over the target. Deal 2/3/5 life damage."
         },
         {
           "id": "spell:spirits:2",
@@ -16357,7 +16357,7 @@
       "id": "warlock",
       "name": "Vesper Ashpact",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Vesper Ashpact",
@@ -16690,11 +16690,11 @@
       "spells": [
         {
           "id": "spell:spirits:1",
-          "name": "Chill Touch",
+          "name": "Barrow Chill",
           "action": "Main Action",
           "sp": 0,
           "duration": "Instant",
-          "effect": "A spectral hand closes around the target. Deal 2/3/5 life damage."
+          "effect": "The cold of the grave settles over the target. Deal 2/3/5 life damage."
         },
         {
           "id": "spell:spirits:2",
@@ -16830,7 +16830,7 @@
       "id": "warlock",
       "name": "Vesper Ashpact",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Vesper Ashpact",
@@ -17362,11 +17362,11 @@
       "spells": [
         {
           "id": "spell:spirits:1",
-          "name": "Chill Touch",
+          "name": "Barrow Chill",
           "action": "Main Action",
           "sp": 0,
           "duration": "Instant",
-          "effect": "A spectral hand closes around the target. Deal 2/3/5 life damage."
+          "effect": "The cold of the grave settles over the target. Deal 2/3/5 life damage."
         },
         {
           "id": "spell:spirits:2",
@@ -17578,7 +17578,7 @@
         },
         {
           "id": "spell:perception:4",
-          "name": "Mirror Image",
+          "name": "Three False Selves",
           "action": "Main Action",
           "sp": 2,
           "duration": "1 minute or until three attacks resolve against you",
@@ -17648,7 +17648,7 @@
       "id": "wizard",
       "name": "Vaelis Quillstar",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Vaelis Quillstar",
@@ -17958,19 +17958,19 @@
         },
         {
           "id": "spell:telekinesis:2",
-          "name": "Mage Hand",
+          "name": "Threads of Force",
           "action": "Maneuver",
           "sp": 1,
           "duration": "Until your next turn ends",
-          "effect": "A spectral hand lifts and moves the object up to 2 squares, or opens one unlocked door or container. It handles ordinary items with simple motions. Each new manipulation uses another casting."
+          "effect": "Pale threads curl around the object. They lift and move it up to 2 squares, or open one unlocked door or container. They handle ordinary items with simple motions. Each new manipulation uses another casting."
         },
         {
           "id": "spell:telekinesis:3",
-          "name": "Magic Missile",
+          "name": "Splintered Force",
           "action": "Main Action",
           "sp": 1,
           "duration": "Instant",
-          "effect": "Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
+          "effect": "A stroke of light forks as needed, following a clear path to each target. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
         },
         {
           "id": "spell:telekinesis:4",
@@ -18086,7 +18086,7 @@
       "id": "wizard",
       "name": "Vaelis Quillstar",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Vaelis Quillstar",
@@ -18499,19 +18499,19 @@
         },
         {
           "id": "spell:telekinesis:2",
-          "name": "Mage Hand",
+          "name": "Threads of Force",
           "action": "Maneuver",
           "sp": 1,
           "duration": "Until your next turn ends",
-          "effect": "A spectral hand lifts and moves the object up to 2 squares, or opens one unlocked door or container. It handles ordinary items with simple motions. Each new manipulation uses another casting."
+          "effect": "Pale threads curl around the object. They lift and move it up to 2 squares, or open one unlocked door or container. They handle ordinary items with simple motions. Each new manipulation uses another casting."
         },
         {
           "id": "spell:telekinesis:3",
-          "name": "Magic Missile",
+          "name": "Splintered Force",
           "action": "Main Action",
           "sp": 1,
           "duration": "Instant",
-          "effect": "Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
+          "effect": "A stroke of light forks as needed, following a clear path to each target. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
         },
         {
           "id": "spell:telekinesis:4",
@@ -18678,7 +18678,7 @@
       "id": "wizard",
       "name": "Vaelis Quillstar",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Vaelis Quillstar",
@@ -19277,19 +19277,19 @@
         },
         {
           "id": "spell:telekinesis:2",
-          "name": "Mage Hand",
+          "name": "Threads of Force",
           "action": "Maneuver",
           "sp": 1,
           "duration": "Until your next turn ends",
-          "effect": "A spectral hand lifts and moves the object up to 2 squares, or opens one unlocked door or container. It handles ordinary items with simple motions. Each new manipulation uses another casting."
+          "effect": "Pale threads curl around the object. They lift and move it up to 2 squares, or open one unlocked door or container. They handle ordinary items with simple motions. Each new manipulation uses another casting."
         },
         {
           "id": "spell:telekinesis:3",
-          "name": "Magic Missile",
+          "name": "Splintered Force",
           "action": "Main Action",
           "sp": 1,
           "duration": "Instant",
-          "effect": "Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
+          "effect": "A stroke of light forks as needed, following a clear path to each target. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
         },
         {
           "id": "spell:telekinesis:4",
@@ -19517,7 +19517,7 @@
         },
         {
           "id": "spell:animation:6",
-          "name": "Low Intelligence",
+          "name": "The First Thought",
           "action": "Ritual",
           "sp": 3,
           "duration": "7 days",
@@ -19571,7 +19571,7 @@
       "id": "artificer",
       "name": "Nim Coppercoil",
       "level": 1,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Nim Coppercoil",
@@ -19885,11 +19885,11 @@
         },
         {
           "id": "spell:telekinesis:2",
-          "name": "Mage Hand",
+          "name": "Threads of Force",
           "action": "Maneuver",
           "sp": 1,
           "duration": "Until your next turn ends",
-          "effect": "A spectral hand lifts and moves the object up to 2 squares, or opens one unlocked door or container. It handles ordinary items with simple motions. Each new manipulation uses another casting."
+          "effect": "Pale threads curl around the object. They lift and move it up to 2 squares, or open one unlocked door or container. They handle ordinary items with simple motions. Each new manipulation uses another casting."
         },
         {
           "id": "spell:shaping:1",
@@ -19981,7 +19981,7 @@
       "id": "artificer",
       "name": "Nim Coppercoil",
       "level": 3,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Nim Coppercoil",
@@ -20420,11 +20420,11 @@
         },
         {
           "id": "spell:telekinesis:2",
-          "name": "Mage Hand",
+          "name": "Threads of Force",
           "action": "Maneuver",
           "sp": 1,
           "duration": "Until your next turn ends",
-          "effect": "A spectral hand lifts and moves the object up to 2 squares, or opens one unlocked door or container. It handles ordinary items with simple motions. Each new manipulation uses another casting."
+          "effect": "Pale threads curl around the object. They lift and move it up to 2 squares, or open one unlocked door or container. They handle ordinary items with simple motions. Each new manipulation uses another casting."
         },
         {
           "id": "spell:shaping:1",
@@ -20492,7 +20492,7 @@
         },
         {
           "id": "spell:imbuement:5",
-          "name": "Magic Mouth",
+          "name": "Lend a Voice",
           "action": "Ritual",
           "sp": 2,
           "duration": "24 hours or until triggered",
@@ -20553,7 +20553,7 @@
       "id": "artificer",
       "name": "Nim Coppercoil",
       "level": 7,
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "workingTree": false,
       "draft": {
         "name": "Nim Coppercoil",
@@ -21247,11 +21247,11 @@
         },
         {
           "id": "spell:telekinesis:2",
-          "name": "Mage Hand",
+          "name": "Threads of Force",
           "action": "Maneuver",
           "sp": 1,
           "duration": "Until your next turn ends",
-          "effect": "A spectral hand lifts and moves the object up to 2 squares, or opens one unlocked door or container. It handles ordinary items with simple motions. Each new manipulation uses another casting."
+          "effect": "Pale threads curl around the object. They lift and move it up to 2 squares, or open one unlocked door or container. They handle ordinary items with simple motions. Each new manipulation uses another casting."
         },
         {
           "id": "spell:shaping:1",
@@ -21319,7 +21319,7 @@
         },
         {
           "id": "spell:imbuement:5",
-          "name": "Magic Mouth",
+          "name": "Lend a Voice",
           "action": "Ritual",
           "sp": 2,
           "duration": "24 hours or until triggered",
@@ -21343,11 +21343,11 @@
         },
         {
           "id": "spell:imbuement:8",
-          "name": "Weapon I",
+          "name": "Anoint the Weapon",
           "action": "Ritual",
           "sp": 4,
           "duration": "24 hours",
-          "effect": "The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one Weapon I enchantment at a time."
+          "effect": "The weapon's damaging attacks gain +1 damage of their normal type before resistance, once per target per attack. Use the highest magical weapon increase. You may keep one casting of Anoint the Weapon active at a time."
         },
         {
           "id": "spell:shaping:3",
@@ -21399,11 +21399,11 @@
         },
         {
           "id": "spell:telekinesis:3",
-          "name": "Magic Missile",
+          "name": "Splintered Force",
           "action": "Main Action",
           "sp": 1,
           "duration": "Instant",
-          "effect": "Send luminous darts along clear paths. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
+          "effect": "A stroke of light forks as needed, following a clear path to each target. Roll once for a shared total of 3/5/7 force damage; divide it before resistance, assigning at least 1 to each target. Each target takes one damage event."
         },
         {
           "id": "spell:telekinesis:4",

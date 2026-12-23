@@ -1,7 +1,7 @@
 {
   "_key": "!items!efad5d86de586f15",
   "_id": "efad5d86de586f15",
-  "name": "Imbue Spell",
+  "name": "The Spellbound Vessel",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/imbuement-rune.svg",
   "system": {
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:imbuement:imbue-spell",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:imbuement:imbue-spell",
-        "name": "Imbue Spell",
+        "name": "The Spellbound Vessel",
         "bookId": "imbuement",
         "page": "A3",
         "section": "VII",

@@ -72,6 +72,12 @@ def main():
         raise ValueError("Creature-token crops must match the portrait catalog")
     assets = {asset["runtimePath"]: asset for asset in art["assets"]}
     OUTPUT.mkdir(parents=True, exist_ok=True)
+    encoder = subprocess.check_output(["magick", "-version"]).decode().splitlines()[0]
+    manifest_path = OUTPUT / "manifest.json"
+    previous = json.loads(manifest_path.read_text()) if manifest_path.is_file() else {}
+    subjects_by_id = {
+        subject["id"]: subject for subject in previous.get("subjects", [])
+    } if previous.get("encoder") == encoder else {}
     with TemporaryDirectory() as directory:
         mask = Path(directory) / "mask.png"
         center = (CANVAS - 1) / 2
@@ -81,7 +87,16 @@ def main():
         )
 
         def generate(portrait):
-            return build_subject(portrait, assets[portrait["asset"]], crops[portrait["id"]], mask)
+            identifier = portrait["id"]
+            asset = assets[portrait["asset"]]
+            focus = crops[identifier]
+            old = subjects_by_id.get(identifier)
+            output = OUTPUT / f"{identifier}.webp"
+            if (old and old["crop"] == focus and old["portraitSha256"] == asset["sha256"]
+                    and output.is_file() and output.stat().st_size == old["bytes"]
+                    and sha256(output.read_bytes()).hexdigest() == old["sha256"]):
+                return old
+            return build_subject(portrait, asset, focus, mask)
 
         with ThreadPoolExecutor(max_workers=4) as executor:
             subjects = list(executor.map(generate, portraits))
@@ -90,10 +105,10 @@ def main():
         "schemaVersion": 1,
         "canvas": CANVAS,
         "maskRadius": RADIUS,
-        "encoder": subprocess.check_output(["magick", "-version"]).decode().splitlines()[0],
+        "encoder": encoder,
         "subjects": subjects,
     }
-    (OUTPUT / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
     print(f"Built {len(subjects)} creature token subjects")
 
 

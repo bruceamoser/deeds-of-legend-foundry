@@ -59,6 +59,12 @@ export function currentWorkshopReference(item, catalogs) {
   return currentWorkshopItemSource(record, catalogs, { spell: Boolean(spell), casterClass });
 }
 
+/** Display a renamed catalog spell without overwriting its owned Item or a custom name. */
+export function currentWorkshopDisplayName(item, reference) {
+  const storedSpell = item.getFlag(ID, "spell");
+  return reference && storedSpell?.name && storedSpell.name === item.name ? reference.name : item.name;
+}
+
 export function currentWorkshopLearnedItems(preview,catalogs) {
   const ids=new Set([...preview.state.abilities,...catalogs.choices.filter(record=>record.universal).map(record=>record.id)]);
   return [...[...ids].map(id=>{const record=catalogs.choices.find(record=>record.id===id);if(!record)throw new Error(`Current learned ability unavailable: ${id}`);return currentWorkshopItemSource(record,catalogs);}),...preview.state.learning.spells.map(record=>currentWorkshopItemSource(record,catalogs,{spell:true}))];

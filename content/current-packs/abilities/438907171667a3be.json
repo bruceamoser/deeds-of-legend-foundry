@@ -1,7 +1,7 @@
 {
   "_key": "!items!438907171667a3be",
   "_id": "438907171667a3be",
-  "name": "Lord Channels",
+  "name": "Cast in Concert",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/channeling-spark.svg",
   "system": {
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:channeling:a1",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:channeling:a1",
-        "name": "Lord Channels",
+        "name": "Cast in Concert",
         "bookId": "channeling",
         "page": "A1",
         "section": "V",

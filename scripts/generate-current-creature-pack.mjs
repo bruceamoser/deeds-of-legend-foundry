@@ -1,17 +1,23 @@
 import {readFile,writeFile,mkdir,readdir,rm} from "node:fs/promises";
 import {pathToFileURL} from "node:url";
+import {createHash} from "node:crypto";
+import {resolvePortraitMappings} from "./content/portrait-mapping.mjs";
 import {workshopCreatureCatalog} from "./content/workshop-creatures.mjs";
 import {creatureActorSource} from "./content/creature-packs.mjs";
 export async function currentCreaturePack(root=new URL("../",import.meta.url)) {
  const read=async path=>JSON.parse(await readFile(new URL(path,root)));
  const [base,overrides,art]=await Promise.all(["static/data/creatures.json","static/data/forge-creatures.json","web/data/sheet-art.json"].map(read));
  const catalog=workshopCreatureCatalog(base,overrides,art,overrides.sourceCommit),templates=new Map(catalog.monsterAbilities.map(record=>[record.id,record]));
+ const lockBytes=await readFile(new URL("content/creature-art-source-lock.json",root));
+ const lock=JSON.parse(lockBytes);
+ if(lock.commit!==catalog.source.commit)throw new Error("Current creature portrait pin differs from current creature rules.");
+ const portraits=resolvePortraitMappings({art:await read("static/assets/creatures/manifest.json"),lock,lockSha256:createHash("sha256").update(lockBytes).digest("hex")});
  const documents=[];
  for(const record of catalog.creatures){
   const old=await read(`content/packs/creatures/${record.id}.json`);
-  const fresh=creatureActorSource(record,{sourceCommit:catalog.source.commit,portrait:{img:old.img,provenance:old.flags["heroes-of-legend"].portrait},abilityTemplates:record.abilitySources.map(source=>templates.get(source.id))});
-  const prototypeToken = { ...old.prototypeToken, ring: fresh.prototypeToken.ring };
-  documents.push({...old,prototypeToken,system:fresh.system,flags:{...old.flags,"heroes-of-legend":{...old.flags["heroes-of-legend"],...fresh.flags["heroes-of-legend"]}}});
+  const fresh=creatureActorSource(record,{sourceCommit:catalog.source.commit,portrait:portraits.get(record.id),abilityTemplates:record.abilitySources.map(source=>templates.get(source.id))});
+  const prototypeToken = { ...old.prototypeToken, texture: { ...old.prototypeToken.texture, src: fresh.img }, ring: fresh.prototypeToken.ring };
+  documents.push({...old,name:fresh.name,img:fresh.img,prototypeToken,system:fresh.system,flags:{...old.flags,"heroes-of-legend":{...old.flags["heroes-of-legend"],...fresh.flags["heroes-of-legend"]}}});
  }
  return documents;
 }

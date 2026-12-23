@@ -14,7 +14,7 @@ import { spellActionLabel } from "../rules/forge-casting.mjs";
 import { ATTRIBUTES } from "../rules/character.mjs";
 import { updateOwnedDocument } from "../services/documents.mjs";
 import { formatStoredRuleProse } from "../rules/authored-markdown.mjs";
-import { currentWorkshopReference } from "../rules/current-workshop-items.mjs";
+import { currentWorkshopDisplayName, currentWorkshopReference } from "../rules/current-workshop-items.mjs";
 import { creatureSpellReference } from "../services/creature-spells.mjs";
 import { isSummon } from "../rules/summon-profile.mjs";
 export class AbilitySheet extends foundry.applications.api.HandlebarsApplicationMixin(
@@ -64,6 +64,7 @@ export class AbilitySheet extends foundry.applications.api.HandlebarsApplication
       ...itemCardContext(this.item, iconCatalogs),
       definition,
       spell,
+      displayName: currentWorkshopDisplayName(this.item, reference),
       creatureSpell,
       currentWorkshop: current,
       ...(workshopRecord ? {cardLevel:workshopRecord.level??1,cardCost:workshopRecord.cost??"—"} : {}),

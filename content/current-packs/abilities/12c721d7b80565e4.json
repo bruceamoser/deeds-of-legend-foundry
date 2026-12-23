@@ -1,7 +1,7 @@
 {
   "_key": "!items!12c721d7b80565e4",
   "_id": "12c721d7b80565e4",
-  "name": "Anticipations I",
+  "name": "Glimpse of Peril",
   "type": "ability",
   "img": "systems/heroes-of-legend/assets/icons/spells/portents-ward.svg",
   "system": {
@@ -22,7 +22,7 @@
   "flags": {
     "heroes-of-legend": {
       "catalogId": "spell:portents:5",
-      "sourceCommit": "fae1743ed32535ebeaac6d4bac7e110bad21067d",
+      "sourceCommit": "edae17546e8ec53e0a389882094598d456b937ac",
       "grantKind": "nativeWorkshop",
       "workshopRecord": {
         "kind": "spell",
@@ -44,7 +44,7 @@
       },
       "spell": {
         "id": "spell:portents:5",
-        "name": "Anticipations I",
+        "name": "Glimpse of Peril",
         "bookId": "portents",
         "page": "5",
         "section": "III",

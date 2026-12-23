@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {forgeSignatureLearning,forgeSignatureComponent} from '../src/rules/forge-signatures.mjs';
 import {workshopCatalogs} from '../src/rules/workshop-forge-catalog.mjs';
-import {currentWorkshopItemSource,currentWorkshopLearnedItems,currentWorkshopReference} from '../src/rules/current-workshop-items.mjs';
+import {currentWorkshopItemSource,currentWorkshopLearnedItems,currentWorkshopDisplayName,currentWorkshopReference} from '../src/rules/current-workshop-items.mjs';
 import {normalizeSignatureDevelopment} from '../scripts/content/forge.mjs';
 import {isForgeRitual,spellActionLabel} from '../src/rules/forge-casting.mjs';
 import {actionTiming,actionTimingLabel} from '../src/rules/workshop-character.mjs';
@@ -107,6 +107,23 @@ test('an existing Workshop Item presents the installed timing without updating t
  assert.equal(item.system.description,'Stored rules');
  flags.grantKind='custom';
  assert.equal(currentWorkshopReference(item,catalogs),undefined);
+});
+test('renamed managed spells display current names while retaining owned names and customizations', () => {
+ const spell = catalogs.forge.spells.find(record => record.id === 'spell:telekinesis:2');
+ const flags = {catalogId: spell.id, grantKind: 'nativeWorkshop', sourceCommit: 'older-version', spell: {...spell, name: 'Mage Hand'}};
+ const item = {name: 'Mage Hand', system: {description: 'Stored rules'}, getFlag: (_scope, key) => flags[key]};
+ const reference = currentWorkshopReference(item, catalogs);
+ assert.equal(reference.name, 'Threads of Force');
+ assert.equal(currentWorkshopDisplayName(item, reference), 'Threads of Force');
+ assert.equal(reference.flags['heroes-of-legend'].catalogId, spell.id);
+ assert.equal(reference.flags['heroes-of-legend'].spell.sp, 1);
+ assert.equal(item.name, 'Mage Hand');
+ assert.equal(item.system.description, 'Stored rules');
+ item.name = 'My enchanted tool';
+ assert.equal(currentWorkshopDisplayName(item, reference), 'My enchanted tool');
+ flags.grantKind = 'custom';
+ assert.equal(currentWorkshopReference(item, catalogs), undefined);
+ assert.equal(currentWorkshopDisplayName(item, undefined), 'My enchanted tool');
 });
 test('schema 2 imports direct own rules and rejects former bundle fields',()=>{
  const source={schemaVersion:2,choiceLevels:[1,3,7],signatures:[{id:'signature-test',name:'Standalone',classId:'class-test',level:7,lineId:'theme',rulesMarkdown:'**Action:** Passive\n\nWorks independently.'}]};
